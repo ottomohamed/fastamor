@@ -7,6 +7,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { LANGS, isLang, urlFor } from './_lib/i18n.js';
+import { trainHub, trainRoute, getTrains } from './_lib/train-pages.js';
 import { staticShell } from './_lib/static-shell.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -131,7 +132,7 @@ body{margin:0;background:#F7F8FC}.rp{max-width:1040px;margin:0 auto;padding:24px
 .rp summary{font-weight:700;cursor:pointer}.rp .grid{display:flex;flex-wrap:wrap;gap:8px}.rp .grid a{background:#fff;border:1px solid #e5e7eb;border-radius:999px;padding:6px 12px;text-decoration:none;color:#1b1c19;font-size:14px}
 </style>`;
 
-function shell(template, { lang, title, description, url, alternates, jsonLd, body, robots }) {
+function shell(template, { lang, title, description, url, alternates, jsonLd, body, robots, css }) {
   const head = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
@@ -146,7 +147,7 @@ function shell(template, { lang, title, description, url, alternates, jsonLd, bo
     `<meta name="twitter:card" content="summary_large_image" />`,
     robots ? `<meta name="robots" content="${robots}" />` : '',
     ...(jsonLd || []).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),
-    CSS,
+    css || CSS,
   ].join('\n    ');
   return template
     .replace(/<html lang="[^"]*"/, `<html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}"`)
@@ -249,7 +250,14 @@ export default async function handler(req, res) {
   let template;
   try { template = await getTemplate(req); } catch { return res.status(500).send('Template unavailable'); }
 
-  const page = slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
+  let page;
+  if (req.query.kind === 'train') {
+    // Fastamor Train: Spain trains & buses (api/_lib/train-pages.js)
+    const tp = slug ? await trainRoute(slug, lang) : await trainHub(lang);
+    page = tp ? { html: shell(template, { lang, ...tp }) } : null;
+  } else {
+    page = slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
+  }
   if (page?.redirect) {
     res.setHeader('Location', page.redirect);
     res.setHeader('Cache-Control', 's-maxage=3600');

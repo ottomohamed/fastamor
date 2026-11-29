@@ -1,6 +1,7 @@
 // api/sitemap.js — dynamic sitemap with one entry per published language version
 // and xhtml:link hreflang alternates.
 import { LANGS, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { getTrains } from './_lib/train-pages.js';
 import { getRoutes, routeLangs } from './route-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -46,6 +47,11 @@ export default async function handler(req, res) {
   ];
   urls.push(...group('/flights', LANGS, 'en', { changefreq: 'weekly', priority: '0.8' }));
   urls.push(...group('/car', LANGS, 'en', { changefreq: 'weekly', priority: '0.9' }));
+  urls.push(...group('/train', LANGS, 'en', { changefreq: 'weekly', priority: '0.8' }));
+  try {
+    const trains = await getTrains();
+    for (const slug of Object.keys(trains.routes)) urls.push(...group(`/train/${slug}`, LANGS, 'en', { changefreq: 'monthly', priority: '0.7' }));
+  } catch {}
   try {
     const routes = await getRoutes();
     for (const [slug, r] of Object.entries(routes)) {
