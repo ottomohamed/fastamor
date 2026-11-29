@@ -160,6 +160,8 @@ body{margin:0;background:#F7F8FC}.tr{max-width:1040px;margin:0 auto;padding:24px
 </style>`;
 
 const name = (o, lang) => o[lang] || o.en;
+// Journey times are stored as "2 h 30 – 3 h 10"; Arabic gets Arabic units so they read correctly right-to-left.
+const tm = (x, lang) => lang === 'ar' ? String(x).replace(/(\d+) h/g, '$1 س').replace(/(\d+) min/g, '$1 د') : x;
 const alts = p => [...LANGS.map(l => ({ hreflang: l, href: SITE + urlFor(p, l) })), { hreflang: 'x-default', href: SITE + urlFor(p, 'en') }];
 
 function bookButtons(ops, D, lang, slug, t) {
@@ -182,7 +184,7 @@ export async function trainHub(lang) {
     t.hubIntro.map(x => `<p>${esc(x)}</p>`).join('') +
     `<h2>${esc(t.routes)}</h2><div class="cards">` + routes.map(([s, r]) =>
       `<div class="card"><h3><a href="${urlFor(`/train/${s}`, lang)}" style="color:inherit;text-decoration:none">${esc(name(r.from, lang))} → ${esc(name(r.to, lang))}</a></h3>` +
-      `<dl><dt>${esc(t.by)}</dt><dd>${esc(r.train.time)}</dd><dt>${esc(t.byBus)}</dt><dd>${esc(r.bus.time)}</dd></dl></div>`).join('') + `</div>` +
+      `<dl><dt>${esc(t.by)}</dt><dd>${esc(tm(r.train.time, lang))}</dd><dt>${esc(t.byBus)}</dt><dd>${esc(tm(r.bus.time, lang))}</dd></dl></div>`).join('') + `</div>` +
     `<h2>${esc(t.how)}</h2><ul>${t.howList.map(x => `<li>${x}</li>`).join('')}</ul>` +
     `<h2>${esc(t.tips)}</h2><ul>${t.tipsList.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` +
     `<h2>${esc(t.faq)}</h2>${t.faqHub.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}` +
@@ -199,14 +201,14 @@ export async function trainRoute(slug, lang) {
   if (!r) return null;
   const t = T[lang]; const p = `/train/${slug}`;
   const a = name(r.from, lang), b = name(r.to, lang);
-  const faq = t.faqR(a, b, r.train.time, r.bus.time, r.train.brands, r.train.stations);
+  const faq = t.faqR(a, b, tm(r.train.time, lang), tm(r.bus.time, lang), r.train.brands, r.train.stations);
   const others = Object.entries(D.routes).filter(([s]) => s !== slug);
   const busOps = r.bus.operators.length ? r.bus.operators.join(', ') : t.busOps;
   const body = `<div class="tr">${nav(lang, p, t)}<p class="eyebrow">Fastamor Train</p><h1>${esc(t.rTitle(a, b))}</h1>` +
-    `<p>${esc(t.rIntro(a, b, r.train.time, r.bus.time, r.train.brands))}</p><p>${esc(r.tip[lang] || r.tip.en)}</p>` +
-    `<div class="cards"><div class="card"><h3>🚄 ${esc(t.by)}</h3><dl><dt>${esc(t.time)}</dt><dd>${esc(r.train.time)}</dd><dt>${esc(t.ops)}</dt><dd>${esc(r.train.brands)}</dd><dt>${esc(t.stations)}</dt><dd>${esc(r.train.stations)}</dd></dl>` +
+    `<p>${esc(t.rIntro(a, b, tm(r.train.time, lang), tm(r.bus.time, lang), r.train.brands))}</p><p>${esc(r.tip[lang] || r.tip.en)}</p>` +
+    `<div class="cards"><div class="card"><h3>🚄 ${esc(t.by)}</h3><dl><dt>${esc(t.time)}</dt><dd>${esc(tm(r.train.time, lang))}</dd><dt>${esc(t.ops)}</dt><dd>${esc(r.train.brands)}</dd><dt>${esc(t.stations)}</dt><dd>${esc(r.train.stations)}</dd></dl>` +
     `<div class="btns">${bookButtons(r.train.operators, D, lang, slug, t)}</div></div>` +
-    `<div class="card"><h3>🚌 ${esc(t.byBus)}</h3><dl><dt>${esc(t.time)}</dt><dd>${esc(r.bus.time)}</dd><dt>${esc(t.ops)}</dt><dd>${esc(busOps)}</dd></dl>` +
+    `<div class="card"><h3>🚌 ${esc(t.byBus)}</h3><dl><dt>${esc(t.time)}</dt><dd>${esc(tm(r.bus.time, lang))}</dd><dt>${esc(t.ops)}</dt><dd>${esc(busOps)}</dd></dl>` +
     (r.bus.operators.length ? `<div class="btns">${bookButtons(r.bus.operators, D, lang, slug, t)}</div>` : '') + `</div></div>` +
     `<p class="note">${esc(t.check)}</p>` +
     `<h2>${esc(t.tips)}</h2><ul>${t.tipsList.slice(0, 4).map(x => `<li>${esc(x)}</li>`).join('')}</ul>` +
@@ -215,7 +217,7 @@ export async function trainRoute(slug, lang) {
     `<p><a class="cta" href="${urlFor('/', lang)}">${esc(t.ask)}</a></p>` +
     `<h2>${esc(t.other)}</h2><div class="grid">${others.map(([s, x]) => `<a href="${urlFor(`/train/${s}`, lang)}">${esc(name(x.from, lang))} → ${esc(name(x.to, lang))}</a>`).join('')}</div></div>`;
   return {
-    title: t.rTitle(a, b), description: t.rDesc(a, b, r.train.time), url: SITE + urlFor(p, lang), alternates: alts(p), css: CSS, body,
+    title: t.rTitle(a, b), description: t.rDesc(a, b, tm(r.train.time, lang)), url: SITE + urlFor(p, lang), alternates: alts(p), css: CSS, body,
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Fastamor', item: SITE + urlFor('/', lang) },

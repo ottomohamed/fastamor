@@ -9,10 +9,35 @@
   },
   "routes": {
     "madrid-barcelona": {
-      "from": { "en": "Madrid", "ar": "مدريد", "fr": "Madrid", "es": "Madrid" },
-      "to": { "en": "Barcelona", "ar": "برشلونة", "fr": "Barcelone", "es": "Barcelona" },
-      "train": { "time": "2 h 30 – 3 h 10", "operators": ["Renfe", "Ouigo", "Iryo"], "brands": "AVE, Avlo, Ouigo, Iryo", "stations": "Madrid Puerta de Atocha → Barcelona Sants" },
-      "bus": { "time": "7 h 30 – 8 h 30", "operators": ["ALSA", "FlixBus"] },
+      "from": {
+        "en": "Madrid",
+        "ar": "مدريد",
+        "fr": "Madrid",
+        "es": "Madrid"
+      },
+      "to": {
+        "en": "Barcelona",
+        "ar": "برشلونة",
+        "fr": "Barcelone",
+        "es": "Barcelona"
+      },
+      "train": {
+        "time": "2 h 30 – 3 h 10",
+        "operators": [
+          "Renfe",
+          "Ouigo",
+          "Iryo"
+        ],
+        "brands": "AVE, Avlo, Ouigo, Iryo",
+        "stations": "Madrid Puerta de Atocha → Barcelona Sants"
+      },
+      "bus": {
+        "time": "7 h 30 – 8 h 30",
+        "operators": [
+          "ALSA",
+          "FlixBus"
+        ]
+      },
       "tip": {
         "en": "This is Spain's busiest high-speed line, with three competing operators. Comparing Renfe (AVE and low-cost Avlo), Ouigo and Iryo on the same day often shows a big price gap, especially if you book a few weeks ahead.",
         "ar": "هذا أكثر خط قطار سريع ازدحاماً في إسبانيا، وتتنافس عليه ثلاث شركات. مقارنة Renfe (‏AVE وAvlo منخفض التكلفة) وOuigo وIryo في اليوم نفسه تكشف غالباً فرقاً كبيراً في السعر، خصوصاً عند الحجز قبل بضعة أسابيع.",
@@ -21,10 +46,32 @@
       }
     },
     "madrid-seville": {
-      "from": { "en": "Madrid", "ar": "مدريد", "fr": "Madrid", "es": "Madrid" },
-      "to": { "en": "Seville", "ar": "إشبيلية", "fr": "Séville", "es": "Sevilla" },
-      "train": { "time": "2 h 20 – 2 h 50", "operators": ["Renfe", "Ouigo", "Iryo"], "brands": "AVE, Avlo, Ouigo, Iryo", "stations": "Madrid Puerta de Atocha → Sevilla Santa Justa" },
-      "bus": { "time": "6 h – 7 h", "operators": [] },
+      "from": {
+        "en": "Madrid",
+        "ar": "مدريد",
+        "fr": "Madrid",
+        "es": "Madrid"
+      },
+      "to": {
+        "en": "Seville",
+        "ar": "إشبيلية",
+        "fr": "Séville",
+        "es": "Sevilla"
+      },
+      "train": {
+        "time": "2 h 20 – 2 h 50",
+        "operators": [
+          "Renfe",
+          "Ouigo",
+          "Iryo"
+        ],
+        "brands": "AVE, Avlo, Ouigo, Iryo",
+        "stations": "Madrid Puerta de Atocha → Sevilla Santa Justa"
+      },
+      "bus": {
+        "time": "6 h – 7 h",
+        "operators": []
+      },
       "tip": {
         "en": "Many trains stop in Córdoba on the way, so you can easily split the journey for a few hours to see the Mezquita. Santa Justa station is a short taxi or bus ride from the old town.",
         "ar": "يتوقف كثير من القطارات في قرطبة في الطريق، فيمكنك بسهولة تقسيم الرحلة لبضع ساعات لزيارة المسجد الكبير. محطة سانتا خوستا قريبة من المدينة القديمة بسيارة أجرة أو حافلة.",
@@ -33,10 +80,32 @@
       }
     },
     "madrid-valencia": {
-      "from": { "en": "Madrid", "ar": "مدريد", "fr": "Madrid", "es": "Madrid" },
-      "to": { "en": "Valencia", "ar": "فالنسيا", "fr": "Valence", "es": "Valencia" },
-      "train": { "time": "1 h 40 – 2 h", "operators": ["Renfe", "Ouigo", "Iryo"], "brands": "AVE, Avlo, Ouigo, Iryo", "stations": "Madrid → Valencia Joaquín Sorolla" },
-      "bus": { "time": "4 h – 4 h 30", "operators": [] },
+      "from": {
+        "en": "Madrid",
+        "ar": "مدريد",
+        "fr": "Madrid",
+        "es": "Madrid"
+      },
+      "to": {
+        "en": "Valencia",
+        "ar": "فالنسيا",
+        "fr": "Valence",
+        "es": "Valencia"
+      },
+      "train": {
+        "time": "1 h 40 – 2 h",
+        "operators": [
+          "Renfe",
+          "Ouigo",
+          "Iryo"
+        ],
+        "brands": "AVE, Avlo, Ouigo, Iryo",
+        "stations": "Madrid → Valencia Joaquín Sorolla"
+      },
+      "bus": {
+        "time": "4 h – 4 h 30",
+        "operators": []
+      },
       "tip": {
         "en": "High-speed trains arrive at Valencia Joaquín Sorolla, not the historic Estació del Nord. A free shuttle bus or a short walk connects the two, and the metro runs from there to the beach.",
         "ar": "تصل القطارات السريعة إلى محطة خواكين سورويا وليس إلى محطة الشمال التاريخية. تربط بينهما حافلة مجانية أو مشي قصير، ومن هناك يصل المترو إلى الشاطئ.",
@@ -45,10 +114,32 @@
       }
     },
     "madrid-malaga": {
-      "from": { "en": "Madrid", "ar": "مدريد", "fr": "Madrid", "es": "Madrid" },
-      "to": { "en": "Málaga", "ar": "مالقة", "fr": "Malaga", "es": "Málaga" },
-      "train": { "time": "2 h 30 – 3 h", "operators": ["Renfe", "Ouigo", "Iryo"], "brands": "AVE, Avlo, Ouigo, Iryo", "stations": "Madrid Puerta de Atocha → Málaga María Zambrano" },
-      "bus": { "time": "6 h – 7 h", "operators": [] },
+      "from": {
+        "en": "Madrid",
+        "ar": "مدريد",
+        "fr": "Madrid",
+        "es": "Madrid"
+      },
+      "to": {
+        "en": "Málaga",
+        "ar": "مالقة",
+        "fr": "Malaga",
+        "es": "Málaga"
+      },
+      "train": {
+        "time": "2 h 30 – 3 h",
+        "operators": [
+          "Renfe",
+          "Ouigo",
+          "Iryo"
+        ],
+        "brands": "AVE, Avlo, Ouigo, Iryo",
+        "stations": "Madrid Puerta de Atocha → Málaga María Zambrano"
+      },
+      "bus": {
+        "time": "6 h – 7 h",
+        "operators": []
+      },
       "tip": {
         "en": "Málaga María Zambrano is also the starting point for the local train (Cercanías) to the airport and the Costa del Sol towns such as Torremolinos and Fuengirola, so you rarely need a taxi.",
         "ar": "محطة ماريا ثامبرانو في مالقة هي أيضاً نقطة انطلاق القطار المحلي (Cercanías) إلى المطار وإلى مدن كوستا ديل سول مثل توريمولينوس وفوينخيرولا، فنادراً ما تحتاج سيارة أجرة.",
@@ -57,10 +148,33 @@
       }
     },
     "barcelona-valencia": {
-      "from": { "en": "Barcelona", "ar": "برشلونة", "fr": "Barcelone", "es": "Barcelona" },
-      "to": { "en": "Valencia", "ar": "فالنسيا", "fr": "Valence", "es": "Valencia" },
-      "train": { "time": "about 3 h – 3 h 30", "operators": ["Renfe"], "brands": "Euromed, Intercity", "stations": "Barcelona Sants → Valencia" },
-      "bus": { "time": "4 h – 5 h", "operators": ["ALSA", "FlixBus"] },
+      "from": {
+        "en": "Barcelona",
+        "ar": "برشلونة",
+        "fr": "Barcelone",
+        "es": "Barcelona"
+      },
+      "to": {
+        "en": "Valencia",
+        "ar": "فالنسيا",
+        "fr": "Valence",
+        "es": "Valencia"
+      },
+      "train": {
+        "time": "3 h – 3 h 30",
+        "operators": [
+          "Renfe"
+        ],
+        "brands": "Euromed, Intercity",
+        "stations": "Barcelona Sants → Valencia"
+      },
+      "bus": {
+        "time": "4 h – 5 h",
+        "operators": [
+          "ALSA",
+          "FlixBus"
+        ]
+      },
       "tip": {
         "en": "The line follows the Mediterranean coast, so sit on the sea side (the left when heading south) for views around Tarragona and the Ebro delta. Prices vary less here than on the Madrid lines.",
         "ar": "يسير الخط على طول ساحل المتوسط، فاجلس في جهة البحر (اليسار عند التوجه جنوباً) لمشاهدة المناظر قرب طرّكونة ودلتا إيبرو. الأسعار هنا أقل تقلباً من خطوط مدريد.",
@@ -69,10 +183,32 @@
       }
     },
     "malaga-granada": {
-      "from": { "en": "Málaga", "ar": "مالقة", "fr": "Malaga", "es": "Málaga" },
-      "to": { "en": "Granada", "ar": "غرناطة", "fr": "Grenade", "es": "Granada" },
-      "train": { "time": "1 h 10 – 1 h 30", "operators": ["Renfe"], "brands": "AVE, Avant", "stations": "Málaga María Zambrano → Granada (via Antequera)" },
-      "bus": { "time": "1 h 30 – 2 h", "operators": ["ALSA"] },
+      "from": {
+        "en": "Málaga",
+        "ar": "مالقة",
+        "fr": "Malaga",
+        "es": "Málaga"
+      },
+      "to": {
+        "en": "Granada",
+        "ar": "غرناطة",
+        "fr": "Grenade",
+        "es": "Granada"
+      },
+      "train": {
+        "time": "1 h 10 – 1 h 30",
+        "operators": [
+          "Renfe"
+        ],
+        "brands": "AVE, Avant",
+        "stations": "Málaga María Zambrano → Granada (via Antequera)"
+      },
+      "bus": {
+        "time": "1 h 30 – 2 h",
+        "operators": [
+          "ALSA"
+        ]
+      },
       "tip": {
         "en": "Bus and train take a similar time on this short route, and the ALSA bus often runs more frequently. Book your Alhambra tickets before you travel: they regularly sell out weeks ahead.",
         "ar": "يستغرق الباص والقطار وقتاً متقارباً في هذا الخط القصير، وحافلات ALSA غالباً أكثر تواتراً. احجز تذاكر قصر الحمراء قبل السفر لأنها تنفد كثيراً قبل أسابيع.",
@@ -81,10 +217,32 @@
       }
     },
     "seville-granada": {
-      "from": { "en": "Seville", "ar": "إشبيلية", "fr": "Séville", "es": "Sevilla" },
-      "to": { "en": "Granada", "ar": "غرناطة", "fr": "Grenade", "es": "Granada" },
-      "train": { "time": "about 2 h 30 – 3 h", "operators": ["Renfe"], "brands": "Media Distancia, AVE", "stations": "Sevilla Santa Justa → Granada (via Antequera)" },
-      "bus": { "time": "about 3 h", "operators": ["ALSA"] },
+      "from": {
+        "en": "Seville",
+        "ar": "إشبيلية",
+        "fr": "Séville",
+        "es": "Sevilla"
+      },
+      "to": {
+        "en": "Granada",
+        "ar": "غرناطة",
+        "fr": "Grenade",
+        "es": "Granada"
+      },
+      "train": {
+        "time": "2 h 30 – 3 h",
+        "operators": [
+          "Renfe"
+        ],
+        "brands": "Media Distancia, AVE",
+        "stations": "Sevilla Santa Justa → Granada (via Antequera)"
+      },
+      "bus": {
+        "time": "3 h – 3 h 30",
+        "operators": [
+          "ALSA"
+        ]
+      },
       "tip": {
         "en": "There is no direct high-speed line between these two Andalusian cities, so the bus is often as quick as the train and cheaper. Check both before booking.",
         "ar": "لا يوجد خط سريع مباشر بين هاتين المدينتين الأندلسيتين، لذلك تكون الحافلة غالباً بسرعة القطار وأرخص منه. قارن بينهما قبل الحجز.",
@@ -93,10 +251,32 @@
       }
     },
     "madrid-granada": {
-      "from": { "en": "Madrid", "ar": "مدريد", "fr": "Madrid", "es": "Madrid" },
-      "to": { "en": "Granada", "ar": "غرناطة", "fr": "Grenade", "es": "Granada" },
-      "train": { "time": "about 3 h 15 – 3 h 45", "operators": ["Renfe"], "brands": "AVE, Avlo", "stations": "Madrid Puerta de Atocha → Granada" },
-      "bus": { "time": "4 h 30 – 5 h", "operators": ["ALSA"] },
+      "from": {
+        "en": "Madrid",
+        "ar": "مدريد",
+        "fr": "Madrid",
+        "es": "Madrid"
+      },
+      "to": {
+        "en": "Granada",
+        "ar": "غرناطة",
+        "fr": "Grenade",
+        "es": "Granada"
+      },
+      "train": {
+        "time": "3 h 15 – 3 h 45",
+        "operators": [
+          "Renfe"
+        ],
+        "brands": "AVE, Avlo",
+        "stations": "Madrid Puerta de Atocha → Granada"
+      },
+      "bus": {
+        "time": "4 h 30 – 5 h",
+        "operators": [
+          "ALSA"
+        ]
+      },
       "tip": {
         "en": "Granada station is about 20 to 30 minutes on foot from the cathedral, and city buses run to the centre. Pair the trip with Córdoba or Málaga to see more of Andalusia without backtracking.",
         "ar": "تبعد محطة غرناطة نحو 20 إلى 30 دقيقة مشياً عن الكاتدرائية، وتصل حافلات المدينة إلى المركز. اجمع الرحلة مع قرطبة أو مالقة لترى المزيد من الأندلس دون العودة من الطريق نفسه.",
@@ -105,10 +285,32 @@
       }
     },
     "madrid-toledo": {
-      "from": { "en": "Madrid", "ar": "مدريد", "fr": "Madrid", "es": "Madrid" },
-      "to": { "en": "Toledo", "ar": "طليطلة", "fr": "Tolède", "es": "Toledo" },
-      "train": { "time": "about 35 min", "operators": ["Renfe"], "brands": "Avant", "stations": "Madrid Puerta de Atocha → Toledo" },
-      "bus": { "time": "about 1 h", "operators": ["ALSA"] },
+      "from": {
+        "en": "Madrid",
+        "ar": "مدريد",
+        "fr": "Madrid",
+        "es": "Madrid"
+      },
+      "to": {
+        "en": "Toledo",
+        "ar": "طليطلة",
+        "fr": "Tolède",
+        "es": "Toledo"
+      },
+      "train": {
+        "time": "30 – 40 min",
+        "operators": [
+          "Renfe"
+        ],
+        "brands": "Avant",
+        "stations": "Madrid Puerta de Atocha → Toledo"
+      },
+      "bus": {
+        "time": "50 min – 1 h 15",
+        "operators": [
+          "ALSA"
+        ]
+      },
       "tip": {
         "en": "A classic day trip. Trains are short but popular at weekends, so book your return in advance. Toledo station sits below the old town; a city bus or a 20-minute uphill walk takes you to the centre.",
         "ar": "رحلة يومية كلاسيكية. القطار قصير لكنه مزدحم في عطلة نهاية الأسبوع، فاحجز رحلة العودة مسبقاً. تقع محطة طليطلة أسفل المدينة القديمة، وتوصلك حافلة المدينة أو مشي صاعد لمدة 20 دقيقة إلى المركز.",
@@ -117,10 +319,32 @@
       }
     },
     "madrid-cordoba": {
-      "from": { "en": "Madrid", "ar": "مدريد", "fr": "Madrid", "es": "Madrid" },
-      "to": { "en": "Córdoba", "ar": "قرطبة", "fr": "Cordoue", "es": "Córdoba" },
-      "train": { "time": "1 h 45 – 2 h", "operators": ["Renfe", "Ouigo", "Iryo"], "brands": "AVE, Avlo, Ouigo, Iryo", "stations": "Madrid Puerta de Atocha → Córdoba" },
-      "bus": { "time": "4 h 30 – 5 h", "operators": [] },
+      "from": {
+        "en": "Madrid",
+        "ar": "مدريد",
+        "fr": "Madrid",
+        "es": "Madrid"
+      },
+      "to": {
+        "en": "Córdoba",
+        "ar": "قرطبة",
+        "fr": "Cordoue",
+        "es": "Córdoba"
+      },
+      "train": {
+        "time": "1 h 45 – 2 h",
+        "operators": [
+          "Renfe",
+          "Ouigo",
+          "Iryo"
+        ],
+        "brands": "AVE, Avlo, Ouigo, Iryo",
+        "stations": "Madrid Puerta de Atocha → Córdoba"
+      },
+      "bus": {
+        "time": "4 h 30 – 5 h",
+        "operators": []
+      },
       "tip": {
         "en": "Córdoba sits on the Madrid to Seville and Málaga high-speed lines, so there are many trains a day and fares from several operators. The station is about 20 minutes on foot from the Mezquita.",
         "ar": "تقع قرطبة على الخط السريع من مدريد إلى إشبيلية ومالقة، لذلك توجد قطارات كثيرة يومياً وأسعار من عدة شركات. تبعد المحطة نحو 20 دقيقة مشياً عن المسجد الكبير.",
