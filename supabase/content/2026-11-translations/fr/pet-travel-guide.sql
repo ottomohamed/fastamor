@@ -2,7 +2,7 @@ update articles set
   title_fr = $t$Voyager avec son animal : règles, documents et conseils$t$,
   excerpt_fr = $e$Guide pratique pour voyager avec votre animal : règles internationales, différences selon les régions, documents, avion et compagnies accueillantes.$e$,
   body_fr = $b$<h2>Voyager avec son animal : découvrir le monde avec son meilleur ami</h2>
-<p>Voyager avec un animal de compagnie n'a jamais été aussi courant. Que vous prévoyiez un week-end ou un long voyage à l'étranger, emmener votre compagnon à quatre pattes peut rendre l'expérience encore plus agréable.</p>
+<p>Voyager avec son animal n'a jamais été aussi courant. Week-end ou long voyage à l'étranger, emmener votre compagnon à quatre pattes peut rendre l'expérience plus agréable.</p>
 <p>Ce guide fait le point sur les règles, les formalités et les conseils pratiques pour voyager sereinement avec lui.</p>
 <img loading="lazy" decoding="async" src="https://www.fastamor.com/media/7ab7ca1d6003f4d06995.webp" alt="Voyager avec un animal de compagnie">
 <p><strong>Votre fidèle compagnon : le guide du voyage avec un animal</strong></p>
@@ -17,7 +17,7 @@ update articles set
 </ul>
 
 <h2>Des règles qui varient selon les régions</h2>
-<p>Les exemples ci-dessous donnent une vue d'ensemble. Les exigences changent souvent et dépendent de votre pays de départ : vérifiez toujours sur le site officiel du gouvernement de votre destination.</p>
+<p>Ces exemples donnent une vue d'ensemble. Les exigences changent souvent et dépendent de votre pays de départ : vérifiez toujours sur le site officiel du gouvernement de votre destination.</p>
 <h3>Union européenne (UE)</h3>
 <p>L'UE utilise un passeport européen pour animaux de compagnie unique, qui facilite les déplacements entre États membres. Les principales exigences sont la puce électronique et le vaccin antirabique, et les animaux peuvent circuler dans l'UE sans quarantaine supplémentaire.</p>
 <h3>Royaume-Uni et Australie</h3>
