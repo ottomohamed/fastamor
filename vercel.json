@@ -53,6 +53,22 @@
       "destination": "/api/route-page?lang=:lang&route=:route"
     },
     {
+      "source": "/train",
+      "destination": "/api/route-page?kind=train"
+    },
+    {
+      "source": "/train/:route",
+      "destination": "/api/route-page?kind=train&route=:route"
+    },
+    {
+      "source": "/:lang(ar|fr|es)/train",
+      "destination": "/api/route-page?kind=train&lang=:lang"
+    },
+    {
+      "source": "/:lang(ar|fr|es)/train/:route",
+      "destination": "/api/route-page?kind=train&lang=:lang&route=:route"
+    },
+    {
       "source": "/car",
       "destination": "/api/car-page"
     },
