@@ -47,6 +47,9 @@
       // Safety net: if the app has not mounted after 8 s, show the server HTML rather than a loader forever.
       setTimeout(function () { var r = document.getElementById('root'); if (r) r.removeAttribute('data-ssr'); }, 8000);
     </script>
+    <!-- Vercel Web Analytics (cookieless). Starts counting once Analytics is enabled for the project in the Vercel dashboard. -->
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+    <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body class="bg-[#FFFDF7] m-0 p-0">
     <div id="root"></div>
