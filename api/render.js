@@ -72,7 +72,7 @@ function sanitize(html) {
     });
 }
 
-import { LANGS, MIN_BODY, isLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { LANGS, MIN_BODY, isLang, isContentLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
 // ---------- trip kit for articles (same links as the SPA's TripKit) ----------
 let destMap = null;
 async function articleDest(slug) {
@@ -87,6 +87,7 @@ const KIT = {
   ar: { t: d => d ? `خطط لرحلتك إلى ${d}` : 'قبل أن تسافر', hotel: 'فنادق', esim: 'إنترنت الهاتف (eSIM)', transfer: 'النقل من المطار', tours: 'جولات وتذاكر', car: 'كراء سيارة', note: 'روابط شركاء: قد يحصل فاستامور على عمولة دون أي تكلفة إضافية عليك.' },
   fr: { t: d => d ? `Préparez votre voyage : ${d}` : 'Avant de partir', hotel: 'Hôtels', esim: 'Données mobiles (eSIM)', transfer: 'Transfert aéroport', tours: 'Visites & billets', car: 'Location de voiture', note: 'Liens partenaires : Fastamor peut percevoir une commission, sans surcoût pour vous.' },
   es: { t: d => d ? `Planifica tu viaje: ${d}` : 'Antes de viajar', hotel: 'Hoteles', esim: 'Datos móviles (eSIM)', transfer: 'Traslado aeropuerto', tours: 'Tours y entradas', car: 'Alquiler de coche', note: 'Enlaces de socios: Fastamor puede recibir una comisión, sin coste adicional para ti.' },
+  de: { t: d => d ? `Deine Reise nach ${d} planen` : 'Vor der Reise', hotel: 'Hotels', esim: 'Mobile Daten (eSIM)', transfer: 'Flughafentransfer', tours: 'Touren & Tickets', car: 'Mietwagen', note: 'Partnerlinks (Werbung): Fastamor erhält ggf. eine Provision, für dich ändert sich der Preis nicht.' },
 };
 async function tripKitHtml(slug, lang) {
   const d = await articleDest(slug);
@@ -132,6 +133,14 @@ const UI = {
         homeP: 'Planifica tu viaje conversando: Fastamor encuentra vuelos, hoteles, actividades y traslados y te lleva a las mejores ofertas.',
         blogTitle: 'Blog de viajes — Guías, consejos e itinerarios', blogDesc: 'Guías de viaje, consejos e itinerarios de Fastamor, tu asistente de viajes con IA.', blogH1: 'El blog de viajes de Fastamor',
         guide: 'Guía de viaje', nf: 'Página no encontrada', nfP: 'Ver nuestras guías de viaje' },
+  // German: content-only (blog and articles). Home, flights and car pages stay in English.
+  de: { flights: 'Flüge nach Marokko', blog: 'Reiseblog', home: 'Startseite', guides: 'Reiseführer', dests: 'Beliebte Reiseziele', latest: 'Neueste Reiseführer', attractions: 'Sehenswürdigkeiten',
+        homeTitle: 'Fastamor: KI-Reiseassistent für Flüge, Hotels und Mietwagen',
+        homeDesc: 'Fastamor ist dein KI-Reiseassistent: Flüge, Hotels, Touren und Transfers vergleichen und praktische Reiseführer lesen.',
+        homeH1: 'Fastamor: dein KI-Reiseassistent',
+        homeP: 'Plane deine Reise im Gespräch: Fastamor findet Flüge, Hotels, Touren und Transfers und führt dich zu guten Angeboten.',
+        blogTitle: 'Reiseblog: Reiseführer, Tipps und Ausflüge', blogDesc: 'Reiseführer, Ausflugstipps und Reiserouten von Fastamor, deinem KI-Reiseassistenten.', blogH1: 'Der Fastamor Reiseblog',
+        guide: 'Reiseführer', nf: 'Seite nicht gefunden', nfP: 'Zu unseren Reiseführern' },
 };
 
 function render(template, { title, description, url, image, lang = 'en', type = 'website', jsonLd, body, status, alternates }) {
@@ -147,7 +156,7 @@ function render(template, { title, description, url, image, lang = 'en', type = 
     `<meta property="og:description" content="${esc(desc)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:type" content="${type}" />`,
-    `<meta property="og:locale" content="${{ en: 'en_US', ar: 'ar_AR', fr: 'fr_FR', es: 'es_ES' }[lang]}" />`,
+    `<meta property="og:locale" content="${{ en: 'en_US', ar: 'ar_AR', fr: 'fr_FR', es: 'es_ES', de: 'de_DE' }[lang]}" />`,
     `<meta property="og:image" content="${esc(image || DEFAULT_IMAGE)}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     status === 404 ? `<meta name="robots" content="noindex" />` : '',
@@ -259,13 +268,24 @@ async function homePage(lang) {
   };
 }
 
+// Content-only languages (German) get a blog page only once they have an article.
+async function blogLangs(lang, arts) {
+  const extra = [];
+  for (const l of ['de']) {
+    const has = l === lang ? arts.length > 0 : (await listArticles(l, 5)).length > 0;
+    if (has) extra.push(l);
+  }
+  return [...LANGS, ...extra];
+}
+
 async function blogPage(lang) {
   const t = UI[lang];
   const arts = await listArticles(lang, 200);
+  if (!isLang(lang) && !arts.length) return null;
   const { dl, rows: dests } = await listDestinations(lang);
   return {
     title: t.blogTitle, description: t.blogDesc, url: `${SITE}${urlFor('/blog', lang)}`, lang,
-    alternates: alternatesFor('/blog', LANGS, 'en'),
+    alternates: alternatesFor('/blog', await blogLangs(lang, arts), 'en'),
     body:
       `${nav(lang)}<main><h1>${esc(t.blogH1)}</h1><ul>` +
       arts.map(a => `<li><a href="${urlFor(`/article/${esc(a.slug)}`, lang)}">${esc(a[`title_${lang}`])}</a> — ${esc(text(a[`excerpt_${lang}`]).slice(0, 140))}</li>`).join('') +
@@ -278,7 +298,8 @@ async function blogPage(lang) {
 export default async function handler(req, res) {
   const type = String(req.query.type || '');
   const slug = String(req.query.slug || '').slice(0, 200);
-  const lang = isLang(req.query.lang) ? req.query.lang : 'en';
+  // Articles and the blog exist in every content language; other pages only in full UI languages.
+  const lang = (type === 'article' || type === 'blog' ? isContentLang(req.query.lang) : isLang(req.query.lang)) ? req.query.lang : 'en';
   let template;
   try {
     template = await getTemplate(req);

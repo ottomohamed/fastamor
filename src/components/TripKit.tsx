@@ -5,7 +5,7 @@ import { aff, sid, hotelSearchUrl, trackClick } from '@/lib/tracking';
 import type { TripDest } from '@/hooks/use-fastamor-chat';
 import { localizedPath, isLang } from '@/lib/i18n-url';
 
-type L = 'en' | 'ar' | 'fr' | 'es';
+type L = 'en' | 'ar' | 'fr' | 'es' | 'de';
 
 const COPY: Record<L, { title: (c: string) => string; hotel: string; hotelD: (c: string) => string; esim: string; esimD: string;
   transfer: string; transferD: string; tours: string; toursD: (c: string) => string; generic: string; car: string; carD: string }> = {
@@ -21,11 +21,14 @@ const COPY: Record<L, { title: (c: string) => string; hotel: string; hotelD: (c:
   es: { title: c => `Completa tu viaje a ${c}`, hotel: 'Hoteles', hotelD: c => `Dónde dormir en ${c}`, esim: 'Datos móviles',
         esimD: 'eSIM sin roaming', transfer: 'Traslado aeropuerto', transferD: 'Conductor a tu llegada', tours: 'Tours y entradas', toursD: c => `Qué hacer en ${c}`,
         generic: 'Antes de viajar', car: 'Alquiler de coche', carD: 'Compara empresas de alquiler' },
+  de: { title: c => `Deine Reise nach ${c} komplett planen`, hotel: 'Hotels', hotelD: c => `Unterkünfte in ${c}`, esim: 'Mobile Daten',
+        esimD: 'eSIM ohne Roaming-Gebühren', transfer: 'Flughafentransfer', transferD: 'Fahrer wartet bei Ankunft', tours: 'Touren & Tickets', toursD: c => `Erlebnisse in ${c}`,
+        generic: 'Vor der Reise', car: 'Mietwagen', carD: 'Mietwagenanbieter vergleichen' },
 };
 
 export function TripKit({ dest, lang, page, title, wide = false }:
   { dest: TripDest | null; lang: string; page: string; title?: string; wide?: boolean }) {
-  const l = (['en', 'ar', 'fr', 'es'].includes(lang) ? lang : 'en') as L;
+  const l = (['en', 'ar', 'fr', 'es', 'de'].includes(lang) ? lang : 'en') as L;
   const c = COPY[l];
   const show = dest?.name || '';
   const esim = { key: 'esim', icon: '📶', name: c.esim, desc: c.esimD, url: aff('https://yesim.tpx.gr/9gzdax7m', sid(page, 'tripkit-esim', l)), rel: 'sponsored nofollow noopener', ext: true };

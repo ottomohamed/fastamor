@@ -17,6 +17,9 @@ interface Article {
   excerpt_en: string;
   excerpt_es: string; // ✅ أضف
   excerpt_fr: string; // ✅ أضف
+  title_de?: string;
+  excerpt_de?: string;
+  body_de?: string;
   category: string;
   featured_image: string | null;
   author_slug: string;
@@ -25,11 +28,11 @@ interface Article {
 }
 
 const CATEGORIES = [
-  { id: 'all', en: 'All Stories', ar: 'كل المقالات', fr: 'Tout', es: 'Todo' },
-  { id: 'destination_guide', en: 'Destinations', ar: 'الوجهات', fr: 'Destinations', es: 'Destinos' },
-  { id: 'hotel_review', en: 'Hotels', ar: 'الفنادق', fr: 'Hôtels', es: 'Hoteles' },
-  { id: 'travel_tips', en: 'Travel Tips', ar: 'نصائح السفر', fr: 'Conseils', es: 'Consejos' },
-  { id: 'itinerary', en: 'Itineraries', ar: 'برامج رحلات', fr: 'Itinéraires', es: 'Itinerarios' },
+  { id: 'all', en: 'All Stories', ar: 'كل المقالات', fr: 'Tout', es: 'Todo', de: 'Alle Artikel' },
+  { id: 'destination_guide', en: 'Destinations', ar: 'الوجهات', fr: 'Destinations', es: 'Destinos', de: 'Reiseziele' },
+  { id: 'hotel_review', en: 'Hotels', ar: 'الفنادق', fr: 'Hôtels', es: 'Hoteles', de: 'Hotels' },
+  { id: 'travel_tips', en: 'Travel Tips', ar: 'نصائح السفر', fr: 'Conseils', es: 'Consejos', de: 'Reisetipps' },
+  { id: 'itinerary', en: 'Itineraries', ar: 'برامج رحلات', fr: 'Itinéraires', es: 'Itinerarios', de: 'Reiserouten' },
 ];
 
 const CATEGORY_TAGS: Record<string, string> = {
@@ -42,10 +45,16 @@ const CATEGORY_TAGS: Record<string, string> = {
 
 export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
   const [, setLocation] = useLocation();
-  useDocumentMeta({
+  useDocumentMeta(urlLang === 'de' ? {
+    title: 'Reiseblog: Reiseführer, Tipps und Ausflüge',
+    description: 'Reiseführer, Ausflugstipps und Reiserouten von Fastamor, deinem KI-Reiseassistenten.',
+    path: localizedPath('/blog', urlLang),
+    lang: urlLang,
+  } : {
     title: 'Travel Blog — Guides, Tips & Itineraries',
     description: 'Travel guides, destination tips and itineraries from Fastamor, your AI travel concierge.',
-    path: '/blog',
+    path: localizedPath('/blog', urlLang),
+    lang: urlLang,
   });
   const [articles, setArticles] = useState<Article[]>([]);
   const [loading, setLoading] = useState(true);
@@ -54,7 +63,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
   const L = (p: string) => localizedPath(p, lang);
   const [category, setCategory] = useState('all');
 
-  useEffect(() => { loadArticles(); }, [category]);
+  useEffect(() => { loadArticles(); }, [category, lang]);
 
   const loadArticles = async () => {
     setLoading(true);
@@ -65,7 +74,9 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
       .order('published_at', { ascending: false });
     if (category !== 'all') query = query.eq('category', category);
     const { data } = await query;
-    setArticles(data || []);
+    // German is published article by article: list only the German versions.
+    const rows = (data || []) as Article[];
+    setArticles(lang === 'de' ? rows.filter(a => a.title_de && (a.body_de || '').length >= 1500) : rows);
     setLoading(false);
   };
 
@@ -75,6 +86,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
       case 'ar': return a.title_ar;
       case 'es': return a.title_es;
       case 'fr': return a.title_fr;
+      case 'de': return a.title_de || '';
       default: return a.title_en;
     }
   };
@@ -85,6 +97,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
       case 'ar': return a.excerpt_ar;
       case 'es': return a.excerpt_es;
       case 'fr': return a.excerpt_fr;
+      case 'de': return a.excerpt_de || '';
       default: return a.excerpt_en;
     }
   };
@@ -120,7 +133,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
 
           <div className="flex items-center gap-3">
             <div className="flex bg-[#f5f2e9] rounded-full p-1 border border-[#E1E4F0]/20">
-              {(['en','ar','fr','es'] as const).map(l => (
+              {(['en','ar','fr','es','de'] as const).map(l => (
                 <button key={l} onClick={() => setLang(l)}
                   className={`px-3 py-1 text-xs font-black rounded-full transition-all ${lang === l ? 'bg-[#3550C8] text-white shadow' : 'text-[#353D5C] hover:text-[#3550C8]'}`}>
                   {l}
@@ -140,12 +153,13 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
           Travel Magazine
         </div>
         <h1 className="text-5xl md:text-7xl font-serif font-black text-[#14204A] leading-[1.05] tracking-tighter mb-4">
-          {lang === 'ar' ? 'مجلة السفر' : lang === 'fr' ? 'Le Magazine' : lang === 'es' ? 'La Revista' : 'The Magazine.'}
+          {lang === 'ar' ? 'مجلة السفر' : lang === 'fr' ? 'Le Magazine' : lang === 'es' ? 'La Revista' : lang === 'de' ? 'Das Reisemagazin' : 'The Magazine.'}
         </h1>
         <p className="text-[#353D5C] text-lg font-medium opacity-70 max-w-xl">
           {lang === 'ar' ? 'أدلة وجهات حصرية، مراجعات فنادق، ونصائح سفر من خبرائنا حول العالم' :
            lang === 'fr' ? 'Guides exclusifs, critiques d\'hôtels et conseils de voyage par nos experts' :
            lang === 'es' ? 'Guías exclusivas, reseñas de hoteles y consejos de viaje de nuestros expertos' :
+           lang === 'de' ? 'Reiseführer, Ausflugstipps und ehrliche Empfehlungen für deine nächste Reise' :
            'Exclusive destination guides, hotel reviews & travel tips from our global experts'}
         </p>
       </div>
@@ -178,7 +192,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
           <div className="text-center py-32">
             <Plane size={40} className="mx-auto mb-6 text-[#14204A]/60"/>
             <p className="text-[#14204A] font-black text-xl mb-2">
-              {lang === 'ar' ? 'لا توجد مقالات بعد' : 'No stories yet'}
+              {lang === 'ar' ? 'لا توجد مقالات بعد' : lang === 'de' ? 'Noch keine Artikel' : 'No stories yet'}
             </p>
             <p className="text-[#5B6488] text-sm">
               {lang === 'ar' ? 'ابدأ بكتابة مقالاتك من لوحة التحكم' : 'Start writing from the admin panel'}
@@ -220,7 +234,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                         </p>
                       </div>
                       <div className="flex items-center gap-2 mt-8 text-[#3550C8] font-black text-xs group-hover:gap-3 transition-all">
-                        {lang === 'ar' ? 'اقرأ المقال' : lang === 'fr' ? 'Lire l\'article' : lang === 'es' ? 'Leer artículo' : 'Read Story'}
+                        {lang === 'ar' ? 'اقرأ المقال' : lang === 'fr' ? 'Lire l\'article' : lang === 'es' ? 'Leer artículo' : lang === 'de' ? 'Artikel lesen' : 'Read Story'}
                         <ArrowRight size={14} className={lang === 'ar' ? 'rotate-180' : ''}/>
                       </div>
                     </div>
@@ -262,7 +276,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                             {getExcerpt(article)}
                           </p>
                           <div className="flex items-center gap-1 text-[#3550C8] text-xs font-black">
-                            {lang === 'ar' ? 'اقرأ' : lang === 'fr' ? 'Lire' : lang === 'es' ? 'Leer' : 'Read'}
+                            {lang === 'ar' ? 'اقرأ' : lang === 'fr' ? 'Lire' : lang === 'es' ? 'Leer' : lang === 'de' ? 'Lesen' : 'Read'}
                             <ArrowRight size={10} className={lang === 'ar' ? 'rotate-180' : ''}/>
                           </div>
                         </div>
