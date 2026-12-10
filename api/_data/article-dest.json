@@ -6,7 +6,8 @@
       "en": "Italy",
       "ar": "إيطاليا",
       "fr": "l’Italie",
-      "es": "Italia"
+      "es": "Italia",
+      "de": "Italien"
     }
   },
   "vatican-city-guide": {
@@ -15,7 +16,8 @@
       "en": "Rome",
       "ar": "روما",
       "fr": "Rome",
-      "es": "Roma"
+      "es": "Roma",
+      "de": "Rom"
     }
   },
   "italian-cuisine-art": {
@@ -24,7 +26,8 @@
       "en": "Italy",
       "ar": "إيطاليا",
       "fr": "l’Italie",
-      "es": "Italia"
+      "es": "Italia",
+      "de": "Italien"
     }
   },
   "spain-mediterranean-treasure": {
@@ -33,7 +36,8 @@
       "en": "Spain",
       "ar": "إسبانيا",
       "fr": "l’Espagne",
-      "es": "España"
+      "es": "España",
+      "de": "Spanien"
     }
   },
   "portugal-travel-guide": {
@@ -42,7 +46,8 @@
       "en": "Portugal",
       "ar": "البرتغال",
       "fr": "le Portugal",
-      "es": "Portugal"
+      "es": "Portugal",
+      "de": "Portugal"
     }
   },
   "france-festivals": {
@@ -51,7 +56,8 @@
       "en": "France",
       "ar": "فرنسا",
       "fr": "la France",
-      "es": "Francia"
+      "es": "Francia",
+      "de": "Frankreich"
     }
   },
   "uae-luxury-hotels": {
@@ -60,7 +66,8 @@
       "en": "Dubai",
       "ar": "دبي",
       "fr": "Dubaï",
-      "es": "Dubái"
+      "es": "Dubái",
+      "de": "Dubai"
     }
   },
   "china-shopping-guide": {
@@ -69,7 +76,8 @@
       "en": "China",
       "ar": "الصين",
       "fr": "la Chine",
-      "es": "China"
+      "es": "China",
+      "de": "China"
     }
   },
   "mexico-festivals": {
@@ -78,7 +86,8 @@
       "en": "Mexico",
       "ar": "المكسيك",
       "fr": "le Mexique",
-      "es": "México"
+      "es": "México",
+      "de": "Mexiko"
     }
   },
   "morocco-magic-of-the-east": {
@@ -87,7 +96,8 @@
       "en": "Morocco",
       "ar": "المغرب",
       "fr": "le Maroc",
-      "es": "Marruecos"
+      "es": "Marruecos",
+      "de": "Marokko"
     }
   },
   "moroccan-cuisine-maghreb-table": {
@@ -96,7 +106,8 @@
       "en": "Morocco",
       "ar": "المغرب",
       "fr": "le Maroc",
-      "es": "Marruecos"
+      "es": "Marruecos",
+      "de": "Marokko"
     }
   },
   "britain-travel-guide": {
@@ -105,7 +116,8 @@
       "en": "Britain",
       "ar": "بريطانيا",
       "fr": "la Grande-Bretagne",
-      "es": "Gran Bretaña"
+      "es": "Gran Bretaña",
+      "de": "Großbritannien"
     }
   },
   "greece-travel-guide": {
@@ -114,7 +126,8 @@
       "en": "Greece",
       "ar": "اليونان",
       "fr": "la Grèce",
-      "es": "Grecia"
+      "es": "Grecia",
+      "de": "Griechenland"
     }
   },
   "kenya-safari-guide": {
@@ -123,7 +136,8 @@
       "en": "Kenya",
       "ar": "كينيا",
       "fr": "le Kenya",
-      "es": "Kenia"
+      "es": "Kenia",
+      "de": "Kenia"
     }
   },
   "las-vegas-hotels-guide": {
@@ -132,7 +146,8 @@
       "en": "Las Vegas",
       "ar": "لاس فيغاس",
       "fr": "Las Vegas",
-      "es": "Las Vegas"
+      "es": "Las Vegas",
+      "de": "Las Vegas"
     }
   },
   "marrakech-day-trips": {
