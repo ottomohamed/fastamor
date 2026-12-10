@@ -37,6 +37,14 @@
       "destination": "/api/render?type=blog&lang=:lang"
     },
     {
+      "source": "/de/article/:slug",
+      "destination": "/api/render?type=article&lang=de&slug=:slug"
+    },
+    {
+      "source": "/de/blog",
+      "destination": "/api/render?type=blog&lang=de"
+    },
+    {
       "source": "/flights",
       "destination": "/api/route-page"
     },
@@ -120,6 +128,11 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/de",
+      "destination": "/de/blog",
+      "permanent": false
+    },
     {
       "source": "/destination/dubai-uae",
       "destination": "/destination/dubai",

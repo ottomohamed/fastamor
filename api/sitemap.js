@@ -1,6 +1,6 @@
 // api/sitemap.js — dynamic sitemap with one entry per published language version
 // and xhtml:link hreflang alternates.
-import { LANGS, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { LANGS, CONTENT_LANGS, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
 import { getRoutes, routeLangs } from './route-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -34,15 +34,17 @@ function group(path, langs, defaultLang, extra) {
 }
 
 export default async function handler(req, res) {
-  const bodies = LANGS.map(l => `title_${l},body_${l}`).join(',');
-  const articles =
-    (await fetchRows('articles', `slug,published_at,updated_at,${bodies}`, '&status=eq.published&order=published_at.desc&limit=2000')) || [];
+  const bodies = langs => langs.map(l => `title_${l},body_${l}`).join(',');
+  const articleQuery = langs => fetchRows('articles', `slug,published_at,updated_at,${bodies(langs)}`, '&status=eq.published&order=published_at.desc&limit=2000');
+  // Falls back to the UI languages if the German columns are not in the database yet.
+  const articles = (await articleQuery(CONTENT_LANGS)) || (await articleQuery(LANGS)) || [];
+  const blogLangs = [...LANGS, ...CONTENT_LANGS.filter(l => !LANGS.includes(l) && articles.some(a => articleLangs(a).includes(l)))];
   const destinations =
     (await fetchRows('destinations', 'slug,name_en,name_ar,description_en,description_ar', '&limit=1000')) || [];
 
   const urls = [
     ...group('/', LANGS, 'en', { changefreq: 'daily', priority: '1.0' }),
-    ...group('/blog', LANGS, 'en', { changefreq: 'daily', priority: '0.8' }),
+    ...group('/blog', blogLangs, 'en', { changefreq: 'daily', priority: '0.8' }),
   ];
   urls.push(...group('/flights', LANGS, 'en', { changefreq: 'weekly', priority: '0.8' }));
   urls.push(...group('/car', LANGS, 'en', { changefreq: 'weekly', priority: '0.9' }));

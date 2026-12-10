@@ -134,5 +134,15 @@
       "fr": "Las Vegas",
       "es": "Las Vegas"
     }
+  },
+  "marrakech-day-trips": {
+    "city": "Marrakech, Morocco",
+    "name": {
+      "en": "Marrakech",
+      "ar": "مراكش",
+      "fr": "Marrakech",
+      "es": "Marrakech",
+      "de": "Marrakesch"
+    }
   }
 }

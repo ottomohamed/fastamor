@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
-import { localizedPath, type Lang } from '@/lib/i18n-url';
+import { localizedPath, CONTENT_LANGS, type Lang } from '@/lib/i18n-url';
 
 import { supabase } from '@/lib/supabase';
 import { safeHtml } from '@/lib/sanitize';
@@ -27,6 +27,9 @@ interface Article {
   excerpt_en: string;
   excerpt_es: string;
   excerpt_fr: string;
+  title_de?: string;
+  body_de?: string;
+  excerpt_de?: string;
   category: string;
   featured_image: string | null;
   author_slug: string;
@@ -52,6 +55,9 @@ const CATEGORY_TAGS: Record<string, string> = {
   news: 'Travel News',
 };
 
+// A language version is published when it has a title and a real body (same rule as the server).
+const hasLang = (a: Article, l: Lang) => ((a as any)[`body_${l}`] || '').length >= 1500 && !!(a as any)[`title_${l}`];
+
 export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: string; lang?: Lang }) {
   const [, setLocation] = useLocation();
   const L = (p: string) => localizedPath(p, lang);
@@ -65,9 +71,8 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
   // If this language has no real content for the article, move to one that does.
   useEffect(() => {
     if (!article) return;
-    const has = (l: Lang) => ((article as any)[`body_${l}`] || '').length >= 1500 && (article as any)[`title_${l}`];
-    if (has(lang)) return;
-    const alt = (['en', 'ar', 'fr', 'es'] as const).find(has);
+    if (hasLang(article, lang)) return;
+    const alt = CONTENT_LANGS.find(l => hasLang(article, l));
     if (alt) setLocation(localizedPath(`/article/${slug}`, alt), { replace: true });
   }, [article, lang, slug]);
 
@@ -75,7 +80,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
     title: article ? ((article as any)[`title_${lang}`] || article.title_en || article.title_ar) : undefined,
     description: article ? ((article as any)[`excerpt_${lang}`] || article.excerpt_en || article.excerpt_ar) : undefined,
     image: article?.featured_image,
-    path: `/article/${slug}`,
+    path: localizedPath(`/article/${slug}`, lang),
     lang,
     type: 'article',
   });
@@ -124,6 +129,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
       case 'ar': return article.title_ar;
       case 'es': return article.title_es;
       case 'fr': return article.title_fr;
+      case 'de': return article.title_de || '';
       default: return article.title_en;
     }
   };
@@ -133,6 +139,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
       case 'ar': return article.body_ar;
       case 'es': return article.body_es;
       case 'fr': return article.body_fr;
+      case 'de': return article.body_de || '';
       default: return article.body_en;
     }
   };
@@ -153,6 +160,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
     ar: { label: d => d ? `تخطط لرحلة إلى ${d}؟` : 'تخطط لرحلة؟', cta: 'اسأل المساعد', note: 'روابط شركاء: قد يحصل فاستامور على عمولة دون أي تكلفة إضافية عليك.' },
     fr: { label: d => d ? `Vous préparez un voyage en ${d.replace(/^(la |le |l’)/, '')} ?` : 'Vous préparez un voyage ?', cta: 'Demander à l’IA', note: 'Liens partenaires : Fastamor peut percevoir une commission, sans surcoût pour vous.' },
     es: { label: d => d ? `¿Planeas un viaje a ${d}?` : '¿Planeas un viaje?', cta: 'Pregunta a la IA', note: 'Enlaces de socios: Fastamor puede recibir una comisión, sin coste adicional para ti.' },
+    de: { label: d => d ? `Reise nach ${d} geplant?` : 'Reise geplant?', cta: 'Frag die KI', note: 'Partnerlinks (Werbung): Fastamor erhält ggf. eine Provision, für dich ändert sich der Preis nicht.' },
   };
   const plan = PLAN[lang] || PLAN.en;
 
@@ -173,7 +181,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
 
           <div className="flex items-center gap-3">
             <div className="flex bg-[#f5f2e9] rounded-full p-1 border border-[#E1E4F0]/20">
-              {(['en','ar','fr','es'] as const).map(l => (
+              {CONTENT_LANGS.filter(l => l !== 'de' || hasLang(article, l)).map(l => (
                 <button key={l} onClick={() => setLang(l)}
                   className={`px-2.5 py-1 text-xs font-black rounded-full transition-all ${lang === l ? 'bg-[#3550C8] text-white shadow' : 'text-[#353D5C] hover:text-[#3550C8]'}`}>
                   {l}

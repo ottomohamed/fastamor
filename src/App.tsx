@@ -1,5 +1,5 @@
-import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
-import { langFromPath, type Lang } from "@/lib/i18n-url";
+import { Switch, Route, Redirect, Router as WouterRouter, useLocation } from "wouter";
+import { langFromPath, isLang, type Lang } from "@/lib/i18n-url";
 import FastamorMain from "@/pages/FastamorMain";
 import NotFound from "@/pages/not-found";
 import { lazy, Suspense, useLayoutEffect } from "react";
@@ -32,14 +32,14 @@ function LangRoutes({ lang, base }: { lang: Lang; base: string }) {
         )}
       </Route>
       <Route path={`${base}/destination/:slug`}>
-        {(params) => (
+        {(params) => isLang(lang) ? (
           <Suspense fallback={<LoadingSpinner />}>
             <DestinationView key={`${lang}-${params.slug}`} slug={params.slug} lang={lang} />
           </Suspense>
-        )}
+        ) : <Redirect to={`/destination/${params.slug}`} replace />}
       </Route>
       <Route path={base || '/'}>
-        <FastamorMain initialLang={lang} />
+        {isLang(lang) ? <FastamorMain initialLang={lang} /> : <Redirect to={`${base}/blog`} replace />}
       </Route>
       <Route component={NotFound} />
     </Switch>
