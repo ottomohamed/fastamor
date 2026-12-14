@@ -59,6 +59,8 @@ function sanitize(html) {
       if (m.startsWith('</')) return t === 'br' || t === 'img' ? '' : `</${t}>`;
       if (t === 'a') {
         const href = /href\s*=\s*["']([^"']+)["']/i.exec(attrs)?.[1] || '';
+        // Internal links must stay followable so Google can discover our own pages.
+        if (href.startsWith('/') && !href.startsWith('//') && !href.startsWith('/go/')) return `<a href="${esc(href)}">`;
         return /^https?:\/\//i.test(href) || href.startsWith('/')
           ? `<a href="${esc(href)}" rel="nofollow noopener">`
           : '<a>';
@@ -208,8 +210,16 @@ async function articlePage(slug, lang) {
       mainEntityOfPage: url, author: { '@type': 'Organization', name: 'Fastamor' },
       publisher: { '@type': 'Organization', name: 'Fastamor', logo: { '@type': 'ImageObject', url: DEFAULT_IMAGE } },
     },
-    body: `${nav(lang)}<article><h1>${esc(title)}</h1>${excerpt ? `<p>${esc(text(excerpt))}</p>` : ''}${sanitize(a[`body_${lang}`])}${await tripKitHtml(a.slug || slug, lang)}</article>`,
+    body: `${nav(lang)}<article><h1>${esc(title)}</h1>${excerpt ? `<p>${esc(text(excerpt))}</p>` : ''}${sanitize(a[`body_${lang}`])}${await tripKitHtml(a.slug || slug, lang)}</article>${await relatedHtml(lang, a.slug)}`,
   };
+}
+
+// "More travel guides": followable links to recent articles in the same language,
+// so every article passes crawlers on to others (fixes "Discovered, not indexed").
+async function relatedHtml(lang, exclude, n = 8) {
+  const arts = (await listArticles(lang, 40)).filter(x => x.slug !== exclude).slice(0, n);
+  if (!arts.length) return '';
+  return `<aside><h2>${UI[lang].latest}</h2><ul>${arts.map(x => `<li><a href="${urlFor(`/article/${esc(x.slug)}`, lang)}">${esc(x[`title_${lang}`])}</a></li>`).join('')}</ul></aside>`;
 }
 
 async function destinationPage(slug, lang) {
@@ -236,7 +246,8 @@ async function destinationPage(slug, lang) {
       (Array.isArray(attractions) && attractions.length ? `<h2>${UI[lang].attractions}</h2><ul>${attractions.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') +
       (arts.filter(x => x[`title_${lang}`]).length
         ? `<h2>${UI[lang].guides}</h2><ul>${arts.filter(x => x[`title_${lang}`]).map(x => `<li><a href="${urlFor(`/article/${esc(x.slug)}`, lang)}">${esc(x[`title_${lang}`])}</a></li>`).join('')}</ul>`
-        : '') +
+        : (await relatedHtml(lang, null, 6))) +
+      `<p><a href="${urlFor('/flights', lang)}">${UI[lang].flights}</a> · <a href="${urlFor('/blog', lang)}">${UI[lang].blog}</a></p>` +
       `</main>`,
   };
 }
