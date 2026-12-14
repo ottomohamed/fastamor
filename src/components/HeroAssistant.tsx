@@ -154,14 +154,14 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
         .fa-hero textarea:focus-visible,.fa-hero button:focus-visible,.fa-hero a:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
       `}</style>
 
-      <div className="max-w-6xl mx-auto px-5 pt-14 pb-16 md:pt-20 md:pb-24">
-        <h1 className="font-extrabold leading-[1.05] tracking-tight max-w-3xl" style={{ fontSize: 'clamp(2.4rem, 6vw, 4.6rem)' }}>
+      <div className="max-w-6xl mx-auto px-5 pt-8 pb-14 md:pt-10 md:pb-20">
+        <h1 className="font-extrabold leading-[1.05] tracking-tight max-w-3xl" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.6rem)' }}>
           {c.h1}
         </h1>
-        <p className="mt-4 max-w-xl text-white/75 text-lg leading-relaxed">{c.sub}</p>
+        <p className="mt-3 max-w-xl text-white/75 text-lg leading-relaxed">{c.sub}</p>
 
         {/* Boarding pass */}
-        <div className="fa-pass mt-10 grid lg:grid-cols-[1fr_2px_340px] bg-white text-[#14204A] rounded-[22px] shadow-[0_30px_80px_-20px_rgba(0,0,0,.55)] overflow-hidden">
+        <div className="fa-pass mt-7 grid lg:grid-cols-[1fr_2px_340px] bg-white text-[#14204A] rounded-[22px] shadow-[0_30px_80px_-20px_rgba(0,0,0,.55)] overflow-hidden">
           {/* Main part: conversation */}
           <div className="flex flex-col lg:min-h-[300px] min-w-0">
             <div className="flex items-center justify-between gap-3 px-5 pt-4 pb-3 border-b border-[#E7E9F2]">
