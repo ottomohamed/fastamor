@@ -10,7 +10,7 @@ type L = 'en' | 'ar' | 'fr' | 'es';
 
 const COPY: Record<L, {
   h1: string; sub: string; placeholder: string; send: string; full: string; reset: string;
-  passenger: string; from: string; stubTitle: string; stubEmpty: string; typing: string; book: string; open: string; disclosure: string;
+  passenger: string; from: string; boarding: string; anywhere: string; stubTitle: string; stubEmpty: string; typing: string; book: string; open: string; disclosure: string;
   chips: string[]; tabs: Record<string, string>; direct: string; stops: (n: string) => string;
   carLink: string; mic: string; micStop: string; listening: string; voiceOn: string; voiceOff: string; micDenied: string; noSpeech: string;
 }> = {
@@ -18,7 +18,7 @@ const COPY: Record<L, {
     h1: 'Tell me where you’re going.',
     sub: 'Ask in your own words. Fastamor finds the flight, the ferry, the hotel and the ride from the airport.',
     placeholder: 'e.g. London to Dubai in March', send: 'Search', full: 'Open full screen', reset: 'New trip',
-    passenger: 'Passenger', from: 'Your trip', stubTitle: 'Results', stubEmpty: 'Fares and booking links appear here as soon as I find them.',
+    passenger: 'Passenger', from: 'Your trip', boarding: 'Boarding pass', anywhere: 'Anywhere', stubTitle: 'Results', stubEmpty: 'Fares and booking links appear here as soon as I find them.',
     typing: 'Looking for the best options…', book: 'Book', open: 'Open', disclosure: 'Prices can change. Fastamor may earn a commission from partners, at no extra cost to you.',
     chips: ['Flight from London to Dubai in March', 'Weekend in Rome for two', 'Car rental in Málaga for a week', 'eSIM for 10 days in Japan'],
     tabs: { flight: 'Flights', hotel: 'Hotels', ferry: 'Ferries', taxi: 'Transfers', experience: 'Tours', esim: 'eSIM' },
@@ -30,7 +30,7 @@ const COPY: Record<L, {
     h1: 'قل لي إلى أين تسافر.',
     sub: 'اكتب بكلماتك. فاستامور يجد لك الطيران والباخرة والفندق والنقل من المطار.',
     placeholder: 'مثال: من الرياض إلى إسطنبول في مارس', send: 'ابحث', full: 'ملء الشاشة', reset: 'رحلة جديدة',
-    passenger: 'المسافر', from: 'رحلتك', stubTitle: 'النتائج', stubEmpty: 'ستظهر هنا الأسعار وروابط الحجز فور العثور عليها.',
+    passenger: 'المسافر', from: 'رحلتك', boarding: 'بطاقة صعود', anywhere: 'أي وجهة', stubTitle: 'النتائج', stubEmpty: 'ستظهر هنا الأسعار وروابط الحجز فور العثور عليها.',
     typing: 'أبحث عن أفضل الخيارات…', book: 'احجز', open: 'افتح', disclosure: 'الأسعار قابلة للتغيير. قد يحصل فاستامور على عمولة من الشركاء دون أي تكلفة إضافية عليك.',
     chips: ['رحلة من الرياض إلى إسطنبول في مارس', 'عطلة نهاية أسبوع في دبي لشخصين', 'كراء سيارة في مالقة لأسبوع', 'شريحة eSIM لعشرة أيام في اليابان'],
     tabs: { flight: 'طيران', hotel: 'فنادق', ferry: 'بواخر', taxi: 'نقل', experience: 'جولات', esim: 'eSIM' },
@@ -42,7 +42,7 @@ const COPY: Record<L, {
     h1: 'Dites-moi où vous partez.',
     sub: 'Écrivez avec vos mots. Fastamor trouve le vol, le ferry, l’hôtel et le transfert depuis l’aéroport.',
     placeholder: 'ex. Paris – New York en mai', send: 'Rechercher', full: 'Plein écran', reset: 'Nouveau voyage',
-    passenger: 'Passager', from: 'Votre voyage', stubTitle: 'Résultats', stubEmpty: 'Les prix et liens de réservation apparaissent ici dès que je les trouve.',
+    passenger: 'Passager', from: 'Votre voyage', boarding: 'Carte d’embarquement', anywhere: 'Partout', stubTitle: 'Résultats', stubEmpty: 'Les prix et liens de réservation apparaissent ici dès que je les trouve.',
     typing: 'Je cherche les meilleures options…', book: 'Réserver', open: 'Ouvrir', disclosure: 'Les prix peuvent changer. Fastamor peut percevoir une commission des partenaires, sans surcoût pour vous.',
     chips: ['Vol de Paris à New York en mai', 'Week-end à Lisbonne pour deux', 'Location de voiture en Sicile, une semaine', 'eSIM pour 10 jours au Japon'],
     tabs: { flight: 'Vols', hotel: 'Hôtels', ferry: 'Ferries', taxi: 'Transferts', experience: 'Activités', esim: 'eSIM' },
@@ -54,7 +54,7 @@ const COPY: Record<L, {
     h1: 'Dime adónde vas.',
     sub: 'Escribe con tus palabras. Fastamor encuentra el vuelo, el ferri, el hotel y el traslado desde el aeropuerto.',
     placeholder: 'p. ej. Madrid a Roma en abril', send: 'Buscar', full: 'Pantalla completa', reset: 'Nuevo viaje',
-    passenger: 'Pasajero', from: 'Tu viaje', stubTitle: 'Resultados', stubEmpty: 'Los precios y enlaces de reserva aparecen aquí en cuanto los encuentro.',
+    passenger: 'Pasajero', from: 'Tu viaje', boarding: 'Tarjeta de embarque', anywhere: 'Cualquier lugar', stubTitle: 'Resultados', stubEmpty: 'Los precios y enlaces de reserva aparecen aquí en cuanto los encuentro.',
     typing: 'Buscando las mejores opciones…', book: 'Reservar', open: 'Abrir', disclosure: 'Los precios pueden cambiar. Fastamor puede recibir una comisión de los socios, sin coste adicional para ti.',
     chips: ['Vuelo de Madrid a Roma en abril', 'Fin de semana en París para dos', 'Alquiler de coche en Lisboa, una semana', 'eSIM para 10 días en Japón'],
     tabs: { flight: 'Vuelos', hotel: 'Hoteles', ferry: 'Ferris', taxi: 'Traslados', experience: 'Actividades', esim: 'eSIM' },
@@ -131,6 +131,8 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
 
   const started = messages.length > 0;
   const hasStub = flightResults.length > 0 || dynamicLinks.length > 0;
+  const firstAsk = messages.find(m => m.role === 'user')?.content || '';
+  const tripLabel = firstAsk ? (firstAsk.length > 28 ? firstAsk.slice(0, 27) + '…' : firstAsk) : c.anywhere;
 
   return (
     <section
@@ -141,6 +143,8 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
       <style>{`
         .fa-hero ::selection{background:#F2A93B;color:#14204A}
         .fa-pass{--notch:18px}
+        .fa-band{background:linear-gradient(90deg,#3550C8,#2A3FA6)}
+        .fa-barcode{background:repeating-linear-gradient(90deg,#14204A 0 2px,transparent 2px 4px,#14204A 4px 5px,transparent 5px 8px,#14204A 8px 11px,transparent 11px 13px);opacity:.85}
         .fa-perf{background-image:linear-gradient(to bottom,#C9CEDF 50%,transparent 0);background-size:2px 12px;background-repeat:repeat-y;background-position:center}
         @media (max-width:1023px){.fa-perf{background-image:linear-gradient(to right,#C9CEDF 50%,transparent 0);background-size:12px 2px;background-repeat:repeat-x}}
         .fa-print{animation:fa-print .5s cubic-bezier(.2,.8,.2,1) both}
@@ -154,17 +158,25 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
         .fa-hero textarea:focus-visible,.fa-hero button:focus-visible,.fa-hero a:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
       `}</style>
 
-      <div className="max-w-6xl mx-auto px-5 pt-8 pb-14 md:pt-10 md:pb-20">
-        <h1 className="font-extrabold leading-[1.05] tracking-tight max-w-3xl" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.6rem)' }}>
+      <div className="max-w-6xl mx-auto px-5 pt-5 pb-12 md:pt-6 md:pb-16">
+        <h1 className="font-extrabold leading-[1.05] tracking-tight max-w-3xl" style={{ fontSize: 'clamp(1.9rem, 4vw, 2.9rem)' }}>
           {c.h1}
         </h1>
-        <p className="mt-3 max-w-xl text-white/75 text-lg leading-relaxed">{c.sub}</p>
+        <p className="mt-2 max-w-2xl text-white/75 text-base md:text-[17px] leading-relaxed">{c.sub}</p>
 
         {/* Boarding pass */}
-        <div className="fa-pass mt-7 grid lg:grid-cols-[1fr_2px_340px] bg-white text-[#14204A] rounded-[22px] shadow-[0_30px_80px_-20px_rgba(0,0,0,.55)] overflow-hidden">
+        <div className="fa-pass mt-5 grid lg:grid-cols-[1fr_2px_340px] bg-white text-[#14204A] rounded-[22px] shadow-[0_30px_80px_-20px_rgba(0,0,0,.55)] overflow-hidden">
           {/* Main part: conversation */}
-          <div className="flex flex-col lg:min-h-[300px] min-w-0">
-            <div className="flex items-center justify-between gap-3 px-5 pt-4 pb-3 border-b border-[#E7E9F2]">
+          <div className="flex flex-col lg:min-h-[250px] min-w-0">
+            {/* Ticket band */}
+            <div className="fa-band flex items-center justify-between gap-3 px-5 py-2 text-white">
+              <span className="flex items-center gap-2 text-[12px] font-extrabold uppercase tracking-[.16em]"><Plane size={15} className={isRtl ? '-scale-x-100' : ''} aria-hidden /> Fastamor · {c.boarding}</span>
+              <span className="hidden sm:flex items-center gap-5 text-[11px] uppercase tracking-[.12em]">
+                <span><span className="text-white/60">{c.passenger}</span> <strong className="ms-1">★</strong></span>
+                <span className="max-w-[220px] truncate"><span className="text-white/60">{c.from}</span> <strong className="ms-1 normal-case tracking-normal">{tripLabel}</strong></span>
+              </span>
+            </div>
+            <div className="flex items-center justify-between gap-3 px-5 pt-3 pb-2.5 border-b border-dashed border-[#D9DDEA]">
               <div className="fa-tabs flex gap-1 overflow-x-auto min-w-0 flex-1" role="tablist" aria-label={c.from}>
                 {TABS.map(({ id, Icon }) => (
                   <button key={id} role="tab" aria-selected={service === id}
@@ -193,12 +205,12 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               </div>
             </div>
 
-            <div ref={scrollRef} className="flex-1 overflow-y-auto px-5 py-4 space-y-3 max-h-[340px]" aria-live="polite">
+            <div ref={scrollRef} className="flex-1 overflow-y-auto px-5 py-3 space-y-3 max-h-[260px]" aria-live="polite">
               {!started && (
                 <div className="flex flex-wrap gap-2 pt-1">
                   {c.chips.map(chip => (
                     <button key={chip} onClick={() => submit(chip)}
-                      className="max-w-full text-start text-[15px] font-semibold px-4 py-2.5 rounded-2xl border-2 border-[#E1E4F0] hover:border-[#3550C8] hover:text-[#3550C8] transition-colors">
+                      className="max-w-full text-start text-[14px] font-semibold px-3.5 py-2 rounded-2xl border-2 border-[#E1E4F0] hover:border-[#3550C8] hover:text-[#3550C8] transition-colors">
                       {chip}
                     </button>
                   ))}
@@ -223,7 +235,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               )}
             </div>
 
-            <form onSubmit={e => { e.preventDefault(); submit(input); }} className="flex items-end gap-2 px-4 pb-4 pt-2">
+            <form onSubmit={e => { e.preventDefault(); submit(input); }} className="flex items-end gap-2 px-4 pb-4 pt-1">
               <label className="sr-only" htmlFor="fa-q">{c.placeholder}</label>
               <textarea id="fa-q" ref={inputRef} rows={1} value={voice.listening ? voice.interim : input} readOnly={voice.listening}
                 onChange={e => setInput(e.target.value)}
@@ -251,12 +263,16 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
 
           {/* Perforation; ticket notches on wide screens */}
           <div className="fa-perf relative h-[2px] lg:h-auto mx-5 lg:mx-0 lg:my-5" aria-hidden>
-            <span className="hidden lg:block absolute left-1/2 -translate-x-1/2 -top-[38px] w-[22px] h-[22px] rounded-full bg-[#14204A]" />
-            <span className="hidden lg:block absolute left-1/2 -translate-x-1/2 -bottom-[38px] w-[22px] h-[22px] rounded-full bg-[#14204A]" />
+            <span className="hidden lg:block absolute left-1/2 -translate-x-1/2 -top-[34px] w-7 h-7 rounded-full bg-[#14204A]" />
+            <span className="hidden lg:block absolute left-1/2 -translate-x-1/2 -bottom-[34px] w-7 h-7 rounded-full bg-[#14204A]" />
           </div>
 
           {/* Stub: results */}
-          <aside className={`bg-[#F7F8FC] px-5 py-5 flex-col ${hasStub ? 'flex' : 'hidden lg:flex'}`} aria-label={c.stubTitle}>
+          <aside className={`bg-[#F7F8FC] flex-col ${hasStub ? 'flex' : 'hidden lg:flex'}`} aria-label={c.stubTitle}>
+            <div className="fa-band flex items-center justify-between px-5 py-2 text-white text-[12px] font-extrabold uppercase tracking-[.16em]">
+              <span>{c.boarding}</span><Plane size={15} className={isRtl ? '-scale-x-100' : ''} aria-hidden />
+            </div>
+            <div className="px-5 pt-3 pb-4 flex-1 flex flex-col">
             <div className="flex items-baseline justify-between">
               <h2 className="text-lg font-extrabold">{c.stubTitle}</h2>
               <span className="text-xs font-bold text-[#14204A]/70">FASTAMOR</span>
@@ -309,6 +325,8 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
             {(flightResults.length > 0 || dynamicLinks.length > 0) && (
               <p className="mt-3 text-xs leading-relaxed text-[#14204A]/60">{c.disclosure}</p>
             )}
+            {!hasStub && <div className="fa-barcode mt-auto h-10 rounded-sm" aria-hidden />}
+            </div>
           </aside>
         </div>
         <a href={localizedPath('/car', isLang(l) ? l : 'en')}
