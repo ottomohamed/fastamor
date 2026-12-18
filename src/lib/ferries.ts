@@ -113,7 +113,10 @@ export function ferrySearch(from: string, to: string, date: string, lang: string
   const pa = a as Port | undefined, pb = b as Port | undefined;
 
   const tomorrow = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
-  const given = /^\d{4}-\d{2}-\d{2}$/.test(date) && date >= new Date().toISOString().slice(0, 10) ? date : '';
+  const today = new Date().toISOString().slice(0, 10);
+  const given = /^\d{4}-\d{2}-\d{2}$/.test(date) && date >= today ? date : '';
+  // Only a month ("2027-01"): open on its first day.
+  const month = !given && /^\d{4}-\d{2}/.test(date) && `${date.slice(0, 7)}-01` > today ? `${date.slice(0, 7)}-01` : '';
   const nameA = pa ? label(pa.name, l) : from, nameB = pb ? label(pb.name, l) : to;
   const dest = pb ? { name: label(pb.city || pb.name, l), city: (pb.city || pb.name).en.replace(/\s*\(.*\)/, ''), checkin: given || undefined } : undefined;
   const info = pa && pb && (ROUTES[`${pa.code}-${pb.code}`] || ROUTES[`${pb.code}-${pa.code}`]);
@@ -121,7 +124,7 @@ export function ferrySearch(from: string, to: string, date: string, lang: string
 
   const facts = [info.h && say.time(hours(info.h, l), info.h >= 4), info.by && say.by(list(info.by, l))].filter(Boolean).join(l === 'ar' ? '، ' : ', ');
   return {
-    url: `${site}booking/results?itinerary=${pa.code},${pb.code}&dates=${(given || tomorrow).replace(/-/g, '')}`,
+    url: `${site}booking/results?itinerary=${pa.code},${pb.code}&dates=${(given || month || tomorrow).replace(/-/g, '')}`,
     route: `${nameA} – ${nameB}`,
     message: `${say.ferry(nameA, nameB)}${facts ? `: ${facts}` : ''}. ${say.open(given ? longDate(given, l) : '')}`,
     dest,
