@@ -5,7 +5,7 @@ import { LANGS, localizedPath, type Lang } from '@/lib/i18n-url';
 import { supabase } from '@/lib/supabase';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { ArrowLeft, Star, MapPin, Calendar, Globe, ExternalLink } from 'lucide-react';
+import { ArrowLeft, MapPin, Calendar, Globe, ExternalLink } from 'lucide-react';
 import { ui } from '@/lib/ui-text';
 import { localizeDest, destTitle } from '../../api/_lib/dest-i18n.js';
 import { trackClick, aff, sid, hotelSearchUrl } from '@/lib/tracking';
@@ -24,7 +24,6 @@ interface Destination {
   best_time_ar: string;
   best_time_en: string;
   currency: string;
-  rating: number;
   popular_attractions_ar?: string[];
   popular_attractions_en?: string[];
 }
@@ -147,12 +146,6 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
               {country && country !== name && <><MapPin size={14}/>{country}</>}
             </p>
             <h1 className="text-4xl font-black">{name}</h1>
-            <div className="flex items-center gap-1 mt-1">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} size={14} fill={i < Math.round(destination.rating || 0) ? 'white' : 'none'} color="white"/>
-              ))}
-              <span className="text-sm ml-1">{destination.rating}</span>
-            </div>
           </div>
         </div>
       )}
