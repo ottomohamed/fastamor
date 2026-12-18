@@ -56,7 +56,8 @@ OUR DESTINATION PAGES: ${site.destinations.map(d => d.slug).join(', ')}
 
 EXAMPLES:
 - "Do I need a visa for Turkey with a Moroccan passport?" → say what you know in one sentence, tell them to confirm it before booking, then <links>[{"kind":"web","q":"Turkey visa requirements Moroccan citizens official","label":"Turkey visa rules"},{"kind":"destination","slug":"turkey"}]</links>
-- "Car rental in Malaga for a week" → <links>[{"kind":"car","place":"Malaga airport","country":"spain","iata":"AGP","place_label":"Malaga airport","country_label":"Spain"},{"kind":"article","slug":"spain-mediterranean-treasure"}]</links> (never ask for dates first)
+- "Car rental in Malaga for a week" → <links>[{"kind":"car","place":"Malaga airport","country":"spain","iata":"AGP","place_label":"Malaga airport","country_label":"Spain"}]</links> (never ask for dates first)
+- "Car rental in Nice" → <links>[{"kind":"car","place":"Nice airport","country":"france","iata":"NCE","place_label":"Nice airport","country_label":"France"}]</links> (country is always the real country of the place, never copied from another example)
 - "Tickets for the Alhambra" → <links>[{"kind":"web","q":"Alhambra official tickets","label":"Official Alhambra tickets"},{"kind":"tours","q":"Alhambra"}]</links> (same for any named monument or museum: official site first)
 - "Weekend in Lisbon for two" → suggest two or three things, then hotel + tours + article links (never ask for dates or the departure city first)
 

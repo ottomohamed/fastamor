@@ -51,9 +51,20 @@ function carPage(country, iata) {
   return path ? { exact: false, path } : null;
 }
 
+// Country names in our five languages -> English slug, to catch a country that
+// contradicts the name shown on the button.
+const COUNTRY_BY_NAME = new Map();
+for (let a = 65; a <= 90; a++) for (let b = 65; b <= 90; b++) {
+  const code = String.fromCharCode(a, b);
+  const name = l => new Intl.DisplayNames([l], { type: 'region', fallback: 'none' }).of(code);
+  const en = name('en');
+  if (en) for (const l of ['en', 'ar', 'fr', 'es', 'de']) COUNTRY_BY_NAME.set((name(l) || en).toLowerCase(), slug(en));
+}
+const realCountry = r => COUNTRY_BY_NAME.get(text(r.country_label).toLowerCase()) || slug(r.country);
+
 function carLinks(r, lang, t, label, place, L) {
   const iata = text(r.iata).toLowerCase(), where = text(r.place_label) || place;
-  const page = carPage(slug(r.country), iata);
+  const page = carPage(realCountry(r), iata);
   const out = [];
   if (page) out.push({ name: page.exact ? `${t.nCar}: ${where}` : text(r.country_label) ? `${t.nCar}: ${text(r.country_label)}` : t.nCar, desc: t.carDeal,
     url: go('economybookings', 'car', lang, `https://www.economybookings.com/car-rental/${page.path}`), icon: 'car' });

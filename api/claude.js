@@ -58,7 +58,6 @@ export default async function handler(req, res) {
       return res.status(502).json({ error: 'Assistant temporarily unavailable' });
     }
     const text = data.content?.[0]?.text || '';
-    if (lang === 'fr') console.log('[links]', process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 7), text.slice(-700));
     const links = await answerLinks(text, asked, lang, {
       articles: guidesIn(site.articles, lang, text, asked),
       destinations: placesIn(site.destinations, lang, text, asked),
