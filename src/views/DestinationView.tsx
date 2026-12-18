@@ -1,11 +1,13 @@
-﻿import { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
-import { localizedPath, type Lang } from '@/lib/i18n-url';
+import { LANGS, localizedPath, type Lang } from '@/lib/i18n-url';
 
 import { supabase } from '@/lib/supabase';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { ArrowLeft, Star, DollarSign, MapPin, Calendar, Globe, ExternalLink } from 'lucide-react';
+import { ArrowLeft, Star, MapPin, Calendar, Globe, ExternalLink } from 'lucide-react';
+import { ui } from '@/lib/ui-text';
+import { localizeDest, destTitle } from '../../api/_lib/dest-i18n.js';
 import { trackClick, aff, sid, hotelSearchUrl } from '@/lib/tracking';
 
 interface Destination {
@@ -18,10 +20,10 @@ interface Destination {
   description_ar: string;
   description_en: string;
   image_url: string;
+  image_credit?: { author: string; license: string; page: string };
   best_time_ar: string;
   best_time_en: string;
   currency: string;
-  average_cost: number;
   rating: number;
   popular_attractions_ar?: string[];
   popular_attractions_en?: string[];
@@ -32,29 +34,36 @@ interface Article {
   slug: string;
   title_ar: string;
   title_en: string;
+  title_fr?: string;
+  title_es?: string;
   featured_image: string | null;
   category: string;
 }
+
+/** Field in the page's language, or English when it is missing. */
+const pick = (row: any, field: string, lang: string): string => row[`${field}_${lang}`] || row[`${field}_en`] || '';
+
+const FLY = { en: (c: string) => `Flights to ${c}`, ar: (c: string) => `رحلات إلى ${c}`, fr: (c: string) => `Vols : ${c}`, es: (c: string) => `Vuelos a ${c}` };
+const HOTELS = { en: (c: string) => `Hotels in ${c}`, ar: (c: string) => `فنادق في ${c}`, fr: (c: string) => `Hôtels : ${c}`, es: (c: string) => `Hoteles en ${c}` };
+const ARTICLES_ABOUT = { en: (c: string) => `Articles about ${c}`, ar: (c: string) => `مقالات عن ${c}`, fr: (c: string) => `Articles : ${c}`, es: (c: string) => `Artículos sobre ${c}` };
 
 export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: string; lang?: Lang }) {
   const [, setLocation] = useLocation();
   const [destination, setDestination] = useState<Destination | null>(null);
   const [articles, setArticles] = useState<Article[]>([]);
   const [loading, setLoading] = useState(true);
-  // Destinations exist in English and Arabic; fr/es fall back to English.
-  const lang: 'en' | 'ar' = urlLang === 'ar' ? 'ar' : 'en';
-  const setLang = (l: 'en' | 'ar') => setLocation(localizedPath(`/destination/${slug}`, l));
+  // English and Arabic come from the database, French and Spanish from api/_lib/dest-i18n.js.
+  const lang = urlLang;
+  const setLang = (l: Lang) => setLocation(localizedPath(`/destination/${slug}`, l));
   const L = (p: string) => localizedPath(p, lang);
 
   useDocumentMeta({
     title: destination
-      ? (lang === 'ar'
-          ? `${destination.name_ar}، ${destination.country_ar} — دليل السفر`
-          : `${destination.name_en}, ${destination.country_en} — Travel Guide`)
+      ? destTitle(pick(destination, 'name', lang), pick(destination, 'country', lang), ui('travelGuide', lang), lang)
       : undefined,
-    description: destination ? (lang === 'ar' ? destination.description_ar : destination.description_en) : undefined,
+    description: destination ? pick(destination, 'description', lang) : undefined,
     image: destination?.image_url,
-    path: `/destination/${slug}`,
+    path: localizedPath(`/destination/${slug}`, lang),
     lang,
   });
 
@@ -70,19 +79,17 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
       .single();
 
     if (dest) {
-      setDestination(dest);
+      setDestination(localizeDest(dest));
       const { data: arts } = await supabase
         .from('articles')
-        .select('id,slug,title_ar,title_en,featured_image,category')
+        .select('id,slug,title_ar,title_en,title_fr,title_es,featured_image,category')
         .eq('destination_id', dest.id)
-        // .eq('status', 'published')
+        .eq('status', 'published')
         .limit(6);
       setArticles(arts || []);
     }
     setLoading(false);
   };
-
-  const t = (ar: string, en: string) => lang === 'ar' ? ar : en;
 
   if (loading) return (
     <div className="min-h-screen flex items-center justify-center bg-[#F7F8FC]">
@@ -92,16 +99,18 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
 
   if (!destination) return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-[#F7F8FC]">
-      <p className="text-2xl font-black mb-4">Destination not found</p>
-      <Link href={L('/blog')} className="text-primary hover:underline">← Back</Link>
+      <p className="text-2xl font-black mb-4">{ui('destNotFound', lang)}</p>
+      <Link href={L('/blog')} className="text-primary hover:underline">← {ui('back', lang)}</Link>
     </div>
   );
 
-  const name = lang === 'ar' ? destination.name_ar : destination.name_en;
-  const country = lang === 'ar' ? destination.country_ar : destination.country_en;
-  const description = lang === 'ar' ? destination.description_ar : destination.description_en;
-  const bestTime = lang === 'ar' ? destination.best_time_ar : destination.best_time_en;
-  const attractions = lang === 'ar' ? destination.popular_attractions_ar : destination.popular_attractions_en;
+  const name = pick(destination, 'name', lang);
+  // "Marrakech: The Red City..." is the page title; buttons use just "Marrakech".
+  const shortName = name.split(/\s*[:：]/)[0].trim();
+  const country = pick(destination, 'country', lang);
+  const description = pick(destination, 'description', lang);
+  const bestTime = pick(destination, 'best_time', lang);
+  const attractions: string[] | undefined = (destination as any)[`popular_attractions_${lang}`];
 
   const flightUrl = aff('https://aviasales.tpx.gr/yQxrYmk7', sid('dest', slug, 'fly', lang));
   const hotelUrl = hotelSearchUrl(`${destination.name_en.split(':')[0]} ${destination.country_en || ''}`.trim(), sid('dest', slug, 'hotels', lang));
@@ -113,24 +122,29 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
         <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
           <Link href={L('/blog')} className="flex items-center gap-2 text-sm text-muted hover:text-foreground">
             <ArrowLeft size={16} className={lang === 'ar' ? 'rotate-180' : ''}/>
-            {t('الوجهات', 'Destinations')}
+            {ui('destinations', lang)}
           </Link>
           <div className="flex items-center gap-3">
-            <button onClick={() => setLang(lang === 'en' ? 'ar' : 'en')} className="text-xs border border-border px-2 py-1 rounded-lg">
-              {lang === 'en' ? 'العربية' : 'English'}
-            </button>
+            <div className="flex bg-[#EEF0F8] rounded-full p-1">
+              {LANGS.map(l => (
+                <button key={l} onClick={() => setLang(l)} aria-pressed={lang === l}
+                  className={`px-3 py-1.5 text-xs font-black rounded-full transition-colors ${lang === l ? 'bg-primary text-white' : 'text-secondary hover:text-primary'}`}>
+                  {l}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </header>
 
       {/* Hero */}
       {destination.image_url && (
-        <div className="relative h-80 overflow-hidden">
-          <img src={destination.image_url} alt={name} className="w-full h-full object-cover" fetchPriority="high" decoding="async"/>
+        <div className="relative h-80 overflow-hidden bg-foreground">
+          <img src={destination.image_url} alt={name} onError={e => { e.currentTarget.style.display = 'none'; }} className="w-full h-full object-cover" fetchPriority="high" decoding="async"/>
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"/>
           <div className="absolute bottom-6 left-6 right-6 text-white">
             <p className="text-sm font-medium opacity-80 flex items-center gap-1">
-              <MapPin size={14}/>{country}
+              {country && country !== name && <><MapPin size={14}/>{country}</>}
             </p>
             <h1 className="text-4xl font-black">{name}</h1>
             <div className="flex items-center gap-1 mt-1">
@@ -143,6 +157,12 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
         </div>
       )}
 
+      {destination.image_credit && (
+        <p className="max-w-6xl mx-auto px-4 pt-2 text-xs text-muted" dir="ltr">
+          Photo: <a href={destination.image_credit.page} target="_blank" rel="noopener" className="underline">{destination.image_credit.author}</a>, {destination.image_credit.license}
+        </p>
+      )}
+
       <div className="max-w-6xl mx-auto px-4 py-8">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Main */}
@@ -151,7 +171,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
 
             {attractions?.length ? (
               <div className="mb-8">
-                <h2 className="text-xl font-black mb-4">{t('أبرز المعالم', 'Top Attractions')}</h2>
+                <h2 className="text-xl font-black mb-4">{ui('attractions', lang)}</h2>
                 <div className="grid grid-cols-2 gap-3">
                   {attractions.map((a, i) => (
                     <div key={i} className="flex items-center gap-2 p-3 bg-white border border-border rounded-xl">
@@ -166,7 +186,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
             {/* Related articles */}
             {articles.length > 0 && (
               <div>
-                <h2 className="text-xl font-black mb-4">{t('مقالات عن ' + name, 'Articles about ' + name)}</h2>
+                <h2 className="text-xl font-black mb-4">{ARTICLES_ABOUT[lang as 'en'](shortName)}</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {articles.map(article => (
                     <Link key={article.id} href={L(`/article/${article.slug}`)} className="block group">
@@ -176,7 +196,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
                         )}
                         <div className="p-3">
                           <h3 className="font-bold text-sm group-hover:text-primary transition-colors line-clamp-2">
-                            {lang === 'ar' ? article.title_ar : article.title_en}
+                            {pick(article, 'title', lang)}
                           </h3>
                         </div>
                       </div>
@@ -191,12 +211,12 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
           <div className="space-y-4">
             {/* Quick info */}
             <div className="bg-white border border-border rounded-2xl p-5 space-y-3">
-              <h3 className="font-black">{t('معلومات سريعة', 'Quick Info')}</h3>
+              <h3 className="font-black">{ui('quickInfo', lang)}</h3>
               {bestTime && (
                 <div className="flex items-start gap-2 text-sm">
                   <Calendar size={16} className="text-primary mt-0.5 shrink-0"/>
                   <div>
-                    <p className="font-medium">{t('أفضل وقت للزيارة', 'Best time to visit')}</p>
+                    <p className="font-medium">{ui('bestTime', lang)}</p>
                     <p className="text-muted">{bestTime}</p>
                   </div>
                 </div>
@@ -205,17 +225,8 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
                 <div className="flex items-start gap-2 text-sm">
                   <Globe size={16} className="text-primary mt-0.5 shrink-0"/>
                   <div>
-                    <p className="font-medium">{t('العملة', 'Currency')}</p>
+                    <p className="font-medium">{ui('currency', lang)}</p>
                     <p className="text-muted">{destination.currency}</p>
-                  </div>
-                </div>
-              )}
-              {destination.average_cost > 0 && (
-                <div className="flex items-start gap-2 text-sm">
-                  <DollarSign size={16} className="text-primary mt-0.5 shrink-0"/>
-                  <div>
-                    <p className="font-medium">{t('متوسط التكلفة/يوم', 'Avg. cost/day')}</p>
-                    <p className="text-muted">${destination.average_cost}</p>
                   </div>
                 </div>
               )}
@@ -227,28 +238,28 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
               className="flex items-center gap-3 p-4 bg-primary text-white rounded-xl hover:bg-primary/90 transition-colors">
               <span className="text-2xl">✈️</span>
               <div>
-                <p className="font-bold">{t('احجز رحلة إلى ' + name, 'Fly to ' + name)}</p>
-                <p className="text-xs opacity-80">{t('أفضل الأسعار عبر Aviasales', 'Best prices via Aviasales')}</p>
+                <p className="font-bold">{FLY[lang as 'en'](shortName)}</p>
+                <p className="text-xs opacity-90">{ui('viaAviasales', lang)}</p>
               </div>
-              <ExternalLink size={16} className="ml-auto"/>
+              <ExternalLink size={16} className="ms-auto shrink-0"/>
             </a>
 
             <a href={hotelUrl} target="_blank" rel="sponsored nofollow noopener"
               onClick={() => trackClick(hotelUrl)}
-              className="flex items-center gap-3 p-4 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-colors">
+              className="flex items-center gap-3 p-4 bg-foreground text-white rounded-xl hover:bg-foreground/90 transition-colors">
               <span className="text-2xl">🏨</span>
               <div>
-                <p className="font-bold">{t('فنادق في ' + name, 'Hotels in ' + name)}</p>
-                <p className="text-xs opacity-80">{t('قارن أسعار الفنادق والشقق بين المواقع', 'Compare hotel and apartment prices across sites')}</p>
+                <p className="font-bold">{HOTELS[lang as 'en'](shortName)}</p>
+                <p className="text-xs opacity-90">{ui('compareHotels', lang)}</p>
               </div>
-              <ExternalLink size={16} className="ml-auto"/>
+              <ExternalLink size={16} className="ms-auto shrink-0"/>
             </a>
 
             {/* AI Chat promo */}
             <div className="p-4 bg-primary/5 border border-primary/20 rounded-xl text-center">
-              <p className="font-bold text-sm mb-2">{t('خطط لرحلتك بالذكاء الاصطناعي', 'Plan your trip with AI')}</p>
+              <p className="font-bold text-sm mb-2">{ui('planWithAi', lang)}</p>
               <Link href={L('/')} className="inline-flex items-center gap-1 text-primary text-sm font-medium hover:underline">
-                {t('تحدث مع فاستامور', 'Chat with Fastamor')} →
+                {ui('chatWith', lang)} {lang === 'ar' ? '←' : '→'}
               </Link>
             </div>
           </div>

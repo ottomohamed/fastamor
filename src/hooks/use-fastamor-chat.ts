@@ -1,4 +1,4 @@
-﻿import { useState, useCallback, useRef } from 'react';
+import { useState, useCallback, useRef } from 'react';
 import { trackSearch } from '@/lib/tracking';
 import { toAffiliateLink } from '@/lib/convertLinks';
 import { buildFerryBookingLink, isValidRoute, formatFerrySummary } from '@/lib/ferryBooking';
@@ -13,6 +13,7 @@ export type FlightResult = {
   origin: string; destination: string; departure_time: string;
   duration: string; stops: string; price: number; currency: string;
   booking_url: string; gate: string; is_direct?: boolean;
+  departure_date?: string; stops_count?: number;
 };
 
 const PORT_CODES: Record<string, string> = {
@@ -127,7 +128,23 @@ function buildFerryLink(from: string, to: string, date: string): string {
 }
 
 
+type Copy = { ferry: string; bus: (a: string, b: string, d: string) => string; found: (p: number) => string; error: string };
+const CHAT: Record<string, Copy> = {
+  en: { ferry: "⛴️ Here is your ferry booking link", bus: (a, b, d) => `🚌 Buses from ${a} to ${b} on ${d}. See times and prices with the link below.`, found: p => `✈️ I found flights from ${p}$. Check the date on each one.`, error: "Connection problem. Please try again." },
+  ar: { ferry: "⛴️ إليك رابط حجز الباخرة", bus: (a, b, d) => `🚌 حافلات من ${a} إلى ${b} يوم ${d}. اطّلع على المواعيد والأسعار من الرابط أدناه.`, found: p => `✈️ وجدت رحلات تبدأ من ${p}$. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
+  fr: { ferry: "⛴️ Voici votre lien de réservation de ferry", bus: (a, b, d) => `🚌 Bus de ${a} à ${b} le ${d}. Voyez horaires et prix avec le lien ci-dessous.`, found: p => `✈️ J’ai trouvé des vols dès ${p} $. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
+  es: { ferry: "⛴️ Aquí tienes el enlace para reservar el ferri", bus: (a, b, d) => `🚌 Autobuses de ${a} a ${b} el ${d}. Consulta horarios y precios en el enlace de abajo.`, found: p => `✈️ He encontrado vuelos desde ${p} $. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
+};
+
+// Descriptions of the partner links, by their English text.
+const LINK_DESC: Record<string, Record<string, string>> = {
+  ar: { "Hotels and apartments, best price across sites": "فنادق وشقق من عدة مواقع", "Pre-booked airport transfers": "نقل من المطار بحجز مسبق", "Airport pickup with a local driver": "استقبال في المطار مع سائق محلي", "Compare car hire": "قارن كراء السيارات", "Tours & experiences": "جولات وأنشطة", "Museums & attractions": "متاحف ومعالم", "Transfers from the station or airport": "نقل من المحطة أو المطار", "Boat trips and day cruises": "رحلات بحرية", "eSIM for travelers": "شريحة eSIM للمسافرين", "Flight compensation": "تعويض عن الرحلات", "Get your refund": "استرجع حقك", "Search all airlines": "ابحث في كل شركات الطيران" },
+  fr: { "Hotels and apartments, best price across sites": "Hôtels et appartements sur plusieurs sites", "Pre-booked airport transfers": "Transferts aéroport réservés à l’avance", "Airport pickup with a local driver": "Accueil à l’aéroport par un chauffeur local", "Compare car hire": "Comparez la location de voiture", "Tours & experiences": "Visites et activités", "Museums & attractions": "Musées et monuments", "Transfers from the station or airport": "Transferts depuis la gare ou l’aéroport", "Boat trips and day cruises": "Sorties en bateau", "eSIM for travelers": "eSIM pour voyageurs", "Flight compensation": "Indemnisation de vol", "Get your refund": "Obtenez votre indemnisation", "Search all airlines": "Toutes les compagnies" },
+  es: { "Hotels and apartments, best price across sites": "Hoteles y apartamentos en varios sitios", "Pre-booked airport transfers": "Traslados al aeropuerto con reserva", "Airport pickup with a local driver": "Recogida en el aeropuerto con conductor local", "Compare car hire": "Compara alquiler de coches", "Tours & experiences": "Tours y experiencias", "Museums & attractions": "Museos y monumentos", "Transfers from the station or airport": "Traslados desde la estación o el aeropuerto", "Boat trips and day cruises": "Paseos en barco", "eSIM for travelers": "eSIM para viajeros", "Flight compensation": "Compensación por vuelos", "Get your refund": "Reclama tu dinero", "Search all airlines": "Busca en todas las aerolíneas" },
+};
+
 export function useFastamorChat(service: string, lang: string) {
+  const say = CHAT[lang] || CHAT.en;
   const [messages, setMessages] = useState<Message[]>([]);
   const [isTyping, setIsTyping] = useState(false);
   const [showSearchAnim, setShowSearchAnim] = useState(false);
@@ -177,9 +194,11 @@ export function useFastamorChat(service: string, lang: string) {
       const fullText: string = data.content?.[0]?.text || "";
       const searchMatch = fullText.match(/<search>([\s\S]*?)<\/search>/);
       const linksMatch = fullText.match(/<links>([\s\S]*?)<\/links>/);
-      const cleanText = fullText.replace(/<search>[\s\S]*?<\/search>/g, "").replace(/<links>[\s\S]*?<\/links>/g, "").trim();
+      const cleanText = fullText.replace(/<search>[\s\S]*?<\/search>/g, "").replace(/<links>[\s\S]*?<\/links>/g, "").replace(/<\/?(search|links)>/g, "").replace(/\*\*/g, "").trim();
 
-      const withReply = [...updatedHistory, { role: "assistant" as const, content: cleanText || "..." }];
+      const withReply = cleanText || !(searchMatch || linksMatch)
+        ? [...updatedHistory, { role: "assistant" as const, content: cleanText || "..." }]
+        : updatedHistory;
       messagesRef.current = withReply;
       setMessages([...withReply]);
       setIsTyping(false);
@@ -196,7 +215,7 @@ export function useFastamorChat(service: string, lang: string) {
               setDynamicLinks([{ name: "Balearia", desc: `${searchData.from} → ${searchData.to}`, url: affUrl, icon: "⛴️" }]);
               setHasResults(true);
               trackSearch();
-              const confirmMsg = lang === "ar" ? "⛴️ هاك رابط الحجز المباشر للباخرة" : "⛴️ Here is your ferry booking link";
+              const confirmMsg = say.ferry;
               messagesRef.current = [...withReply, { role: "assistant", content: confirmMsg }];
               setMessages([...messagesRef.current]);
               return;
@@ -227,9 +246,7 @@ export function useFastamorChat(service: string, lang: string) {
             setHasResults(true);
             trackSearch();
             
-            const confirmMsg = lang === "ar" 
-              ? `🚌 وجدت لك رحلات حافلات من ${searchData.origin} إلى ${searchData.destination} في ${date}\nاضغط على الرابط أدناه للحجز المباشر`
-              : `🚌 Found bus trips from ${searchData.origin} to ${searchData.destination} on ${date}\nClick the link below to book directly`;
+            const confirmMsg = say.bus(searchData.origin, searchData.destination, date);
             
             messagesRef.current = [...messagesRef.current, { role: "assistant", content: confirmMsg }];
             setMessages([...messagesRef.current]);
@@ -240,7 +257,8 @@ export function useFastamorChat(service: string, lang: string) {
             const rawDest = String(searchData.destination || '').trim();
             if (searchData.origin) { const i = getIATA(searchData.origin); if (i) searchData.origin = i; }
             if (searchData.destination) { const i = getIATA(searchData.destination); if (i) searchData.destination = i; }
-            if (!searchData.date) searchData.date = getDefaultDate();
+            // "YYYY-MM-DD" (a day), "YYYY-MM" (a month) or "" (no date given)
+            searchData.date = String(searchData.date || "");
 
             if (searchData.origin && searchData.destination) {
               setShowSearchAnim(true);
@@ -251,18 +269,20 @@ export function useFastamorChat(service: string, lang: string) {
                 const city = cityFromCode(searchData.destination) || cityFromCode(rawDest.toUpperCase()) || rawDest;
                 // The model sometimes sends an airport code (e.g. FCO): show the city name instead.
                 const shown = /^[A-Za-z]{3}$/.test(rawDest) ? city : rawDest;
-                setTripDest({ name: lang === 'ar' ? (arabicCityFromCode(searchData.destination) || shown) : shown, city, checkin: searchData.date });
+                setTripDest({ name: lang === 'ar' ? (arabicCityFromCode(searchData.destination) || shown) : shown, city, checkin: searchData.date.length === 10 ? searchData.date : flights[0]?.departure_date });
               }
               if (flights.length > 0) {
                 setFlightResults(flights);
+                setDynamicLinks([]);
                 setHasResults(true);
                 trackSearch();
-                const cheapest = flights[0].price;
-                const confirmMsg = lang === "ar" ? `✈️ وجدت رحلات أرخصها ${cheapest}$` : `✈️ Found flights from ${cheapest}$`;
+                const cheapest = Math.round(Math.min(...flights.map((f: FlightResult) => f.price)));
+                const confirmMsg = say.found(cheapest);
                 messagesRef.current = [...withReply, { role: "assistant", content: confirmMsg }];
                 setMessages([...messagesRef.current]);
               } else {
                 const searchUrl = fallbackUrl || `https://www.aviasales.com/search/${searchData.origin}${searchData.destination}1?marker=709105`;
+                setFlightResults([]);
                 setDynamicLinks([{ name: "Aviasales", desc: `${searchData.origin} → ${searchData.destination}`, url: searchUrl, icon: "✈️" }]);
                 setHasResults(true);
                 const noMsg = lang === "ar" ? "اطّلع على الأسعار الحالية لهذه الرحلة مباشرة على Aviasales." : lang === "fr" ? "Voyez les prix actuels de ce trajet directement sur Aviasales." : lang === "es" ? "Consulta los precios actuales de este trayecto directamente en Aviasales." : "See live prices for this route on Aviasales.";
@@ -283,6 +303,7 @@ export function useFastamorChat(service: string, lang: string) {
             ...link,
             url: await toAffiliateLink(link.url)
           })));
+          setFlightResults([]);
           setDynamicLinks(processedLinks);
           setHasResults(true);
           trackSearch();
@@ -292,10 +313,10 @@ export function useFastamorChat(service: string, lang: string) {
       if (!searchMatch && !linksMatch && service && service !== "flight") {
         const links = SERVICE_LINKS[service];
         if (links) {
-          for (const link of links) {
-            if (link.url) link.url = await toAffiliateLink(link.url);
-          }
-          setDynamicLinks(links);
+          const shown = await Promise.all(links.map(async link => ({
+            ...link, desc: LINK_DESC[lang]?.[link.desc] || link.desc, url: await toAffiliateLink(link.url),
+          })));
+          setDynamicLinks(shown);
           setHasResults(true);
         }
       }
@@ -304,7 +325,7 @@ export function useFastamorChat(service: string, lang: string) {
       console.error("SendMessage error:", err);
       setIsTyping(false);
       setShowSearchAnim(false);
-      const errMsg = lang === "ar" ? "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى" : "Connection issue. Please try again.";
+      const errMsg = say.error;
       messagesRef.current = [...messagesRef.current, { role: "assistant", content: errMsg }];
       setMessages([...messagesRef.current]);
     }

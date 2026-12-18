@@ -1,6 +1,7 @@
 // api/sitemap.js — dynamic sitemap with one entry per published language version
 // and xhtml:link hreflang alternates.
 import { LANGS, CONTENT_LANGS, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { localizeDest } from './_lib/dest-i18n.js';
 import { getRoutes, routeLangs } from './route-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -57,7 +58,7 @@ export default async function handler(req, res) {
   } catch {}
   for (const d of destinations) {
     if (!d.slug || REDIRECTED.has(d.slug)) continue;
-    const langs = destinationLangs(d);
+    const langs = destinationLangs(localizeDest(d));
     if (langs.length) urls.push(...group(`/destination/${encodeURIComponent(d.slug)}`, langs, langs.includes('en') ? 'en' : langs[0], { changefreq: 'weekly', priority: '0.8' }));
   }
   for (const a of articles) {

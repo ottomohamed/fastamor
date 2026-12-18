@@ -1,3 +1,4 @@
+import { shortDay } from '@/lib/ui-text';
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Plane, Building2, Ticket, Car, Bus, Ship, ArrowLeft, Mic, Send, ExternalLink, MapPin, Sparkles, Globe } from 'lucide-react';
@@ -46,6 +47,8 @@ function useAutocomplete(lang: string) {
   return { suggestions, isLoading, search, clear: () => setSuggestions([]) };
 }
 
+const STOPS: Record<string, (n: number) => string> = { en: n => `${n} stop(s)`, ar: n => `توقف: ${n}`, fr: n => `${n} escale(s)`, es: n => `${n} escala(s)` };
+
 function FlightCard({ flight, lang }: { flight: FlightResult; lang: string }) {
   const bookLabel = lang === 'ar' ? 'احجز الآن' : lang === 'fr' ? 'Réserver' : lang === 'es' ? 'Reservar' : 'Book Now';
   const directLabel = lang === 'ar' ? 'مباشر' : lang === 'fr' ? 'Direct' : lang === 'es' ? 'Directo' : 'Direct';
@@ -61,7 +64,8 @@ function FlightCard({ flight, lang }: { flight: FlightResult; lang: string }) {
         <div className="flex-1 flex items-center justify-between gap-2">
           <div className="text-center">
             <div className="text-xl font-black text-[#1b1c19]">{flight.origin}</div>
-            <div className="text-xs text-[#6d7a77]">{flight.departure_time}</div>
+            <div className="text-xs font-bold text-[#1b1c19] whitespace-nowrap">{shortDay(flight.departure_date, lang)}</div>
+            <div className="text-xs text-[#6d7a77]">{flight.departure_time !== flight.departure_date && flight.departure_time}</div>
           </div>
           <div className="flex-1 flex flex-col items-center gap-1 px-2">
             <div className="text-xs text-[#6d7a77]">{flight.duration}</div>
@@ -71,7 +75,7 @@ function FlightCard({ flight, lang }: { flight: FlightResult; lang: string }) {
               <div className="flex-1 h-px bg-[#bcc9c6]"/>
             </div>
             <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${flight.stops === 'Direct' || flight.stops === 'مباشر' ? 'bg-[#e1f5ee] text-[#00685f]' : 'bg-[#ffdad6] text-[#ba1a1a]'}`}>
-              {flight.stops === 'Direct' ? directLabel : flight.stops}
+              {flight.stops === 'Direct' ? directLabel : (STOPS[lang] || STOPS.en)(flight.stops_count ?? parseInt(flight.stops, 10))}
             </span>
           </div>
           <div className="text-center">

@@ -4,6 +4,7 @@ import { localizedPath, isLang } from '@/lib/i18n-url';
 import { useVoice } from '@/hooks/use-voice';
 import { useFastamorChat, detectService } from '@/hooks/use-fastamor-chat';
 import { trackClick, aff, sid } from '@/lib/tracking';
+import { shortDay } from '@/lib/ui-text';
 import { TripKit } from './TripKit';
 
 type L = 'en' | 'ar' | 'fr' | 'es';
@@ -286,8 +287,11 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                   <li key={i} className="bg-white rounded-xl border border-[#E7E9F2] px-3.5 py-3 flex items-center gap-3">
                     <div className="flex-1 min-w-0">
                       <div className="font-extrabold text-[15px] truncate">{f.origin} → {f.destination}</div>
-                      <div className="text-xs text-[#14204A]/60 truncate">
-                        {airlineName(f.airline)} · {f.departure_time} · {f.is_direct || f.stops === '0' ? c.direct : c.stops(f.stops)}
+                      <div className="text-sm font-bold text-[#14204A]">
+                        {[shortDay(f.departure_date, l), f.departure_time !== f.departure_date && f.departure_time].filter(Boolean).join(' · ')}
+                      </div>
+                      <div className="text-xs text-[#14204A]/70 truncate">
+                        {airlineName(f.airline)} · {f.is_direct ? c.direct : c.stops(String(f.stops_count ?? parseInt(f.stops, 10)))}
                       </div>
                     </div>
                     <div className="text-end">

@@ -1,3 +1,4 @@
+import { ui, categoryLabel, longDate } from '@/lib/ui-text';
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
 import { localizedPath, type Lang } from '@/lib/i18n-url';
@@ -35,24 +36,19 @@ const CATEGORIES = [
   { id: 'itinerary', en: 'Itineraries', ar: 'برامج رحلات', fr: 'Itinéraires', es: 'Itinerarios', de: 'Reiserouten' },
 ];
 
-const CATEGORY_TAGS: Record<string, string> = {
-  destination_guide: 'Destination Guide',
-  hotel_review: 'Hotel Review',
-  travel_tips: 'Travel Tips',
-  itinerary: 'Itinerary',
-  news: 'Travel News',
+// Same texts as the server-rendered page (api/render.js).
+const BLOG_META: Record<string, { title: string; description: string }> = {
+  en: { title: 'Travel Blog — Guides, Tips & Itineraries', description: 'Travel guides, destination tips and itineraries from Fastamor, your AI travel concierge.' },
+  ar: { title: 'مدونة السفر — أدلة ونصائح وبرامج رحلات', description: 'أدلة سفر ونصائح للوجهات وبرامج رحلات من فاستامور، مساعد السفر الذكي.' },
+  fr: { title: 'Blog voyage — Guides, conseils et itinéraires', description: 'Guides de voyage, conseils et itinéraires par Fastamor, votre assistant de voyage IA.' },
+  es: { title: 'Blog de viajes — Guías, consejos e itinerarios', description: 'Guías de viaje, consejos e itinerarios de Fastamor, tu asistente de viajes con IA.' },
+  de: { title: 'Reiseblog: Reiseführer, Tipps und Ausflüge', description: 'Reiseführer, Ausflugstipps und Reiserouten von Fastamor, deinem KI-Reiseassistenten.' },
 };
 
 export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
   const [, setLocation] = useLocation();
-  useDocumentMeta(urlLang === 'de' ? {
-    title: 'Reiseblog: Reiseführer, Tipps und Ausflüge',
-    description: 'Reiseführer, Ausflugstipps und Reiserouten von Fastamor, deinem KI-Reiseassistenten.',
-    path: localizedPath('/blog', urlLang),
-    lang: urlLang,
-  } : {
-    title: 'Travel Blog — Guides, Tips & Itineraries',
-    description: 'Travel guides, destination tips and itineraries from Fastamor, your AI travel concierge.',
+  useDocumentMeta({
+    ...(BLOG_META[urlLang] || BLOG_META.en),
     path: localizedPath('/blog', urlLang),
     lang: urlLang,
   });
@@ -74,9 +70,9 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
       .order('published_at', { ascending: false });
     if (category !== 'all') query = query.eq('category', category);
     const { data } = await query;
-    // German is published article by article: list only the German versions.
+    // List only the articles that exist in this language.
     const rows = (data || []) as Article[];
-    setArticles(lang === 'de' ? rows.filter(a => a.title_de && (a.body_de || '').length >= 1500) : rows);
+    setArticles(rows.filter(a => (a as any)[`title_${lang}`] && ((a as any)[`body_${lang}`] || '').length >= 1500));
     setLoading(false);
   };
 
@@ -112,7 +108,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
 
       {/* Announcement bar */}
       <div className="bg-[#3550C8] text-white text-center py-2.5 text-xs font-black">
-        The Fastamor Travel Magazine — Expert guides, hotel reviews & AI-powered trip planning
+        {ui('blogBar', lang)}
       </div>
 
       {/* Navbar */}
@@ -124,10 +120,10 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
 
           <div className="hidden md:flex items-center gap-8">
             <Link href={L('/blog')} className="text-xs font-black text-[#3550C8] border-b-2 border-[#3550C8] pb-0.5">
-              Magazine
+              {ui('magazine', lang)}
             </Link>
             <Link href={L('/')} className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
-              AI Concierge
+              {ui('concierge', lang)}
             </Link>
           </div>
 
@@ -141,7 +137,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
               ))}
             </div>
             <Link href={L('/')} className="hidden sm:block bg-[#14204A] text-white px-5 py-2.5 rounded-full font-bold text-xs hover:bg-[#3550C8] transition-all">
-              Plan Trip
+              {ui('planTrip', lang)}
             </Link>
           </div>
         </div>
@@ -150,7 +146,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
       {/* Hero header */}
       <div className="max-w-7xl mx-auto px-6 pt-16 pb-10">
         <div className="inline-block px-3 py-1 bg-teal-50 text-[#3550C8] text-xs font-black mb-6 rounded-full">
-          Travel Magazine
+          {ui('travelMagazine', lang)}
         </div>
         <h1 className="text-5xl md:text-7xl font-serif font-black text-[#14204A] leading-[1.05] tracking-tighter mb-4">
           {lang === 'ar' ? 'مجلة السفر' : lang === 'fr' ? 'Le Magazine' : lang === 'es' ? 'La Revista' : lang === 'de' ? 'Das Reisemagazin' : 'The Magazine.'}
@@ -185,17 +181,14 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
           <div className="flex items-center justify-center py-32">
             <div className="flex flex-col items-center gap-4">
               <div className="w-8 h-8 border-2 border-[#3550C8] border-t-transparent rounded-full animate-spin"/>
-              <p className="text-xs text-[#5B6488] font-bold">Curating stories...</p>
+              <p className="text-xs text-[#5B6488] font-bold">{ui('loading', lang)}</p>
             </div>
           </div>
         ) : articles.length === 0 ? (
           <div className="text-center py-32">
             <Plane size={40} className="mx-auto mb-6 text-[#14204A]/60"/>
             <p className="text-[#14204A] font-black text-xl mb-2">
-              {lang === 'ar' ? 'لا توجد مقالات بعد' : lang === 'de' ? 'Noch keine Artikel' : 'No stories yet'}
-            </p>
-            <p className="text-[#5B6488] text-sm">
-              {lang === 'ar' ? 'ابدأ بكتابة مقالاتك من لوحة التحكم' : 'Start writing from the admin panel'}
+              {ui('noStories', lang)}
             </p>
           </div>
         ) : (
@@ -220,7 +213,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                       <div>
                         <div className="flex items-center gap-3 mb-6">
                           <span className="text-xs font-black text-[#3550C8] bg-teal-50 px-3 py-1 rounded-full">
-                            {CATEGORY_TAGS[featured.category] || 'Story'}
+                            {categoryLabel(featured.category, lang)}
                           </span>
                           <span className="text-xs text-[#5B6488] flex items-center gap-1 font-medium">
                             <Eye size={10}/> {featured.views || 0}
@@ -263,10 +256,10 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                         <div className="p-6 flex flex-col flex-1">
                           <div className="flex items-center justify-between mb-3">
                             <span className="text-xs font-black text-[#3550C8] bg-teal-50 px-2 py-0.5 rounded-full">
-                              {CATEGORY_TAGS[article.category] || 'Story'}
+                              {categoryLabel(article.category, lang)}
                             </span>
                             <span className="text-xs text-[#14204A]/60 font-medium">
-                              {new Date(article.published_at).toLocaleDateString()}
+                              {longDate(article.published_at, lang)}
                             </span>
                           </div>
                           <h3 className="font-serif font-black text-[#14204A] text-lg leading-tight mb-2 group-hover:text-[#3550C8] transition-colors line-clamp-2 flex-1">
@@ -294,11 +287,11 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
       <footer className="bg-[#14204A] text-[#14204A]/60 py-12 px-6">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="font-serif text-xl font-black text-white">FASTAMOR</div>
-          <p className="text-xs font-black opacity-40">
-            © 2026 Fastamor. Editorial Travel Intelligence.
+          <p className="text-xs font-black text-white/70">
+            © 2026 Fastamor. {ui('rights', lang)}
           </p>
-          <Link href={L('/')} className="text-xs font-black text-[#3550C8] hover:text-white transition-colors">
-            AI Concierge →
+          <Link href={L('/')} className="text-xs font-black text-[#F2A93B] hover:text-white transition-colors">
+            {ui('concierge', lang)}
           </Link>
         </div>
       </footer>

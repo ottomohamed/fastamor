@@ -1,3 +1,4 @@
+import { ui, categoryLabel, longDate } from '@/lib/ui-text';
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
 import { localizedPath, CONTENT_LANGS, type Lang } from '@/lib/i18n-url';
@@ -41,19 +42,11 @@ interface Article {
 }
 
 const AFFILIATE_SIDEBAR = [
-  { name: 'Aviasales', tagline: 'Cheapest Flights', url: 'https://aviasales.tpx.gr/yQxrYmk7', emoji: '✈️', bg: 'bg-orange-50 border-orange-100', text: 'text-orange-700' },
-  { name: 'Yesim eSIM', tagline: 'Mobile data abroad', url: 'https://yesim.tpx.gr/9gzdax7m', emoji: '📶', bg: 'bg-blue-50 border-blue-100', text: 'text-blue-700' },
-  { name: 'Klook', tagline: 'Tours & Activities', url: 'https://klook.tpx.gr/vRUzaJbI', emoji: '🎡', bg: 'bg-red-50 border-red-100', text: 'text-red-700' },
-  { name: 'Kiwitaxi', tagline: 'Airport Transfers', url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', emoji: '🚕', bg: 'bg-yellow-50 border-yellow-100', text: 'text-yellow-700' },
+  { name: 'Aviasales', tagline: 'sideFlights' as const, url: 'https://aviasales.tpx.gr/yQxrYmk7', emoji: '✈️', bg: 'bg-orange-50 border-orange-100', text: 'text-orange-700' },
+  { name: 'Yesim eSIM', tagline: 'sideEsim' as const, url: 'https://yesim.tpx.gr/9gzdax7m', emoji: '📶', bg: 'bg-blue-50 border-blue-100', text: 'text-blue-700' },
+  { name: 'Klook', tagline: 'sideTours' as const, url: 'https://klook.tpx.gr/vRUzaJbI', emoji: '🎡', bg: 'bg-red-50 border-red-100', text: 'text-red-700' },
+  { name: 'Kiwitaxi', tagline: 'sideTransfer' as const, url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', emoji: '🚕', bg: 'bg-yellow-50 border-yellow-100', text: 'text-yellow-700' },
 ];
-
-const CATEGORY_TAGS: Record<string, string> = {
-  destination_guide: 'Destination Guide',
-  hotel_review: 'Hotel Review',
-  travel_tips: 'Travel Tips',
-  itinerary: 'Itinerary',
-  news: 'Travel News',
-};
 
 // A language version is published when it has a title and a real body (same rule as the server).
 const hasLang = (a: Article, l: Lang) => ((a as any)[`body_${l}`] || '').length >= 1500 && !!(a as any)[`title_${l}`];
@@ -110,7 +103,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
     <div className="min-h-screen bg-[#F7F8FC] flex items-center justify-center">
       <div className="flex flex-col items-center gap-4">
         <div className="w-8 h-8 border-2 border-[#3550C8] border-t-transparent rounded-full animate-spin"/>
-        <p className="text-xs text-[#5B6488] font-bold">Loading story...</p>
+        <p className="text-xs text-[#5B6488] font-bold">{ui('loading', lang)}</p>
       </div>
     </div>
   );
@@ -118,8 +111,8 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
   if (!article) return (
     <div className="min-h-screen bg-[#F7F8FC] flex flex-col items-center justify-center">
       <Plane size={40} className="text-[#14204A]/60 mb-6"/>
-      <p className="text-2xl font-serif font-black text-[#14204A] mb-4">Story not found</p>
-      <Link href={L('/blog')} className="text-[#3550C8] font-bold text-sm hover:underline">← Back to Magazine</Link>
+      <p className="text-2xl font-serif font-black text-[#14204A] mb-4">{ui('notFound', lang)}</p>
+      <Link href={L('/blog')} className="text-[#3550C8] font-bold text-sm hover:underline">← {ui('backToMagazine', lang)}</Link>
     </div>
   );
 
@@ -173,7 +166,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
           <div className="flex items-center gap-4">
             <Link href={L('/blog')} className="flex items-center gap-2 text-[#353D5C] hover:text-[#3550C8] transition-colors font-bold text-sm">
               <ArrowLeft size={16} className={isRtl ? 'rotate-180' : ''}/>
-              <span className="hidden sm:block">Magazine</span>
+              <span className="hidden sm:block">{ui('magazine', lang)}</span>
             </Link>
             <span className="text-[#14204A]/60 hidden sm:block">·</span>
             <Link href={L('/')} className="font-serif text-xl font-black text-[#3550C8] hidden sm:block">FASTAMOR</Link>
@@ -189,7 +182,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
               ))}
             </div>
             <Link href={L('/')} className="hidden sm:flex items-center gap-1.5 bg-[#3550C8] text-white px-4 py-2 rounded-full text-xs font-black tracking-wider hover:bg-[#2B43A8] transition-colors">
-              <Plane size={12}/> Plan Trip
+              <Plane size={12}/> {ui('planTrip', lang)}
             </Link>
           </div>
         </div>
@@ -213,13 +206,13 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
               {/* Meta */}
               <div className="flex items-center gap-3 mb-6 flex-wrap">
                 <span className="text-xs font-black text-[#3550C8] bg-teal-50 px-3 py-1 rounded-full">
-                  {CATEGORY_TAGS[article.category] || 'Story'}
+                  {categoryLabel(article.category, lang)}
                 </span>
                 <span className="flex items-center gap-1 text-xs text-[#5B6488] font-medium">
                   <Eye size={10}/> {article.views || 0}
                 </span>
                 <span className="text-xs text-[#14204A]/60 font-medium">
-                  {new Date(article.published_at).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                  {longDate(article.published_at, lang)}
                 </span>
               </div>
 
@@ -234,7 +227,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
               {/* Body */}
               <div
                 className="prose prose-lg max-w-[68ch] text-ink prose-headings:font-extrabold prose-headings:text-ink prose-h2:text-[1.6rem] prose-h2:mt-12 prose-h3:mt-8 prose-a:text-brand prose-li:my-1 prose-img:rounded-2xl prose-table:text-base"
-                dangerouslySetInnerHTML={{ __html: body ? safeHtml(body) : `<p>${isRtl ? 'المحتوى غير متوفر بهذه اللغة.' : 'Content not available in this language.'}</p>` }}
+                dangerouslySetInnerHTML={{ __html: body ? safeHtml(body) : `<p>${ui('noBody', lang)}</p>` }}
               />
 
               {/* Trip kit for this article's destination (hotel, eSIM, transfer, tours) */}
@@ -266,23 +259,23 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
                   {article.likes || 0}
                 </button>
                 <p className="text-xs text-[#5B6488]">
-                  {isRtl ? 'أعجبك هذا المقال؟' : 'Found this helpful?'}
+                  {ui('helpful', lang)}
                 </p>
               </div>
 
               {/* CTA */}
               <div className="mt-12 p-8 bg-white border border-[#E1E4F0]/20 rounded-3xl text-center shadow-sm">
                 <div className="inline-block px-3 py-1 bg-teal-50 text-[#3550C8] text-xs font-black mb-4 rounded-full">
-                  AI Travel Concierge
+                  {ui('concierge', lang)}
                 </div>
                 <p className="text-2xl font-serif font-black text-[#14204A] mb-2">
-                  {isRtl ? 'مستعد للسفر؟' : 'Ready to Travel?'}
+                  {ui('ready', lang)}
                 </p>
                 <p className="text-[#5B6488] text-sm mb-6">
-                  {isRtl ? 'دع مساعدنا الذكي يجد لك أفضل الأسعار فوراً' : 'Let our AI find the best deals instantly'}
+                  {ui('letAi', lang)}
                 </p>
                 <Link href={L('/')} className="inline-flex items-center gap-2 bg-[#3550C8] text-white px-8 py-3.5 rounded-full font-bold text-sm hover:bg-[#2B43A8] hover:shadow-xl transition-all transform hover:-translate-y-0.5">
-                  {isRtl ? 'ابدأ البحث الآن' : 'Start Planning Now'}
+                  {ui('startPlanning', lang)}
                 </Link>
               </div>
             </div>
@@ -292,7 +285,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
           <aside className="lg:col-span-4">
             <div className="sticky top-24 space-y-4">
               <p className="text-xs font-black text-[#5B6488] mb-4">
-                {isRtl ? 'احجز رحلتك' : 'Book Your Trip'}
+                {ui('bookTrip', lang)}
               </p>
 
               {AFFILIATE_SIDEBAR.map(item => (
@@ -302,7 +295,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
                   <span className="text-3xl">{item.emoji}</span>
                   <div className="flex-1 min-w-0">
                     <p className={`font-black text-sm ${item.text}`}>{item.name}</p>
-                    <p className="text-xs text-[#5B6488]">{item.tagline}</p>
+                    <p className="text-xs text-[#5B6488]">{ui(item.tagline, lang)}</p>
                   </div>
                   <ExternalLink size={14} className="text-[#14204A]/60 group-hover:text-[#3550C8] shrink-0"/>
                 </a>
@@ -310,9 +303,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
 
               <div className="mt-6 p-4 bg-[#EEF0F8] rounded-2xl">
                 <p className="text-xs text-[#5B6488] text-center leading-relaxed">
-                  {isRtl
-                    ? 'روابط الحجز تحتوي على عمولات تابعة تساعدنا في تشغيل الموقع مجاناً'
-                    : 'Booking links contain affiliate commissions that help keep our service free'}
+                  {ui('affiliateNote', lang)}
                 </p>
               </div>
             </div>
@@ -330,9 +321,9 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
       <footer className="bg-[#14204A] text-[#14204A]/60 py-12 px-6 mt-16">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="font-serif text-xl font-black text-white">FASTAMOR</div>
-          <p className="text-xs font-black opacity-40">© 2026 Fastamor. All Rights Reserved.</p>
-          <Link href={L('/blog')} className="text-xs font-black text-[#3550C8] hover:text-white transition-colors">
-            ← Magazine
+          <p className="text-xs font-black text-white/70">© 2026 Fastamor. {ui('rights', lang)}</p>
+          <Link href={L('/blog')} className="text-xs font-black text-[#F2A93B] hover:text-white transition-colors">
+            {ui('backToMagazine', lang)}
           </Link>
         </div>
       </footer>

@@ -19,6 +19,6 @@ export function articleLangs(a) {
   return CONTENT_LANGS.filter(l => (a[`body_${l}`] || '').length >= MIN_BODY && a[`title_${l}`]);
 }
 export function destinationLangs(d) {
-  return ['en', 'ar'].filter(l => d[`name_${l}`] && d[`description_${l}`]);
+  return LANGS.filter(l => d[`name_${l}`] && d[`description_${l}`]);
 }
 

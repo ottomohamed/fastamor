@@ -75,6 +75,7 @@ function sanitize(html) {
 }
 
 import { LANGS, MIN_BODY, isLang, isContentLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { localizeDest, destTitle } from './_lib/dest-i18n.js';
 // ---------- trip kit for articles (same links as the SPA's TripKit) ----------
 let destMap = null;
 async function articleDest(slug) {
@@ -222,9 +223,11 @@ async function relatedHtml(lang, exclude, n = 8) {
   return `<aside><h2>${UI[lang].latest}</h2><ul>${arts.map(x => `<li><a href="${urlFor(`/article/${esc(x.slug)}`, lang)}">${esc(x[`title_${lang}`])}</a></li>`).join('')}</ul></aside>`;
 }
 
+const absolute = u => (u && u.startsWith('/') ? SITE + u : u);
+
 async function destinationPage(slug, lang) {
   const rows = await rest('destinations', `select=*&slug=eq.${encodeURIComponent(slug)}&limit=1`);
-  const d = rows?.[0];
+  const d = localizeDest(rows?.[0]);
   if (!d) return null;
   const langs = destinationLangs(d);
   if (!langs.length) return null;
@@ -237,10 +240,10 @@ async function destinationPage(slug, lang) {
   const attractions = d[`popular_attractions_${lang}`] || [];
   const arts = (await rest('articles', `select=slug,title_${lang}&destination_id=eq.${encodeURIComponent(d.id)}&status=eq.published&limit=12`)) || [];
   const url = `${SITE}${urlFor(path, lang)}`;
-  const title = lang === 'ar' ? `${name}${country ? `، ${country}` : ''} — ${UI.ar.guide}` : `${name}${country ? `, ${country}` : ''} — ${UI.en.guide}`;
+  const title = destTitle(name, country, UI[lang].guide, lang);
   return {
-    title, description: desc, url, image: d.image_url, lang, alternates: alternatesFor(path, langs, defaultLang),
-    jsonLd: { '@context': 'https://schema.org', '@type': 'TouristDestination', name, description: text(desc).slice(0, 300), image: d.image_url || DEFAULT_IMAGE, url },
+    title, description: desc, url, image: absolute(d.image_url), lang, alternates: alternatesFor(path, langs, defaultLang),
+    jsonLd: { '@context': 'https://schema.org', '@type': 'TouristDestination', name, description: text(desc).slice(0, 300), image: absolute(d.image_url) || DEFAULT_IMAGE, url },
     body:
       `${nav(lang)}<main><h1>${esc(title)}</h1>${sanitize(desc)}` +
       (Array.isArray(attractions) && attractions.length ? `<h2>${UI[lang].attractions}</h2><ul>${attractions.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') +
@@ -258,8 +261,8 @@ async function listArticles(lang, limit) {
   return rows.filter(a => (a[`body_${lang}`] || '').length >= MIN_BODY && a[`title_${lang}`]);
 }
 async function listDestinations(lang) {
-  const dl = lang === 'ar' ? 'ar' : 'en';
-  const rows = (await rest('destinations', `select=slug,name_${dl}&limit=100`)) || [];
+  const dl = lang;
+  const rows = ((await rest('destinations', 'select=slug,name_en,name_ar&limit=100')) || []).map(localizeDest);
   return { dl, rows: rows.filter(d => d[`name_${dl}`] && !['dubai-uae', 'france-paris'].includes(d.slug)) };
 }
 
