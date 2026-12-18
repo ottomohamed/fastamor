@@ -137,7 +137,7 @@ const UI = {
         homeP: 'Planifica tu viaje conversando: Fastamor encuentra vuelos, hoteles, actividades y traslados y te lleva a las mejores ofertas.',
         blogTitle: 'Blog de viajes — Guías, consejos e itinerarios', blogDesc: 'Guías de viaje, consejos e itinerarios de Fastamor, tu asistente de viajes con IA.', blogH1: 'El blog de viajes de Fastamor',
         guide: 'Guía de viaje', nf: 'Página no encontrada', nfP: 'Ver nuestras guías de viaje' },
-  de: { flights: 'Flüge nach Marokko', blog: 'Reiseblog', home: 'Startseite', guides: 'Reiseführer', dests: 'Beliebte Reiseziele', latest: 'Neueste Reiseführer', attractions: 'Sehenswürdigkeiten',
+  de: { flights: 'Flugstrecken', blog: 'Reiseblog', home: 'Startseite', guides: 'Reiseführer', dests: 'Beliebte Reiseziele', latest: 'Neueste Reiseführer', attractions: 'Sehenswürdigkeiten',
         homeTitle: 'Fastamor: KI-Reiseassistent für Flüge, Hotels und Mietwagen',
         homeDesc: 'Fastamor ist dein KI-Reiseassistent: Flüge, Hotels, Touren und Transfers vergleichen und praktische Reiseführer lesen.',
         homeH1: 'Fastamor: dein KI-Reiseassistent',

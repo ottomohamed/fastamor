@@ -1,4 +1,420 @@
 {
+ "frankfurt-marrakesch": {
+  "origin": "FRA",
+  "destination": "RAK",
+  "originName": {
+   "en": "Frankfurt",
+   "ar": "فرانكفورت",
+   "fr": "Francfort",
+   "es": "Fráncfort",
+   "de": "Frankfurt"
+  },
+  "destinationName": {
+   "en": "Marrakech",
+   "ar": "مراكش",
+   "fr": "Marrakech",
+   "es": "Marrakech",
+   "de": "Marrakesch"
+  },
+  "car": {
+   "to": "Flughafen Marrakesch",
+   "q": "Marrakech airport",
+   "c": "morocco",
+   "a": "rak"
+  },
+  "content": {
+   "de": {
+    "title": "Günstige Flüge Frankfurt – Marrakesch: Preise vergleichen",
+    "description": "Flug Frankfurt nach Marrakesch: Direktflug in knapp vier Stunden, Preise nach Monat, Reisepass-Regeln und der Weg vom Flughafen Menara in die Medina.",
+    "facts": [
+     [
+      "Flugzeit",
+      "knapp 4 Stunden nonstop"
+     ],
+     [
+      "Entfernung",
+      "rund 2.480 km"
+     ],
+     [
+      "Direktflüge",
+      "Discover Airlines (Lufthansa Group)"
+     ],
+     [
+      "Mit Umstieg",
+      "zum Beispiel Royal Air Maroc über Casablanca oder Air France über Paris"
+     ],
+     [
+      "Zielflughafen",
+      "Marrakesch-Menara (RAK), rund 6 km von der Medina"
+     ],
+     [
+      "Dokument",
+      "Reisepass, bei der Einreise noch mindestens 6 Monate gültig"
+     ]
+    ],
+    "intro": [
+     "Von Frankfurt nach Marrakesch fliegst du nonstop in knapp vier Stunden. Die Direktflüge bietet Discover Airlines an, der Ferienflieger der Lufthansa Group. Im Winter 2026/27 sind ab Frankfurt und München zusammen bis zu 13 Flüge pro Woche nach Marrakesch geplant. Wer umsteigt, fliegt zum Beispiel mit Royal Air Maroc über Casablanca oder mit Air France über Paris. Das kann günstiger sein, dauert aber oft sieben Stunden und länger.",
+     "Am angenehmsten ist Marrakesch im Frühjahr und im Herbst. Im Juli und August wird es sehr heiß, dafür sind Riads dann oft leichter zu bekommen. Gefragt sind vor allem die Herbst- und Osterferien in Hessen sowie Weihnachten und Silvester. Wenn du nicht an Ferien gebunden bist, schau dir Januar, Februar und die Wochen zwischen den Ferien an. Der Ramadan beginnt 2027 voraussichtlich um den 8. Februar: Tagsüber haben dann viele Lokale geschlossen, abends ist die Stadt umso lebendiger.",
+     "Achte bei sehr günstigen Angeboten auf den Abflughafen. Manche Suchmaschinen zeigen unter „Frankfurt“ auch Frankfurt-Hahn, und der liegt rund 120 Kilometer westlich der Stadt im Hunsrück. Der Flughafen Marrakesch-Menara ist dagegen nah am Zentrum: Mit dem Taxi bist du je nach Verkehr in etwa 15 bis 25 Minuten an der Medina. Viele Riads liegen in Gassen ohne Autoverkehr. Frag deine Unterkunft vorher, wo dich jemand abholt."
+    ],
+    "tips": [
+     "Prüfe deinen Reisepass jetzt: Der Personalausweis reicht für Marokko nicht, auch nicht bei Pauschalreisen.",
+     "Kläre den Taxipreis vor dem Einsteigen oder nimm den offiziellen Taxischalter im Flughafen.",
+     "Vergleiche den Direktflug mit Umsteigeverbindungen inklusive Gepäck, nicht nur den ersten angezeigten Preis.",
+     "Lass die Drohne zu Hause: Die Einfuhr nach Marokko ist verboten, der Zoll beschlagnahmt sie.",
+     "Für Ausflüge ins Atlasgebirge oder nach Essaouira lohnt sich ein Mietwagen ab Flughafen."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange dauert der Flug von Frankfurt nach Marrakesch?",
+      "a": "Nonstop knapp vier Stunden. Mit Umstieg bist du meist sieben Stunden oder länger unterwegs."
+     },
+     {
+      "q": "Welche Airline fliegt direkt von Frankfurt nach Marrakesch?",
+      "a": "Discover Airlines. Du kannst die Flüge auch über Lufthansa buchen."
+     },
+     {
+      "q": "Reicht der Personalausweis für Marokko?",
+      "a": "Nein. Du brauchst einen Reisepass, der bei der Einreise noch mindestens sechs Monate gültig ist. Ein Visum ist für Aufenthalte bis 90 Tage nicht nötig. Prüfe die aktuellen Regeln vor der Reise beim Auswärtigen Amt."
+     },
+     {
+      "q": "Wie komme ich vom Flughafen in die Medina?",
+      "a": "Mit dem Taxi in etwa 15 bis 25 Minuten. Es fahren auch Busse in die Stadt, und viele Riads organisieren eine Abholung."
+     },
+     {
+      "q": "Wann ist die beste Reisezeit für Marrakesch?",
+      "a": "März bis Mai und Oktober bis November. Im Winter ist es tagsüber mild, nachts kann es kalt werden."
+     }
+    ],
+    "links": [
+     [
+      "Reiseführer Marrakesch",
+      "/destination/marrakech"
+     ],
+     [
+      "Marokko Reiseführer",
+      "/article/morocco-magic-of-the-east"
+     ],
+     [
+      "Sahara im Winter",
+      "/article/morocco-sahara-desert-winter"
+     ]
+    ]
+   }
+  }
+ },
+ "muenchen-istanbul": {
+  "origin": "MUC",
+  "destination": "IST",
+  "originName": {
+   "en": "Munich",
+   "ar": "ميونخ",
+   "fr": "Munich",
+   "es": "Múnich",
+   "de": "München"
+  },
+  "destinationName": {
+   "en": "Istanbul",
+   "ar": "إسطنبول",
+   "fr": "Istanbul",
+   "es": "Estambul",
+   "de": "Istanbul"
+  },
+  "car": {
+   "to": "Flughafen Istanbul",
+   "q": "Istanbul airport",
+   "c": "turkey",
+   "a": "ist"
+  },
+  "content": {
+   "de": {
+    "title": "Günstige Flüge München – Istanbul: IST oder SAW?",
+    "description": "Flug München nach Istanbul: direkt in rund 2 Stunden 40. Welcher Flughafen besser passt, welche Airlines fliegen und wie du ins Zentrum kommst.",
+    "facts": [
+     [
+      "Flugzeit",
+      "rund 2 Stunden 40 Minuten nonstop"
+     ],
+     [
+      "Entfernung",
+      "rund 1.560 km"
+     ],
+     [
+      "Zum Flughafen Istanbul (IST)",
+      "Turkish Airlines, Lufthansa"
+     ],
+     [
+      "Nach Sabiha Gökçen (SAW)",
+      "Pegasus, AJet"
+     ],
+     [
+      "In die Stadt",
+      "IST: Metro M11, SAW: Metro M4"
+     ],
+     [
+      "Dokument",
+      "Personalausweis oder Reisepass"
+     ]
+    ],
+    "intro": [
+     "München – Istanbul ist eine der bequemsten Städtestrecken: Nonstop bist du in rund zwei Stunden und 40 Minuten am Bosporus. Vor der Buchung solltest du aber eine Frage klären, nämlich welcher Flughafen. Turkish Airlines und Lufthansa landen am großen Flughafen Istanbul (IST) auf der europäischen Seite. Pegasus und AJet fliegen nach Sabiha Gökçen (SAW) auf der asiatischen Seite.",
+     "IST passt besser, wenn du in Taksim, Beyoğlu, Beşiktaş oder in der Altstadt übernachtest. Von dort fährt die Metro M11 in gut 30 Minuten nach Gayrettepe, wo du in die M2 Richtung Taksim umsteigst. SAW passt, wenn du in Kadıköy oder Üsküdar wohnst: Die M4 bringt dich in knapp einer Stunde nach Kadıköy, von dort geht es mit Fähre oder Marmaray auf die europäische Seite. Ein billiger Flug nach SAW kann sich also relativieren, wenn du spätabends noch quer durch die Stadt musst.",
+     "Teurer wird es meist in den bayerischen Schulferien, vor allem an Pfingsten und im August, sowie rund um das Zuckerfest und das Opferfest, wenn viele Familien in die Türkei reisen. Ruhiger sind oft November und die Wochen von Mitte Januar bis März. Frühling und Herbst sind für einen Städtetrip am schönsten. Deutsche Staatsangehörige können für bis zu 90 Tage ohne Visum einreisen, auch mit dem Personalausweis."
+    ],
+    "tips": [
+     "Such nach „Istanbul, alle Flughäfen“ und schau bei jedem Angebot, ob IST oder SAW dasteht.",
+     "Rechne Transferzeit und Transferkosten dazu, bevor du nur nach dem Ticketpreis entscheidest.",
+     "Hol dir für Metro, Tram und Fähre eine Istanbulkart.",
+     "Bei den günstigsten Tarifen ist Aufgabegepäck oft nicht dabei. Vergleiche den Endpreis.",
+     "Lies vor der Reise die Reise- und Sicherheitshinweise des Auswärtigen Amts für die Türkei."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fliegt man von München nach Istanbul?",
+      "a": "Nonstop rund zwei Stunden und 40 Minuten."
+     },
+     {
+      "q": "Ist der Flughafen IST oder SAW besser?",
+      "a": "Für Taksim und die Altstadt ist meist IST praktischer, für Kadıköy und die asiatische Seite SAW. Beide sind an die Metro angebunden."
+     },
+     {
+      "q": "Welche Airlines fliegen direkt?",
+      "a": "Turkish Airlines und Lufthansa fliegen zum Flughafen Istanbul (IST), Pegasus und AJet nach Sabiha Gökçen (SAW)."
+     },
+     {
+      "q": "Brauche ich für Istanbul einen Reisepass?",
+      "a": "Nein, deutsche Staatsangehörige können auch mit dem Personalausweis einreisen. Bis 90 Tage innerhalb von 180 Tagen ist kein Visum nötig. Ein vorläufiger Personalausweis wird nicht empfohlen. Prüfe die aktuellen Regeln beim Auswärtigen Amt."
+     },
+     {
+      "q": "Wie komme ich vom Flughafen Istanbul nach Taksim?",
+      "a": "Mit der Metro M11 bis Gayrettepe und dann mit der M2 bis Taksim. Alternativ fahren Havaist-Busse und Taxis."
+     }
+    ],
+    "links": [
+     [
+      "Reiseführer Istanbul",
+      "/destination/istanbul"
+     ],
+     [
+      "Reiseführer Türkei",
+      "/destination/turkey"
+     ],
+     [
+      "Silvester in Istanbul",
+      "/article/new-year-istanbul-guide"
+     ]
+    ]
+   }
+  }
+ },
+ "berlin-mallorca": {
+  "origin": "BER",
+  "destination": "PMI",
+  "originName": {
+   "en": "Berlin",
+   "ar": "برلين",
+   "fr": "Berlin",
+   "es": "Berlín",
+   "de": "Berlin"
+  },
+  "destinationName": {
+   "en": "Mallorca",
+   "ar": "مايوركا",
+   "fr": "Majorque",
+   "es": "Mallorca",
+   "de": "Mallorca"
+  },
+  "car": {
+   "to": "Flughafen Palma de Mallorca",
+   "q": "Palma de Mallorca airport",
+   "c": "spain",
+   "a": "pmi"
+  },
+  "content": {
+   "de": {
+    "title": "Günstige Flüge Berlin – Mallorca: Preise nach Monat",
+    "description": "Flug Berlin nach Mallorca: direkt in rund 2 Stunden 45 mit Ryanair, easyJet oder Eurowings. Günstige Monate, Gepäck und der Bus nach Palma.",
+    "facts": [
+     [
+      "Flugzeit",
+      "rund 2 Stunden 45 Minuten nonstop"
+     ],
+     [
+      "Entfernung",
+      "rund 1.650 km"
+     ],
+     [
+      "Direktflüge",
+      "Ryanair, easyJet, Eurowings, je nach Saison auch Condor"
+     ],
+     [
+      "Abflug",
+      "Berlin Brandenburg (BER)"
+     ],
+     [
+      "Zielflughafen",
+      "Palma de Mallorca (PMI), rund 8 km vom Zentrum"
+     ],
+     [
+      "Dokument",
+      "Personalausweis oder Reisepass"
+     ]
+    ],
+    "intro": [
+     "Von Berlin nach Mallorca bist du nonstop rund zwei Stunden und 45 Minuten unterwegs. Auf der Strecke konkurrieren vor allem Ryanair, easyJet und Eurowings. Das hält die Preise außerhalb der Ferien oft niedrig. Im Winter 2026/27 fliegen Ryanair und easyJet die Verbindung seltener als im Sommer, deshalb lohnt sich der Blick auf mehrere Reisetage.",
+     "Am teuersten sind die Sommerferien in Berlin und Brandenburg, dazu Ostern, Pfingsten und die Herbstferien. Für Strand und warmes Wasser sind Juni und September ein guter Kompromiss. Für Radfahren und Wandern in der Tramuntana passen März bis Mai und Oktober. Im Januar und Februar ist die Insel ruhig, viele Hotels an der Küste haben geschlossen, und Palma hast du fast für dich. Dann blühen auch die Mandelbäume.",
+     "Beim Preisvergleich entscheidet das Gepäck. Die niedrigsten Tarife enthalten oft nur eine kleine Tasche unter dem Vordersitz. Mit Trolley oder Koffer kann eine auf den ersten Blick teurere Airline am Ende günstiger sein. In Palma fährt die Buslinie A1 vom Flughafen in etwa 20 Minuten zur Plaça d’Espanya, wo du in Busse und Bahnen auf der Insel umsteigst. Die Linie A2 fährt an die Playa de Palma."
+    ],
+    "tips": [
+     "Vergleiche den Endpreis inklusive Handgepäck, Koffer und Sitzplatz.",
+     "Flieg wenn möglich unter der Woche: Wochenendflüge sind auf dieser Strecke besonders gefragt.",
+     "Reserviere den Mietwagen für den Sommer früh, vor Ort wird es in der Hochsaison knapp.",
+     "Bezahl den Flughafenbus mit Karte, das ist günstiger als bar.",
+     "Plane am BER in Ferienzeiten mehr Zeit für die Sicherheitskontrolle ein."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange dauert der Flug von Berlin nach Mallorca?",
+      "a": "Nonstop rund zwei Stunden und 45 Minuten."
+     },
+     {
+      "q": "Welche Airlines fliegen direkt von Berlin nach Mallorca?",
+      "a": "Ryanair, easyJet und Eurowings, je nach Saison auch Condor."
+     },
+     {
+      "q": "Wann sind Flüge nach Mallorca am günstigsten?",
+      "a": "Meist außerhalb der Schulferien, vor allem von November bis März. Die Tabelle oben zeigt den zuletzt gefundenen Preis pro Monat."
+     },
+     {
+      "q": "Wie komme ich vom Flughafen nach Palma?",
+      "a": "Mit der Buslinie A1 in etwa 20 Minuten bis zur Plaça d’Espanya oder mit dem Taxi. An die Playa de Palma fährt die Linie A2."
+     },
+     {
+      "q": "Brauche ich auf Mallorca ein Auto?",
+      "a": "Für Palma und die Playa de Palma nicht. Für Buchten, Bergdörfer und den Osten der Insel ist ein Mietwagen praktisch."
+     }
+    ],
+    "links": [
+     [
+      "Reiseführer Mallorca",
+      "/destination/mallorca"
+     ],
+     [
+      "Handgepäck-Regeln",
+      "/article/hand-luggage-rules-guide"
+     ],
+     [
+      "Spanien Reiseführer",
+      "/article/spain-mediterranean-treasure"
+     ]
+    ]
+   }
+  }
+ },
+ "duesseldorf-antalya": {
+  "origin": "DUS",
+  "destination": "AYT",
+  "originName": {
+   "en": "Düsseldorf",
+   "ar": "دوسلدورف",
+   "fr": "Düsseldorf",
+   "es": "Düsseldorf",
+   "de": "Düsseldorf"
+  },
+  "destinationName": {
+   "en": "Antalya",
+   "ar": "أنطاليا",
+   "fr": "Antalya",
+   "es": "Antalya",
+   "de": "Antalya"
+  },
+  "car": {
+   "to": "Flughafen Antalya",
+   "q": "Antalya airport",
+   "c": "turkey",
+   "a": "ayt"
+  },
+  "content": {
+   "de": {
+    "title": "Günstige Flüge Düsseldorf – Antalya: Preise vergleichen",
+    "description": "Flug Düsseldorf nach Antalya: direkt in rund 3 Stunden 45 mit SunExpress, Pegasus oder Corendon. Günstige Monate, Gepäck und Transfer zum Hotel.",
+    "facts": [
+     [
+      "Flugzeit",
+      "etwa 3 Stunden 30 bis 4 Stunden nonstop"
+     ],
+     [
+      "Entfernung",
+      "rund 2.480 km"
+     ],
+     [
+      "Direktflüge",
+      "SunExpress, Corendon, Pegasus, Freebird, zeitweise TUI fly"
+     ],
+     [
+      "Zielflughafen",
+      "Antalya (AYT), rund 15 km vom Zentrum"
+     ],
+     [
+      "In die Stadt",
+      "Straßenbahn AntRay, etwa 30 bis 40 Minuten"
+     ],
+     [
+      "Dokument",
+      "Personalausweis oder Reisepass"
+     ]
+    ],
+    "intro": [
+     "Zwischen Düsseldorf und Antalya ist die Auswahl groß: SunExpress, Corendon, Pegasus und Freebird fliegen nonstop, dazu kommen zeitweise weitere Ferienflieger. Je nach Airline und Richtung dauert der Flug etwa dreieinhalb bis vier Stunden. Weil so viele Anbieter dieselbe Strecke fliegen, unterscheiden sich die Preise an einem einzigen Tag oft deutlich. Ein Vergleich lohnt sich hier besonders.",
+     "In den Schulferien von Nordrhein-Westfalen ziehen die Preise an, am stärksten im Sommer und im Herbst. Baden kannst du an der Türkischen Riviera meist von Mai bis Oktober. Juni, September und Oktober sind warm und etwas ruhiger als der Hochsommer. Von November bis März kosten Flug und Hotel häufig deutlich weniger. Dann eignet sich die Region eher für die Altstadt Kaleiçi, Ausgrabungen wie Perge und Aspendos oder Golf in Belek als für den Strand.",
+     "Schau vor der Buchung, wo dein Hotel liegt. Nach Belek sind es vom Flughafen rund 35 Kilometer, nach Side etwa 65 und nach Alanya gut 120. Bei Alanya kann auch der kleinere Flughafen Gazipaşa passen. Bei einer Pauschalreise ist der Transfer oft enthalten, beim reinen Flug musst du ihn selbst organisieren. In die Stadt Antalya fährt die Straßenbahn AntRay direkt ab Flughafen."
+    ],
+    "tips": [
+     "Vergleiche Nur-Flug und Pauschalreise: Auf dieser Strecke ist das Paket manchmal kaum teurer.",
+     "Prüfe, ob Aufgabegepäck und Transfer im Preis enthalten sind.",
+     "Achte auf „1 Stopp“: Manche günstigen Angebote gehen über Istanbul und dauern sieben Stunden oder länger.",
+     "Buche den Transfer nach Side oder Alanya vorab, besonders bei Ankunft in der Nacht.",
+     "Lies vor der Reise die Reise- und Sicherheitshinweise des Auswärtigen Amts für die Türkei."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange dauert der Flug von Düsseldorf nach Antalya?",
+      "a": "Nonstop etwa dreieinhalb bis vier Stunden, je nach Airline und Flugrichtung."
+     },
+     {
+      "q": "Welche Airlines fliegen direkt von Düsseldorf nach Antalya?",
+      "a": "SunExpress, Corendon Airlines, Pegasus und Freebird Airlines, zeitweise auch weitere Ferienflieger wie TUI fly."
+     },
+     {
+      "q": "Wann sind Flüge nach Antalya am günstigsten?",
+      "a": "Meist von November bis März und außerhalb der Schulferien in Nordrhein-Westfalen."
+     },
+     {
+      "q": "Reicht der Personalausweis für die Türkei?",
+      "a": "Ja, deutsche Staatsangehörige können mit Personalausweis oder Reisepass einreisen und bis zu 90 Tage innerhalb von 180 Tagen ohne Visum bleiben. Ein vorläufiger Personalausweis wird nicht empfohlen. Prüfe die aktuellen Regeln beim Auswärtigen Amt."
+     },
+     {
+      "q": "Wie komme ich vom Flughafen nach Antalya, Side oder Alanya?",
+      "a": "Ins Zentrum von Antalya fährt die Straßenbahn AntRay. Nach Belek, Side und Alanya nimmst du am besten einen vorab gebuchten Transfer oder einen Mietwagen."
+     }
+    ],
+    "links": [
+     [
+      "Reiseführer Türkei",
+      "/destination/turkey"
+     ],
+     [
+      "Flughafentransfer buchen",
+      "/article/ultimate-guide-airport-transfer-services"
+     ],
+     [
+      "Handgepäck-Regeln",
+      "/article/hand-luggage-rules-guide"
+     ]
+    ]
+   }
+  }
+ },
  "paris-casablanca": {
   "origin": "PAR",
   "destination": "CMN",
