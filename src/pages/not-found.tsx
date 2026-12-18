@@ -1,21 +1,19 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle } from "lucide-react";
+import { Link } from 'wouter';
+import { langFromPath, localizedPath } from '@/lib/i18n-url';
+import { ui } from '@/lib/ui-text';
 
 export default function NotFound() {
+  const lang = langFromPath(window.location.pathname);
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <Card className="w-full max-w-md mx-4">
-        <CardContent className="pt-6">
-          <div className="flex mb-4 gap-2">
-            <AlertCircle className="h-8 w-8 text-red-500" />
-            <h1 className="text-2xl font-bold text-gray-900">404 Page Not Found</h1>
-          </div>
-
-          <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
-          </p>
-        </CardContent>
-      </Card>
-    </div>
+    <main className="min-h-screen bg-[#F7F8FC] text-ink grid place-items-center px-6 text-center" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+      <div>
+        <p className="text-6xl font-black text-primary mb-4">404</p>
+        <h1 className="text-2xl font-extrabold mb-6">{ui('pageNotFound', lang)}</h1>
+        <div className="flex flex-wrap justify-center gap-3">
+          <Link href={localizedPath('/', lang)} className="rounded-full bg-primary text-white font-bold px-6 py-3">{ui('home', lang)}</Link>
+          <Link href={localizedPath('/blog', lang)} className="rounded-full border border-line bg-white font-bold px-6 py-3">{ui('allStories', lang)}</Link>
+        </div>
+      </div>
+    </main>
   );
 }

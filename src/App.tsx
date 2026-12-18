@@ -7,6 +7,7 @@ import { lazy, Suspense, useLayoutEffect } from "react";
 const BlogView = lazy(() => import("@/views/BlogView"));
 const ArticleView = lazy(() => import("@/views/ArticleView"));
 const DestinationView = lazy(() => import("@/views/DestinationView"));
+const PrivacyView = lazy(() => import("@/views/PrivacyView"));
 
 function LoadingSpinner() {
   return (
@@ -37,6 +38,11 @@ function LangRoutes({ lang, base }: { lang: Lang; base: string }) {
             <DestinationView key={`${lang}-${params.slug}`} slug={params.slug} lang={lang} />
           </Suspense>
         ) : <Redirect to={`/destination/${params.slug}`} replace />}
+      </Route>
+      <Route path={`${base}/privacy`}>
+        {isLang(lang) ? (
+          <Suspense fallback={<LoadingSpinner />}><PrivacyView lang={lang} /></Suspense>
+        ) : <Redirect to="/privacy" replace />}
       </Route>
       <Route path={base || '/'}>
         {isLang(lang) ? <FastamorMain initialLang={lang} /> : <Redirect to={`${base}/blog`} replace />}

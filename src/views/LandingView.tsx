@@ -14,7 +14,6 @@ interface LandingViewProps {
   onOpenApp: (svc?: string) => void;
   lang: string;
   setLang: (l: string) => void;
-  onOpenPrivacy: () => void;
   adminTrigger: () => void;
 }
 
@@ -44,7 +43,6 @@ interface Destination {
   country_en: string;
   image_url: string;
   rating: number;
-  average_cost: number;
 }
 
 interface SiteSettings {
@@ -54,7 +52,7 @@ interface SiteSettings {
   flash_sale_text?: string;
 }
 
-export function LandingView({ onOpenApp, lang, setLang, onOpenPrivacy, adminTrigger }: LandingViewProps) {
+export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingViewProps) {
   const L = (p: string) => localizedPath(p, isLang(lang) ? lang : 'en');
   const t = I18N[lang as keyof typeof I18N] || I18N.en;
   const isRtl = lang === 'ar';
@@ -75,8 +73,8 @@ export function LandingView({ onOpenApp, lang, setLang, onOpenPrivacy, adminTrig
     const [articlesRes, destinationsRes, settingsRes] = await Promise.all([
       supabase.from('articles').select('id,slug,title_ar,title_en,title_fr,title_es,excerpt_ar,excerpt_en,excerpt_fr,excerpt_es,category,featured_image,views,published_at')
         .eq('status', 'published').order('published_at', { ascending: false }).limit(6),
-      supabase.from('destinations').select('id,slug,name_ar,name_en,country_ar,country_en,image_url,rating,average_cost')
-        .eq('status', 'published').order('rating', { ascending: false }).limit(6),
+      supabase.from('destinations').select('id,slug,name_ar,name_en,name_fr,name_es,country_ar,country_en,country_fr,country_es,image_url,rating')
+        .eq('status', 'published').order('rating', { ascending: false }).limit(24),
       supabase.from('settings').select('*').eq('id', 'site').single(),
     ]);
     if (articlesRes.data) setArticles(articlesRes.data);
@@ -291,7 +289,7 @@ export function LandingView({ onOpenApp, lang, setLang, onOpenPrivacy, adminTrig
 
               <Link href={L('/blog')}
                 className="flex items-center justify-center gap-2 py-4 border-2 border-dashed border-[#E1E4F0]/40 rounded-2xl text-[#5B6488] hover:border-[#3550C8] hover:text-[#3550C8] transition-all font-black text-xs">
-                {ui('allStories', lang)} →
+                {ui('allStories', lang)} {isRtl ? '←' : '→'}
               </Link>
             </div>
           </div>
@@ -414,7 +412,7 @@ export function LandingView({ onOpenApp, lang, setLang, onOpenPrivacy, adminTrig
               <h3 className="text-white font-bold mb-5 text-sm">{ui('magazine', lang)}</h3>
               <ul className="space-y-3">
                 <li><Link href={L('/blog')} className="text-sm hover:text-[#F2A93B] transition-colors">{ui('latestStories', lang)}</Link></li>
-                <li><Link href={L('/blog')} className="text-sm hover:text-[#F2A93B] transition-colors">{ui('destinations', lang)}</Link></li>
+                <li><a href="#destinations" className="text-sm hover:text-[#F2A93B] transition-colors">{ui('destinations', lang)}</a></li>
                 <li><Link href={L('/blog')} className="text-sm hover:text-[#F2A93B] transition-colors">{ui('travelTips', lang)}</Link></li>
               </ul>
             </div>
@@ -429,7 +427,7 @@ export function LandingView({ onOpenApp, lang, setLang, onOpenPrivacy, adminTrig
             <div>
               <h3 className="text-white font-bold mb-5 text-sm">{({ ar: 'معلومات', fr: 'Informations', es: 'Información' } as Record<string, string>)[lang] || 'Information'}</h3>
               <ul className="space-y-3">
-                <li><button onClick={onOpenPrivacy} className="text-sm hover:text-[#F2A93B] transition-colors">{t.privacy || 'Privacy Policy'}</button></li>
+                <li><Link href={L('/privacy')} className="text-sm hover:text-[#F2A93B] transition-colors">{t.privacy || 'Privacy Policy'}</Link></li>
                 <li><a href="mailto:contact@fastamor.com" className="text-sm hover:text-[#F2A93B] transition-colors">{t.contact_us || 'Contact Us'}</a></li>
               </ul>
             </div>

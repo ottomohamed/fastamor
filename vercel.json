@@ -77,8 +77,20 @@
       "destination": "/api/affiliate?p=:p"
     },
     {
+      "source": "/privacy",
+      "destination": "/api/render?type=privacy"
+    },
+    {
+      "source": "/:lang(ar|fr|es)/privacy",
+      "destination": "/api/render?type=privacy&lang=:lang"
+    },
+    {
+      "source": "/:lang(ar|fr|es|de)/:rest*",
+      "destination": "/api/render?type=notfound&lang=:lang"
+    },
+    {
       "source": "/((?!api/).*)",
-      "destination": "/app.html"
+      "destination": "/api/render?type=notfound"
     }
   ],
   "headers": [

@@ -1,7 +1,6 @@
 // api/sitemap.js — dynamic sitemap with one entry per published language version
 // and xhtml:link hreflang alternates.
 import { LANGS, CONTENT_LANGS, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
-import { localizeDest } from './_lib/dest-i18n.js';
 import { getRoutes, routeLangs } from './route-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -41,13 +40,14 @@ export default async function handler(req, res) {
   const articles = (await articleQuery(CONTENT_LANGS)) || (await articleQuery(LANGS)) || [];
   const blogLangs = [...LANGS, ...CONTENT_LANGS.filter(l => !LANGS.includes(l) && articles.some(a => articleLangs(a).includes(l)))];
   const destinations =
-    (await fetchRows('destinations', 'slug,name_en,name_ar,description_en,description_ar', '&limit=1000')) || [];
+    (await fetchRows('destinations', 'slug,name_en,name_ar,name_fr,name_es,description_en,description_ar,description_fr,description_es', '&status=eq.published&limit=1000')) || [];
 
   const urls = [
     ...group('/', LANGS, 'en', { changefreq: 'daily', priority: '1.0' }),
     ...group('/blog', blogLangs, 'en', { changefreq: 'daily', priority: '0.8' }),
   ];
   urls.push(...group('/flights', LANGS, 'en', { changefreq: 'weekly', priority: '0.8' }));
+  urls.push(...group('/privacy', LANGS, 'en', { changefreq: 'yearly', priority: '0.2' }));
   urls.push(...group('/car', LANGS, 'en', { changefreq: 'weekly', priority: '0.9' }));
   try {
     const routes = await getRoutes();
@@ -58,7 +58,7 @@ export default async function handler(req, res) {
   } catch {}
   for (const d of destinations) {
     if (!d.slug || REDIRECTED.has(d.slug)) continue;
-    const langs = destinationLangs(localizeDest(d));
+    const langs = destinationLangs(d);
     if (langs.length) urls.push(...group(`/destination/${encodeURIComponent(d.slug)}`, langs, langs.includes('en') ? 'en' : langs[0], { changefreq: 'weekly', priority: '0.8' }));
   }
   for (const a of articles) {

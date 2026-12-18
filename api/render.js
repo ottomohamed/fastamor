@@ -75,6 +75,7 @@ function sanitize(html) {
 }
 
 import { LANGS, MIN_BODY, isLang, isContentLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { PRIVACY, PRIVACY_DATE } from './_lib/privacy.js';
 import { localizeDest, destTitle } from './_lib/dest-i18n.js';
 // ---------- trip kit for articles (same links as the SPA's TripKit) ----------
 let destMap = null;
@@ -225,8 +226,19 @@ async function relatedHtml(lang, exclude, n = 8) {
 
 const absolute = u => (u && u.startsWith('/') ? SITE + u : u);
 
+async function privacyPage(lang) {
+  const p = PRIVACY[lang];
+  return {
+    title: p.title, description: p.intro, url: `${SITE}${urlFor('/privacy', lang)}`, lang,
+    alternates: alternatesFor('/privacy', LANGS, 'en'),
+    body: `${nav(lang)}<main><h1>${esc(p.title)}</h1><p>${esc(p.updated)}: ${PRIVACY_DATE}</p><p>${esc(p.intro)}</p>` +
+      p.sections.map(([h, items]) => `<h2>${esc(h)}</h2>${items.map(x => `<p>${esc(x)}</p>`).join('')}`).join('') +
+      `<p>${esc(p.contact)} <a href="mailto:${p.email}">${p.email}</a></p></main>`,
+  };
+}
+
 async function destinationPage(slug, lang) {
-  const rows = await rest('destinations', `select=*&slug=eq.${encodeURIComponent(slug)}&limit=1`);
+  const rows = await rest('destinations', `select=*&slug=eq.${encodeURIComponent(slug)}&status=eq.published&limit=1`);
   const d = localizeDest(rows?.[0]);
   if (!d) return null;
   const langs = destinationLangs(d);
@@ -262,8 +274,8 @@ async function listArticles(lang, limit) {
 }
 async function listDestinations(lang) {
   const dl = lang;
-  const rows = ((await rest('destinations', 'select=slug,name_en,name_ar&limit=100')) || []).map(localizeDest);
-  return { dl, rows: rows.filter(d => d[`name_${dl}`] && !['dubai-uae', 'france-paris'].includes(d.slug)) };
+  const rows = ((await rest('destinations', 'select=slug,name_en,name_ar,name_fr,name_es&status=eq.published&limit=100')) || []).map(localizeDest);
+  return { dl, rows: rows.filter(d => d[`name_${dl}`]) };
 }
 
 async function homePage(lang) {
@@ -321,11 +333,13 @@ export default async function handler(req, res) {
     return res.status(500).send('Template unavailable');
   }
 
+  // type=notfound (any address with no route in vercel.json) falls through to the 404 below.
   let page = null;
   if (type === 'article' && slug) page = await articlePage(slug, lang);
   else if (type === 'destination' && slug) page = await destinationPage(slug, lang);
   else if (type === 'blog') page = await blogPage(lang);
   else if (type === 'home') page = await homePage(lang);
+  else if (type === 'privacy') page = await privacyPage(lang);
 
   if (page?.redirect) {
     res.setHeader('Cache-Control', 's-maxage=600');

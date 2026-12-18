@@ -3,7 +3,6 @@ import { LandingView } from '@/views/LandingView';
 
 // Loaded on demand: not needed for the first paint of the homepage.
 const AppView = lazy(() => import('@/views/AppView').then(m => ({ default: m.AppView })));
-const PrivacyView = lazy(() => import('@/views/PrivacyView').then(m => ({ default: m.PrivacyView })));
 const AdminView = lazy(() => import('@/views/AdminView'));
 const AdminGate = lazy(() => import('@/components/AdminGate'));
 import { initTracking } from '@/lib/tracking';
@@ -53,15 +52,11 @@ export default function FastamorMain({ initialLang = 'en' }: { initialLang?: Lan
     <Suspense fallback={<div className="min-h-screen bg-surface" aria-busy="true" />}>
       {view === 'landing' && (
         <LandingView onOpenApp={handleOpenApp} lang={lang} setLang={setLang}
-          onOpenPrivacy={() => { setView('privacy'); window.scrollTo(0,0); }}
           adminTrigger={handleAdminTrigger} />
       )}
       {view === 'app' && (
         <AppView onClose={() => { setView('landing'); window.scrollTo(0,0); }}
           initialService={initialSvc} lang={lang} setLang={setLang} />
-      )}
-      {view === 'privacy' && (
-        <PrivacyView onBack={() => { setView('landing'); window.scrollTo(0,0); }} />
       )}
       {view === 'admin' && (
         <AdminGate onClose={() => { setView('landing'); window.scrollTo(0,0); }}>

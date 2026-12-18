@@ -201,14 +201,14 @@ async function routePage(slug, lang, template) {
     `<div class="rp"><nav><a href="${urlFor('/', lang)}">Fastamor</a><a href="${urlFor('/flights', lang)}">${t.routes}</a>` +
     LANGS.filter(l => l !== lang && langs.includes(l)).map(l => `<a href="${urlFor(p, l)}" hreflang="${l}">${l.toUpperCase()}</a>`).join('') + `</nav>` +
     `<h1>${esc(c.title)}</h1>` + c.intro.map(x => `<p>${esc(x)}</p>`).join('') +
-    `<p><a class="cta" rel="nofollow sponsored noopener" target="_blank" href="${esc(searchUrl)}">${t.cta} ${esc(r.originName[lang] || r.originName.en)} → ${esc(r.destinationName[lang] || r.destinationName.en)}</a></p>` +
+    `<p><a class="cta" rel="nofollow sponsored noopener" target="_blank" href="${esc(searchUrl)}">${t.cta} ${esc(r.originName[lang] || r.originName.en)} ${lang === 'ar' ? '←' : '→'} ${esc(r.destinationName[lang] || r.destinationName.en)}</a></p>` +
     (hasFares ? `<h2>${t.fares}</h2>${faresTable}<p class="note">${t.note} ${t.updated}: ${esc(fmtDate(fares.fetchedAt, lang))}</p>` : '') +
     (monthsTable ? `<h2>${t.months}</h2>${monthsTable}` : '') +
     `<h2>${t.car}</h2><p>${t.carText}</p><p><a class="cta" href="${urlFor('/car', lang)}">Fastamor Car</a></p>` +
     (c.tips?.length ? `<h2>${t.tips}</h2><ul>${c.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') +
     (c.faq?.length ? `<h2>${t.faq}</h2>${c.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}` : '') +
     `<p><a class="cta" href="${urlFor('/', lang)}">${t.ask}</a></p>` +
-    (others.length ? `<h2>${t.other}</h2><div class="grid">${others.map(([s, x]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(x.originName[lang] || x.originName.en)} → ${esc(x.destinationName[lang] || x.destinationName.en)}</a>`).join('')}</div>` : '') +
+    (others.length ? `<h2>${t.other}</h2><div class="grid">${others.map(([s, x]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(x.originName[lang] || x.originName.en)} ${lang === 'ar' ? '←' : '→'} ${esc(x.destinationName[lang] || x.destinationName.en)}</a>`).join('')}</div>` : '') +
     `</div>`;
 
   const jsonLd = [
@@ -238,7 +238,7 @@ async function hubPage(lang, template) {
     `<div class="rp"><nav><a href="${urlFor('/', lang)}">Fastamor</a>` +
     LANGS.filter(l => l !== lang).map(l => `<a href="${urlFor('/flights', l)}" hreflang="${l}">${l.toUpperCase()}</a>`).join('') + `</nav>` +
     `<h1>${esc(t.hub)}</h1><p>${esc(t.hubDesc)}</p><div class="grid">` +
-    list.map(([s, r]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(r.originName[lang] || r.originName.en)} → ${esc(r.destinationName[lang] || r.destinationName.en)}</a>`).join('') +
+    list.map(([s, r]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(r.originName[lang] || r.originName.en)} ${lang === 'ar' ? '←' : '→'} ${esc(r.destinationName[lang] || r.destinationName.en)}</a>`).join('') +
     `</div></div>`;
   return { html: shell(template, { lang, title: `${t.hub} | Fastamor`, description: t.hubDesc, url, alternates: alts('/flights', LANGS), body }) };
 }

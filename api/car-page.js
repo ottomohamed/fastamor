@@ -5,6 +5,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { LANGS, isLang, urlFor } from './_lib/i18n.js';
+import { getRoutes, routeLangs } from './route-page.js';
 import { staticShell } from './_lib/static-shell.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -89,8 +90,9 @@ async function render(lang, template) {
   const c = all[lang];
   const p = '/car';
   const url = SITE + urlFor(p, lang);
-  const routes = ['paris-casablanca', 'paris-nador', 'brussels-nador', 'paris-marrakech', 'paris-agadir', 'barcelona-tangier', 'paris-oujda', 'amsterdam-nador'];
-  const routeName = s => s.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' → ');
+  // Only routes that have a page in this language (the others would redirect to English).
+  const routes = Object.entries(await getRoutes()).filter(([, r]) => routeLangs(r).includes(lang)).slice(0, 8);
+  const name = (r, end) => r[`${end}Name`][lang] || r[`${end}Name`].en;
 
   const tabs =
     `<div class="fc-tabs" role="tablist">` +
@@ -114,8 +116,8 @@ async function render(lang, template) {
     `<section class="fc-sec"><h2>${esc(c.airportsTitle)}</h2><ul class="fc-air">${c.airports.map(a => `<li>${esc(a)}</li>`).join('')}</ul></section>` +
     `<section class="fc-sec"><h2>${esc(c.guideTitle)}</h2><div class="fc-guide">${c.guide.map(([h, t]) => `<div><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('')}</div></section>` +
     `<section class="fc-sec"><div class="fc-ask"><p><strong>${esc(c.assistant)}.</strong> ${esc(c.assistantText)}</p><a class="fc-btn" href="${urlFor('/', lang)}">${esc(c.assistant)}</a></div></section>` +
-    `<section class="fc-sec"><h2>FAQ</h2>${c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>` +
-    `<section class="fc-sec"><h2>${esc(c.flights)}</h2><div class="fc-links">${routes.map(s => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(routeName(s))}</a>`).join('')}</div></section>` +
+    `<section class="fc-sec"><h2>${{ en: 'FAQ', ar: 'الأسئلة الشائعة', fr: 'Questions fréquentes', es: 'Preguntas frecuentes' }[lang]}</h2>${c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>` +
+    `<section class="fc-sec"><h2>${esc(c.flights)}</h2><div class="fc-links">${routes.map(([s, r]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(name(r, 'origin'))} ${lang === 'ar' ? '←' : '→'} ${esc(name(r, 'destination'))}</a>`).join('')}</div></section>` +
     `<p class="fc-disc">${esc(c.disclosure)}</p></main></div>` + tabScript;
 
   const jsonLd = [

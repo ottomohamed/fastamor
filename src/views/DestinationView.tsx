@@ -75,7 +75,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
       .from('destinations')
       .select('*')
       .eq('slug', slug)
-      // .eq('status', 'published')
+      .eq('status', 'published')
       .single();
 
     if (dest) {

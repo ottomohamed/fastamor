@@ -40,6 +40,9 @@ const T = {
   blogBar: { en: 'The Fastamor travel magazine: guides, tips and AI trip planning', ar: 'مجلة فاستامور للسفر: أدلة ونصائح وتخطيط الرحلات بالذكاء الاصطناعي', fr: 'Le magazine de voyage Fastamor : guides, conseils et itinéraires avec l’IA', es: 'La revista de viajes de Fastamor: guías, consejos y planificación con IA', de: 'Das Fastamor Reisemagazin: Reiseführer, Tipps und Reiseplanung mit KI' },
   travelMagazine: { en: 'Travel magazine', ar: 'مجلة السفر', fr: 'Magazine de voyage', es: 'Revista de viajes', de: 'Reisemagazin' },
 
+  pageNotFound: { en: 'This page does not exist', ar: 'هذه الصفحة غير موجودة', fr: 'Cette page n’existe pas', es: 'Esta página no existe', de: 'Diese Seite gibt es nicht' },
+  home: { en: 'Home', ar: 'الرئيسية', fr: 'Accueil', es: 'Inicio', de: 'Startseite' },
+
   // Destination page
   back: { en: 'Back', ar: 'رجوع', fr: 'Retour', es: 'Volver' },
   destNotFound: { en: 'Destination not found', ar: 'الوجهة غير موجودة', fr: 'Destination introuvable', es: 'Destino no encontrado' },
