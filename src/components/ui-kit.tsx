@@ -1,5 +1,5 @@
 // Shared button parts: service icon tiles, the "go" arrow and the language switch.
-import { Plane, BedDouble, Ship, CarTaxiFront, KeyRound, Smartphone, Ticket, BusFront, Sailboat, Receipt, MapPin, Search, BookOpen, Scale, ArrowUpRight, ArrowRight, type LucideIcon } from 'lucide-react';
+import { Plane, BedDouble, Ship, CarTaxiFront, KeyRound, Smartphone, Ticket, BusFront, Sailboat, Receipt, MapPin, Search, BookOpen, Scale, Luggage, Bike, ArrowUpRight, ArrowRight, type LucideIcon } from 'lucide-react';
 import { LANGS, type Lang } from '@/lib/i18n-url';
 import { ui } from '@/lib/ui-text';
 
@@ -18,6 +18,8 @@ const KINDS: Record<string, [LucideIcon, string, string]> = {
   map: [MapPin, '#3FA66B', '#1E7145'],
   web: [Search, '#6B7699', '#454F73'],
   guide: [BookOpen, '#5B7CFF', '#2F49BE'],
+  bags: [Luggage, '#E08A12', '#AD5F00'],
+  scooter: [Bike, '#1FA39B', '#0B6B72'],
   rights: [Scale, '#3E4F8F', '#14204A'],
 };
 

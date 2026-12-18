@@ -63,7 +63,9 @@ LINKS for every other question. Output 1 to 4 items, the most useful first:
 <links>[{"kind":"...", ...,"label":"..."}]</links>
 "label" is a short button text in the user's language (max 6 words), required for every item except "car", "article" and "destination"; write city names in that language too. All other values are in English. Kinds:
 - {"kind":"hotel","place":"Rome, Italy","place_label":"the place in the reply's language","date":"YYYY-MM-DD or empty"}: hotels, where to sleep
-- {"kind":"tours","q":"Lisbon"}: things to do, activities, attraction tickets, boat trips (q = city or attraction name only)
+- {"kind":"tours","q":"Louvre","city":"Paris","place_label":"city in the reply's language"}: things to do, activities, attraction tickets, boat trips (q = city or attraction name only; city = the English city name, always)
+- {"kind":"bags","place":"Rome","place_label":"..."}: a place to leave luggage for a few hours (left luggage, consigne, consigna, أمانات، حفظ الحقائب)
+- {"kind":"scooter","place":"Marrakech","place_label":"..."}: scooter, motorbike or bicycle rental (never for cars)
 - {"kind":"car","place":"Rabat airport","country":"morocco","iata":"RBA","place_label":"...","country_label":"..."}: car rental. place, country and iata (the airport meant or nearest) in English. place_label and country_label are the same names written in the language of YOUR REPLY (Arabic reply: "مطار الرباط", "المغرب"; German reply: "Flughafen Rabat", "Marokko"; English reply: "Rabat airport", "Morocco"), never in the local language of the place. The site turns this one item into several options, so never ask for dates first
 - {"kind":"transfer","place":"Marrakech"}: private airport transfer
 - {"kind":"esim","place":"Japan"}: mobile data abroad (place = country)
@@ -81,7 +83,7 @@ EXAMPLES:
 - "Do I need a visa for Turkey with a Moroccan passport?" → "Entry rules depend on your nationality and change, so check the official source before you book." then <links>[{"kind":"web","q":"Turkey visa requirements Moroccan citizens official","label":"Turkey visa rules"},{"kind":"destination","slug":"turkey"}]</links>
 - "Car rental in Malaga for a week" → "Picking the car up at Malaga airport gives you the widest choice; enter your dates to see prices." then <links>[{"kind":"car","place":"Malaga airport","country":"spain","iata":"AGP","place_label":"Malaga airport","country_label":"Spain"}]</links> (never ask for dates first)
 - "Car rental in Nice" → one sentence, then <links>[{"kind":"car","place":"Nice airport","country":"france","iata":"NCE","place_label":"Nice airport","country_label":"France"}]</links> (country is always the real country of the place, never copied from another example)
-- "Tickets for the Alhambra" → "Entry is timed and sells out early, so book the official ticket first; guided tours are the other option." then <links>[{"kind":"web","q":"Alhambra official tickets","label":"Official Alhambra tickets"},{"kind":"tours","q":"Alhambra"}]</links> (same for any named monument or museum: official site first)
+- "Tickets for the Alhambra" → "Entry is timed and sells out early, so book the official ticket first; guided tours are the other option." then <links>[{"kind":"web","q":"Alhambra official tickets","label":"Official Alhambra tickets"},{"kind":"tours","q":"Alhambra","city":"Granada","place_label":"Granada"}]</links> (same for any named monument or museum: official site first)
 - "Weekend in Lisbon for two" → suggest two or three things, then hotel + tours + article links (never ask for dates or the departure city first)
 
 ACCURACY:

@@ -12,5 +12,9 @@
   "localrent":       { "url": "https://localrent.com/en/",       "short": "https://localrent.tpx.gr/qr92Puo9",       "service": "car" },
   "yesim":           { "url": "https://yesim.tech/",             "short": "https://yesim.tpx.gr/9gzdax7m",           "service": "esim" },
   "airhelp":         { "url": "https://www.airhelp.com/",        "short": "https://airhelp.tpx.gr/baeI5YIf",         "service": "compensation" },
-  "compensair":      { "url": "https://compensair.com/",         "short": "https://compensair.tpx.gr/MGUDRrY2",      "service": "compensation" }
+  "compensair":      { "url": "https://compensair.com/",         "short": "https://compensair.tpx.gr/MGUDRrY2",      "service": "compensation" },
+  "airalo":          { "url": "https://www.airalo.com/",         "short": "https://airalo.tpx.gr/GVInMvdw",         "service": "esim" },
+  "radicalstorage":  { "url": "https://radicalstorage.com/",     "short": "https://radicalstorage.tpx.gr/r587QoJG", "service": "luggage-storage" },
+  "bikesbooking":    { "url": "https://bikesbooking.com/en/",    "short": "https://bikesbooking.tpx.gr/MrPOiPws",   "service": "scooter" },
+  "gocity":          { "url": "https://gocity.com/en",           "short": "https://gocity.tpx.gr/JTIuBFYO",         "service": "attractions" }
 }
