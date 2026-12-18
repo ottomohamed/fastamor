@@ -325,7 +325,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               </ul>
             )}
 
-            {flightResults.length === 0 && dynamicLinks.length > 0 && (
+            {dynamicLinks.length > 0 && (
               <ul className="fa-print mt-3 space-y-2">
                 {dynamicLinks.map((d, i) => (
                   <li key={i}>

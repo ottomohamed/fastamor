@@ -321,7 +321,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
             {tripDest && hasResults && <TripKit dest={tripDest} lang={lang} page="app" />}
 
             {/* Dynamic links */}
-            {hasResults && dynamicLinks.length > 0 && flightResults.length === 0 && (
+            {hasResults && dynamicLinks.length > 0 && (
               <div className="grid grid-cols-1 gap-2">
                 {dynamicLinks.map((link, i) => (
                   <button key={i} onClick={() => { if (link.url.startsWith('/') && !link.url.startsWith('/go/')) window.location.assign(link.url); else openTracked(link.url, sid('app', activeSvc || 'chat', link.name, lang)); }}

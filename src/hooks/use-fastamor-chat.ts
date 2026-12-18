@@ -1,5 +1,5 @@
 import { useState, useCallback, useRef } from 'react';
-import { money } from '@/lib/ui-text';
+import { money, longDate } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { ferrySearch, plain } from '@/lib/ferries';
 import { groundSearch, tripFromTag, landNotice, replyLang, askCities, complete } from '@/lib/ground';
@@ -13,7 +13,7 @@ export type FlightResult = {
   origin: string; destination: string; departure_time: string;
   duration: string; stops: string; price: number; currency: string;
   booking_url: string; gate: string; is_direct?: boolean;
-  departure_date?: string; stops_count?: number;
+  departure_date?: string; day_gap?: number; stops_count?: number;
 };
 
 // City codes (all airports of a city) give the fare API the most results.
@@ -66,13 +66,13 @@ function arabicCityFromCode(code?: string): string | undefined {
 /** German names of cities whose English name differs. */
 const GERMAN_CITY: Record<string, string> = { Marrakech: 'Marrakesch', Tangier: 'Tanger', Rome: 'Rom', Milan: 'Mailand', Nice: 'Nizza', Brussels: 'Brüssel', Seville: 'Sevilla', Cairo: 'Kairo', Dusseldorf: 'Düsseldorf', Algiers: 'Algier', Doha: 'Doha', Riyadh: 'Riad', Jeddah: 'Dschidda', Muscat: 'Maskat', Lisbon: 'Lissabon', Athens: 'Athen', Venice: 'Venedig', Florence: 'Florenz', Vienna: 'Wien', Tokyo: 'Tokio' };
 
-type Copy = { found: (p: string) => string; error: string };
+type Copy = { found: (p: string) => string; onDay: (d: string, p: string) => string; near: (d: string, p: string) => string; live: (d: string) => string; liveDesc: string; error: string };
 const CHAT: Record<string, Copy> = {
-  en: { found: p => `I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
-  ar: { found: p => `وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
-  fr: { found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
-  es: { found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
-  de: { found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
+  en: { found: p => `I found flights from ${p}. Check the date on each one.`, onDay: (d, p) => `I found saved fares for ${d} from ${p}.`, near: (d, p) => `I have no saved fare for ${d}, but there may still be flights that day: check with the live search link. These are the nearest days I have, from ${p}.`, live: d => `Live fares for ${d}`, liveDesc: 'Search on Aviasales', error: "Connection problem. Please try again." },
+  ar: { found: p => `وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, onDay: (d, p) => `وجدت أسعاراً ليوم ${d} تبدأ من ${p}.`, near: (d, p) => `ليس لدي سعر محفوظ ليوم ${d}، وقد توجد رحلات في هذا اليوم: تحقق من زر الأسعار المباشرة. هذه أقرب الأيام المتوفرة لدي، ابتداءً من ${p}.`, live: d => `الأسعار المباشرة ليوم ${d}`, liveDesc: 'بحث على Aviasales', error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
+  fr: { found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, onDay: (d, p) => `J’ai trouvé des tarifs pour le ${d} dès ${p}.`, near: (d, p) => `Je n’ai pas de tarif enregistré pour le ${d}, mais il peut y avoir des vols ce jour-là : vérifiez avec le lien des prix en direct. Voici les jours les plus proches, dès ${p}.`, live: d => `Prix en direct pour le ${d}`, liveDesc: 'Recherche sur Aviasales', error: "Problème de connexion. Veuillez réessayer." },
+  es: { found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, onDay: (d, p) => `He encontrado tarifas para el ${d} desde ${p}.`, near: (d, p) => `No tengo una tarifa guardada para el ${d}, pero puede haber vuelos ese día: compruébalo en el enlace de precios en directo. Estos son los días más cercanos, desde ${p}.`, live: d => `Precios en directo para el ${d}`, liveDesc: 'Búsqueda en Aviasales', error: "Problema de conexión. Inténtalo de nuevo." },
+  de: { found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, onDay: (d, p) => `Für den ${d} habe ich Preise ab ${p} gefunden.`, near: (d, p) => `Für den ${d} habe ich keinen gespeicherten Preis. Trotzdem kann es an dem Tag Flüge geben: Sieh über den Link mit den aktuellen Preisen nach. Das sind die nächsten Tage, ab ${p}.`, live: d => `Aktuelle Preise für den ${d}`, liveDesc: 'Suche bei Aviasales', error: "Verbindungsproblem. Bitte versuche es noch einmal." },
 };
 
 export function useFastamorChat(service: string, lang: string) {
@@ -95,9 +95,9 @@ export function useFastamorChat(service: string, lang: string) {
         body: JSON.stringify({ origin, destination, date, currency: ['de', 'fr', 'es'].includes(lang) ? 'eur' : 'usd' }),
       });
       const data = await response.json();
-      return { flights: data.flights || [], hasDirectFlights: data.has_direct || false, fallbackUrl: data.fallback_url };
+      return { flights: data.flights || [], fallbackUrl: data.fallback_url };
     } catch {
-      return { flights: [], hasDirectFlights: false, fallbackUrl: "https://aviasales.tpx.gr/yQxrYmk7" };
+      return { flights: [], fallbackUrl: "https://aviasales.tpx.gr/yQxrYmk7" };
     }
   };
 
@@ -182,7 +182,7 @@ export function useFastamorChat(service: string, lang: string) {
 
             if (searchData.origin && searchData.destination) {
               setShowSearchAnim(true);
-              const { flights, hasDirectFlights, fallbackUrl } = await searchFlights(searchData.origin, searchData.destination, searchData.date);
+              const { flights, fallbackUrl } = await searchFlights(searchData.origin, searchData.destination, searchData.date);
               setShowSearchAnim(false);
 
               if (rawDest) {
@@ -194,12 +194,16 @@ export function useFastamorChat(service: string, lang: string) {
                 setTripDest({ name: lang === 'ar' ? (arabicCityFromCode(searchData.destination) || shown) : lang === 'de' ? (GERMAN_CITY[shown] || shown) : shown, city, checkin: searchData.date.length === 10 ? searchData.date : flights[0]?.departure_date });
               }
               if (flights.length > 0) {
+                const talk = CHAT[said] || say;
+                const day = /^\d{4}-\d{2}-\d{2}$/.test(searchData.date) ? longDate(searchData.date, said) : "";
                 setFlightResults(flights);
-                setDynamicLinks([]);
+                // A precise day: always offer the live search for that day under the saved fares.
+                setDynamicLinks(day && fallbackUrl ? [{ name: talk.live(day), desc: talk.liveDesc, url: fallbackUrl, icon: "flight" }] : []);
                 setHasResults(true);
                 trackSearch();
                 const cheapest = Math.round(Math.min(...flights.map((f: FlightResult) => f.price)));
-                const confirmMsg = noLand + (CHAT[said] || say).found(money(cheapest, flights[0].currency, said));
+                const from = money(cheapest, flights[0].currency, said);
+                const confirmMsg = noLand + (!day ? talk.found(from) : flights.some((f: FlightResult) => f.day_gap === 0) ? talk.onDay(day, from) : talk.near(day, from));
                 messagesRef.current = [...updatedHistory, { role: "assistant", content: confirmMsg }];
                 setMessages([...messagesRef.current]);
               } else {

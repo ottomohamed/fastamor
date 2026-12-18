@@ -38,16 +38,30 @@ export default async function handler(req, res) {
     if (!/^[A-Z]{3}$/.test(origin || '') || !/^[A-Z]{3}$/.test(destination || '')) return res.status(400).json({ error: 'Invalid IATA codes', flights: [] });
     if (!origin || !destination) return res.status(400).json({ error: 'origin and destination required', flights: [] });
 
+    // Saved fares from recent searches, not every flight: a day without a fare can still have flights.
+    const fares = async departure => {
+      const r = await fetch(`https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=${origin}&destination=${destination}${departure ? `&departure_at=${departure}` : ''}&currency=${currency}&limit=50&token=${TOKEN}`);
+      const d = await r.json();
+      return d.success && Array.isArray(d.data) ? d.data : [];
+    };
     const month = date.substring(0, 7);
-    const url = `https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=${origin}&destination=${destination}${month ? `&departure_at=${month}` : ''}&currency=${currency}&limit=50&token=${TOKEN}`;
+    // The month list holds only its cheapest fares, so ask for the exact day too, and for
+    // the neighbouring month when the day is close to it.
+    const around = [-4, 4].map(n => new Date(Date.parse(exactDay || today) + n * 86400000).toISOString().substring(0, 7));
+    const wanted = exactDay ? [...new Set([exactDay, month, ...around.filter(m => m >= today.substring(0, 7))])] : [month];
+    const lists = await Promise.all(wanted.map((w, i) => (i < 1 && !exactDay ? fares(w) : fares(w).catch(() => []))));
+    const seen = new Set();
+    const all = lists.flat().filter(f => {
+      const key = `${f.airline}${f.flight_number}${f.departure_at}`;
+      return !seen.has(key) && seen.add(key);
+    });
+    // Live search on the partner's site, on the day asked for when there is one.
+    const liveUrl = `https://www.aviasales.com/search/${origin}${exactDay ? exactDay.substring(8) + exactDay.substring(5, 7) : ''}${destination}1?marker=${MARKER}`;
 
-    const response = await fetch(url);
-    const data = await response.json();
-
-    if (!data.success || !data.data?.length) {
+    if (!all.length) {
       return res.status(200).json({
         flights: [],
-        fallback_url: `https://www.aviasales.com/search/${origin}${destination}1?marker=${MARKER}`,
+        fallback_url: liveUrl,
         message: 'No cached flights'
       });
     }
@@ -58,8 +72,12 @@ export default async function handler(req, res) {
     const maxDuration = getMaxReasonableDuration(origin, destination);
 
     // Separate direct and indirect
-    const direct = data.data.filter(f => f.transfers === 0);
-    const indirect = data.data.filter(f => f.transfers > 0 && (f.duration || 999) <= maxDuration / 60);
+    // Fares on the very day asked for win over everything else; other days only when there are none.
+    const onDay = exactDay ? all.filter(f => gap(f) === 0) : [];
+    const usable = f => f.transfers === 0 || (f.duration || 999) <= maxDuration; // minutes
+    const pool = onDay.some(usable) ? onDay : all;
+    const direct = pool.filter(f => f.transfers === 0);
+    const indirect = pool.filter(f => f.transfers > 0 && usable(f));
 
     // Sort each group by price
     direct.sort((a, b) => gap(a) - gap(b) || a.price - b.price);
@@ -136,7 +154,7 @@ export default async function handler(req, res) {
       has_direct: hasDirectFlights,
       cheapest_direct: direct.length ? Math.min(...direct.map(f => f.price)) : null,
       cheapest_overall: flights.length ? Math.min(...flights.map(f => f.price)) : null,
-      fallback_url: `https://www.aviasales.com/search/${origin}${destination}1?marker=${MARKER}`,
+      fallback_url: liveUrl,
     });
 
   } catch (error) {
