@@ -112,6 +112,8 @@ export default async function handler(req, res) {
         original: l.url,
         affiliate: l.code === 'success' ? l.partner_url : l.url,
         success: l.code === 'success',
+        // Why a link was refused (for example: the programme is not joined yet).
+        ...(l.code === 'success' ? {} : { reason: l.message || l.code }),
       }));
       return res.json({ success: true, links: converted });
     }
