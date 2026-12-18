@@ -113,7 +113,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
   const attractions: string[] | undefined = (destination as any)[`popular_attractions_${lang}`];
 
   const flightUrl = aff('https://aviasales.tpx.gr/yQxrYmk7', sid('dest', slug, 'fly', lang));
-  const hotelUrl = hotelSearchUrl(`${destination.name_en.split(':')[0]} ${destination.country_en || ''}`.trim(), sid('dest', slug, 'hotels', lang));
+  const hotelUrl = hotelSearchUrl([...new Set([destination.name_en.split(':')[0].trim(), destination.country_en])].filter(Boolean).join(' '), sid('dest', slug, 'hotels', lang));
 
   return (
     <div className="min-h-screen bg-[#F7F8FC]" dir={lang === 'ar' ? 'rtl' : 'ltr'}>

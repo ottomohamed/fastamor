@@ -340,7 +340,7 @@ export function LandingView({ onOpenApp, lang, setLang, onOpenPrivacy, adminTrig
                     <div className="absolute inset-0 bg-gradient-to-t from-[#14204A]/80 to-transparent"/>
                     <div className="absolute bottom-3 left-3 right-3">
                       <p className="text-white font-serif font-black text-sm leading-tight">{destName(dest)}</p>
-                      <p className="text-white/60 text-xs">{destCountry(dest)}</p>
+                      {destCountry(dest) !== destName(dest) && <p className="text-white/75 text-xs">{destCountry(dest)}</p>}
                     </div>
                   </div>
                 </Link>
