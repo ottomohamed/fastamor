@@ -1,7 +1,7 @@
 import { applyCors, rateLimited } from './_lib/guard.js';
 import { getSystemPrompt } from './_lib/prompt.js';
 import { answerLinks } from './_lib/answer-links.js';
-import { getSiteIndex, titlesIn, placesIn } from './_lib/site-index.js';
+import { getSiteIndex, guidesIn, placesIn } from './_lib/site-index.js';
 
 const MODEL = 'claude-haiku-4-5-20251001';
 const MAX_MESSAGES = 20;
@@ -59,7 +59,7 @@ export default async function handler(req, res) {
     }
     const text = data.content?.[0]?.text || '';
     const links = await answerLinks(text, asked, lang, {
-      articles: titlesIn(site.articles, 'title', lang, text),
+      articles: guidesIn(site.articles, lang, text, asked),
       destinations: placesIn(site.destinations, lang, text, asked),
     });
     // Tabs opened before a release read the links from the text: give them complete ones.

@@ -25,33 +25,40 @@ const go = (partner, kind, lang, to) => `/go/${partner}?${new URLSearchParams({ 
 const webSearch = (q, lang) => `https://www.google.com/search?q=${enc(q)}&hl=${lang}`;
 const mapSearch = (q, lang) => `https://www.google.com/maps/search/?api=1&query=${enc(q)}&hl=${lang}`;
 
-// EconomyBookings has one page per airport and city; unknown ones redirect to /not-found.
-const checked = new Map();
-async function livePage(url) {
-  if (checked.has(url)) return checked.get(url);
-  try {
-    const r = await fetch(url, { signal: AbortSignal.timeout(3500), headers: { 'user-agent': 'Mozilla/5.0 (compatible; FastamorLinkCheck/1.0; +https://www.fastamor.com)' } });
-    const ok = r.ok && !/not-found/.test(r.url);
-    r.body?.cancel().catch(() => {});
-    if (checked.size > 2000) checked.clear();
-    checked.set(url, ok);
-    return ok;
-  } catch {
-    return false; // not cached: try again next time
-  }
+// EconomyBookings pages, taken from its own list of locations (our server cannot check
+// them live). Every country listed has a page; airports only where the page was seen.
+const CAR_COUNTRIES = {
+  'oceania': 'australia fiji guam new-caledonia new-zealand saipan samoa vanuatu',
+  'asia': 'brunei cambodia india indonesia japan jordan kazakhstan kuwait kyrgyzstan laos malaysia mongolia nepal philippines singapore south-korea sri-lanka taiwan thailand united-arab-emirates uzbekistan vietnam',
+  'africa': 'algeria angola bahrain benin botswana cameroon cape-verde djibouti egypt ethiopia gabon gambia ivory-coast kenya lebanon lesotho libya madagascar malawi mauritania mauritius morocco mozambique namibia oman qatar reunion rwanda saudi-arabia senegal seychelles south-africa tanzania togo tunisia uganda zambia zimbabwe',
+  'south-america': 'antigua-and-barbuda argentina aruba bahamas barbados bolivia brazil cayman-islands chile colombia costa-rica curacao dominican-republic ecuador el-salvador french-guiana guatemala guyana honduras martinique mexico nicaragua panama paraguay peru puerto-rico suriname trinidad-and-tobago uruguay venezuela',
+  'north-america': 'belize canada grenada guadeloupe haiti jamaica',
+  'europe': 'albania andorra armenia austria azerbaijan belarus belgium bosnia-and-herzegovina bulgaria croatia cyprus czech-republic denmark estonia faroe-islands finland france georgia germany greece hungary iceland ireland israel italy kosovo latvia lithuania luxembourg macedonia malta moldova monaco montenegro netherlands norway poland portugal romania serbia slovakia slovenia spain-mainland sweden switzerland turkey ukraine united-kingdom',
+};
+const CAR_REGION = Object.fromEntries(Object.entries(CAR_COUNTRIES).flatMap(([region, list]) => list.split(' ').map(c => [c, `${region}/${c}`])));
+const CAR_ALIAS = { uae: 'united-arab-emirates', uk: 'united-kingdom', england: 'united-kingdom', scotland: 'united-kingdom', czechia: 'czech-republic', turkiye: 'turkey', 'north-macedonia': 'macedonia', 'cabo-verde': 'cape-verde', spain: 'spain-mainland', korea: 'south-korea', 'the-netherlands': 'netherlands' };
+// Islands that have their own page instead of the country's.
+const CAR_ISLANDS = { 'spain-canary-islands': 'tfs tfn lpa ace fue spc', 'spain-balearic-islands': 'pmi ibz mah', 'greece-crete-island': 'her chq', 'france-corsica': 'aja bia fsc cly', 'portugal-azores-islands': 'pdl ter hor' };
+const CAR_AIRPORTS = Object.fromEntries(Object.entries({
+  'africa/morocco': 'rabat/rba marrakech/rak casablanca/cmn agadir/aga tangier/tng fes/fez nador/ndr',
+  'europe/spain-mainland': 'malaga/agp barcelona/bcn alicante/alc madrid/mad valencia/vlc seville/svq bilbao/bio',
+}).flatMap(([base, list]) => list.split(' ').map(a => [a.slice(-3), `${base}/${a}`])));
+
+function carPage(country, iata) {
+  if (CAR_AIRPORTS[iata]) return { exact: true, path: CAR_AIRPORTS[iata] };
+  const island = Object.keys(CAR_ISLANDS).find(k => CAR_ISLANDS[k].split(' ').includes(iata));
+  const path = island ? `europe/${island}` : CAR_REGION[CAR_ALIAS[country] || country];
+  return path ? { exact: false, path } : null;
 }
 
-async function carLinks(r, lang, t, label, place, L) {
-  const parts = [slug(r.continent), slug(r.country), slug(r.city)];
-  const iata = /^[a-z]{3}$/i.test(r.iata || '') ? r.iata.toLowerCase() : '';
-  const base = parts.every(Boolean) ? `https://www.economybookings.com/car-rental/${parts.join('/')}` : '';
+function carLinks(r, lang, t, label, place, L) {
+  const iata = text(r.iata).toLowerCase(), where = text(r.place_label) || place;
+  const page = carPage(slug(r.country), iata);
   const out = [];
-  if (base) {
-    const [airport, city] = await Promise.all([iata ? livePage(`${base}/${iata}`) : false, livePage(base)]);
-    const url = airport ? `${base}/${iata}` : city ? base : '';
-    if (url) out.push({ name: label || `${t.nCar}: ${place}`, desc: t.carDeal, url: go('economybookings', 'car', lang, url), icon: 'car' });
-  }
-  if (place) out.push({ name: `${t.nCarMap}: ${text(r.local) || place}`, desc: t.carMap, url: mapSearch(`car rental ${place}`, lang), icon: 'map' });
+  if (page) out.push({ name: page.exact ? `${t.nCar}: ${where}` : text(r.country_label) ? `${t.nCar}: ${text(r.country_label)}` : t.nCar, desc: t.carDeal,
+    url: go('economybookings', 'car', lang, `https://www.economybookings.com/car-rental/${page.path}`), icon: 'car' });
+  // The map always knows the exact place, so it comes first when the partner page is only for the country.
+  if (place) out.splice(page?.exact ? 1 : 0, 0, { name: `${t.nCarMap}: ${where}`, desc: t.carMap, url: mapSearch(`car rental ${place}`, lang), icon: 'map' });
   out.push({ name: 'Fastamor Car', desc: t.carAll, url: L('/car'), icon: 'car' });
   return out;
 }

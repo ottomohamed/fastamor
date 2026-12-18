@@ -33,3 +33,21 @@ export function placesIn(rows, lang, text, asked) {
   const named = rows.filter(r => [r.slug.replace(/-/g, ' '), ...LANGS.map(l => r[`name_${l}`])].some(n => n && talk.includes(n.toLowerCase())));
   return titlesIn(named, 'name', lang, text);
 }
+
+// Country guides and the words (any of the five languages) that make them relevant.
+const GUIDE_ABOUT = {
+  'spain-mediterranean-treasure': /spa(in|nien|nish)|espa[gñ]n?|alhambra|granada|madrid|barcelon|sevil|seville|malaga|málaga|إسبانيا|اسبانيا/i,
+  'spain-winter-guide': /spa(in|nien|nish)|espa[gñ]n?|madrid|barcelon|sevil|malaga|málaga|إسبانيا|اسبانيا/i,
+  'italy-travel-guide': /ital|rome|roma\b|rom\b|milan|mailand|venice|florence|naples|sicil|sardin|إيطاليا|ايطاليا|روما/i,
+  'greece-travel-guide': /gree|griech|grèce|grecia|athen|crete|kreta|santorin|اليونان|أثينا/i,
+  'portugal-travel-guide': /portug|lisb|lissabon|porto|algarve|البرتغال|لشبونة/i,
+  'lisbon-weekend-guide': /lisb|lissabon|لشبونة/i,
+  'britain-travel-guide': /brit|england|angleterre|inglaterra|united kingdom|\buk\b|lond|scotland|بريطانيا|لندن/i,
+  'morocco-magic-of-the-east': /moroc|marok|maroc|marrue|marrak|agadir|rabat|casabl|tang|fes\b|المغرب|مراكش/i,
+  'morocco-sahara-desert-winter': /sahara|desert|merzouga|zagora|wüste|désert|desierto|صحراء|مرزوكة/i,
+};
+/** Article titles for the reply, without country guides that have nothing to do with the question. */
+export function guidesIn(rows, lang, text, asked) {
+  const talk = `${asked} ${text.replace(/\{[^{}]*"kind"\s*:\s*"article"[^{}]*\}/g, '')}`;
+  return titlesIn(rows.filter(r => !GUIDE_ABOUT[r.slug] || GUIDE_ABOUT[r.slug].test(talk)), 'title', lang, text);
+}

@@ -41,7 +41,7 @@ LINKS for every other question. Output 1 to 4 items, the most useful first:
 "label" is a short button text in the user's language (max 6 words). All other values are in English. Kinds:
 - {"kind":"hotel","place":"Rome, Italy","date":"YYYY-MM-DD or empty"}: hotels, where to sleep
 - {"kind":"tours","q":"Lisbon"}: things to do, activities, attraction tickets, boat trips (q = city or attraction name only)
-- {"kind":"car","place":"Rabat airport","local":"مطار الرباط","continent":"africa","country":"morocco","city":"rabat","iata":"RBA"}: car rental. Always fill in continent (africa, asia, europe, north-america, south-america, oceania), country, city and the IATA code of the airport meant or nearest, in English; "local" is the place name in the user's language. The site turns this one item into several options
+- {"kind":"car","place":"Rabat airport","country":"morocco","iata":"RBA","place_label":"...","country_label":"..."}: car rental. place, country and iata (the airport meant or nearest) in English. place_label and country_label are the same names written in the language of YOUR REPLY (Arabic reply: "مطار الرباط", "المغرب"; German reply: "Flughafen Rabat", "Marokko"; English reply: "Rabat airport", "Morocco"), never in the local language of the place. The site turns this one item into several options, so never ask for dates first
 - {"kind":"transfer","place":"Marrakech"}: private airport transfer
 - {"kind":"esim","place":"Japan"}: mobile data abroad (place = country)
 - {"kind":"map","q":"Turkish restaurants Istanbul"}: restaurants, beaches, mosques, hospitals, shops, embassies, opening hours, any place
@@ -56,7 +56,7 @@ OUR DESTINATION PAGES: ${site.destinations.map(d => d.slug).join(', ')}
 
 EXAMPLES:
 - "Do I need a visa for Turkey with a Moroccan passport?" → say what you know in one sentence, tell them to confirm it before booking, then <links>[{"kind":"web","q":"Turkey visa requirements Moroccan citizens official","label":"Turkey visa rules"},{"kind":"destination","slug":"turkey"}]</links>
-- "Car rental in Malaga for a week" → <links>[{"kind":"car","place":"Malaga","local":"Malaga","continent":"europe","country":"spain","city":"malaga","iata":"AGP","label":"Car hire in Malaga"},{"kind":"article","slug":"spain-mediterranean-treasure"}]</links> (never ask for dates first)
+- "Car rental in Malaga for a week" → <links>[{"kind":"car","place":"Malaga airport","country":"spain","iata":"AGP","place_label":"Malaga airport","country_label":"Spain"},{"kind":"article","slug":"spain-mediterranean-treasure"}]</links> (never ask for dates first)
 - "Tickets for the Alhambra" → <links>[{"kind":"web","q":"Alhambra official tickets","label":"Official Alhambra tickets"},{"kind":"tours","q":"Alhambra"}]</links> (same for any named monument or museum: official site first)
 - "Weekend in Lisbon for two" → suggest two or three things, then hotel + tours + article links (never ask for dates or the departure city first)
 
