@@ -120,7 +120,7 @@ const T = {
 const AIRLINES = { AT: 'Royal Air Maroc', '3O': 'Air Arabia Maroc', TO: 'Transavia France', HV: 'Transavia', FR: 'Ryanair', U2: 'easyJet', EC: 'easyJet Europe',
   VY: 'Vueling', IB: 'Iberia', I2: 'Iberia Express', UX: 'Air Europa', V7: 'Volotea', AF: 'Air France', KL: 'KLM', SN: 'Brussels Airlines', TB: 'TUI fly Belgium',
   OR: 'TUI fly Netherlands', X3: 'TUI fly', EW: 'Eurowings', LH: 'Lufthansa', W6: 'Wizz Air', W4: 'Wizz Air Malta', BJ: 'Nouvelair', TU: 'Tunisair', AH: 'Air Algérie',
-  TP: 'TAP Air Portugal', AZ: 'ITA Airways', LX: 'Swiss', TK: 'Turkish Airlines', PC: 'Pegasus', BY: 'TUI Airways', LS: 'Jet2', DY: 'Norwegian', '4Y': 'Discover Airlines', XQ: 'SunExpress', XC: 'Corendon Airlines', VF: 'AJet', FH: 'Freebird Airlines', DE: 'Condor', OS: 'Austrian Airlines' };
+  TP: 'TAP Air Portugal', AZ: 'ITA Airways', LX: 'Swiss', TK: 'Turkish Airlines', PC: 'Pegasus', BY: 'TUI Airways', LS: 'Jet2', DY: 'Norwegian', '4Y': 'Discover Airlines', MW: 'Malta Air (Ryanair)', XQ: 'SunExpress', XC: 'Corendon Airlines', VF: 'AJet', FH: 'Freebird Airlines', DE: 'Condor', OS: 'Austrian Airlines' };
 const airline = c => AIRLINES[c] || c || '';
 const LOCALE = { en: 'en-GB', ar: 'ar-MA', fr: 'fr-FR', es: 'es-ES', de: 'de-DE' };
 const fmtDate = (iso, lang) => { try { return new Date(iso).toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'short', year: 'numeric' }); } catch { return iso.slice(0, 10); } };

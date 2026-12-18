@@ -36,8 +36,12 @@
       "rund 2.480 km"
      ],
      [
-      "Direktflüge",
+      "Direktflüge ab FRA",
       "Discover Airlines (Lufthansa Group)"
+     ],
+     [
+      "Direktflüge ab Hahn (HHN)",
+      "Ryanair"
      ],
      [
       "Mit Umstieg",
@@ -53,9 +57,9 @@
      ]
     ],
     "intro": [
-     "Von Frankfurt nach Marrakesch fliegst du nonstop in knapp vier Stunden. Die Direktflüge bietet Discover Airlines an, der Ferienflieger der Lufthansa Group. Im Winter 2026/27 sind ab Frankfurt und München zusammen bis zu 13 Flüge pro Woche nach Marrakesch geplant. Wer umsteigt, fliegt zum Beispiel mit Royal Air Maroc über Casablanca oder mit Air France über Paris. Das kann günstiger sein, dauert aber oft sieben Stunden und länger.",
+     "Von Frankfurt nach Marrakesch fliegst du nonstop in knapp vier Stunden. Direkt ab Frankfurt am Main fliegt Discover Airlines, der Ferienflieger der Lufthansa Group. Ryanair fliegt ebenfalls nonstop, aber ab Frankfurt-Hahn. Im Winter 2026/27 sind ab Frankfurt und München zusammen bis zu 13 Flüge pro Woche nach Marrakesch geplant. Wer umsteigt, fliegt zum Beispiel mit Royal Air Maroc über Casablanca oder mit Air France über Paris. Das kann günstiger sein, dauert aber oft sieben Stunden und länger.",
      "Am angenehmsten ist Marrakesch im Frühjahr und im Herbst. Im Juli und August wird es sehr heiß, dafür sind Riads dann oft leichter zu bekommen. Gefragt sind vor allem die Herbst- und Osterferien in Hessen sowie Weihnachten und Silvester. Wenn du nicht an Ferien gebunden bist, schau dir Januar, Februar und die Wochen zwischen den Ferien an. Der Ramadan beginnt 2027 voraussichtlich um den 8. Februar: Tagsüber haben dann viele Lokale geschlossen, abends ist die Stadt umso lebendiger.",
-     "Achte bei sehr günstigen Angeboten auf den Abflughafen. Manche Suchmaschinen zeigen unter „Frankfurt“ auch Frankfurt-Hahn, und der liegt rund 120 Kilometer westlich der Stadt im Hunsrück. Der Flughafen Marrakesch-Menara ist dagegen nah am Zentrum: Mit dem Taxi bist du je nach Verkehr in etwa 15 bis 25 Minuten an der Medina. Viele Riads liegen in Gassen ohne Autoverkehr. Frag deine Unterkunft vorher, wo dich jemand abholt."
+     "Achte bei sehr günstigen Angeboten auf den Abflughafen. Sie starten meist in Frankfurt-Hahn, und der liegt rund 115 Kilometer westlich der Stadt im Hunsrück. Rechne Bus oder Parkplatz und die Anfahrt dazu. Wohnst du in Rheinland-Pfalz oder im Saarland, kann Hahn dagegen die bessere Wahl sein. Die Tabelle unten nennt den Abflughafen zu jedem Preis. Der Flughafen Marrakesch-Menara ist dagegen nah am Zentrum: Mit dem Taxi bist du je nach Verkehr in etwa 15 bis 25 Minuten an der Medina. Viele Riads liegen in Gassen ohne Autoverkehr. Frag deine Unterkunft vorher, wo dich jemand abholt."
     ],
     "tips": [
      "Prüfe deinen Reisepass jetzt: Der Personalausweis reicht für Marokko nicht, auch nicht bei Pauschalreisen.",
@@ -71,7 +75,7 @@
      },
      {
       "q": "Welche Airline fliegt direkt von Frankfurt nach Marrakesch?",
-      "a": "Discover Airlines. Du kannst die Flüge auch über Lufthansa buchen."
+      "a": "Ab Frankfurt am Main (FRA) Discover Airlines, buchbar auch über Lufthansa. Ab Frankfurt-Hahn (HHN) fliegt Ryanair nonstop."
      },
      {
       "q": "Reicht der Personalausweis für Marokko?",
