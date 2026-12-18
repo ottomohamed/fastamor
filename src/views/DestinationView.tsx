@@ -111,6 +111,9 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
   const bestTime = pick(destination, 'best_time', lang);
   const attractions: string[] | undefined = (destination as any)[`popular_attractions_${lang}`];
 
+  // Some articles exist only in German: show those that have a title in this language.
+  const related = articles.filter(a => (a as any)[`title_${lang}`]);
+
   const flightUrl = aff('https://aviasales.tpx.gr/yQxrYmk7', sid('dest', slug, 'fly', lang));
   const hotelUrl = hotelSearchUrl([...new Set([destination.name_en.split(':')[0].trim(), destination.country_en])].filter(Boolean).join(' '), sid('dest', slug, 'hotels', lang));
 
@@ -177,11 +180,11 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
             ) : null}
 
             {/* Related articles */}
-            {articles.length > 0 && (
+            {related.length > 0 && (
               <div>
                 <h2 className="text-xl font-black mb-4">{ARTICLES_ABOUT[lang as 'en'](shortName)}</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  {articles.map(article => (
+                  {related.map(article => (
                     <Link key={article.id} href={L(`/article/${article.slug}`)} className="block group">
                       <div className="rounded-xl overflow-hidden border border-border bg-white hover:shadow-md transition-shadow">
                         {article.featured_image && (
