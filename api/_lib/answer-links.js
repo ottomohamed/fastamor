@@ -1,7 +1,7 @@
 // Turns the assistant's link requests into real URLs, on the server.
 // The model never writes URLs: it names what the traveller needs ("hotel in Rome"),
 // and every address is built here from patterns that were opened and checked.
-const T = {
+export const T = {
   en: { carDeal: 'Cars, prices and dates on EconomyBookings', carMap: 'Rental companies with phone numbers on Google Maps', carAll: 'Compare several sites on Fastamor Car', nCarMap: 'Car hire companies', hotel: 'Compare prices and book', tours: 'Tours and tickets on Klook', car: 'Compare rental companies on Fastamor Car', transfer: 'Pre-booked driver with Kiwitaxi', esim: 'Data plans with Yesim', map: 'Places, ratings and opening hours on Google Maps', directions: 'Route and public transport on Google Maps', web: 'Search results on Google', rights: 'Official European Union page', guide: 'Fastamor guide',
     nHotel: 'Hotels', nTours: 'Tours and tickets', nCar: 'Car hire', nTransfer: 'Airport transfer', nEsim: 'Travel eSIM', nMap: 'On the map', nDirections: 'Directions', nWeb: 'More information', nRights: 'Air passenger rights' },
   ar: { carDeal: 'سيارات وأسعار وتواريخ على EconomyBookings', carMap: 'شركات الكراء وأرقام هواتفها على خرائط Google', carAll: 'قارن عدة مواقع في فاستامور كار', nCarMap: 'شركات كراء السيارات', hotel: 'قارن الأسعار واحجز', tours: 'جولات وتذاكر على Klook', car: 'قارن شركات الكراء في فاستامور كار', transfer: 'سائق محجوز مسبقاً مع Kiwitaxi', esim: 'باقات إنترنت من Yesim', map: 'أماكن وتقييمات وأوقات العمل على خرائط Google', directions: 'الطريق والنقل العام على خرائط Google', web: 'نتائج البحث في Google', rights: 'الصفحة الرسمية للاتحاد الأوروبي (بالإنجليزية)', guide: 'دليل فاستامور',
@@ -21,9 +21,9 @@ const YESIM = new Set(['thailand', 'egypt', 'turkey', 'united-arab-emirates', 'u
 const text = (v, max = 90) => (typeof v === 'string' ? v.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, max) : '');
 const slug = v => text(v).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const enc = encodeURIComponent;
-const go = (partner, kind, lang, to) => `/go/${partner}?${new URLSearchParams({ s: `chat_ai-${kind}_${lang}`, ...(to ? { to } : {}) })}`;
+export const go = (partner, kind, lang, to) => `/go/${partner}?${new URLSearchParams({ s: `chat_ai-${kind}_${lang}`, ...(to ? { to } : {}) })}`;
 const webSearch = (q, lang) => `https://www.google.com/search?q=${enc(q)}&hl=${lang}`;
-const mapSearch = (q, lang) => `https://www.google.com/maps/search/?api=1&query=${enc(q)}&hl=${lang}`;
+export const mapSearch = (q, lang) => `https://www.google.com/maps/search/?api=1&query=${enc(q)}&hl=${lang}`;
 
 // EconomyBookings pages, taken from its own list of locations (our server cannot check
 // them live). Every country listed has a page; airports only where the page was seen.
@@ -44,7 +44,7 @@ const CAR_AIRPORTS = Object.fromEntries(Object.entries({
   'europe/spain-mainland': 'malaga/agp barcelona/bcn alicante/alc madrid/mad valencia/vlc seville/svq bilbao/bio',
 }).flatMap(([base, list]) => list.split(' ').map(a => [a.slice(-3), `${base}/${a}`])));
 
-function carPage(country, iata) {
+export function carPage(country, iata) {
   if (CAR_AIRPORTS[iata]) return { exact: true, path: CAR_AIRPORTS[iata] };
   const island = Object.keys(CAR_ISLANDS).find(k => CAR_ISLANDS[k].split(' ').includes(iata));
   const path = island ? `europe/${island}` : CAR_REGION[CAR_ALIAS[country] || country];
@@ -71,7 +71,9 @@ function carLinks(r, lang, t, label, place, L) {
   // The map always knows the exact place, so it comes first when the partner page is only for the country.
   if (place) out.splice(page?.exact ? 1 : 0, 0, { name: `${t.nCarMap}: ${where}`, desc: t.carMap, url: mapSearch(`car rental ${place}`, lang), icon: 'map' });
   // Our own comparison page always comes first.
-  out.unshift({ name: 'Fastamor Car', desc: t.carAll, url: L('/car'), icon: 'car' });
+  // It opens on the place asked for (see api/car-page.js).
+  const q = new URLSearchParams({ to: where, q: place, c: realCountry(r), ...(iata.length === 3 ? { a: iata } : {}) });
+  out.unshift({ name: where ? `Fastamor Car: ${where}` : 'Fastamor Car', desc: t.carAll, url: place ? `${L('/car')}?${q}` : L('/car'), icon: 'car' });
   return out;
 }
 
