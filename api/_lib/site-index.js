@@ -29,7 +29,7 @@ export const titlesIn = (rows, col, lang, text) =>
 
 /** Same for destinations, but only when the place itself is being talked about (no Maldives page for a Japan question). */
 export function placesIn(rows, lang, text, asked) {
-  const talk = `${asked} ${text.replace(/\{[^{}]*"kind"\s*:\s*"destination"[^{}]*\}/g, '')}`.toLowerCase();
+  const talk = `${asked} ${text.replace(/\{[^{}]*"kind"\s*:\s*"(?:article|destination)"[^{}]*\}/g, '')}`.toLowerCase();
   const named = rows.filter(r => [r.slug.replace(/-/g, ' '), ...LANGS.map(l => r[`name_${l}`])].some(n => n && talk.includes(n.toLowerCase())));
   return titlesIn(named, 'name', lang, text);
 }
@@ -48,6 +48,6 @@ const GUIDE_ABOUT = {
 };
 /** Article titles for the reply, without country guides that have nothing to do with the question. */
 export function guidesIn(rows, lang, text, asked) {
-  const talk = `${asked} ${text.replace(/\{[^{}]*"kind"\s*:\s*"article"[^{}]*\}/g, '')}`;
+  const talk = `${asked} ${text.replace(/\{[^{}]*"kind"\s*:\s*"(?:article|destination)"[^{}]*\}/g, '')}`;
   return titlesIn(rows.filter(r => !GUIDE_ABOUT[r.slug] || GUIDE_ABOUT[r.slug].test(talk)), 'title', lang, text);
 }
