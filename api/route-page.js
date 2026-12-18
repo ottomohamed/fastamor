@@ -83,6 +83,9 @@ async function getFares(origin, destination) {
 
 // SubID in the marker ("709105.<subid>") attributes each booking to the page and table.
 const subMarker = sub => (sub ? `${MARKER}.${String(sub).toLowerCase().replace(/[^a-z0-9_-]+/g, '-').slice(0, 60)}` : MARKER);
+// "Frankfurt" fares can leave from Hahn, "Istanbul" fares can land at Sabiha Gökçen: say so.
+const AIRPORT = { FRA: 'Frankfurt (FRA)', HHN: 'Frankfurt-Hahn (HHN)', IST: 'IST', SAW: 'Sabiha Gökçen (SAW)', NRN: 'Weeze (NRN)', CDG: 'CDG', ORY: 'Orly', BVA: 'Beauvais', CRL: 'Charleroi', BRU: 'Brussels (BRU)', DUS: 'DUS' };
+const viaAirports = (f, o, d) => [[f.origin_airport, o], [f.destination_airport, d]].filter(([a, city]) => a && AIRPORT[a] && (a !== city || a === 'FRA' || a === 'IST')).map(([a]) => AIRPORT[a]).join(' – ');
 const bookUrl = (f, o, d, sub) =>
   f?.link ? `https://www.aviasales.com${f.link}${f.link.includes('?') ? '&' : '?'}marker=${subMarker(sub)}` : `https://www.aviasales.com/search/${o}${d}1?marker=${subMarker(sub)}`;
 
@@ -194,14 +197,14 @@ async function routePage(slug, lang, template) {
   const faresTable = hasFares
     ? `<div class="tw"><table><thead><tr><th>${t.date}</th><th>${t.airline}</th><th>${t.stops}</th><th>${t.price}</th><th></th></tr></thead><tbody>` +
       fares.cheapest.map(f =>
-        `<tr><td>${esc(fmtDate(f.departure_at, lang))}</td><td>${esc(airline(f.airline))}</td><td>${f.transfers ? esc(f.transfers) : t.direct}</td>` +
+        `<tr><td>${esc(fmtDate(f.departure_at, lang))}</td><td>${esc(airline(f.airline))}${viaAirports(f, o, d) ? `<br><span class="note">${esc(viaAirports(f, o, d))}</span>` : ''}</td><td>${f.transfers ? esc(f.transfers) : t.direct}</td>` +
         `<td><strong>${esc(eur(f.price, lang))}</strong></td><td><a class="btn" rel="nofollow sponsored noopener" target="_blank" href="${esc(bookUrl(f, o, d, `route-${slug}_fares_${lang}`))}">${t.book}</a></td></tr>`
       ).join('') + `</tbody></table></div>`
     : '';
   const monthRows = fares.byMonth.filter(m => m.fare);
   const monthsTable = monthRows.length
     ? `<table><tbody>` + fares.byMonth.map(m =>
-        `<tr><td>${esc(fmtMonth(m.month, lang))}</td><td>${m.fare ? `<strong>${esc(eur(m.fare.price, lang))}</strong>` : `<span class="note">${t.none}</span>`}</td>` +
+        `<tr><td>${esc(fmtMonth(m.month, lang))}</td><td>${m.fare ? `<strong>${esc(eur(m.fare.price, lang))}</strong>${viaAirports(m.fare, o, d) ? ` <span class="note">${esc(viaAirports(m.fare, o, d))}</span>` : ''}` : `<span class="note">${t.none}</span>`}</td>` +
         `<td>${m.fare ? `<a class="btn" rel="nofollow sponsored noopener" target="_blank" href="${esc(bookUrl(m.fare, o, d, `route-${slug}_months_${lang}`))}">${t.book}</a>` : ''}</td></tr>`).join('') + `</tbody></table>`
     : '';
 
