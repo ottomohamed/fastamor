@@ -10,8 +10,8 @@ export default function NotFound() {
         <p className="text-6xl font-black text-primary mb-4">404</p>
         <h1 className="text-2xl font-extrabold mb-6">{ui('pageNotFound', lang)}</h1>
         <div className="flex flex-wrap justify-center gap-3">
-          <Link href={localizedPath('/', lang)} className="rounded-full bg-primary text-white font-bold px-6 py-3">{ui('home', lang)}</Link>
-          <Link href={localizedPath('/blog', lang)} className="rounded-full border border-line bg-white font-bold px-6 py-3">{ui('allStories', lang)}</Link>
+          <Link href={localizedPath('/', lang)} className="btn btn-primary btn-lg">{ui('home', lang)}</Link>
+          <Link href={localizedPath('/blog', lang)} className="btn btn-quiet btn-lg">{ui('allStories', lang)}</Link>
         </div>
       </div>
     </main>

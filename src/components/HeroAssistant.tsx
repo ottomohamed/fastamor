@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
-import { Plane, Building2, Ship, Car, Smartphone, Ticket, Send, Maximize2, RotateCcw, Mic, Square, Volume2, VolumeX, KeyRound } from 'lucide-react';
+import { Plane, Building2, Ship, Car, Smartphone, Ticket, ArrowUp, Maximize2, RotateCcw, Mic, Square, Volume2, VolumeX, KeyRound } from 'lucide-react';
 import { localizedPath, isLang } from '@/lib/i18n-url';
 import { useVoice } from '@/hooks/use-voice';
 import { useFastamorChat, detectService } from '@/hooks/use-fastamor-chat';
 import { trackClick, aff, sid } from '@/lib/tracking';
 import { money, shortDay } from '@/lib/ui-text';
 import { TripKit } from './TripKit';
+import { IconTile, Go } from './ui-kit';
 
 type L = 'en' | 'ar' | 'fr' | 'es' | 'de';
 
@@ -194,7 +195,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                 {TABS.map(({ id, Icon }) => (
                   <button key={id} role="tab" aria-selected={service === id}
                     onClick={() => setService(id)}
-                    className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-bold whitespace-nowrap transition-colors ${service === id ? 'bg-[#3550C8] text-white' : 'text-[#14204A]/70 hover:bg-[#EEF0F8]'}`}>
+                    className="chip">
                     <Icon size={15} aria-hidden /> {c.tabs[id]}
                   </button>
                 ))}
@@ -202,17 +203,17 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               <div className="flex items-center gap-1 shrink-0">
                 {voice.canSpeak && (
                   <button onClick={() => { if (voiceReplies) voice.stopSpeaking(); setVoiceReplies(v => !v); }}
-                    className={`p-2 rounded-full hover:bg-[#EEF0F8] ${voiceReplies ? 'text-[#3550C8]' : 'text-[#14204A]/60'}`}
+                    className={`icon-btn ${voiceReplies ? '!text-brand bg-[#EAEEFD]' : ''}`}
                     aria-pressed={voiceReplies} aria-label={voiceReplies ? c.voiceOff : c.voiceOn} title={voiceReplies ? c.voiceOff : c.voiceOn}>
                     {voiceReplies ? <Volume2 size={16} /> : <VolumeX size={16} />}
                   </button>
                 )}
                 {started && (
-                  <button onClick={() => clearChat()} className="p-2 rounded-full text-[#14204A]/60 hover:bg-[#EEF0F8]" aria-label={c.reset} title={c.reset}>
+                  <button onClick={() => clearChat()} className="icon-btn" aria-label={c.reset} title={c.reset}>
                     <RotateCcw size={16} />
                   </button>
                 )}
-                <button onClick={() => onOpenApp(service)} className="hidden sm:inline-flex p-2 rounded-full text-[#14204A]/60 hover:bg-[#EEF0F8]" aria-label={c.full} title={c.full}>
+                <button onClick={() => onOpenApp(service)} className="icon-btn hidden sm:inline-grid" aria-label={c.full} title={c.full}>
                   <Maximize2 size={16} />
                 </button>
               </div>
@@ -223,7 +224,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                 <div className="flex flex-wrap gap-2 pt-1">
                   {c.chips.map(chip => (
                     <button key={chip} onClick={() => submit(chip)}
-                      className="max-w-full text-start text-[14px] font-semibold px-3.5 py-2 rounded-2xl border-2 border-[#E1E4F0] hover:border-[#3550C8] hover:text-[#3550C8] transition-colors">
+                      className="btn btn-quiet max-w-full !whitespace-normal text-start !font-semibold">
                       {chip}
                     </button>
                   ))}
@@ -258,13 +259,13 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               {voice.canListen && (
                 <button type="button" onClick={() => (voice.listening ? voice.stop() : voice.start())} disabled={isTyping}
                   aria-pressed={voice.listening} aria-label={voice.listening ? c.micStop : c.mic} title={voice.listening ? c.micStop : c.mic}
-                  className={`fa-mic shrink-0 grid place-items-center w-[52px] h-[52px] rounded-2xl transition-colors disabled:opacity-50 ${voice.listening ? 'bg-[#3550C8] text-white fa-listening' : 'bg-[#EEF0F8] text-[#3550C8] hover:bg-[#E1E4F5]'}`}>
+                  className={`fa-mic shrink-0 grid place-items-center w-[52px] h-[52px] rounded-[14px] transition-colors disabled:opacity-50 ${voice.listening ? 'bg-[#3550C8] text-white fa-listening' : 'bg-[#EAEEFD] text-[#3550C8] hover:bg-[#DCE3FB]'}`}>
                   {voice.listening ? <Square size={18} fill="currentColor" aria-hidden /> : <Mic size={21} aria-hidden />}
                 </button>
               )}
               <button type="submit" disabled={!input.trim() || isTyping || voice.listening}
-                className="shrink-0 flex items-center gap-2 rounded-2xl bg-[#F2A93B] text-[#14204A] font-extrabold px-5 py-3.5 disabled:bg-[#E1E4F0] disabled:text-[#14204A]/60 hover:bg-[#f5b85a] transition-colors">
-                <Send size={17} className={isRtl ? 'rotate-180' : ''} aria-hidden /> <span className="hidden sm:inline">{c.send}</span><span className="sr-only sm:hidden">{c.send}</span>
+                className="btn btn-amber shrink-0 h-[52px]">
+                <ArrowUp size={20} strokeWidth={2.4} aria-hidden /> <span className="hidden sm:inline">{c.send}</span><span className="sr-only sm:hidden">{c.send}</span>
               </button>
             </form>
             {voice.error && (
@@ -309,7 +310,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                     <div className="text-end">
                       <div className="font-extrabold text-[17px]">{money(f.price, f.currency, l)}</div>
                       <a href={aff(f.booking_url, sid('home', 'ai-flight', l))} target="_blank" rel="nofollow sponsored noopener" onClick={() => trackClick(f.booking_url)}
-                        className="text-sm font-extrabold text-[#3550C8] hover:underline">{c.book}</a>
+                        className="btn btn-primary mt-1 !min-h-9 !px-3.5 !rounded-xl !text-sm">{c.book}</a>
                     </div>
                   </li>
                 ))}
@@ -321,13 +322,13 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                 {dynamicLinks.map((d, i) => (
                   <li key={i}>
                     <a href={aff(d.url, sid('home', 'ai', service, d.name, l))} target="_blank" rel="nofollow sponsored noopener" onClick={() => trackClick(d.url)}
-                      className="flex items-center gap-3 bg-white rounded-xl border border-[#E7E9F2] px-3.5 py-3 hover:border-[#3550C8] transition-colors">
-                      <span className="text-xl" aria-hidden>{d.icon}</span>
+                      className="row-link">
+                      <IconTile kind={d.icon || service} size={40} />
                       <span className="flex-1 min-w-0">
                         <span className="block font-extrabold text-[15px] truncate">{d.name}</span>
                         <span className="block text-xs text-[#14204A]/60 truncate">{d.desc}</span>
                       </span>
-                      <span className="text-sm font-extrabold text-[#3550C8]">{c.open}</span>
+                      <span className="sr-only">{c.open}</span><Go />
                     </a>
                   </li>
                 ))}
@@ -346,7 +347,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
           </aside>
         </div>
         <a href={localizedPath('/car', isLang(l) ? l : 'en')}
-          className="mt-6 inline-flex items-center gap-2 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold px-4 py-2 transition-colors">
+          className="btn mt-6 py-2 max-w-full !whitespace-normal bg-white/10 border-white/20 hover:bg-white/20 text-white">
           <KeyRound size={16} aria-hidden /> {c.carLink}
         </a>
       </div>

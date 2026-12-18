@@ -6,9 +6,10 @@ import { localizedPath, CONTENT_LANGS, type Lang } from '@/lib/i18n-url';
 import { supabase } from '@/lib/supabase';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { ArrowLeft, Eye, Heart, MapPin, ExternalLink, Plane } from 'lucide-react';
+import { ArrowLeft, Eye, Heart, Plane, Sparkles } from 'lucide-react';
 import { trackClick, aff, sid } from '@/lib/tracking';
 import { TripKit } from '@/components/TripKit';
+import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
 import ARTICLE_DEST from '../../api/_data/article-dest.json';
 
 type DestEntry = { city: string; name: Record<string, string> };
@@ -42,10 +43,10 @@ interface Article {
 }
 
 const AFFILIATE_SIDEBAR = [
-  { name: 'Aviasales', tagline: 'sideFlights' as const, url: 'https://aviasales.tpx.gr/yQxrYmk7', emoji: '✈️', bg: 'bg-orange-50 border-orange-100', text: 'text-orange-700' },
-  { name: 'Yesim eSIM', tagline: 'sideEsim' as const, url: 'https://yesim.tpx.gr/9gzdax7m', emoji: '📶', bg: 'bg-blue-50 border-blue-100', text: 'text-blue-700' },
-  { name: 'Klook', tagline: 'sideTours' as const, url: 'https://klook.tpx.gr/vRUzaJbI', emoji: '🎡', bg: 'bg-red-50 border-red-100', text: 'text-red-700' },
-  { name: 'Kiwitaxi', tagline: 'sideTransfer' as const, url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', emoji: '🚕', bg: 'bg-yellow-50 border-yellow-100', text: 'text-yellow-700' },
+  { name: 'Aviasales', tagline: 'sideFlights' as const, url: 'https://aviasales.tpx.gr/yQxrYmk7', kind: 'flight' },
+  { name: 'Yesim eSIM', tagline: 'sideEsim' as const, url: 'https://yesim.tpx.gr/9gzdax7m', kind: 'esim' },
+  { name: 'Klook', tagline: 'sideTours' as const, url: 'https://klook.tpx.gr/vRUzaJbI', kind: 'experience' },
+  { name: 'Kiwitaxi', tagline: 'sideTransfer' as const, url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', kind: 'taxi' },
 ];
 
 // A language version is published when it has a title and a real body (same rule as the server).
@@ -173,16 +174,9 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
           </div>
 
           <div className="flex items-center gap-3">
-            <div className="flex bg-[#f5f2e9] rounded-full p-1 border border-[#E1E4F0]/20">
-              {CONTENT_LANGS.filter(l => l !== 'de' || hasLang(article, l)).map(l => (
-                <button key={l} onClick={() => setLang(l)}
-                  className={`px-2.5 py-1 text-xs font-black rounded-full transition-all ${lang === l ? 'bg-[#3550C8] text-white shadow' : 'text-[#353D5C] hover:text-[#3550C8]'}`}>
-                  {l}
-                </button>
-              ))}
-            </div>
-            <Link href={L('/')} className="hidden sm:flex items-center gap-1.5 bg-[#3550C8] text-white px-4 py-2 rounded-full text-xs font-black tracking-wider hover:bg-[#2B43A8] transition-colors">
-              <Plane size={12}/> {ui('planTrip', lang)}
+            <LangSwitch lang={lang} onSelect={setLang} langs={CONTENT_LANGS.filter(l => l !== 'de' || hasLang(article, l))} />
+            <Link href={L('/')} className="btn btn-ai hidden sm:inline-flex">
+              <Sparkles size={16} aria-hidden/> {ui('planTrip', lang)}
             </Link>
           </div>
         </div>
@@ -205,7 +199,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
 
               {/* Meta */}
               <div className="flex items-center gap-3 mb-6 flex-wrap">
-                <span className="text-xs font-black text-[#3550C8] bg-teal-50 px-3 py-1 rounded-full">
+                <span className="text-xs font-black text-[#3550C8] bg-[#EAEEFD] px-3 py-1 rounded-full">
                   {categoryLabel(article.category, lang)}
                 </span>
                 <span className="flex items-center gap-1 text-xs text-[#5B6488] font-medium">
@@ -250,11 +244,8 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
               {/* Like button */}
               <div className="flex items-center gap-3 mt-8 pt-8 border-t border-[#E1E4F0]/20">
                 <button onClick={handleLike}
-                  className={`flex items-center gap-2 px-5 py-2.5 rounded-full border font-bold text-sm transition-all ${
-                    liked
-                      ? 'bg-red-50 border-red-200 text-red-600'
-                      : 'border-[#E1E4F0]/30 text-[#5B6488] hover:border-red-200 hover:text-red-500 hover:bg-red-50'
-                  }`}>
+                  aria-label={ui('helpful', lang)} aria-pressed={liked}
+                  className={`btn btn-quiet ${liked ? '!bg-red-50 !border-red-200 !text-red-600' : ''}`}>
                   <Heart size={16} fill={liked ? 'currentColor' : 'none'}/>
                   {article.likes || 0}
                 </button>
@@ -265,7 +256,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
 
               {/* CTA */}
               <div className="mt-12 p-8 bg-white border border-[#E1E4F0]/20 rounded-3xl text-center shadow-sm">
-                <div className="inline-block px-3 py-1 bg-teal-50 text-[#3550C8] text-xs font-black mb-4 rounded-full">
+                <div className="inline-block px-3 py-1 bg-[#EAEEFD] text-[#3550C8] text-xs font-black mb-4 rounded-full">
                   {ui('concierge', lang)}
                 </div>
                 <p className="text-2xl font-serif font-black text-[#14204A] mb-2">
@@ -274,7 +265,8 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
                 <p className="text-[#5B6488] text-sm mb-6">
                   {ui('letAi', lang)}
                 </p>
-                <Link href={L('/')} className="inline-flex items-center gap-2 bg-[#3550C8] text-white px-8 py-3.5 rounded-full font-bold text-sm hover:bg-[#2B43A8] hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+                <Link href={L('/')} className="btn btn-ai btn-lg">
+                  <Sparkles size={18} aria-hidden/>
                   {ui('startPlanning', lang)}
                 </Link>
               </div>
@@ -291,13 +283,13 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
               {AFFILIATE_SIDEBAR.map(item => (
                 <a key={item.name} href={aff(item.url, sid('art', slug, 'sidebar', item.name, lang))} target="_blank" rel="sponsored nofollow noopener"
                   onClick={() => trackClick(item.url)}
-                  className={`flex items-center gap-4 p-4 rounded-2xl border ${item.bg} hover:shadow-md transition-all group`}>
-                  <span className="text-3xl">{item.emoji}</span>
+                  className="row-link">
+                  <IconTile kind={item.kind} />
                   <div className="flex-1 min-w-0">
-                    <p className={`font-black text-sm ${item.text}`}>{item.name}</p>
+                    <p className="font-extrabold text-[15px]">{item.name}</p>
                     <p className="text-xs text-[#5B6488]">{ui(item.tagline, lang)}</p>
                   </div>
-                  <ExternalLink size={14} className="text-[#14204A]/60 group-hover:text-[#3550C8] shrink-0"/>
+                  <Go />
                 </a>
               ))}
 
@@ -314,7 +306,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
       {/* Mobile: sticky "plan this trip" bar */}
       <div className="lg:hidden fixed inset-x-0 bottom-0 z-40 bg-white/95 backdrop-blur border-t border-[#E1E4F0] px-4 py-2.5 flex items-center justify-between gap-3">
         <span className="text-sm font-bold text-[#14204A] truncate">{plan.label(tripDest?.name)}</span>
-        <Link href={L('/')} className="shrink-0 rounded-full bg-[#3550C8] text-white px-4 py-2 text-sm font-bold">{plan.cta}</Link>
+        <Link href={L('/')} className="btn btn-ai shrink-0"><Sparkles size={16} aria-hidden/> {plan.cta}</Link>
       </div>
 
       {/* Footer */}

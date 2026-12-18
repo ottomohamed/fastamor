@@ -12,10 +12,10 @@ export default function PrivacyView({ lang }: { lang: Lang }) {
       <header className="bg-white border-b border-line">
         <div className="max-w-3xl mx-auto px-5 py-4 flex items-center justify-between gap-4">
           <Link href={localizedPath('/', lang)} className="text-xl font-black tracking-tighter">FASTAMOR</Link>
-          <nav className="flex gap-1" aria-label={ui('language', lang)}>
+          <nav className="seg" aria-label={ui('language', lang)}>
             {LANGS.map(l => (
               <Link key={l} href={localizedPath('/privacy', l)} hrefLang={l}
-                className={`px-3 py-1.5 rounded-full text-xs font-black ${l === lang ? 'bg-primary text-white' : 'hover:text-primary'}`}>{l}</Link>
+                aria-current={l === lang ? 'true' : undefined}>{l}</Link>
             ))}
           </nav>
         </div>

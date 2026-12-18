@@ -6,9 +6,10 @@ import { I18N, PARTNERS } from '@/lib/data';
 import { trackClick } from '@/lib/tracking';
 import { ui, categoryLabel, longDate } from '@/lib/ui-text';
 import { localizeDest } from '../../api/_lib/dest-i18n.js';
+import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
 import { HeroAssistant } from '@/components/HeroAssistant';
 import { supabase } from '@/lib/supabase';
-import { ArrowRight, Plane, Building2, Car, Ticket, Bus, Ship, MapPin, Eye, Menu, X } from 'lucide-react';
+import { ArrowRight, Plane, MapPin, Eye, Menu, X, Sparkles } from 'lucide-react';
 
 interface LandingViewProps {
   onOpenApp: (svc?: string) => void;
@@ -119,26 +120,20 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
               {ui('allStories', lang)}
             </Link>
             {/* Server-rendered page: full navigation, not a SPA route */}
-            <a href={L('/car')} className="text-xs font-black bg-[#14204A] text-white px-3 py-1.5 rounded-full hover:bg-[#3550C8] transition-colors">
+            <a href={L('/car')} className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
               Fastamor Car
             </a>
           </div>
           <div className="flex items-center gap-4">
-            <div className="hidden sm:flex bg-[#f5f2e9] rounded-full p-1 border border-[#E1E4F0]/20">
-              {LANGS.map(l => (
-                <button key={l} onClick={() => setLang(l)}
-                  className={`px-3 py-1 text-xs font-black rounded-full transition-all ${lang === l ? 'bg-[#3550C8] text-white shadow' : 'text-[#353D5C] hover:text-[#3550C8]'}`}>
-                  {l}
-                </button>
-              ))}
-            </div>
+            <LangSwitch lang={lang} onSelect={setLang} className="hidden sm:inline-flex" />
             <button onClick={() => onOpenApp()}
-              className="min-h-11 bg-[#14204A] text-white px-5 rounded-full font-bold text-sm hover:bg-[#3550C8] transition-colors">
+              className="btn btn-ai">
+              <Sparkles size={16} aria-hidden/>
               {t.join}
             </button>
             <button onClick={() => setMenuOpen(o => !o)} aria-expanded={menuOpen} aria-controls="mobile-menu"
               aria-label={ui('menu', lang)}
-              className="md:hidden grid place-items-center w-11 h-11 rounded-full text-[#14204A] hover:bg-[#EEF0F8]">
+              className="icon-btn md:hidden !text-ink">
               {menuOpen ? <X size={22} /> : <Menu size={22} />}
             </button>
           </div>
@@ -177,23 +172,18 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
 
       {/* ── Services Strip */}
       <div className="border-y border-[#E1E4F0] bg-white py-2 overflow-x-auto">
-        <div className="flex gap-2 justify-start md:justify-center whitespace-nowrap px-4">
-          {[1].map(k => (
-            <div key={k} className="flex gap-2 items-center">
-              {[
-                { icon: <Plane size={13}/>, label: t.cheap_flights, svc: 'flight' },
-                { icon: <Building2 size={13}/>, label: t.top_hotels, svc: 'hotel' },
-                { icon: <Ticket size={13}/>, label: t.experiences, svc: 'experience' },
-                { icon: <Car size={13}/>, label: t.car_rental, svc: 'taxi' },
-                { icon: <Bus size={13}/>, label: t.trains_buses, svc: 'bus' },
-                { icon: <Ship size={13}/>, label: t.cruises, svc: 'cruise' },
-              ].map(({ icon, label, svc }) => (
-                <button key={svc} onClick={() => onOpenApp(svc)}
-                  className="min-h-11 flex items-center gap-2 px-4 rounded-full text-[#14204A] hover:bg-[#EEF0F8] hover:text-[#3550C8] transition-colors font-semibold text-sm">
-                  <span className="text-[#3550C8]">{icon}</span> {label}
-                </button>
-              ))}
-            </div>
+        <div className="flex gap-2 w-max mx-auto px-4">
+          {[
+            { label: t.cheap_flights, svc: 'flight' },
+            { label: t.top_hotels, svc: 'hotel' },
+            { label: t.experiences, svc: 'experience' },
+            { label: t.car_rental, svc: 'taxi' },
+            { label: t.trains_buses, svc: 'bus' },
+            { label: t.cruises, svc: 'cruise' },
+          ].map(({ label, svc }) => (
+            <button key={svc} onClick={() => onOpenApp(svc)} className="chip !min-h-12 !ps-1.5 !text-ink">
+              <IconTile kind={svc} size={34} /> {label}
+            </button>
           ))}
         </div>
       </div>
@@ -202,7 +192,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
       <section id="magazine" className="py-24 px-6 max-w-7xl mx-auto">
         <div className="flex items-end justify-between mb-12">
           <div>
-            <div className="inline-block px-3 py-1 bg-teal-50 text-[#3550C8] text-xs font-black mb-4 rounded-full">
+            <div className="inline-block px-3 py-1 bg-[#EAEEFD] text-[#3550C8] text-xs font-black mb-4 rounded-full">
               {ui('fastamorMagazine', lang)}
             </div>
             <h2 className="text-4xl md:text-6xl font-serif font-black text-[#14204A] leading-tight tracking-tighter">
@@ -210,7 +200,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
             </h2>
           </div>
           <Link href={L('/blog')}
-            className="hidden md:flex items-center gap-2 text-[#3550C8] font-black text-xs hover:gap-3 transition-all">
+            className="btn btn-quiet hidden md:inline-flex">
             {ui('allStories', lang)}
             <ArrowRight size={14} className={isRtl ? 'rotate-180' : ''}/>
           </Link>
@@ -288,8 +278,8 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
               ))}
 
               <Link href={L('/blog')}
-                className="flex items-center justify-center gap-2 py-4 border-2 border-dashed border-[#E1E4F0]/40 rounded-2xl text-[#5B6488] hover:border-[#3550C8] hover:text-[#3550C8] transition-all font-black text-xs">
-                {ui('allStories', lang)} {isRtl ? '←' : '→'}
+                className="btn btn-quiet btn-lg w-full md:hidden">
+                {ui('allStories', lang)} <ArrowRight size={16} className={isRtl ? 'rotate-180' : ''} aria-hidden/>
               </Link>
             </div>
           </div>
@@ -351,7 +341,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
       {/* ── Services Grid */}
       <section id="services" className="py-24 px-6 max-w-7xl mx-auto">
         <div className="max-w-3xl mb-16">
-          <div className="inline-block px-3 py-1 bg-teal-50 text-[#3550C8] text-xs font-black mb-6 rounded-full">
+          <div className="inline-block px-3 py-1 bg-[#EAEEFD] text-[#3550C8] text-xs font-black mb-6 rounded-full">
             {ui('curated', lang)}
           </div>
           <h2 className="text-5xl md:text-6xl font-serif font-black text-[#14204A] leading-[1.1] mb-6">{t.book_everything}</h2>
@@ -359,18 +349,19 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {[
-            { svc: 'flight', img: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&fit=crop', icon: <Plane size={20}/>, label: t.cheap_flights },
-            { svc: 'hotel', img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&fit=crop', icon: <Building2 size={20}/>, label: t.top_hotels },
-            { svc: 'experience', img: 'https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&fit=crop', icon: <Ticket size={20}/>, label: t.experiences },
-            { svc: 'taxi', img: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&fit=crop', icon: <Car size={20}/>, label: t.car_rental },
-          ].map(({ svc, img, icon, label }) => (
+            { svc: 'flight', img: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&fit=crop', label: t.cheap_flights },
+            { svc: 'hotel', img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&fit=crop', label: t.top_hotels },
+            { svc: 'experience', img: 'https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&fit=crop', label: t.experiences },
+            { svc: 'taxi', img: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&fit=crop', label: t.car_rental },
+          ].map(({ svc, img, label }) => (
             <button key={svc} onClick={() => onOpenApp(svc)}
               className="group relative h-72 rounded-3xl overflow-hidden bg-[#f5f2e9] border border-[#E1E4F0]/20 transition-all hover:shadow-2xl">
               <img loading="lazy" decoding="async" src={img} className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-all duration-700" alt={label}/>
               <div className="absolute inset-0 bg-gradient-to-t from-[#14204A]/90 via-[#14204A]/20 to-transparent"/>
-              <div className="absolute bottom-6 left-6">
-                <div className="w-9 h-9 rounded-full bg-[#3550C8] text-white flex items-center justify-center mb-3 shadow-xl group-hover:scale-110 transition-transform">{icon}</div>
-                <h3 className="text-lg font-black text-white tracking-wider">{label}</h3>
+              <div className="absolute bottom-4 inset-x-4 flex items-center gap-3">
+                <IconTile kind={svc} />
+                <h3 className="text-lg font-extrabold text-white text-start leading-tight">{label}</h3>
+                <Go external={false} />
               </div>
             </button>
           ))}
@@ -381,7 +372,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
       <section className="mx-6 mb-24 rounded-3xl overflow-hidden relative">
         <div className="bg-[#3550C8] px-8 md:px-16 py-16 flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
-            <p className="text-[#89f5e7] text-xs font-black mb-3">{ui('concierge', lang)}</p>
+            <p className="text-white/80 text-xs font-black mb-3">{ui('concierge', lang)}</p>
             <h2 className="text-3xl md:text-5xl font-serif font-black text-white leading-tight">
               {ui('planWithAi', lang)}
             </h2>
@@ -390,7 +381,8 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
             </p>
           </div>
           <button onClick={() => onOpenApp()}
-            className="shrink-0 px-10 py-4 rounded-full bg-[#F2A93B] text-[#14204A] font-black text-sm hover:shadow-2xl transition-all transform hover:-translate-y-1 flex items-center gap-3">
+            className="btn btn-ai btn-lg shrink-0">
+            <Sparkles size={19} aria-hidden/>
             {t.hero_btn_start}
           </button>
         </div>

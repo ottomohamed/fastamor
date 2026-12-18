@@ -5,7 +5,8 @@ import { localizedPath, type Lang } from '@/lib/i18n-url';
 
 import { supabase } from '@/lib/supabase';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { ArrowRight, Plane, MapPin, Eye, Clock } from 'lucide-react';
+import { LangSwitch } from '@/components/ui-kit';
+import { ArrowRight, Plane, MapPin, Eye, Sparkles } from 'lucide-react';
 
 interface Article {
   id: string;
@@ -128,15 +129,9 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
           </div>
 
           <div className="flex items-center gap-3">
-            <div className="flex bg-[#f5f2e9] rounded-full p-1 border border-[#E1E4F0]/20">
-              {(['en','ar','fr','es','de'] as const).map(l => (
-                <button key={l} onClick={() => setLang(l)}
-                  className={`px-3 py-1 text-xs font-black rounded-full transition-all ${lang === l ? 'bg-[#3550C8] text-white shadow' : 'text-[#353D5C] hover:text-[#3550C8]'}`}>
-                  {l}
-                </button>
-              ))}
-            </div>
-            <Link href={L('/')} className="hidden sm:block bg-[#14204A] text-white px-5 py-2.5 rounded-full font-bold text-xs hover:bg-[#3550C8] transition-all">
+            <LangSwitch lang={lang} onSelect={setLang} />
+            <Link href={L('/')} className="btn btn-ai hidden sm:inline-flex">
+              <Sparkles size={16} aria-hidden/>
               {ui('planTrip', lang)}
             </Link>
           </div>
@@ -145,7 +140,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
 
       {/* Hero header */}
       <div className="max-w-7xl mx-auto px-6 pt-16 pb-10">
-        <div className="inline-block px-3 py-1 bg-teal-50 text-[#3550C8] text-xs font-black mb-6 rounded-full">
+        <div className="inline-block px-3 py-1 bg-[#EAEEFD] text-[#3550C8] text-xs font-black mb-6 rounded-full">
           {ui('travelMagazine', lang)}
         </div>
         <h1 className="text-5xl md:text-7xl font-serif font-black text-[#14204A] leading-[1.05] tracking-tighter mb-4">
@@ -165,11 +160,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
         <div className="flex gap-2 flex-wrap border-b border-[#E1E4F0]/20 pb-4">
           {CATEGORIES.map(cat => (
             <button key={cat.id} onClick={() => setCategory(cat.id)}
-              className={`px-5 py-2 rounded-full text-[11px] font-black tracking-wider transition-all ${
-                category === cat.id
-                  ? 'bg-[#14204A] text-white'
-                  : 'text-[#353D5C] hover:text-[#14204A] hover:bg-[#EEF0F8]'
-              }`}>
+              aria-pressed={category === cat.id} className="chip">
               {catLabel(cat)}
             </button>
           ))}
@@ -212,7 +203,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                     <div className="p-8 md:p-12 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center gap-3 mb-6">
-                          <span className="text-xs font-black text-[#3550C8] bg-teal-50 px-3 py-1 rounded-full">
+                          <span className="text-xs font-black text-[#3550C8] bg-[#EAEEFD] px-3 py-1 rounded-full">
                             {categoryLabel(featured.category, lang)}
                           </span>
                           <span className="text-xs text-[#5B6488] flex items-center gap-1 font-medium">
@@ -226,7 +217,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                           {getExcerpt(featured)}
                         </p>
                       </div>
-                      <div className="flex items-center gap-2 mt-8 text-[#3550C8] font-black text-xs group-hover:gap-3 transition-all">
+                      <div className="flex items-center gap-2 mt-8 text-[#3550C8] font-bold text-sm group-hover:gap-3 transition-all">
                         {lang === 'ar' ? 'اقرأ المقال' : lang === 'fr' ? 'Lire l\'article' : lang === 'es' ? 'Leer artículo' : lang === 'de' ? 'Artikel lesen' : 'Read Story'}
                         <ArrowRight size={14} className={lang === 'ar' ? 'rotate-180' : ''}/>
                       </div>
@@ -255,7 +246,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                         )}
                         <div className="p-6 flex flex-col flex-1">
                           <div className="flex items-center justify-between mb-3">
-                            <span className="text-xs font-black text-[#3550C8] bg-teal-50 px-2 py-0.5 rounded-full">
+                            <span className="text-xs font-black text-[#3550C8] bg-[#EAEEFD] px-2 py-0.5 rounded-full">
                               {categoryLabel(article.category, lang)}
                             </span>
                             <span className="text-xs text-[#14204A]/60 font-medium">
@@ -268,9 +259,9 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                           <p className="text-[#5B6488] text-sm line-clamp-2 mb-4 leading-relaxed">
                             {getExcerpt(article)}
                           </p>
-                          <div className="flex items-center gap-1 text-[#3550C8] text-xs font-black">
+                          <div className="flex items-center gap-1 text-[#3550C8] text-sm font-bold">
                             {lang === 'ar' ? 'اقرأ' : lang === 'fr' ? 'Lire' : lang === 'es' ? 'Leer' : lang === 'de' ? 'Lesen' : 'Read'}
-                            <ArrowRight size={10} className={lang === 'ar' ? 'rotate-180' : ''}/>
+                            <ArrowRight size={14} className={lang === 'ar' ? 'rotate-180' : ''}/>
                           </div>
                         </div>
                       </div>

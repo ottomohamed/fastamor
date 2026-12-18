@@ -4,6 +4,7 @@
 import { aff, sid, hotelSearchUrl, trackClick } from '@/lib/tracking';
 import type { TripDest } from '@/hooks/use-fastamor-chat';
 import { localizedPath, isLang } from '@/lib/i18n-url';
+import { IconTile } from './ui-kit';
 
 type L = 'en' | 'ar' | 'fr' | 'es' | 'de';
 
@@ -31,17 +32,17 @@ export function TripKit({ dest, lang, page, title, wide = false }:
   const l = (['en', 'ar', 'fr', 'es', 'de'].includes(lang) ? lang : 'en') as L;
   const c = COPY[l];
   const show = dest?.name || '';
-  const esim = { key: 'esim', icon: '📶', name: c.esim, desc: c.esimD, url: aff('https://yesim.tpx.gr/9gzdax7m', sid(page, 'tripkit-esim', l)), rel: 'sponsored nofollow noopener', ext: true };
-  const transfer = { key: 'transfer', icon: '🚕', name: c.transfer, desc: c.transferD, url: aff('https://kiwitaxi.tpx.gr/Y6yrFeYN', sid(page, 'tripkit-transfer', l)), rel: 'sponsored nofollow noopener', ext: true };
+  const esim = { key: 'esim', icon: 'esim', name: c.esim, desc: c.esimD, url: aff('https://yesim.tpx.gr/9gzdax7m', sid(page, 'tripkit-esim', l)), rel: 'sponsored nofollow noopener', ext: true };
+  const transfer = { key: 'transfer', icon: 'taxi', name: c.transfer, desc: c.transferD, url: aff('https://kiwitaxi.tpx.gr/Y6yrFeYN', sid(page, 'tripkit-transfer', l)), rel: 'sponsored nofollow noopener', ext: true };
   const items = dest?.city
     ? [
-        { key: 'hotel', icon: '🏨', name: c.hotel, desc: c.hotelD(show), url: hotelSearchUrl(dest.city, sid(page, 'tripkit-hotel', l), dest.checkin), rel: 'sponsored nofollow noopener', ext: true },
+        { key: 'hotel', icon: 'hotel', name: c.hotel, desc: c.hotelD(show), url: hotelSearchUrl(dest.city, sid(page, 'tripkit-hotel', l), dest.checkin), rel: 'sponsored nofollow noopener', ext: true },
         esim, transfer,
-        { key: 'tours', icon: '🎟️', name: c.tours, desc: c.toursD(show), url: aff('https://klook.tpx.gr/vRUzaJbI', sid(page, 'tripkit-tours', l)), rel: 'sponsored nofollow noopener', ext: true },
+        { key: 'tours', icon: 'experience', name: c.tours, desc: c.toursD(show), url: aff('https://klook.tpx.gr/vRUzaJbI', sid(page, 'tripkit-tours', l)), rel: 'sponsored nofollow noopener', ext: true },
       ]
     : [
         esim, transfer,
-        { key: 'car', icon: '🚗', name: c.car, desc: c.carD, url: localizedPath('/car', isLang(l) ? l : 'en'), rel: '', ext: false },
+        { key: 'car', icon: 'car', name: c.car, desc: c.carD, url: localizedPath('/car', isLang(l) ? l : 'en'), rel: '', ext: false },
       ];
   const heading = title || (dest?.city ? c.title(show) : c.generic);
   return (
@@ -51,8 +52,8 @@ export function TripKit({ dest, lang, page, title, wide = false }:
         {items.map(i => (
           <li key={i.key}>
             <a href={i.url} {...(i.ext ? { target: '_blank', rel: i.rel, onClick: () => trackClick(i.url) } : {})}
-              className="flex h-full items-start gap-2 rounded-xl border border-[#E1E4F0] bg-white px-3 py-2.5 hover:border-[#3550C8] transition-colors">
-              <span className="text-lg leading-none mt-0.5" aria-hidden>{i.icon}</span>
+              className={`row-link h-full ${wide ? 'flex-col items-start' : 'items-start !gap-2.5'}`}>
+              <IconTile kind={i.icon} size={wide ? 44 : 34} />
               <span className="min-w-0">
                 <span className="block text-sm font-extrabold text-[#14204A]">{i.name}</span>
                 <span className="block text-xs text-[#14204A]/60 leading-snug">{i.desc}</span>

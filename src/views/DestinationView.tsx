@@ -5,7 +5,8 @@ import { LANGS, localizedPath, type Lang } from '@/lib/i18n-url';
 import { supabase } from '@/lib/supabase';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { ArrowLeft, MapPin, Calendar, Globe, ExternalLink } from 'lucide-react';
+import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
+import { ArrowLeft, MapPin, Calendar, Globe, Sparkles } from 'lucide-react';
 import { ui } from '@/lib/ui-text';
 import { localizeDest, destTitle } from '../../api/_lib/dest-i18n.js';
 import { trackClick, aff, sid, hotelSearchUrl } from '@/lib/tracking';
@@ -127,14 +128,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
             {ui('destinations', lang)}
           </Link>
           <div className="flex items-center gap-3">
-            <div className="flex bg-[#EEF0F8] rounded-full p-1">
-              {LANGS.map(l => (
-                <button key={l} onClick={() => setLang(l)} aria-pressed={lang === l}
-                  className={`px-3 py-1.5 text-xs font-black rounded-full transition-colors ${lang === l ? 'bg-primary text-white' : 'text-secondary hover:text-primary'}`}>
-                  {l}
-                </button>
-              ))}
-            </div>
+            <LangSwitch lang={lang} onSelect={setLang} />
           </div>
         </div>
       </header>
@@ -231,31 +225,31 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
             {/* Book CTA */}
             <a href={flightUrl} target="_blank" rel="sponsored nofollow noopener"
               onClick={() => trackClick(flightUrl)}
-              className="flex items-center gap-3 p-4 bg-primary text-white rounded-xl hover:bg-primary/90 transition-colors">
-              <span className="text-2xl">✈️</span>
+              className="row-link">
+              <IconTile kind="flight" />
               <div>
                 <p className="font-bold">{FLY[lang as 'en'](shortName)}</p>
-                <p className="text-xs opacity-90">{ui('viaAviasales', lang)}</p>
+                <p className="text-xs text-muted">{ui('viaAviasales', lang)}</p>
               </div>
-              <ExternalLink size={16} className="ms-auto shrink-0"/>
+              <Go />
             </a>
 
             <a href={hotelUrl} target="_blank" rel="sponsored nofollow noopener"
               onClick={() => trackClick(hotelUrl)}
-              className="flex items-center gap-3 p-4 bg-foreground text-white rounded-xl hover:bg-foreground/90 transition-colors">
-              <span className="text-2xl">🏨</span>
+              className="row-link">
+              <IconTile kind="hotel" />
               <div>
                 <p className="font-bold">{HOTELS[lang as 'en'](shortName)}</p>
-                <p className="text-xs opacity-90">{ui('compareHotels', lang)}</p>
+                <p className="text-xs text-muted">{ui('compareHotels', lang)}</p>
               </div>
-              <ExternalLink size={16} className="ms-auto shrink-0"/>
+              <Go />
             </a>
 
             {/* AI Chat promo */}
             <div className="p-4 bg-primary/5 border border-primary/20 rounded-xl text-center">
               <p className="font-bold text-sm mb-2">{ui('planWithAi', lang)}</p>
-              <Link href={L('/')} className="inline-flex items-center gap-1 text-primary text-sm font-medium hover:underline">
-                {ui('chatWith', lang)} {lang === 'ar' ? '←' : '→'}
+              <Link href={L('/')} className="btn btn-ai w-full">
+                <Sparkles size={17} aria-hidden/> {ui('chatWith', lang)}
               </Link>
             </div>
           </div>

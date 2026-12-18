@@ -62,6 +62,8 @@ const T = {
   home: { en: 'Home', ar: 'الرئيسية', fr: 'Accueil', es: 'Inicio', de: 'Startseite' },
 
   // Destination page
+  send: { en: 'Send', ar: 'إرسال', fr: 'Envoyer', es: 'Enviar', de: 'Senden' },
+  speak: { en: 'Speak your question', ar: 'اسأل بصوتك', fr: 'Poser la question à voix haute', es: 'Haz tu pregunta en voz alta', de: 'Frage einsprechen' },
   back: { en: 'Back', ar: 'رجوع', fr: 'Retour', es: 'Volver', de: 'Zurück' },
   destNotFound: { en: 'Destination not found', ar: 'الوجهة غير موجودة', fr: 'Destination introuvable', es: 'Destino no encontrado', de: 'Reiseziel nicht gefunden' },
   attractions: { en: 'Top attractions', ar: 'أبرز المعالم', fr: 'Incontournables', es: 'Imprescindibles', de: 'Sehenswürdigkeiten' },

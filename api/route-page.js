@@ -130,10 +130,14 @@ body{margin:0;background:#F7F8FC}.rp{max-width:1040px;margin:0 auto;padding:24px
 .rp h1{font-size:30px;line-height:1.25;margin:8px 0 12px;font-weight:900}.rp h2{font-size:21px;margin:34px 0 12px;font-weight:800}
 .rp p{margin:0 0 12px}.rp table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
 .rp th,.rp td{padding:10px 12px;border-bottom:1px solid #eee;text-align:start}.rp th{background:#EEF0F8;font-weight:700}
-.rp .cta{display:inline-block;background:#3550C8;color:#fff;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;margin:6px 0}
-.rp .btn{color:#3550C8;font-weight:700;text-decoration:none}.rp .note{font-size:13px;color:#6b7280}
+.rp .cta{display:inline-flex;align-items:center;min-height:50px;box-sizing:border-box;background:#3550C8;color:#fff;padding:8px 22px;border-radius:16px;font-weight:700;text-decoration:none;margin:6px 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 22px -12px rgba(53,80,200,.8);transition:background-color .18s}.rp .cta:hover{background:#2A3FA6}.rp .cta:active{transform:scale(.97)}
+.rp .cta.ai,.rp .cta.ai:hover{color:#fff;background:linear-gradient(#14204A,#14204A) padding-box,conic-gradient(from 210deg,#5B7CFF,#67D6F5 25%,#F2A93B 50%,#8B6CFF 75%,#5B7CFF) border-box;border:2px solid transparent;box-shadow:0 12px 28px -14px rgba(91,124,255,.9)}.rp .cta.alt{background:#fff;color:#14204A;box-shadow:inset 0 0 0 1.5px #E1E4F0}.rp .cta.alt:hover{color:#3550C8;box-shadow:inset 0 0 0 1.5px #3550C8}
+.rp a:focus-visible,.rp summary:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
+.rp .btn{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:12px;background:#EAEEFD;color:#2A3FA6;font-weight:700;text-decoration:none;white-space:nowrap;transition:background-color .18s,color .18s}.rp .btn:hover{background:#3550C8;color:#fff}.rp .note{font-size:13px;color:#6b7280}
 .rp ul{padding-inline-start:20px}.rp details{background:#fff;border:1px solid #eee;border-radius:10px;padding:10px 14px;margin:8px 0}
-.rp summary{font-weight:700;cursor:pointer}.rp .grid{display:flex;flex-wrap:wrap;gap:8px}.rp .grid a{background:#fff;border:1px solid #e5e7eb;border-radius:999px;padding:6px 12px;text-decoration:none;color:#1b1c19;font-size:14px}
+.rp summary{font-weight:700;cursor:pointer}
+@media(max-width:520px){.rp th,.rp td{padding:9px 7px;font-size:13.5px}.rp .btn{padding:0 9px;font-size:13px}}
+.rp .grid{display:flex;flex-wrap:wrap;gap:8px}.rp .grid a{display:inline-flex;align-items:center;min-height:44px;background:#fff;border:1.5px solid #E1E4F0;border-radius:13px;padding:0 16px;text-decoration:none;color:#14204A;font-size:14px;font-weight:700;transition:border-color .18s,color .18s}.rp .grid a:hover{border-color:#3550C8;color:#3550C8}
 </style>`;
 
 function shell(template, { lang, title, description, url, alternates, jsonLd, body, robots }) {
@@ -209,10 +213,10 @@ async function routePage(slug, lang, template) {
     `<p><a class="cta" rel="nofollow sponsored noopener" target="_blank" href="${esc(searchUrl)}">${t.cta} ${esc(r.originName[lang] || r.originName.en)} ${lang === 'ar' ? '←' : '→'} ${esc(r.destinationName[lang] || r.destinationName.en)}</a></p>` +
     (hasFares ? `<h2>${t.fares}</h2>${faresTable}<p class="note">${t.note} ${t.updated}: ${esc(fmtDate(fares.fetchedAt, lang))}</p>` : '') +
     (monthsTable ? `<h2>${t.months}</h2>${monthsTable}` : '') +
-    `<h2>${t.car}</h2><p>${t.carText}</p><p><a class="cta" href="${urlFor('/car', lang)}">Fastamor Car</a></p>` +
+    `<h2>${t.car}</h2><p>${t.carText}</p><p><a class="cta alt" href="${urlFor('/car', lang)}">Fastamor Car</a></p>` +
     (c.tips?.length ? `<h2>${t.tips}</h2><ul>${c.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') +
     (c.faq?.length ? `<h2>${t.faq}</h2>${c.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}` : '') +
-    `<p><a class="cta" href="${urlFor('/', lang)}">${t.ask}</a></p>` +
+    `<p><a class="cta ai" href="${urlFor('/', lang)}">${t.ask}</a></p>` +
     (others.length ? `<h2>${t.other}</h2><div class="grid">${others.map(([s, x]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(x.originName[lang] || x.originName.en)} ${lang === 'ar' ? '←' : '→'} ${esc(x.destinationName[lang] || x.destinationName.en)}</a>`).join('')}</div>` : '') +
     `</div>`;
 

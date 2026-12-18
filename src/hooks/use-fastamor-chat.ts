@@ -134,11 +134,11 @@ function buildFerryLink(from: string, to: string, date: string): string {
 
 type Copy = { ferry: string; bus: (a: string, b: string, d: string) => string; found: (p: string) => string; error: string };
 const CHAT: Record<string, Copy> = {
-  en: { ferry: "⛴️ Here is your ferry booking link", bus: (a, b, d) => `🚌 Buses from ${a} to ${b} on ${d}. See times and prices with the link below.`, found: p => `✈️ I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
-  ar: { ferry: "⛴️ إليك رابط حجز الباخرة", bus: (a, b, d) => `🚌 حافلات من ${a} إلى ${b} يوم ${d}. اطّلع على المواعيد والأسعار من الرابط أدناه.`, found: p => `✈️ وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
-  fr: { ferry: "⛴️ Voici votre lien de réservation de ferry", bus: (a, b, d) => `🚌 Bus de ${a} à ${b} le ${d}. Voyez horaires et prix avec le lien ci-dessous.`, found: p => `✈️ J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
-  es: { ferry: "⛴️ Aquí tienes el enlace para reservar el ferri", bus: (a, b, d) => `🚌 Autobuses de ${a} a ${b} el ${d}. Consulta horarios y precios en el enlace de abajo.`, found: p => `✈️ He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
-  de: { ferry: "⛴️ Hier ist dein Link zur Fährbuchung", bus: (a, b, d) => `🚌 Busse von ${a} nach ${b} am ${d}. Zeiten und Preise findest du über den Link unten.`, found: p => `✈️ Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
+  en: { ferry: "Here is your ferry booking link", bus: (a, b, d) => `Buses from ${a} to ${b} on ${d}. See times and prices with the link below.`, found: p => `I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
+  ar: { ferry: "إليك رابط حجز الباخرة", bus: (a, b, d) => `حافلات من ${a} إلى ${b} يوم ${d}. اطّلع على المواعيد والأسعار من الرابط أدناه.`, found: p => `وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
+  fr: { ferry: "Voici votre lien de réservation de ferry", bus: (a, b, d) => `Bus de ${a} à ${b} le ${d}. Voyez horaires et prix avec le lien ci-dessous.`, found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
+  es: { ferry: "Aquí tienes el enlace para reservar el ferri", bus: (a, b, d) => `Autobuses de ${a} a ${b} el ${d}. Consulta horarios y precios en el enlace de abajo.`, found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
+  de: { ferry: "Hier ist dein Link zur Fährbuchung", bus: (a, b, d) => `Busse von ${a} nach ${b} am ${d}. Zeiten und Preise findest du über den Link unten.`, found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
 };
 
 // Descriptions of the partner links, by their English text.
@@ -218,7 +218,7 @@ export function useFastamorChat(service: string, lang: string) {
             const rawUrl = buildFerryLink(searchData.from, searchData.to, searchData.date);
             if (rawUrl) {
               const affUrl = await toAffiliateLink(rawUrl);
-              setDynamicLinks([{ name: "Balearia", desc: `${searchData.from} → ${searchData.to}`, url: affUrl, icon: "⛴️" }]);
+              setDynamicLinks([{ name: "Balearia", desc: `${searchData.from} → ${searchData.to}`, url: affUrl, icon: "ferry" }]);
               setHasResults(true);
               trackSearch();
               const confirmMsg = say.ferry;
@@ -246,7 +246,7 @@ export function useFastamorChat(service: string, lang: string) {
               name: "FlixBus", 
               desc: `${searchData.origin} → ${searchData.destination} • ${date}`, 
               url: affiliateUrl, 
-              icon: "🚌" 
+              icon: "bus" 
             }]);
             
             setHasResults(true);
@@ -289,7 +289,7 @@ export function useFastamorChat(service: string, lang: string) {
               } else {
                 const searchUrl = fallbackUrl || `https://www.aviasales.com/search/${searchData.origin}${searchData.destination}1?marker=709105`;
                 setFlightResults([]);
-                setDynamicLinks([{ name: "Aviasales", desc: `${searchData.origin} → ${searchData.destination}`, url: searchUrl, icon: "✈️" }]);
+                setDynamicLinks([{ name: "Aviasales", desc: `${searchData.origin} → ${searchData.destination}`, url: searchUrl, icon: "flight" }]);
                 setHasResults(true);
                 const noMsg = lang === "ar" ? "اطّلع على الأسعار الحالية لهذه الرحلة مباشرة على Aviasales." : lang === "fr" ? "Voyez les prix actuels de ce trajet directement sur Aviasales." : lang === "es" ? "Consulta los precios actuales de este trayecto directamente en Aviasales." : lang === "de" ? "Aktuelle Preise für diese Strecke siehst du direkt bei Aviasales." : "See live prices for this route on Aviasales.";
                 messagesRef.current = [...withReply, { role: "assistant", content: noMsg }];
