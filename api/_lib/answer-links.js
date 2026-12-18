@@ -157,3 +157,19 @@ export async function answerLinks(reply, asked, lang, site) {
   const t = T[lang] || T.en;
   return [{ name: t.nWeb, desc: t.web, url: webSearch(question, lang), icon: 'web' }];
 }
+
+// The model kept naming stations and airports "with lockers" that nobody had checked, so
+// the sentence about leaving luggage is ours.
+const BAGS = {
+  en: 'You can book a place to leave your bags near where you are: check its opening hours first. If you have a hotel, ask whether it keeps bags before check-in or after check-out.',
+  ar: 'يمكنك حجز مكان قريب منك لترك حقائبك، وتحقق أولاً من أوقات العمل. وإذا كنت تقيم في فندق، فاسأله هل يحفظ الحقائب قبل الدخول أو بعد المغادرة.',
+  fr: 'Vous pouvez réserver un endroit près de vous pour laisser vos bagages : vérifiez d’abord ses horaires. Si vous avez un hôtel, demandez s’il garde les bagages avant l’arrivée ou après le départ.',
+  es: 'Puedes reservar un lugar cerca de ti para dejar el equipaje: comprueba antes su horario. Si tienes hotel, pregunta si guarda las maletas antes de la entrada o después de la salida.',
+  de: 'Du kannst in deiner Nähe einen Platz für dein Gepäck buchen: Prüfe vorher die Öffnungszeiten. Hast du ein Hotel, frag, ob es Gepäck vor dem Check-in oder nach dem Check-out aufbewahrt.',
+};
+export function bagsReply(reply, lang) {
+  try {
+    const j = JSON.parse((reply.match(/<links>([\s\S]*?)<\/links>/)?.[1] || '').trim());
+    return (Array.isArray(j) ? j : [j])[0]?.kind === 'bags' ? BAGS[lang] || BAGS.en : '';
+  } catch { return ''; }
+}
