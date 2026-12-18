@@ -1,6 +1,7 @@
 // Turns the assistant's link requests into real URLs, on the server.
 // The model never writes URLs: it names what the traveller needs ("hotel in Rome"),
 // and every address is built here from patterns that were opened and checked.
+import { rightsCase } from './passenger-rights.js';
 export const T = {
   en: { claim: 'Claims for you and keeps a share. Claiming yourself is free', nClaim: 'Claim with', carDeal: 'Cars, prices and dates on EconomyBookings', carMap: 'Rental companies with phone numbers on Google Maps', carAll: 'Compare several sites on Fastamor Car', nCarMap: 'Car hire companies', hotel: 'Compare prices and book', tours: 'Tours and tickets on Klook', car: 'Compare rental companies on Fastamor Car', transfer: 'Pre-booked driver with Kiwitaxi', esim: 'Data plans with Yesim', map: 'Places, ratings and opening hours on Google Maps', directions: 'Route and public transport on Google Maps', web: 'Search results on Google', rights: 'Official European Union page', guide: 'Fastamor guide',
     nHotel: 'Hotels', nTours: 'Tours and tickets', nCar: 'Car hire', nTransfer: 'Airport transfer', nEsim: 'Travel eSIM', nMap: 'On the map', nDirections: 'Directions', nWeb: 'More information', nRights: 'Air passenger rights' },
@@ -102,8 +103,8 @@ async function build(r, lang, site) {
       return from && to ? [{ name: label || `${t.nDirections}: ${from} – ${to}`, desc: t.directions, url: `https://www.google.com/maps/dir/?api=1&origin=${enc(from)}&destination=${enc(to)}&travelmode=${mode}&hl=${lang}`, icon: 'map' }] : [];
     }
     case 'rights': return [{ name: label || t.nRights, desc: t.rights, url: `https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_${['fr', 'es', 'de'].includes(lang) ? lang : 'en'}.htm`, icon: 'rights' },
-      // Paid claim services come after the official page, and only for flights.
-      ...(r.luggage ? [] : [['airhelp', 'AirHelp'], ['compensair', 'Compensair']].map(([p, n]) => ({ name: `${t.nClaim} ${n}`, desc: t.claim, url: go(p, 'claim', lang), icon: 'rights' })))];
+      // Paid claim services come after the official page, and only when EU or UK rules may apply.
+      ...(r.luggage || rightsCase(r) === 'none' ? [] : [['airhelp', 'AirHelp'], ['compensair', 'Compensair']].map(([p, n]) => ({ name: `${t.nClaim} ${n}`, desc: t.claim, url: go(p, 'claim', lang), icon: 'rights' })))];
     case 'article': return site.articles[r.slug] ? [{ name: site.articles[r.slug], desc: t.guide, url: L(`/article/${r.slug}`), icon: 'guide' }] : [];
     case 'destination': return site.destinations[r.slug] ? [{ name: site.destinations[r.slug], desc: t.guide, url: L(`/destination/${r.slug}`), icon: 'guide' }] : [];
     default: {

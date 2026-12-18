@@ -1,6 +1,7 @@
 import { applyCors, rateLimited } from './_lib/guard.js';
 import { getSystemPrompt } from './_lib/prompt.js';
 import { answerLinks } from './_lib/answer-links.js';
+import { rightsReply } from './_lib/passenger-rights.js';
 import { getSiteIndex, guidesIn, placesIn } from './_lib/site-index.js';
 
 const MODEL = 'claude-haiku-4-5-20251001';
@@ -64,7 +65,7 @@ export default async function handler(req, res) {
     });
     // Tabs opened before a release read the links from the text: give them complete ones.
     const full = links.map(({ name, desc, url }) => ({ name, desc, url: url.startsWith('/') ? `https://www.fastamor.com${url}` : url, icon: '' }));
-    const clean = text.replace(/<links>[\s\S]*?(<\/links>|$)/g, '').trim();
+    const clean = rightsReply(text, lang, messages) || text.replace(/<links>[\s\S]*?(<\/links>|$)/g, '').trim();
     return res.status(200).json({
       content: [{ type: 'text', text: full.length ? `${clean}\n\n<links>${JSON.stringify(full)}</links>` : clean }],
       links,
