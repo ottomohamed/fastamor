@@ -33,7 +33,10 @@ FERRY SEARCH RULES:
 BUS/TRAIN SEARCH RULES - IMPORTANT:
 - Extract origin + destination from the user message, as ENGLISH city names with spelling mistakes corrected.
 - You MUST output a search tag, NOT a links tag.
-- Output: <search>{"type":"bus","origin":"city_name","destination":"city_name","date":"YYYY-MM-DD or empty"}</search>
+- Output: <search>{"type":"bus","origin":"city_name","destination":"city_name","origin_label":"...","destination_label":"...","date":"YYYY-MM-DD or empty"}</search>
+- "origin_label" and "destination_label" are the same two cities written in the language of YOUR REPLY (Arabic reply: "إشبيلية", "مدريد").
+- Before the tag write only one short sentence saying you are looking up the route. NEVER state journey times, frequencies, prices or companies, and never say that the bus or the train is faster, cheaper or more comfortable: the site adds the checked facts.
+- Example: "رحلة من اشبيلية الى مدريد حافلة او قطار" → {"type":"bus","origin":"Seville","destination":"Madrid","origin_label":"إشبيلية","destination_label":"مدريد","date":""}
 - Never ask for a date before searching.
 
 LINKS for every other question. Output 1 to 4 items, the most useful first:

@@ -2,6 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import { money } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { ferrySearch, plain } from '@/lib/ferries';
+import { groundSearch } from '@/lib/ground';
 
 export type Message = { role: 'user' | 'assistant'; content: string; };
 export type AffiliateLink = { name: string; desc: string; url: string; icon: string; };
@@ -65,13 +66,13 @@ function arabicCityFromCode(code?: string): string | undefined {
 /** German names of cities whose English name differs. */
 const GERMAN_CITY: Record<string, string> = { Marrakech: 'Marrakesch', Tangier: 'Tanger', Rome: 'Rom', Milan: 'Mailand', Nice: 'Nizza', Brussels: 'Brüssel', Seville: 'Sevilla', Cairo: 'Kairo', Dusseldorf: 'Düsseldorf', Algiers: 'Algier', Doha: 'Doha', Riyadh: 'Riad', Jeddah: 'Dschidda', Muscat: 'Maskat', Lisbon: 'Lissabon', Athens: 'Athen', Venice: 'Venedig', Florence: 'Florenz', Vienna: 'Wien', Tokyo: 'Tokio' };
 
-type Copy = { bus: (a: string, b: string) => string; found: (p: string) => string; error: string };
+type Copy = { found: (p: string) => string; error: string };
 const CHAT: Record<string, Copy> = {
-  en: { bus: (a, b) => `Buses and trains from ${a} to ${b}: compare journey times, operators and prices with the link.`, found: p => `I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
-  ar: { bus: (a, b) => `الحافلات والقطارات من ${a} إلى ${b}: قارن المدة والشركات والأسعار من الرابط.`, found: p => `وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
-  fr: { bus: (a, b) => `Bus et trains de ${a} à ${b} : comparez durées, compagnies et prix avec le lien.`, found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
-  es: { bus: (a, b) => `Autobuses y trenes de ${a} a ${b}: compara duración, compañías y precios en el enlace.`, found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
-  de: { bus: (a, b) => `Busse und Züge von ${a} nach ${b}: Über den Link vergleichst du Dauer, Anbieter und Preise.`, found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
+  en: { found: p => `I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
+  ar: { found: p => `وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
+  fr: { found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
+  es: { found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
+  de: { found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
 };
 
 export function useFastamorChat(service: string, lang: string) {
@@ -152,19 +153,22 @@ export function useFastamorChat(service: string, lang: string) {
             return;
           }
 
-          // Buses and trains: Rome2Rio opens the route from plain city names.
+          // Buses and trains: real times for the routes we know, and links that open the exact route.
           if ((searchData.type === "bus" || searchData.type === "train") && searchData.origin && searchData.destination) {
-            const slug = (c: string) => encodeURIComponent(c.trim().replace(/\s+/g, "-"));
-            const origin = String(searchData.origin), destination = String(searchData.destination);
+            // Like the server: a question written in Arabic gets an Arabic answer on any page.
+            const g = groundSearch({
+              origin: String(searchData.origin), destination: String(searchData.destination),
+              originLabel: String(searchData.origin_label || ""), destinationLabel: String(searchData.destination_label || ""),
+            }, /[\u0600-\u06FF]{2}/.test(content) ? "ar" : lang);
             setFlightResults([]);
-            setDynamicLinks([{ name: "Rome2Rio", desc: `${origin} – ${destination}`, url: `https://www.rome2rio.com/map/${slug(origin)}/${slug(destination)}`, icon: "bus" }]);
+            setTripDest(null);
+            setDynamicLinks(g.links);
             setHasResults(true);
             trackSearch();
-            messagesRef.current = [...updatedHistory, { role: "assistant", content: say.bus(origin, destination) }];
+            messagesRef.current = [...updatedHistory, { role: "assistant", content: g.message }];
             setMessages([...messagesRef.current]);
             return;
           }
-
 
           if (searchData.type === "flight") {
             const rawDest = String(searchData.destination || '').trim();
