@@ -22,7 +22,7 @@ const COPY: Record<L, { title: (c: string) => string; hotel: string; hotelD: (c:
         esimD: 'eSIM sin roaming', transfer: 'Traslado aeropuerto', transferD: 'Conductor a tu llegada', tours: 'Tours y entradas', toursD: c => `Qué hacer en ${c}`,
         generic: 'Antes de viajar', car: 'Alquiler de coche', carD: 'Compara empresas de alquiler' },
   de: { title: c => `Deine Reise nach ${c} komplett planen`, hotel: 'Hotels', hotelD: c => `Unterkünfte in ${c}`, esim: 'Mobile Daten',
-        esimD: 'eSIM ohne Roaming-Gebühren', transfer: 'Flughafentransfer', transferD: 'Fahrer wartet bei Ankunft', tours: 'Touren & Tickets', toursD: c => `Erlebnisse in ${c}`,
+        esimD: 'eSIM ohne Roaming-Gebühren', transfer: 'Transfer', transferD: 'Fahrer holt dich am Flughafen ab', tours: 'Touren & Tickets', toursD: c => `Erlebnisse in ${c}`,
         generic: 'Vor der Reise', car: 'Mietwagen', carD: 'Mietwagenanbieter vergleichen' },
 };
 

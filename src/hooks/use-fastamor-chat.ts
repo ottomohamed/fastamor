@@ -114,6 +114,9 @@ function arabicCityFromCode(code?: string): string | undefined {
   return undefined;
 }
 
+/** German names of cities whose English name differs. */
+const GERMAN_CITY: Record<string, string> = { Marrakech: 'Marrakesch', Tangier: 'Tanger', Rome: 'Rom', Milan: 'Mailand', Nice: 'Nizza', Brussels: 'Brüssel', Seville: 'Sevilla', Cairo: 'Kairo', Dusseldorf: 'Düsseldorf', Algiers: 'Algier', Doha: 'Doha', Riyadh: 'Riad', Jeddah: 'Dschidda', Muscat: 'Maskat', Lisbon: 'Lissabon', Athens: 'Athen', Venice: 'Venedig', Florence: 'Florenz', Vienna: 'Wien', Tokyo: 'Tokio' };
+
 function getDefaultDate(): string {
   const d = new Date();
   d.setDate(d.getDate() + 7);
@@ -272,7 +275,7 @@ export function useFastamorChat(service: string, lang: string) {
                 const city = cityFromCode(searchData.destination) || cityFromCode(rawDest.toUpperCase()) || rawDest;
                 // The model sometimes sends an airport code (e.g. FCO): show the city name instead.
                 const shown = /^[A-Za-z]{3}$/.test(rawDest) ? city : rawDest;
-                setTripDest({ name: lang === 'ar' ? (arabicCityFromCode(searchData.destination) || shown) : shown, city, checkin: searchData.date.length === 10 ? searchData.date : flights[0]?.departure_date });
+                setTripDest({ name: lang === 'ar' ? (arabicCityFromCode(searchData.destination) || shown) : lang === 'de' ? (GERMAN_CITY[shown] || shown) : shown, city, checkin: searchData.date.length === 10 ? searchData.date : flights[0]?.departure_date });
               }
               if (flights.length > 0) {
                 setFlightResults(flights);
