@@ -326,5 +326,87 @@
   "assistantText": "Dile al asistente tu destino, fechas y número de pasajeros: encuentra el vuelo, el coche y el traslado.",
   "flights": "Rutas de vuelo",
   "disclosure": "Fastamor recibe una comisión cuando reservas con estos formularios, sin coste adicional para ti."
+ },
+ "de": {
+  "title": "Fastamor Car: Mietwagen weltweit vergleichen",
+  "description": "Mietwagen auf mehreren Portalen vergleichen: Abholung am Flughafen, Kaution, Versicherung, Tankregelung und Fahrten ins Ausland verständlich erklärt.",
+  "h1": "Fastamor Car",
+  "lead": "Vergleiche Mietwagen auf mehreren Buchungsportalen an einem Ort, an Flughäfen und in Städten weltweit. Kläre Kaution, Versicherung und Tankregelung, bevor du bezahlst.",
+  "compare": "Preise vergleichen",
+  "compareNote": "Jedes Formular durchsucht ein anderes Mietwagenportal. Preise und Bedingungen unterscheiden sich, deshalb lohnt sich ein Blick auf zwei oder drei.",
+  "providers": {
+   "economy": "Economybookings: weltweit, viele lokale Anbieter",
+   "qeeq": "QEEQ: großer weltweiter Vergleich",
+   "autoeurope": "Auto Europe: stark in Europa und Nordamerika",
+   "getrentacar": "GetRentacar: lokale Vermieter, in einigen Ländern ohne Kaution",
+   "localrent": "Localrent: lokale Vermieter (Georgien)",
+   "bikes": "Roller und Motorräder"
+  },
+  "airportsTitle": "Beliebte Orte für Mietwagen",
+  "airports": [
+   "Spanien: Palma, Málaga, Barcelona",
+   "Italien: Rom, Mailand, Sizilien",
+   "Frankreich: Paris, Nizza",
+   "Portugal: Lissabon, Faro",
+   "Griechenland: Athen, Kreta",
+   "Türkei: Istanbul, Antalya",
+   "VAE: Dubai, Abu Dhabi",
+   "USA: Orlando, Los Angeles, Miami",
+   "Marokko: Marrakesch, Casablanca",
+   "Georgien: Tiflis, Batumi"
+  ],
+  "guideTitle": "Mietwagen im Ausland: Das solltest du wissen",
+  "guide": [
+   [
+    "Dokumente",
+    "Du brauchst einen gültigen Führerschein, Reisepass oder Personalausweis und meist eine Kreditkarte auf den Namen des Hauptfahrers. Manche Länder und Vermieter verlangen zusätzlich einen internationalen Führerschein. Prüfe vor der Buchung die Mietbedingungen und die Regeln des Landes."
+   ],
+   [
+    "Kaution",
+    "Die meisten Vermieter blockieren bei der Abholung eine Kaution auf der Kreditkarte. Die Höhe hängt von Fahrzeug und Versicherung ab, Debitkarten werden oft nicht akzeptiert. Lies diesen Punkt beim Vergleichen genau."
+   ],
+   [
+    "Versicherung",
+    "Beim Basisschutz ist die Selbstbeteiligung meist hoch. Vollkasko ohne Selbstbeteiligung oder eine separate Versicherung senkt dein Risiko im Schadensfall. Vergleiche den Gesamtpreis mit Versicherung, nicht nur den Tagespreis."
+   ],
+   [
+    "Tankregelung",
+    "„Voll/voll“ ist meist am fairsten: Du übernimmst das Auto vollgetankt und gibst es so zurück. Vorausbezahlter Kraftstoff ist oft teurer."
+   ],
+   [
+    "Linksverkehr und Regeln",
+    "In den meisten Ländern wird rechts gefahren, im Vereinigten Königreich, in Irland, Zypern, Malta, Japan und Australien links. Manche Länder verlangen Maut oder eine Vignette. Informiere dich vor der Fahrt."
+   ],
+   [
+    "Fahrten ins Ausland",
+    "Grenzübertritte mit dem Mietwagen sind oft eingeschränkt oder kosten extra, Einwegmieten ins Ausland können teuer werden. Gib deine Route bei der Buchung an."
+   ]
+  ],
+  "faq": [
+   [
+    "Kann ich das Auto in einer anderen Stadt zurückgeben?",
+    "Innerhalb eines Landes meist ja, manchmal gegen eine Einweggebühr. Wähle im Formular einen anderen Rückgabeort, um den Preis zu sehen."
+   ],
+   [
+    "Brauche ich eine Kreditkarte?",
+    "Für die Kaution meist ja. Einige Angebote akzeptieren Debitkarten oder verlangen nur eine geringe Kaution. Die Bedingungen siehst du vor der Buchung."
+   ],
+   [
+    "Brauche ich einen internationalen Führerschein?",
+    "Das hängt vom Land und von deinem Führerschein ab. Prüfe die Regeln des Reiselandes und des Vermieters."
+   ],
+   [
+    "Wann sind Mietwagen am günstigsten?",
+    "Außerhalb der Schulferien und der Hauptsaison am Reiseziel. Wer einige Wochen vorher bucht, hat meist mehr Auswahl."
+   ],
+   [
+    "Ist die Abholung am Flughafen teurer als in der Stadt?",
+    "Am Flughafen ist es bequem, manchmal kommt aber ein Zuschlag dazu. Vergleiche beides im Formular."
+   ]
+  ],
+  "assistant": "Frag den Assistenten von Fastamor",
+  "assistantText": "Nenne Ziel, Reisedaten und Personenzahl. Der Assistent sucht Flug, Mietwagen und Transfer.",
+  "flights": "Flugstrecken",
+  "disclosure": "Werbung: Buchst du über diese Formulare, erhält Fastamor eine Provision. Für dich ändert sich der Preis nicht."
  }
 }

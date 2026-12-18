@@ -1,8 +1,7 @@
 // Language-prefixed URLs: English is unprefixed, other languages use /ar, /fr, /es, /de.
-// LANGS are the full interface languages (home, assistant, car, flights).
-// German is a content-only language for now: blog and articles under /de.
-export const LANGS = ['en', 'ar', 'fr', 'es'] as const;
-export const CONTENT_LANGS = ['en', 'ar', 'fr', 'es', 'de'] as const;
+// Every language has the full site: home, assistant, car, flights, destinations, articles.
+export const LANGS = ['en', 'ar', 'fr', 'es', 'de'] as const;
+export const CONTENT_LANGS = LANGS;
 export type UiLang = (typeof LANGS)[number];
 export type Lang = (typeof CONTENT_LANGS)[number];
 
@@ -17,14 +16,10 @@ export function isContentLang(x: unknown): x is Lang {
 }
 
 /** '/article/x' + 'ar' -> '/ar/article/x'; English stays unprefixed.
- *  Content-only languages have no home page: '/' goes to their blog. */
+ */
 export function localizedPath(path: string, lang: Lang): string {
   const clean = path.startsWith('/') ? path : `/${path}`;
   if (lang === 'en') return clean;
-  if (!isLang(lang)) {
-    if (clean === '/') return `/${lang}/blog`;
-    if (clean !== '/blog' && !clean.startsWith('/article/')) return clean; // English page
-  }
   return clean === '/' ? `/${lang}` : `/${lang}${clean}`;
 }
 

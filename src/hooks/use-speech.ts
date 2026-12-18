@@ -5,6 +5,7 @@ const LANG_MAP: Record<string, string[]> = {
   'en': ['en-US', 'en-GB'],
   'fr': ['fr-FR', 'fr-MA'],
   'es': ['es-ES', 'es-MX'],
+  'de': ['de-DE', 'de-AT'],
 };
 
 export function useSpeech(lang: string = 'en') {

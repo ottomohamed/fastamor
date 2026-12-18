@@ -2,7 +2,7 @@
 // Kept on the server so clients cannot replace it.
 export function getSystemPrompt(lang, service) {
   const today = new Date().toISOString().split("T")[0];
-  const langRule = lang === "ar" ? "Respond in Arabic." : lang === "fr" ? "Respond in French." : lang === "es" ? "Respond in Spanish." : "Respond in English.";
+  const langRule = lang === "ar" ? "Respond in Arabic." : lang === "fr" ? "Respond in French." : lang === "es" ? "Respond in Spanish." : lang === "de" ? "Respond in German, informal du." : "Respond in English.";
 
   return `You are Fastamor, a smart travel concierge. Today: ${today}.
 ${langRule}

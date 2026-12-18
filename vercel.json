@@ -21,28 +21,20 @@
       "destination": "/api/render?type=blog"
     },
     {
-      "source": "/:lang(ar|fr|es)",
+      "source": "/:lang(ar|fr|es|de)",
       "destination": "/api/render?type=home&lang=:lang"
     },
     {
-      "source": "/:lang(ar|fr|es)/article/:slug",
+      "source": "/:lang(ar|fr|es|de)/article/:slug",
       "destination": "/api/render?type=article&lang=:lang&slug=:slug"
     },
     {
-      "source": "/:lang(ar|fr|es)/destination/:slug",
+      "source": "/:lang(ar|fr|es|de)/destination/:slug",
       "destination": "/api/render?type=destination&lang=:lang&slug=:slug"
     },
     {
-      "source": "/:lang(ar|fr|es)/blog",
+      "source": "/:lang(ar|fr|es|de)/blog",
       "destination": "/api/render?type=blog&lang=:lang"
-    },
-    {
-      "source": "/de/article/:slug",
-      "destination": "/api/render?type=article&lang=de&slug=:slug"
-    },
-    {
-      "source": "/de/blog",
-      "destination": "/api/render?type=blog&lang=de"
     },
     {
       "source": "/flights",
@@ -53,11 +45,11 @@
       "destination": "/api/route-page?route=:route"
     },
     {
-      "source": "/:lang(ar|fr|es)/flights",
+      "source": "/:lang(ar|fr|es|de)/flights",
       "destination": "/api/route-page?lang=:lang"
     },
     {
-      "source": "/:lang(ar|fr|es)/flights/:route",
+      "source": "/:lang(ar|fr|es|de)/flights/:route",
       "destination": "/api/route-page?lang=:lang&route=:route"
     },
     {
@@ -65,7 +57,7 @@
       "destination": "/api/car-page"
     },
     {
-      "source": "/:lang(ar|fr|es)/car",
+      "source": "/:lang(ar|fr|es|de)/car",
       "destination": "/api/car-page?lang=:lang"
     },
     {
@@ -81,7 +73,7 @@
       "destination": "/api/render?type=privacy"
     },
     {
-      "source": "/:lang(ar|fr|es)/privacy",
+      "source": "/:lang(ar|fr|es|de)/privacy",
       "destination": "/api/render?type=privacy&lang=:lang"
     },
     {
@@ -141,11 +133,6 @@
   ],
   "redirects": [
     {
-      "source": "/de",
-      "destination": "/de/blog",
-      "permanent": false
-    },
-    {
       "source": "/destination/dubai-uae",
       "destination": "/destination/dubai",
       "permanent": true
@@ -166,22 +153,22 @@
       "permanent": true
     },
     {
-      "source": "/:lang(ar|fr|es)/destination/dubai-uae",
+      "source": "/:lang(ar|fr|es|de)/destination/dubai-uae",
       "destination": "/:lang/destination/dubai",
       "permanent": true
     },
     {
-      "source": "/:lang(ar|fr|es)/destination/france-paris",
+      "source": "/:lang(ar|fr|es|de)/destination/france-paris",
       "destination": "/:lang/destination/paris",
       "permanent": true
     },
     {
-      "source": "/:lang(ar|fr|es)/article/traveler-health-guide-avoiding-diseases",
+      "source": "/:lang(ar|fr|es|de)/article/traveler-health-guide-avoiding-diseases",
       "destination": "/:lang/article/travel-health-guide",
       "permanent": true
     },
     {
-      "source": "/:lang(ar|fr|es)/article/customs-guide-travel",
+      "source": "/:lang(ar|fr|es|de)/article/customs-guide-travel",
       "destination": "/:lang/article/customs-regulations-guide",
       "permanent": true
     }

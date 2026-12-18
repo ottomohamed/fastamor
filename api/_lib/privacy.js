@@ -56,4 +56,17 @@ export const PRIVACY = {
     ],
     contact: 'Preguntas o solicitudes:', email: MAIL,
   },
+  de: {
+    title: 'Datenschutzerklärung', updated: 'Letzte Aktualisierung',
+    intro: 'Fastamor (www.fastamor.com) ist ein Reisemagazin mit KI-Assistent. Du kannst es ohne Benutzerkonto nutzen. Hier steht, welche Daten die Website verarbeitet und warum.',
+    sections: [
+      ['Was du dem Assistenten schreibst', ['Deine Nachrichten gehen über eine Schnittstelle (API) an Anthropic, den Anbieter des KI-Modells Claude, damit es die Antwort schreiben kann.', 'Fastamor speichert deine Unterhaltungen nicht in seiner Datenbank. Sie verschwinden, wenn du die Seite schließt oder neu lädst.', 'Wenn du das Mikrofon nutzt, wandelt dein Browser die Sprache in Text um. Manche Browser verwenden dafür ihren eigenen Onlinedienst.', 'Schreibe keine Passnummern, Kartennummern oder andere sensible Daten in den Chat.']],
+      ['Flugsuche', ['Abflugort, Ziel und Datum werden an Travelpayouts (Aviasales) übermittelt, um Preise zu finden. Sie werden nicht mit deinem Namen verknüpft.']],
+      ['Besucherstatistik', ['Wir zählen Besuche mit Vercel Web Analytics, das ohne Cookies arbeitet. Außerdem zählen wir, wie oft ein Artikel gelesen oder mit „Gefällt mir“ markiert wird, ohne zu wissen, von wem.']],
+      ['Partnerlinks und Cookies', ['Links zu Flügen, Hotels, Transfers, Touren, eSIM und Mietwagen führen zu Partnerseiten wie Aviasales, Stay22, Booking.com, Kiwitaxi, Klook, Tiqets, Yesim und Economybookings. Das ist Werbung: Wir erhalten eventuell eine Provision, für dich ändert sich der Preis nicht.', 'Das Skript von Travelpayouts und die Partnerseiten können Cookies verwenden, um zu erkennen, dass eine Buchung von Fastamor kommt. Für jeden Partner gilt dessen eigene Datenschutzerklärung.', 'Dein Browser speichert außerdem kleine Zähler und Einstellungen für diese Website. Du kannst sie jederzeit in den Browsereinstellungen löschen.']],
+      ['Hosting', ['Die Website läuft bei Vercel, ihre Inhalte liegen bei Supabase. Wie jeder Hoster verarbeiten beide technische Daten wie IP-Adressen, um die Website auszuliefern und zu schützen.']],
+      ['Deine Rechte', ['Nach der DSGVO kannst du Auskunft über deine Daten, deren Berichtigung oder Löschung verlangen und der Verarbeitung widersprechen. Du kannst dich auch bei einer Datenschutzbehörde beschweren.']],
+    ],
+    contact: 'Fragen und Anfragen:', email: MAIL,
+  },
 };

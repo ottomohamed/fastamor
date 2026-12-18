@@ -74,7 +74,7 @@ function sanitize(html) {
     });
 }
 
-import { LANGS, MIN_BODY, isLang, isContentLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { LANGS, MIN_BODY, isLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
 import { PRIVACY, PRIVACY_DATE } from './_lib/privacy.js';
 import { localizeDest, destTitle } from './_lib/dest-i18n.js';
 // ---------- trip kit for articles (same links as the SPA's TripKit) ----------
@@ -137,7 +137,6 @@ const UI = {
         homeP: 'Planifica tu viaje conversando: Fastamor encuentra vuelos, hoteles, actividades y traslados y te lleva a las mejores ofertas.',
         blogTitle: 'Blog de viajes — Guías, consejos e itinerarios', blogDesc: 'Guías de viaje, consejos e itinerarios de Fastamor, tu asistente de viajes con IA.', blogH1: 'El blog de viajes de Fastamor',
         guide: 'Guía de viaje', nf: 'Página no encontrada', nfP: 'Ver nuestras guías de viaje' },
-  // German: content-only (blog and articles). Home, flights and car pages stay in English.
   de: { flights: 'Flüge nach Marokko', blog: 'Reiseblog', home: 'Startseite', guides: 'Reiseführer', dests: 'Beliebte Reiseziele', latest: 'Neueste Reiseführer', attractions: 'Sehenswürdigkeiten',
         homeTitle: 'Fastamor: KI-Reiseassistent für Flüge, Hotels und Mietwagen',
         homeDesc: 'Fastamor ist dein KI-Reiseassistent: Flüge, Hotels, Touren und Transfers vergleichen und praktische Reiseführer lesen.',
@@ -274,7 +273,7 @@ async function listArticles(lang, limit) {
 }
 async function listDestinations(lang) {
   const dl = lang;
-  const rows = ((await rest('destinations', 'select=slug,name_en,name_ar,name_fr,name_es&status=eq.published&limit=100')) || []).map(localizeDest);
+  const rows = ((await rest('destinations', 'select=slug,name_en,name_ar,name_fr,name_es,name_de&status=eq.published&limit=100')) || []).map(localizeDest);
   return { dl, rows: rows.filter(d => d[`name_${dl}`]) };
 }
 
@@ -294,24 +293,13 @@ async function homePage(lang) {
   };
 }
 
-// Content-only languages (German) get a blog page only once they have an article.
-async function blogLangs(lang, arts) {
-  const extra = [];
-  for (const l of ['de']) {
-    const has = l === lang ? arts.length > 0 : (await listArticles(l, 5)).length > 0;
-    if (has) extra.push(l);
-  }
-  return [...LANGS, ...extra];
-}
-
 async function blogPage(lang) {
   const t = UI[lang];
   const arts = await listArticles(lang, 200);
-  if (!isLang(lang) && !arts.length) return null;
   const { dl, rows: dests } = await listDestinations(lang);
   return {
     title: t.blogTitle, description: t.blogDesc, url: `${SITE}${urlFor('/blog', lang)}`, lang,
-    alternates: alternatesFor('/blog', await blogLangs(lang, arts), 'en'),
+    alternates: alternatesFor('/blog', LANGS, 'en'),
     body:
       `${nav(lang)}<main><h1>${esc(t.blogH1)}</h1><ul>` +
       arts.map(a => `<li><a href="${urlFor(`/article/${esc(a.slug)}`, lang)}">${esc(a[`title_${lang}`])}</a> — ${esc(text(a[`excerpt_${lang}`]).slice(0, 140))}</li>`).join('') +
@@ -324,8 +312,7 @@ async function blogPage(lang) {
 export default async function handler(req, res) {
   const type = String(req.query.type || '');
   const slug = String(req.query.slug || '').slice(0, 200);
-  // Articles and the blog exist in every content language; other pages only in full UI languages.
-  const lang = (type === 'article' || type === 'blog' ? isContentLang(req.query.lang) : isLang(req.query.lang)) ? req.query.lang : 'en';
+  const lang = isLang(req.query.lang) ? req.query.lang : 'en';
   let template;
   try {
     template = await getTemplate(req);

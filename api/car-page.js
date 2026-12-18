@@ -32,7 +32,7 @@ async function getTemplate(req) {
 }
 
 // Travelpayouts widgets (campaign_id / promo_id from the account's widget builder).
-const WL = { en: 'en', ar: 'ar', fr: 'fr', es: 'es' };
+const WL = { en: 'en', ar: 'ar', fr: 'fr', es: 'es', de: 'de' };
 const BRAND = { bg: '%2314204A', button: '%23F2A93B' };
 const WIDGETS = {
   economy: l => ({ campaign_id: 10, promo_id: 4480, locale: WL[l], powered_by: 'false', border_radius: 12, plain: 'true', show_logo: 'true',
@@ -116,7 +116,7 @@ async function render(lang, template) {
     `<section class="fc-sec"><h2>${esc(c.airportsTitle)}</h2><ul class="fc-air">${c.airports.map(a => `<li>${esc(a)}</li>`).join('')}</ul></section>` +
     `<section class="fc-sec"><h2>${esc(c.guideTitle)}</h2><div class="fc-guide">${c.guide.map(([h, t]) => `<div><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('')}</div></section>` +
     `<section class="fc-sec"><div class="fc-ask"><p><strong>${esc(c.assistant)}.</strong> ${esc(c.assistantText)}</p><a class="fc-btn" href="${urlFor('/', lang)}">${esc(c.assistant)}</a></div></section>` +
-    `<section class="fc-sec"><h2>${{ en: 'FAQ', ar: 'الأسئلة الشائعة', fr: 'Questions fréquentes', es: 'Preguntas frecuentes' }[lang]}</h2>${c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>` +
+    `<section class="fc-sec"><h2>${{ en: 'FAQ', ar: 'الأسئلة الشائعة', fr: 'Questions fréquentes', es: 'Preguntas frecuentes', de: 'Häufige Fragen' }[lang]}</h2>${c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>` +
     `<section class="fc-sec"><h2>${esc(c.flights)}</h2><div class="fc-links">${routes.map(([s, r]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(name(r, 'origin'))} ${lang === 'ar' ? '←' : '→'} ${esc(name(r, 'destination'))}</a>`).join('')}</div></section>` +
     `<p class="fc-disc">${esc(c.disclosure)}</p></main></div>` + tabScript;
 

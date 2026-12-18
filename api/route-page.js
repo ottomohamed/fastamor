@@ -108,13 +108,18 @@ const T = {
         cta: 'Buscar vuelos', note: 'Tarifas de solo ida más bajas encontradas por usuarios de Aviasales en los últimos días, en EUR. Cambian a menudo y no están garantizadas.',
         updated: 'Actualizado', hub: 'Vuelos a Marruecos: guías de rutas', hubDesc: 'Guías de rutas entre Europa y Marruecos con las últimas tarifas.',
         ask: 'Planifica este viaje con el asistente IA de Fastamor', home: 'Inicio', routes: 'Rutas de vuelo', other: 'Otras rutas' },
+  de: { car: 'Mietwagen am Zielflughafen', carText: 'Vergleiche mit Fastamor Car Mietwagen am Zielflughafen.', fares: 'Zuletzt gefundene Preise', date: 'Abflug', airline: 'Airline', stops: 'Stopps', price: 'Ab', direct: 'Direkt', book: 'Zum Angebot',
+        months: 'Günstigster Preis pro Monat', none: 'Für diesen Monat kein Preis gefunden', tips: 'Praktische Tipps', faq: 'Häufige Fragen',
+        cta: 'Flüge suchen', note: 'Niedrigste Preise für den einfachen Flug, die Nutzer von Aviasales in den letzten Tagen gefunden haben, in Euro. Sie ändern sich oft und sind nicht garantiert. Partnerlinks (Werbung).',
+        updated: 'Stand', hub: 'Flüge nach Marokko: Strecken im Überblick', hubDesc: 'Flugstrecken nach Marokko mit aktuellen Preisen, Flugzeiten und Tipps zur Anreise.',
+        ask: 'Plane diese Reise mit dem KI-Assistenten von Fastamor', home: 'Startseite', routes: 'Flugstrecken', other: 'Weitere Strecken' },
 };
 const AIRLINES = { AT: 'Royal Air Maroc', '3O': 'Air Arabia Maroc', TO: 'Transavia France', HV: 'Transavia', FR: 'Ryanair', U2: 'easyJet', EC: 'easyJet Europe',
   VY: 'Vueling', IB: 'Iberia', I2: 'Iberia Express', UX: 'Air Europa', V7: 'Volotea', AF: 'Air France', KL: 'KLM', SN: 'Brussels Airlines', TB: 'TUI fly Belgium',
   OR: 'TUI fly Netherlands', X3: 'TUI fly', EW: 'Eurowings', LH: 'Lufthansa', W6: 'Wizz Air', W4: 'Wizz Air Malta', BJ: 'Nouvelair', TU: 'Tunisair', AH: 'Air Algérie',
   TP: 'TAP Air Portugal', AZ: 'ITA Airways', LX: 'Swiss', TK: 'Turkish Airlines', PC: 'Pegasus', BY: 'TUI Airways', LS: 'Jet2', DY: 'Norwegian' };
 const airline = c => AIRLINES[c] || c || '';
-const LOCALE = { en: 'en-GB', ar: 'ar-MA', fr: 'fr-FR', es: 'es-ES' };
+const LOCALE = { en: 'en-GB', ar: 'ar-MA', fr: 'fr-FR', es: 'es-ES', de: 'de-DE' };
 const fmtDate = (iso, lang) => { try { return new Date(iso).toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'short', year: 'numeric' }); } catch { return iso.slice(0, 10); } };
 const fmtMonth = (ym, lang) => { try { return new Date(`${ym}-01T00:00:00Z`).toLocaleDateString(LOCALE[lang], { month: 'long', year: 'numeric', timeZone: 'UTC' }); } catch { return ym; } };
 const eur = (n, lang) => { try { return new Intl.NumberFormat(LOCALE[lang], { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n); } catch { return `${n} €`; } };
@@ -142,7 +147,7 @@ function shell(template, { lang, title, description, url, alternates, jsonLd, bo
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:image" content="${DEFAULT_IMAGE}" />`,
-    `<meta property="og:locale" content="${{ en: 'en_US', ar: 'ar_AR', fr: 'fr_FR', es: 'es_ES' }[lang]}" />`,
+    `<meta property="og:locale" content="${{ en: 'en_US', ar: 'ar_AR', fr: 'fr_FR', es: 'es_ES', de: 'de_DE' }[lang]}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     robots ? `<meta name="robots" content="${robots}" />` : '',
     ...(jsonLd || []).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`),

@@ -1,4 +1,5 @@
-import { shortDay } from '@/lib/ui-text';
+import { LANGS } from '@/lib/i18n-url';
+import { money, shortDay, ui } from '@/lib/ui-text';
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Plane, Building2, Ticket, Car, Bus, Ship, ArrowLeft, Mic, Send, ExternalLink, MapPin, Sparkles, Globe } from 'lucide-react';
@@ -35,7 +36,7 @@ function useAutocomplete(lang: string) {
     debounceRef.current = setTimeout(async () => {
       setIsLoading(true);
       try {
-        const locale = ['ar','en','fr','es'].includes(lang) ? lang : 'en';
+        const locale = ['ar','en','fr','es','de'].includes(lang) ? lang : 'en';
         const res = await fetch(`https://autocomplete.travelpayouts.com/places2?term=${encodeURIComponent(term)}&locale=${locale}&types[]=city&types[]=airport`);
         const data: Place[] = await res.json();
         setSuggestions(data.slice(0, 5));
@@ -47,11 +48,11 @@ function useAutocomplete(lang: string) {
   return { suggestions, isLoading, search, clear: () => setSuggestions([]) };
 }
 
-const STOPS: Record<string, (n: number) => string> = { en: n => `${n} stop(s)`, ar: n => `توقف: ${n}`, fr: n => `${n} escale(s)`, es: n => `${n} escala(s)` };
+const STOPS: Record<string, (n: number) => string> = { en: n => `${n} stop(s)`, ar: n => `توقف: ${n}`, fr: n => `${n} escale(s)`, es: n => `${n} escala(s)`, de: n => `${n} Zwischenstopp(s)` };
 
 function FlightCard({ flight, lang }: { flight: FlightResult; lang: string }) {
-  const bookLabel = lang === 'ar' ? 'احجز الآن' : lang === 'fr' ? 'Réserver' : lang === 'es' ? 'Reservar' : 'Book Now';
-  const directLabel = lang === 'ar' ? 'مباشر' : lang === 'fr' ? 'Direct' : lang === 'es' ? 'Directo' : 'Direct';
+  const bookLabel = ui('bookLabel', lang);
+  const directLabel = ui('direct', lang);
 
   return (
     <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}
@@ -84,7 +85,7 @@ function FlightCard({ flight, lang }: { flight: FlightResult; lang: string }) {
           </div>
         </div>
         <div className="text-right shrink-0">
-          <div className="text-2xl font-black text-[#1b1c19]">${flight.price}</div>
+          <div className="text-2xl font-black text-[#1b1c19]">{money(flight.price, flight.currency, lang)}</div>
           <button onClick={() => { openTracked(flight.booking_url, sid('app', 'flightcard')); }}
             className="mt-1 bg-[#00685f] text-white text-xs font-bold px-3 py-2 rounded-xl hover:bg-[#005049] transition-colors flex items-center gap-1">
             {bookLabel} <ExternalLink size={10}/>
@@ -96,19 +97,19 @@ function FlightCard({ flight, lang }: { flight: FlightResult; lang: string }) {
 }
 
 const SERVICES_NAV = [
-  { id: 'flight', icon: Plane, label: { en: 'Flights', ar: 'طيران', fr: 'Vols', es: 'Vuelos' } },
-  { id: 'hotel', icon: Building2, label: { en: 'Hotels', ar: 'فنادق', fr: 'Hôtels', es: 'Hoteles' } },
-  { id: 'experience', icon: Ticket, label: { en: 'Tours', ar: 'جولات', fr: 'Tours', es: 'Tours' } },
-  { id: 'taxi', icon: Car, label: { en: 'Transfers', ar: 'نقل', fr: 'Transferts', es: 'Traslados' } },
-  { id: 'bus', icon: Bus, label: { en: 'Buses', ar: 'حافلات', fr: 'Bus', es: 'Buses' } },
-  { id: 'cruise', icon: Ship, label: { en: 'Cruises', ar: 'كروز', fr: 'Croisières', es: 'Cruceros' } },
+  { id: 'flight', icon: Plane, label: { en: 'Flights', ar: 'طيران', fr: 'Vols', es: 'Vuelos', de: 'Flüge' } },
+  { id: 'hotel', icon: Building2, label: { en: 'Hotels', ar: 'فنادق', fr: 'Hôtels', es: 'Hoteles', de: 'Hotels' } },
+  { id: 'experience', icon: Ticket, label: { en: 'Tours', ar: 'جولات', fr: 'Tours', es: 'Tours', de: 'Touren' } },
+  { id: 'taxi', icon: Car, label: { en: 'Transfers', ar: 'نقل', fr: 'Transferts', es: 'Traslados', de: 'Transfers' } },
+  { id: 'bus', icon: Bus, label: { en: 'Buses', ar: 'حافلات', fr: 'Bus', es: 'Buses', de: 'Busse' } },
+  { id: 'cruise', icon: Ship, label: { en: 'Cruises', ar: 'كروز', fr: 'Croisières', es: 'Cruceros', de: 'Bootsausflüge' } },
 ];
 
 const SIDEBAR_LINKS = [
-  { name: 'Aviasales', desc: 'Best flight deals', url: 'https://aviasales.tpx.gr/yQxrYmk7', icon: '✈️', color: 'from-orange-500 to-amber-400' },
-  { name: 'Yesim eSIM', desc: 'Mobile data abroad', url: 'https://yesim.tpx.gr/9gzdax7m', icon: '📶', color: 'from-blue-500 to-cyan-400' },
-  { name: 'Klook', desc: 'Amazing experiences', url: 'https://klook.tpx.gr/vRUzaJbI', icon: '🎡', color: 'from-red-500 to-pink-400' },
-  { name: 'Kiwitaxi', desc: 'Airport transfers', url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', icon: '🚕', color: 'from-yellow-500 to-orange-400' },
+  { name: 'Aviasales', desc: 'sideFlights' as const, url: 'https://aviasales.tpx.gr/yQxrYmk7', icon: '✈️', color: 'from-orange-500 to-amber-400' },
+  { name: 'Yesim eSIM', desc: 'sideEsim' as const, url: 'https://yesim.tpx.gr/9gzdax7m', icon: '📶', color: 'from-blue-500 to-cyan-400' },
+  { name: 'Klook', desc: 'sideTours' as const, url: 'https://klook.tpx.gr/vRUzaJbI', icon: '🎡', color: 'from-red-500 to-pink-400' },
+  { name: 'Kiwitaxi', desc: 'sideTransfer' as const, url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', icon: '🚕', color: 'from-yellow-500 to-orange-400' },
 ];
 
 export function AppView({ onClose, initialService, lang, setLang }: AppViewProps) {
@@ -176,19 +177,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
     }
   };
 
-  const greetings: Record<string, string> = {
-    en: "Where would you like to travel?",
-    ar: "إلى أين تريد السفر؟",
-    fr: "Où souhaitez-vous voyager ?",
-    es: "¿A dónde deseas viajar?"
-  };
 
-  const subtitles: Record<string, string> = {
-    en: "Tell me your destination and I'll find the best deals instantly",
-    ar: "أخبرني بوجهتك وسأجد لك أفضل العروض فوراً",
-    fr: "Dites-moi votre destination et je trouverai les meilleures offres",
-    es: "Dime tu destino y encontraré las mejores ofertas al instante"
-  };
 
   return (
     <div className="fixed inset-0 z-50 flex" style={{ background: '#fbf9f3' }} dir={isRtl ? 'rtl' : 'ltr'}>
@@ -200,7 +189,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
           <img src="/media/6172d55e66bb86428408.png" alt="Fastamor" width="36" height="36" className="h-9 w-auto"/>
           <div>
             <div className="font-black text-lg text-[#1b1c19] tracking-tight">Fastamor</div>
-            <div className="text-[10px] text-[#6d7a77] font-medium tracking-wider uppercase">AI Travel Concierge</div>
+            <div className="text-[10px] text-[#6d7a77] font-medium tracking-wider uppercase">{ui('concierge', lang)}</div>
           </div>
         </div>
 
@@ -221,7 +210,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
 
         {/* Sponsor deals */}
         <div className="mt-2">
-          <p className="text-xs font-bold text-[#6d7a77] mb-3">{lang === 'ar' ? 'عروض الشركاء' : lang === 'fr' ? 'Offres partenaires' : lang === 'es' ? 'Ofertas de socios' : 'Partner deals'}</p>
+          <p className="text-xs font-bold text-[#6d7a77] mb-3">{ui('partnerOffers', lang)}</p>
           <div className="space-y-3">
             {SIDEBAR_LINKS.map(link => (
               <button key={link.name} onClick={() => { openTracked(link.url, sid('app', 'sidebar', link.name, lang)); }}
@@ -229,7 +218,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
                 <span className="text-xl">{link.icon}</span>
                 <div className="flex-1 min-w-0">
                   <div className="text-xs font-bold text-[#1b1c19] truncate">{link.name}</div>
-                  <div className="text-[10px] text-[#6d7a77] truncate">{link.desc}</div>
+                  <div className="text-[10px] text-[#6d7a77] truncate">{ui(link.desc as 'sideEsim', lang)}</div>
                 </div>
                 <ExternalLink size={12} className="text-[#bcc9c6] group-hover:text-[#00685f] transition-colors shrink-0"/>
               </button>
@@ -237,16 +226,6 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
           </div>
         </div>
 
-        {/* Footer */}
-        <div className="mt-auto pt-4 border-t border-[#e4e2dd]">
-          <div className="flex items-center gap-2 p-3 bg-[#e1f5ee] rounded-xl">
-            <Sparkles size={14} className="text-[#00685f]"/>
-            <div>
-              <p className="text-[10px] font-bold text-[#00685f] uppercase tracking-wide">AI Powered</p>
-              <p className="text-[10px] text-[#3f6560]">Personalized travel intelligence</p>
-            </div>
-          </div>
-        </div>
       </aside>
 
       {/* ── MAIN CHAT AREA */}
@@ -276,7 +255,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
           {/* Language + close */}
           <div className="flex items-center gap-2">
             <div className="flex bg-[#f0eee8] rounded-full p-1 gap-0.5">
-              {['en','ar','fr','es'].map(l => (
+              {LANGS.map(l => (
                 <button key={l} onClick={() => setLang(l)}
                   className={`px-2.5 py-1 text-xs font-bold uppercase rounded-full transition-colors ${
                     lang === l ? 'bg-white text-[#00685f] shadow-sm' : 'text-[#6d7a77] hover:text-[#1b1c19]'
@@ -302,9 +281,9 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
                   <div className="w-8 h-px bg-[#00685f]"/>
                 </div>
                 <h2 className="text-3xl font-black text-[#1b1c19] mb-3">
-                  {greetings[lang] || greetings.en}
+                  {ui('whereTo', lang)}
                 </h2>
-                <p className="text-[#6d7a77] text-sm max-w-md mx-auto mb-10">{subtitles[lang] || subtitles.en}</p>
+                <p className="text-[#6d7a77] text-sm max-w-md mx-auto mb-10">{ui('assistantIntro', lang)}</p>
                 <div className="grid grid-cols-3 gap-3 max-w-sm mx-auto">
                   {SERVICES_NAV.slice(0, 3).map(svc => (
                     <button key={svc.id} onClick={() => handleServiceSelect(svc.id)}
@@ -355,7 +334,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
               <div className="flex justify-center py-2">
                 <div className="flex items-center gap-2 text-xs text-[#00685f] font-medium bg-[#e1f5ee] px-4 py-2 rounded-full">
                   <div className="w-3 h-3 border-2 border-[#00685f] border-t-transparent rounded-full animate-spin"/>
-                  {lang === 'ar' ? 'جارٍ البحث...' : lang === 'fr' ? 'Recherche...' : lang === 'es' ? 'Buscando...' : 'Searching...'}
+                  {ui('searching', lang)}
                 </div>
               </div>
             )}
@@ -436,7 +415,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
                   onChange={e => handleInputChange(e.target.value)}
                   onKeyDown={e => { if (e.key === 'Enter') handleSend(!activeSvc); if (e.key === 'Escape') setShowDropdown(false); }}
                   onBlur={() => setTimeout(() => setShowDropdown(false), 150)}
-                  placeholder={isListening ? (lang === 'ar' ? 'يستمع...' : 'Listening...') : (t.placeholder || 'Ask anything about your trip...')}
+                  placeholder={isListening ? t.listening : (t.placeholder || 'Ask anything about your trip...')}
                   className="flex-1 bg-transparent border-none text-[#1b1c19] px-4 py-2 focus:outline-none focus:ring-0 placeholder:text-[#6d7a77] text-sm"
                   dir={isRtl ? 'rtl' : 'ltr'}
                 />
@@ -451,9 +430,6 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
               </div>
             </div>
 
-            <p className="text-center text-[10px] text-[#6d7a77] mt-3 tracking-widest uppercase">
-              Tailored by AI &nbsp;•&nbsp; Global Concierge Network &nbsp;•&nbsp; Verified Deals
-            </p>
           </div>
         </div>
       </main>
@@ -462,27 +438,19 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
       <aside className="hidden xl:flex w-80 h-full border-l border-[#e4e2dd] bg-[#f5f3ee] p-6 flex-col gap-6 overflow-y-auto">
         <div>
           <h2 className="text-2xl font-black text-[#00685f] mb-2 leading-tight">
-            Your Digital Curator
+            {ui('assistantTitle', lang)}
           </h2>
           <p className="text-sm text-[#3d4947] leading-relaxed">
-            {lang === 'ar' ? 'أنا جسرك الشخصي لأفضل وجهات السفر حول العالم. كل توصية مصممة خصيصاً لتفضيلاتك.' :
-             lang === 'fr' ? 'Je suis votre passerelle personnelle vers les meilleures destinations. Chaque recommandation est filtrée selon vos préférences.' :
-             lang === 'es' ? 'Soy tu puente personal hacia los mejores destinos. Cada recomendación está filtrada según tus preferencias.' :
-             'I am your personal bridge to the world\'s best destinations. Every recommendation is filtered through your preferences.'}
+            {ui('assistantIntro', lang)}
           </p>
         </div>
 
         <div className="p-5 bg-white border border-[#e4e2dd] rounded-2xl shadow-sm">
           <p className="text-xs font-bold text-[#00685f] uppercase tracking-widest mb-3">
-            {lang === 'ar' ? 'مميزات المستخدم' : 'Member Perks'}
+            {ui('goodToKnow', lang)}
           </p>
           <ul className="space-y-2.5 text-sm text-[#3d4947]">
-            {[
-              lang === 'ar' ? '✓ أسعار مضمونة وحصرية' : '✓ Guaranteed exclusive prices',
-              lang === 'ar' ? '✓ مساعد AI متاح 24/7' : '✓ AI Assistant 24/7',
-              lang === 'ar' ? '✓ مقارنة فورية لمئات المواقع' : '✓ Instant comparison of 200+ sites',
-              lang === 'ar' ? '✓ روابط حجز مباشرة وآمنة' : '✓ Direct & secure booking links',
-            ].map((perk, i) => (
+            {[ui('know1', lang), ui('know2', lang), ui('know3', lang)].map((perk, i) => (
               <li key={i} className="flex items-center gap-2 text-xs">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#00685f] shrink-0"/>
                 {perk}
@@ -491,26 +459,6 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
           </ul>
         </div>
 
-        {/* Featured destination */}
-        <div className="relative rounded-2xl overflow-hidden shadow-md group cursor-pointer"
-          onClick={() => openTracked('https://aviasales.tpx.gr/yQxrYmk7', sid('app', 'spotlight-dubai', lang))}>
-          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&h=400&fit=crop"
-            alt="Dubai" className="w-full h-44 object-cover group-hover:scale-110 transition-transform duration-700"/>
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-4">
-            <p className="text-white/70 text-[10px] uppercase tracking-widest font-bold mb-1">Spotlight</p>
-            <h3 className="text-white text-base font-black">
-              {lang === 'ar' ? 'اكتشف دبي 2026' : 'Discover Dubai 2026'}
-            </h3>
-          </div>
-        </div>
-
-        <div className="flex items-center gap-3 p-3 bg-[#e1f5ee] rounded-xl border border-[#89f5e7]/30 mt-auto">
-          <Sparkles size={16} className="text-[#00685f] shrink-0"/>
-          <div>
-            <p className="text-[10px] font-bold text-[#00685f] uppercase tracking-wide">AI Verified</p>
-            <p className="text-[10px] text-[#3f6560]">Personalized Travel Intelligence</p>
-          </div>
-        </div>
       </aside>
     </div>
   );

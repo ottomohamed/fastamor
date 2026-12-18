@@ -30,7 +30,8 @@ export const SERVICES = {
       en: "Hi! I'm Fastamor. Tell me your origin, destination and travel dates. I'll find the best flights instantly!",
       ar: "مرحبا! أنا Fastamor. أخبرني بمدينة الانطلاق والوجهة وتاريخ السفر. سأجد لك أفضل الرحلات فورا!",
       fr: "Bonjour! Je suis Fastamor. Dites-moi votre origine, destination et dates. je trouverai les meilleurs vols!",
-      es: "¡Hola! Soy Fastamor. Dime tu origen, destino y fechas. ¡encontraré los mejores vuelos!"
+      es: "¡Hola! Soy Fastamor. Dime tu origen, destino y fechas. ¡encontraré los mejores vuelos!",
+      de: "Hallo, ich bin Fastamor. Sag mir Startort, Ziel und Reisedatum, dann suche ich Flüge für dich."
     }
   },
   hotel: {
@@ -45,7 +46,8 @@ export const SERVICES = {
       en: "Hi! I'm Fastamor. Tell me your destination and dates. I'll find top hotels for you!",
       ar: "مرحبا! أنا Fastamor. أخبرني بوجهتك والتواريخ. سأجد لك أفضل الفنادق!",
       fr: "Bonjour! Je suis Fastamor. Dites-moi votre destination et vos dates.",
-      es: "¡Hola! Soy Fastamor. Dime tu destino y fechas."
+      es: "¡Hola! Soy Fastamor. Dime tu destino y fechas.",
+      de: "Hallo, ich bin Fastamor. Sag mir Ziel und Reisedaten, dann suche ich Hotels für dich."
     }
   },
   taxi: {
@@ -64,7 +66,8 @@ export const SERVICES = {
       en: "Hi! I'm Fastamor. Tell me pickup and destination. I'll find the best transfer!",
       ar: "مرحبا! أنا Fastamor. أخبرني بنقطة الانطلاق والوجهة. سأجد أفضل وسيلة نقل!",
       fr: "Bonjour! Je suis Fastamor. Donnez-moi votre point de départ.",
-      es: "¡Hola! Soy Fastamor. Dime el punto de recogida."
+      es: "¡Hola! Soy Fastamor. Dime el punto de recogida.",
+      de: "Hallo, ich bin Fastamor. Sag mir Abholort und Ziel, dann suche ich einen Transfer."
     }
   },
   experience: {
@@ -81,7 +84,8 @@ export const SERVICES = {
       en: "Hi! I'm Fastamor. Tell me which city. I'll find amazing tours and experiences!",
       ar: "مرحبا! أنا Fastamor. أخبرني بالمدينة. سأجد لك أروع الجولات والتجارب!",
       fr: "Bonjour! Je suis Fastamor. Dites-moi la ville.",
-      es: "¡Hola! Soy Fastamor. Dime la ciudad."
+      es: "¡Hola! Soy Fastamor. Dime la ciudad.",
+      de: "Hallo, ich bin Fastamor. Sag mir die Stadt, dann suche ich Touren und Tickets."
     }
   },
   bus: {
@@ -96,7 +100,8 @@ export const SERVICES = {
       en: "Hi! I'm Fastamor. Tell me your route and date. I'll find the cheapest tickets!",
       ar: "مرحبا! أنا Fastamor. أخبرني بمسارك وتاريخ السفر. سأجد أرخص التذاكر!",
       fr: "Bonjour! Je suis Fastamor. Dites-moi votre trajet.",
-      es: "¡Hola! Soy Fastamor. Dime tu ruta."
+      es: "¡Hola! Soy Fastamor. Dime tu ruta.",
+      de: "Hallo, ich bin Fastamor. Sag mir Strecke und Datum, dann suche ich Verbindungen."
     }
   },
   cruise: {
@@ -111,7 +116,8 @@ export const SERVICES = {
       en: "Hi! I'm Fastamor. Tell me your preferred destination. I'll find the best cruise deals!",
       ar: "مرحبا! أنا Fastamor. أخبرني بوجهتك المفضلة. سأجد أفضل رحلات الكروز!",
       fr: "Bonjour! Je suis Fastamor. Dites-moi votre destination.",
-      es: "¡Hola! Soy Fastamor. Dime tu destino preferido."
+      es: "¡Hola! Soy Fastamor. Dime tu destino preferido.",
+      de: "Hallo, ich bin Fastamor. Sag mir, wo du aufs Wasser willst, dann suche ich Bootsausflüge."
     }
   }
 };
@@ -119,9 +125,9 @@ export const SERVICES = {
 export const I18N = {
   en: {
     home: "Home", discover: "Discover", join: "Start Planning", services: "Book Services",
-    flash_sale: "🚀 FLASH SALE: UP TO 50% OFF FLIGHTS & HOTELS — CLICK HERE",
+    flash_sale: "",
     hero_badge: "✨ Your Personal AI Concierge", hero_title: "Travel With",
-    hero_desc: "Skip the endless searching. Tell our AI where you want to go, and instantly get the best prices on flights, hotels, and tours across 200+ providers.",
+    hero_desc: "Tell our AI assistant where you want to go. It looks for flights, hotels and tours and links you to our partners.",
     hero_btn_start: "Start Exploring", hero_btn_how: "See how it works",
     cheap_flights: "Flights", top_hotels: "Hotels", experiences: "Tours",
     cruises: "Cruises", car_rental: "Transfers", trains_buses: "Trains & Buses",
@@ -129,7 +135,7 @@ export const I18N = {
     itinerary_desc: "Your entire itinerary handled in one smart interface.",
     how_it_works: "How It Works",
     step1_title: "Tell Fastamor", step1_desc: "Just type or speak naturally. 'Find me a cheap flight to Paris next Friday.'",
-    step2_title: "AI Searches", step2_desc: "In seconds, we scan 200+ providers to find the hidden gems.",
+    step2_title: "AI Searches", step2_desc: "The assistant checks our partners’ offers.",
     step3_title: "Book Direct", step3_desc: "Click the links to book directly. Zero hidden fees from us.",
     placeholder: "Ask anything about your trip...",
     search_flights: "Search Flights", search_hotels: "Search Hotels", search_transfers: "Search Transfers",
@@ -144,9 +150,65 @@ export const I18N = {
     rights: "All rights reserved.", powered_by: "Powered by Travelpayouts",
     admin_password_prompt: "Enter Admin Password:", unauthorized: "Unauthorized Access"
   },
+  de: {
+    home: "Startseite",
+    discover: "Entdecken",
+    join: "Reise planen",
+    services: "Angebote",
+    flash_sale: "",
+    hero_badge: "KI-Reiseassistent",
+    hero_title: "Reisen mit",
+    hero_desc: "Sag unserem KI-Assistenten, wohin du willst. Er sucht Flüge, Hotels und Touren und verlinkt dich zu unseren Partnern.",
+    hero_btn_start: "Los geht’s",
+    hero_btn_how: "So funktioniert es",
+    cheap_flights: "Flüge",
+    top_hotels: "Hotels",
+    experiences: "Touren",
+    cruises: "Bootsausflüge",
+    car_rental: "Transfers",
+    trains_buses: "Bahn & Bus",
+    luxury_resorts: "Luxusresorts",
+    book_everything: "Alles für deine Reise.",
+    itinerary_desc: "Flug, Hotel, Transfer und Touren an einem Ort suchen.",
+    how_it_works: "So funktioniert es",
+    step1_title: "Sag es Fastamor",
+    step1_desc: "Schreib oder sprich ganz normal.",
+    step2_title: "Die KI sucht",
+    step2_desc: "Der Assistent fragt die Angebote unserer Partner ab.",
+    step3_title: "Beim Partner buchen",
+    step3_desc: "Über den Link buchst du direkt beim Partner.",
+    placeholder: "Frag etwas zu deiner Reise…",
+    search_flights: "Flüge suchen",
+    search_hotels: "Hotels suchen",
+    search_transfers: "Transfers suchen",
+    send: "Senden",
+    listening: "Ich höre zu…",
+    searching: "Suche läuft…",
+    results_for: "Ergebnisse für deine Anfrage",
+    explore: "Aktivitäten entdecken",
+    deals: "Angebote",
+    book_now: "Buchen",
+    trending: "Gerade gefragt",
+    results: "Die Ergebnisse erscheinen hier…",
+    top_picks: "Empfehlungen",
+    direct_links: "Buchungslinks",
+    best_match: "Passt am besten",
+    view_details: "Details ansehen",
+    price: "Preis",
+    about_us: "Über uns",
+    contact_us: "Kontakt",
+    privacy: "Datenschutz",
+    terms: "AGB",
+    language: "Sprache",
+    currency: "Währung",
+    rights: "Alle Rechte vorbehalten.",
+    powered_by: "Mit Travelpayouts",
+    admin_password_prompt: "Admin-Passwort:",
+    unauthorized: "Kein Zugriff",
+  },
   ar: {
     home: "الرئيسية", discover: "اكتشف", join: "ابدأ التخطيط", services: "خدمات الحجز",
-    flash_sale: "🚀 عرض حصري: خصم يصل إلى 50% على الرحلات والفنادق — اضغط هنا",
+    flash_sale: "",
     hero_badge: "✨ مساعدك الشخصي بالذكاء الاصطناعي", hero_title: "سافر مع",
     hero_desc: "توقف عن البحث الطويل. أخبر مساعدنا الذكي أين تريد الذهاب وستحصل فورا على أفضل الأسعار.",
     hero_btn_start: "ابدأ الاستكشاف", hero_btn_how: "شاهد كيف يعمل",
@@ -156,7 +218,7 @@ export const I18N = {
     itinerary_desc: "خطط لرحلتك بالكامل من خلال واجهة واحدة ذكية.",
     how_it_works: "كيف يعمل؟",
     step1_title: "تحدث مع فاستامور", step1_desc: "اكتب أو تحدث بشكل طبيعي.",
-    step2_title: "البحث الذكي", step2_desc: "في ثوانٍ، نقوم بمسح 200+ مزود خدمة.",
+    step2_title: "البحث الذكي", step2_desc: "يبحث المساعد في عروض شركائنا.",
     step3_title: "احجز مباشرة", step3_desc: "اضغط على الروابط للحجز مباشرة.",
     placeholder: "اسأل عن أي شيء يخص رحلتك...",
     search_flights: "البحث عن رحلات", search_hotels: "البحث عن فنادق", search_transfers: "البحث عن نقل",
@@ -173,7 +235,7 @@ export const I18N = {
   },
   fr: {
     home: "Accueil", discover: "Découvrir", join: "Commencer", services: "Services",
-    flash_sale: "🚀 VENTE FLASH : JUSQU'À 50% DE RÉDUCTION — CLIQUEZ ICI",
+    flash_sale: "",
     hero_badge: "✨ Votre Concierge IA Personnel", hero_title: "Voyagez avec",
     hero_desc: "Arrêtez de chercher. Dites à notre IA où vous voulez aller.",
     hero_btn_start: "Commencer", hero_btn_how: "Comment ça marche",
@@ -200,7 +262,7 @@ export const I18N = {
   },
   es: {
     home: "Inicio", discover: "Descubrir", join: "Empezar", services: "Servicios",
-    flash_sale: "🚀 VENTA FLASH: HASTA 50% DE DESCUENTO — CLIC AQUÍ",
+    flash_sale: "",
     hero_badge: "✨ Tu Conserje IA Personal", hero_title: "Viaja con",
     hero_desc: "Deja de buscar. Dile a nuestra IA a dónde quieres ir.",
     hero_btn_start: "Explorar", hero_btn_how: "Cómo funciona",

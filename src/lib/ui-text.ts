@@ -1,6 +1,6 @@
 // Small interface texts shared by the home, blog, article and destination pages.
 // t('key', lang) falls back to English.
-type Row = { en: string; ar: string; fr: string; es: string; de?: string };
+type Row = { en: string; ar: string; fr: string; es: string; de: string };
 
 const T = {
   magazine: { en: 'Magazine', ar: 'المجلة', fr: 'Magazine', es: 'Revista', de: 'Magazin' },
@@ -9,17 +9,35 @@ const T = {
   fastamorMagazine: { en: 'Fastamor Magazine', ar: 'مجلة فاستامور', fr: 'Magazine Fastamor', es: 'Revista Fastamor', de: 'Fastamor Magazin' },
   latestStories: { en: 'Latest stories', ar: 'أحدث المقالات', fr: 'Derniers articles', es: 'Últimos artículos', de: 'Neueste Artikel' },
   noStories: { en: 'No stories yet', ar: 'لا توجد مقالات بعد', fr: 'Pas encore d’articles', es: 'Todavía no hay artículos', de: 'Noch keine Artikel' },
-  topDestinations: { en: 'Top destinations', ar: 'وجهات مميزة', fr: 'Destinations phares', es: 'Destinos destacados' },
-  exploreWorld: { en: 'Explore the world', ar: 'اكتشف العالم', fr: 'Explorez le monde', es: 'Explora el mundo' },
-  curated: { en: 'Curated services', ar: 'خدمات مختارة', fr: 'Services sélectionnés', es: 'Servicios seleccionados' },
+  topDestinations: { en: 'Top destinations', ar: 'وجهات مميزة', fr: 'Destinations phares', es: 'Destinos destacados', de: 'Beliebte Reiseziele' },
+  exploreWorld: { en: 'Explore the world', ar: 'اكتشف العالم', fr: 'Explorez le monde', es: 'Explora el mundo', de: 'Entdecke die Welt' },
+  curated: { en: 'Curated services', ar: 'خدمات مختارة', fr: 'Services sélectionnés', es: 'Servicios seleccionados', de: 'Ausgewählte Angebote' },
   concierge: { en: 'AI travel concierge', ar: 'مساعد السفر الذكي', fr: 'Assistant de voyage IA', es: 'Asistente de viajes con IA', de: 'KI-Reiseassistent' },
   planWithAi: { en: 'Plan your trip with AI', ar: 'خطط لرحلتك بالذكاء الاصطناعي', fr: 'Préparez votre voyage avec l’IA', es: 'Planifica tu viaje con IA', de: 'Plane deine Reise mit KI' },
-  tellUs: { en: 'Tell us your destination and we’ll look for good fares right away.', ar: 'أخبرنا بوجهتك وسنبحث لك فوراً عن أسعار جيدة.', fr: 'Dites-nous où vous allez : nous cherchons tout de suite de bons tarifs.', es: 'Dinos tu destino y buscamos buenas tarifas al momento.' },
-  tagline: { en: 'The digital travel magazine with an AI assistant, for travellers everywhere.', ar: 'المجلة الرقمية للمسافرين حول العالم، مع مساعد سفر ذكي.', fr: 'Le magazine de voyage numérique, avec un assistant IA, pour les voyageurs du monde entier.', es: 'La revista digital de viajes, con asistente de IA, para viajeros de todo el mundo.' },
-  travelTips: { en: 'Travel tips', ar: 'نصائح السفر', fr: 'Conseils de voyage', es: 'Consejos de viaje' },
-  menu: { en: 'Menu', ar: 'القائمة', fr: 'Menu', es: 'Menú' },
-  language: { en: 'Language', ar: 'اللغة', fr: 'Langue', es: 'Idioma' },
+  tellUs: { en: 'Tell us your destination and we’ll look for good fares right away.', ar: 'أخبرنا بوجهتك وسنبحث لك فوراً عن أسعار جيدة.', fr: 'Dites-nous où vous allez : nous cherchons tout de suite de bons tarifs.', es: 'Dinos tu destino y buscamos buenas tarifas al momento.', de: 'Sag uns, wohin du willst, und wir suchen sofort nach guten Preisen.' },
+  tagline: { en: 'The digital travel magazine with an AI assistant, for travellers everywhere.', ar: 'المجلة الرقمية للمسافرين حول العالم، مع مساعد سفر ذكي.', fr: 'Le magazine de voyage numérique, avec un assistant IA, pour les voyageurs du monde entier.', es: 'La revista digital de viajes, con asistente de IA, para viajeros de todo el mundo.', de: 'Das digitale Reisemagazin mit KI-Assistent, für Reisende aus aller Welt.' },
+  travelTips: { en: 'Travel tips', ar: 'نصائح السفر', fr: 'Conseils de voyage', es: 'Consejos de viaje', de: 'Reisetipps' },
+  menu: { en: 'Menu', ar: 'القائمة', fr: 'Menu', es: 'Menú', de: 'Menü' },
+  language: { en: 'Language', ar: 'اللغة', fr: 'Langue', es: 'Idioma', de: 'Sprache' },
   rights: { en: 'All rights reserved.', ar: 'جميع الحقوق محفوظة.', fr: 'Tous droits réservés.', es: 'Todos los derechos reservados.', de: 'Alle Rechte vorbehalten.' },
+
+  flightRoutes: { en: 'Flight routes', ar: 'خطوط الطيران', fr: 'Lignes aériennes', es: 'Rutas de vuelo', de: 'Flugstrecken' },
+  information: { en: 'Information', ar: 'معلومات', fr: 'Informations', es: 'Información', de: 'Informationen' },
+  carBar: { en: 'New: Fastamor Car, compare car rental worldwide', ar: 'جديد: فاستامور كار، قارن أسعار كراء السيارات حول العالم', fr: 'Nouveau : Fastamor Car, comparez la location de voiture dans le monde', es: 'Nuevo: Fastamor Car, compara el alquiler de coches en todo el mundo', de: 'Neu: Fastamor Car, Mietwagen weltweit vergleichen' },
+  freeNote: { en: 'Fastamor is free to use: we may earn a commission from partners when you book, at no extra cost to you.', ar: 'فاستامور مجاني للمسافرين: قد نحصل على عمولة من شركائنا عند الحجز، دون أي تكلفة إضافية عليك.', fr: 'Fastamor est gratuit : nous pouvons percevoir une commission de nos partenaires quand vous réservez, sans coût supplémentaire pour vous.', es: 'Fastamor es gratis: podemos recibir una comisión de nuestros socios cuando reservas, sin coste adicional para ti.', de: 'Fastamor ist kostenlos. Einige Links sind Partnerlinks (Werbung): Wenn du darüber buchst, erhalten wir eventuell eine Provision. Für dich ändert sich der Preis nicht.' },
+
+  // Full-screen assistant
+  whereTo: { en: 'Where would you like to travel?', ar: 'إلى أين تريد السفر؟', fr: 'Où souhaitez-vous voyager ?', es: '¿Adónde quieres viajar?', de: 'Wohin möchtest du reisen?' },
+  bookLabel: { en: 'Book', ar: 'احجز', fr: 'Réserver', es: 'Reservar', de: 'Buchen' },
+  direct: { en: 'Direct', ar: 'مباشر', fr: 'Direct', es: 'Directo', de: 'Direktflug' },
+  partnerOffers: { en: 'Partner links', ar: 'روابط الشركاء', fr: 'Liens partenaires', es: 'Enlaces de socios', de: 'Partnerlinks (Werbung)' },
+  searching: { en: 'Searching…', ar: 'جارٍ البحث…', fr: 'Recherche…', es: 'Buscando…', de: 'Suche läuft…' },
+  assistantTitle: { en: 'Your travel assistant', ar: 'مساعدك للسفر', fr: 'Votre assistant de voyage', es: 'Tu asistente de viajes', de: 'Dein Reiseassistent' },
+  assistantIntro: { en: 'Tell me where and when you want to go. I look for fares and link to our partners, where you book.', ar: 'أخبرني إلى أين ومتى تريد السفر. أبحث لك عن الأسعار وأوجهك إلى شركائنا حيث تُكمل الحجز.', fr: 'Dites-moi où et quand vous partez. Je cherche des tarifs et vous oriente vers nos partenaires, où vous réservez.', es: 'Dime adónde y cuándo quieres ir. Busco tarifas y te enlazo con nuestros socios, donde haces la reserva.', de: 'Sag mir, wohin und wann du reisen willst. Ich suche Preise und verlinke unsere Partner, bei denen du buchst.' },
+  goodToKnow: { en: 'Good to know', ar: 'معلومات مفيدة', fr: 'Bon à savoir', es: 'Conviene saber', de: 'Gut zu wissen' },
+  know1: { en: 'Prices come from partners and can change', ar: 'الأسعار من الشركاء وقد تتغير', fr: 'Les prix viennent des partenaires et peuvent changer', es: 'Los precios son de los socios y pueden cambiar', de: 'Preise stammen von Partnern und können sich ändern' },
+  know2: { en: 'You book and pay on the partner’s site', ar: 'الحجز والدفع في موقع الشريك', fr: 'Vous réservez et payez sur le site du partenaire', es: 'Reservas y pagas en la web del socio', de: 'Du buchst und bezahlst beim Partner' },
+  know3: { en: 'AI can make mistakes: check dates and rules', ar: 'قد يخطئ الذكاء الاصطناعي: تحقق من التواريخ والشروط', fr: 'L’IA peut se tromper : vérifiez dates et conditions', es: 'La IA puede equivocarse: comprueba fechas y condiciones', de: 'KI kann Fehler machen: Prüfe Daten und Bedingungen' },
 
   // Article and blog pages
   loading: { en: 'Loading…', ar: 'جارٍ التحميل…', fr: 'Chargement…', es: 'Cargando…', de: 'Wird geladen…' },
@@ -44,16 +62,16 @@ const T = {
   home: { en: 'Home', ar: 'الرئيسية', fr: 'Accueil', es: 'Inicio', de: 'Startseite' },
 
   // Destination page
-  back: { en: 'Back', ar: 'رجوع', fr: 'Retour', es: 'Volver' },
-  destNotFound: { en: 'Destination not found', ar: 'الوجهة غير موجودة', fr: 'Destination introuvable', es: 'Destino no encontrado' },
-  attractions: { en: 'Top attractions', ar: 'أبرز المعالم', fr: 'Incontournables', es: 'Imprescindibles' },
-  quickInfo: { en: 'Quick info', ar: 'معلومات سريعة', fr: 'En bref', es: 'Datos rápidos' },
-  bestTime: { en: 'Best time to visit', ar: 'أفضل وقت للزيارة', fr: 'Meilleure période', es: 'Mejor época para ir' },
-  currency: { en: 'Currency', ar: 'العملة', fr: 'Monnaie', es: 'Moneda' },
-  viaAviasales: { en: 'Compare fares on Aviasales', ar: 'قارن الأسعار على Aviasales', fr: 'Comparez les tarifs sur Aviasales', es: 'Compara tarifas en Aviasales' },
-  compareHotels: { en: 'Compare hotel and apartment prices across sites', ar: 'قارن أسعار الفنادق والشقق بين المواقع', fr: 'Comparez hôtels et appartements sur plusieurs sites', es: 'Compara hoteles y apartamentos en varios sitios' },
-  chatWith: { en: 'Chat with Fastamor', ar: 'تحدث مع فاستامور', fr: 'Parler à Fastamor', es: 'Hablar con Fastamor' },
-  travelGuide: { en: 'Travel Guide', ar: 'دليل السفر', fr: 'Guide de voyage', es: 'Guía de viaje' },
+  back: { en: 'Back', ar: 'رجوع', fr: 'Retour', es: 'Volver', de: 'Zurück' },
+  destNotFound: { en: 'Destination not found', ar: 'الوجهة غير موجودة', fr: 'Destination introuvable', es: 'Destino no encontrado', de: 'Reiseziel nicht gefunden' },
+  attractions: { en: 'Top attractions', ar: 'أبرز المعالم', fr: 'Incontournables', es: 'Imprescindibles', de: 'Sehenswürdigkeiten' },
+  quickInfo: { en: 'Quick info', ar: 'معلومات سريعة', fr: 'En bref', es: 'Datos rápidos', de: 'Auf einen Blick' },
+  bestTime: { en: 'Best time to visit', ar: 'أفضل وقت للزيارة', fr: 'Meilleure période', es: 'Mejor época para ir', de: 'Beste Reisezeit' },
+  currency: { en: 'Currency', ar: 'العملة', fr: 'Monnaie', es: 'Moneda', de: 'Währung' },
+  viaAviasales: { en: 'Compare fares on Aviasales', ar: 'قارن الأسعار على Aviasales', fr: 'Comparez les tarifs sur Aviasales', es: 'Compara tarifas en Aviasales', de: 'Preise bei Aviasales vergleichen' },
+  compareHotels: { en: 'Compare hotel and apartment prices across sites', ar: 'قارن أسعار الفنادق والشقق بين المواقع', fr: 'Comparez hôtels et appartements sur plusieurs sites', es: 'Compara hoteles y apartamentos en varios sitios', de: 'Hotels und Apartments auf mehreren Portalen vergleichen' },
+  chatWith: { en: 'Chat with Fastamor', ar: 'تحدث مع فاستامور', fr: 'Parler à Fastamor', es: 'Hablar con Fastamor', de: 'Mit Fastamor chatten' },
+  travelGuide: { en: 'Travel Guide', ar: 'دليل السفر', fr: 'Guide de voyage', es: 'Guía de viaje', de: 'Reiseführer' },
 } satisfies Record<string, Row>;
 
 export const ui = (key: keyof typeof T, lang: string): string => {
@@ -87,3 +105,7 @@ export function shortDay(day: string | undefined, lang: string): string {
   if (!day || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return '';
   return new Intl.DateTimeFormat(LOCALE[lang] || 'en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(`${day}T12:00:00Z`));
 }
+
+/** 23 € / $23, as written in the page's language. */
+export const money = (amount: number, currency: string, lang: string): string =>
+  new Intl.NumberFormat(LOCALE[lang] || 'en-GB', { style: 'currency', currency: (currency || 'USD').toUpperCase(), currencyDisplay: 'narrowSymbol', maximumFractionDigits: 0 }).format(amount);

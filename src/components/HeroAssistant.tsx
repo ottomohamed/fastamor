@@ -4,10 +4,10 @@ import { localizedPath, isLang } from '@/lib/i18n-url';
 import { useVoice } from '@/hooks/use-voice';
 import { useFastamorChat, detectService } from '@/hooks/use-fastamor-chat';
 import { trackClick, aff, sid } from '@/lib/tracking';
-import { shortDay } from '@/lib/ui-text';
+import { money, shortDay } from '@/lib/ui-text';
 import { TripKit } from './TripKit';
 
-type L = 'en' | 'ar' | 'fr' | 'es';
+type L = 'en' | 'ar' | 'fr' | 'es' | 'de';
 
 const COPY: Record<L, {
   h1: string; sub: string; placeholder: string; send: string; full: string; reset: string;
@@ -63,6 +63,18 @@ const COPY: Record<L, {
     carLink: '¿Necesitas coche al llegar? Compara en Fastamor Car', mic: 'Haz tu pregunta en voz alta', micStop: 'Dejar de escuchar', listening: 'Te escucho… habla ahora', voiceOn: 'Leer las respuestas en voz alta', voiceOff: 'Dejar de leer las respuestas',
     micDenied: 'El acceso al micrófono está bloqueado. Permítelo en los ajustes del navegador y vuelve a intentarlo.', noSpeech: 'No he oído nada. Toca el micrófono y habla.',
   },
+  de: {
+    h1: 'Sag mir, wohin du reist.',
+    sub: 'Schreib einfach drauflos. Fastamor findet Flug, Fähre, Hotel und den Transfer vom Flughafen.',
+    placeholder: 'z. B. Frankfurt nach Marrakesch im März', send: 'Suchen', full: 'Vollbild', reset: 'Neue Reise',
+    passenger: 'Passagier', from: 'Deine Reise', boarding: 'Bordkarte', anywhere: 'Irgendwohin', stubTitle: 'Ergebnisse', stubEmpty: 'Preise und Buchungslinks erscheinen hier, sobald ich sie gefunden habe.',
+    typing: 'Ich suche passende Angebote…', book: 'Buchen', open: 'Öffnen', disclosure: 'Preise können sich ändern. Partnerlinks (Werbung): Fastamor erhält eventuell eine Provision, für dich ändert sich der Preis nicht.',
+    chips: ['Flug von Frankfurt nach Marrakesch im März', 'Wochenende in Lissabon zu zweit', 'Mietwagen auf Mallorca für eine Woche', 'eSIM für 10 Tage Japan'],
+    tabs: { flight: 'Flüge', hotel: 'Hotels', ferry: 'Fähren', taxi: 'Transfers', experience: 'Touren', esim: 'eSIM' },
+    direct: 'Direktflug', stops: n => `${n} Zwischenstopp(s)`,
+    carLink: 'Brauchst du vor Ort ein Auto? Vergleiche Mietwagen mit Fastamor Car', mic: 'Frage einsprechen', micStop: 'Aufnahme beenden', listening: 'Ich höre zu… sprich jetzt', voiceOn: 'Antworten vorlesen', voiceOff: 'Antworten nicht mehr vorlesen',
+    micDenied: 'Der Zugriff auf das Mikrofon ist blockiert. Erlaube ihn in den Browsereinstellungen und versuche es erneut.', noSpeech: 'Ich habe nichts gehört. Tippe auf das Mikrofon und sprich.',
+  },
 };
 
 const AIRLINES: Record<string, string> = { AT: 'Royal Air Maroc', '3O': 'Air Arabia', TO: 'Transavia', HV: 'Transavia', FR: 'Ryanair', U2: 'easyJet', EC: 'easyJet',
@@ -84,7 +96,7 @@ const ZELLIGE =
   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.2'%3E%3Cpath d='M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z'/%3E%3Crect x='17' y='17' width='30' height='30' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E\")";
 
 export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (svc?: string) => void }) {
-  const l = (['en', 'ar', 'fr', 'es'].includes(lang) ? lang : 'en') as L;
+  const l = (['en', 'ar', 'fr', 'es', 'de'].includes(lang) ? lang : 'en') as L;
   const c = COPY[l];
   const isRtl = l === 'ar';
   const [service, setService] = useState<string>('flight');
@@ -295,7 +307,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                       </div>
                     </div>
                     <div className="text-end">
-                      <div className="font-extrabold text-[17px]">{Math.round(f.price)} {f.currency === 'USD' || f.currency === 'usd' ? '$' : f.currency}</div>
+                      <div className="font-extrabold text-[17px]">{money(f.price, f.currency, l)}</div>
                       <a href={aff(f.booking_url, sid('home', 'ai-flight', l))} target="_blank" rel="nofollow sponsored noopener" onClick={() => trackClick(f.booking_url)}
                         className="text-sm font-extrabold text-[#3550C8] hover:underline">{c.book}</a>
                     </div>

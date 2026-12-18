@@ -1,4 +1,5 @@
 import { useState, useCallback, useRef } from 'react';
+import { money } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { toAffiliateLink } from '@/lib/convertLinks';
 import { buildFerryBookingLink, isValidRoute, formatFerrySummary } from '@/lib/ferryBooking';
@@ -128,18 +129,20 @@ function buildFerryLink(from: string, to: string, date: string): string {
 }
 
 
-type Copy = { ferry: string; bus: (a: string, b: string, d: string) => string; found: (p: number) => string; error: string };
+type Copy = { ferry: string; bus: (a: string, b: string, d: string) => string; found: (p: string) => string; error: string };
 const CHAT: Record<string, Copy> = {
-  en: { ferry: "⛴️ Here is your ferry booking link", bus: (a, b, d) => `🚌 Buses from ${a} to ${b} on ${d}. See times and prices with the link below.`, found: p => `✈️ I found flights from ${p}$. Check the date on each one.`, error: "Connection problem. Please try again." },
-  ar: { ferry: "⛴️ إليك رابط حجز الباخرة", bus: (a, b, d) => `🚌 حافلات من ${a} إلى ${b} يوم ${d}. اطّلع على المواعيد والأسعار من الرابط أدناه.`, found: p => `✈️ وجدت رحلات تبدأ من ${p}$. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
-  fr: { ferry: "⛴️ Voici votre lien de réservation de ferry", bus: (a, b, d) => `🚌 Bus de ${a} à ${b} le ${d}. Voyez horaires et prix avec le lien ci-dessous.`, found: p => `✈️ J’ai trouvé des vols dès ${p} $. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
-  es: { ferry: "⛴️ Aquí tienes el enlace para reservar el ferri", bus: (a, b, d) => `🚌 Autobuses de ${a} a ${b} el ${d}. Consulta horarios y precios en el enlace de abajo.`, found: p => `✈️ He encontrado vuelos desde ${p} $. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
+  en: { ferry: "⛴️ Here is your ferry booking link", bus: (a, b, d) => `🚌 Buses from ${a} to ${b} on ${d}. See times and prices with the link below.`, found: p => `✈️ I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
+  ar: { ferry: "⛴️ إليك رابط حجز الباخرة", bus: (a, b, d) => `🚌 حافلات من ${a} إلى ${b} يوم ${d}. اطّلع على المواعيد والأسعار من الرابط أدناه.`, found: p => `✈️ وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
+  fr: { ferry: "⛴️ Voici votre lien de réservation de ferry", bus: (a, b, d) => `🚌 Bus de ${a} à ${b} le ${d}. Voyez horaires et prix avec le lien ci-dessous.`, found: p => `✈️ J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
+  es: { ferry: "⛴️ Aquí tienes el enlace para reservar el ferri", bus: (a, b, d) => `🚌 Autobuses de ${a} a ${b} el ${d}. Consulta horarios y precios en el enlace de abajo.`, found: p => `✈️ He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
+  de: { ferry: "⛴️ Hier ist dein Link zur Fährbuchung", bus: (a, b, d) => `🚌 Busse von ${a} nach ${b} am ${d}. Zeiten und Preise findest du über den Link unten.`, found: p => `✈️ Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
 };
 
 // Descriptions of the partner links, by their English text.
 const LINK_DESC: Record<string, Record<string, string>> = {
   ar: { "Hotels and apartments, best price across sites": "فنادق وشقق من عدة مواقع", "Pre-booked airport transfers": "نقل من المطار بحجز مسبق", "Airport pickup with a local driver": "استقبال في المطار مع سائق محلي", "Compare car hire": "قارن كراء السيارات", "Tours & experiences": "جولات وأنشطة", "Museums & attractions": "متاحف ومعالم", "Transfers from the station or airport": "نقل من المحطة أو المطار", "Boat trips and day cruises": "رحلات بحرية", "eSIM for travelers": "شريحة eSIM للمسافرين", "Flight compensation": "تعويض عن الرحلات", "Get your refund": "استرجع حقك", "Search all airlines": "ابحث في كل شركات الطيران" },
   fr: { "Hotels and apartments, best price across sites": "Hôtels et appartements sur plusieurs sites", "Pre-booked airport transfers": "Transferts aéroport réservés à l’avance", "Airport pickup with a local driver": "Accueil à l’aéroport par un chauffeur local", "Compare car hire": "Comparez la location de voiture", "Tours & experiences": "Visites et activités", "Museums & attractions": "Musées et monuments", "Transfers from the station or airport": "Transferts depuis la gare ou l’aéroport", "Boat trips and day cruises": "Sorties en bateau", "eSIM for travelers": "eSIM pour voyageurs", "Flight compensation": "Indemnisation de vol", "Get your refund": "Obtenez votre indemnisation", "Search all airlines": "Toutes les compagnies" },
+  de: { "Hotels and apartments, best price across sites": "Hotels und Apartments auf mehreren Portalen", "Pre-booked airport transfers": "Flughafentransfer vorab buchen", "Airport pickup with a local driver": "Abholung am Flughafen mit lokalem Fahrer", "Compare car hire": "Mietwagen vergleichen", "Tours & experiences": "Touren und Aktivitäten", "Museums & attractions": "Museen und Sehenswürdigkeiten", "Transfers from the station or airport": "Transfer ab Bahnhof oder Flughafen", "Boat trips and day cruises": "Bootsausflüge", "eSIM for travelers": "eSIM für Reisende", "Flight compensation": "Entschädigung bei Flugproblemen", "Get your refund": "Entschädigung einfordern", "Search all airlines": "Flüge aller Airlines suchen" },
   es: { "Hotels and apartments, best price across sites": "Hoteles y apartamentos en varios sitios", "Pre-booked airport transfers": "Traslados al aeropuerto con reserva", "Airport pickup with a local driver": "Recogida en el aeropuerto con conductor local", "Compare car hire": "Compara alquiler de coches", "Tours & experiences": "Tours y experiencias", "Museums & attractions": "Museos y monumentos", "Transfers from the station or airport": "Traslados desde la estación o el aeropuerto", "Boat trips and day cruises": "Paseos en barco", "eSIM for travelers": "eSIM para viajeros", "Flight compensation": "Compensación por vuelos", "Get your refund": "Reclama tu dinero", "Search all airlines": "Busca en todas las aerolíneas" },
 };
 
@@ -160,7 +163,7 @@ export function useFastamorChat(service: string, lang: string) {
       const response = await fetch("/api/flights/search", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ origin, destination, date }),
+        body: JSON.stringify({ origin, destination, date, currency: ['de', 'fr', 'es'].includes(lang) ? 'eur' : 'usd' }),
       });
       const data = await response.json();
       return { flights: data.flights || [], hasDirectFlights: data.has_direct || false, fallbackUrl: data.fallback_url };
@@ -277,7 +280,7 @@ export function useFastamorChat(service: string, lang: string) {
                 setHasResults(true);
                 trackSearch();
                 const cheapest = Math.round(Math.min(...flights.map((f: FlightResult) => f.price)));
-                const confirmMsg = say.found(cheapest);
+                const confirmMsg = say.found(money(cheapest, flights[0].currency, lang));
                 messagesRef.current = [...withReply, { role: "assistant", content: confirmMsg }];
                 setMessages([...messagesRef.current]);
               } else {
@@ -285,7 +288,7 @@ export function useFastamorChat(service: string, lang: string) {
                 setFlightResults([]);
                 setDynamicLinks([{ name: "Aviasales", desc: `${searchData.origin} → ${searchData.destination}`, url: searchUrl, icon: "✈️" }]);
                 setHasResults(true);
-                const noMsg = lang === "ar" ? "اطّلع على الأسعار الحالية لهذه الرحلة مباشرة على Aviasales." : lang === "fr" ? "Voyez les prix actuels de ce trajet directement sur Aviasales." : lang === "es" ? "Consulta los precios actuales de este trayecto directamente en Aviasales." : "See live prices for this route on Aviasales.";
+                const noMsg = lang === "ar" ? "اطّلع على الأسعار الحالية لهذه الرحلة مباشرة على Aviasales." : lang === "fr" ? "Voyez les prix actuels de ce trajet directement sur Aviasales." : lang === "es" ? "Consulta los precios actuales de este trayecto directamente en Aviasales." : lang === "de" ? "Aktuelle Preise für diese Strecke siehst du direkt bei Aviasales." : "See live prices for this route on Aviasales.";
                 messagesRef.current = [...withReply, { role: "assistant", content: noMsg }];
                 setMessages([...messagesRef.current]);
               }

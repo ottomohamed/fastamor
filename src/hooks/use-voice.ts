@@ -3,13 +3,14 @@
 // be swapped for a server-side speech service without touching the UI.
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const RECOGNITION_LANG: Record<string, string> = { ar: 'ar-MA', fr: 'fr-FR', en: 'en-US', es: 'es-ES' };
+const RECOGNITION_LANG: Record<string, string> = { ar: 'ar-MA', fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE' };
 // Voices to try, most preferred first, per language.
 const VOICE_LANGS: Record<string, string[]> = {
   ar: ['ar-MA', 'ar-SA', 'ar-EG', 'ar'],
   fr: ['fr-FR', 'fr-CA', 'fr'],
   en: ['en-GB', 'en-US', 'en'],
   es: ['es-ES', 'es-MX', 'es-US', 'es'],
+  de: ['de-DE', 'de-AT', 'de'],
 };
 
 type SR = {

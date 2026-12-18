@@ -30,6 +30,7 @@ export default async function handler(req, res) {
     const destination = String(req.body?.destination || '').trim().toUpperCase();
     // date: YYYY-MM-DD (a precise day), YYYY-MM (any day that month) or empty (any upcoming day)
     const raw = typeof req.body?.date === 'string' ? req.body.date.trim() : '';
+    const currency = req.body?.currency === 'eur' ? 'eur' : 'usd';
     const today = new Date().toISOString().substring(0, 10);
     const date = /^\d{4}-\d{2}(-\d{2})?$/.test(raw) && raw >= today.substring(0, raw.length) ? raw : '';
     const exactDay = date.length === 10 ? date : '';
@@ -38,7 +39,7 @@ export default async function handler(req, res) {
     if (!origin || !destination) return res.status(400).json({ error: 'origin and destination required', flights: [] });
 
     const month = date.substring(0, 7);
-    const url = `https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=${origin}&destination=${destination}${month ? `&departure_at=${month}` : ''}&currency=usd&limit=50&token=${TOKEN}`;
+    const url = `https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=${origin}&destination=${destination}${month ? `&departure_at=${month}` : ''}&currency=${currency}&limit=50&token=${TOKEN}`;
 
     const response = await fetch(url);
     const data = await response.json();
@@ -113,7 +114,7 @@ export default async function handler(req, res) {
         stops: flight.transfers === 0 ? 'Direct' : `${flight.transfers} stop${flight.transfers > 1 ? 's' : ''}`,
         stops_count: flight.transfers || 0,
         price: flight.price,
-        currency: 'USD',
+        currency: currency.toUpperCase(),
         booking_url: bookingUrl,
         gate: flight.destination_airport || destination,
         is_direct: flight.transfers === 0,

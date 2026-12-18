@@ -4,7 +4,7 @@ import { getSystemPrompt } from './_lib/prompt.js';
 const MODEL = 'claude-haiku-4-5-20251001';
 const MAX_MESSAGES = 20;
 const MAX_CHARS_PER_MESSAGE = 2000;
-const ALLOWED_LANGS = ['en', 'ar', 'fr', 'es'];
+const ALLOWED_LANGS = ['en', 'ar', 'fr', 'es', 'de'];
 
 export default async function handler(req, res) {
   if (applyCors(req, res)) return;

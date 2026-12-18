@@ -42,9 +42,9 @@ interface Article {
 /** Field in the page's language, or English when it is missing. */
 const pick = (row: any, field: string, lang: string): string => row[`${field}_${lang}`] || row[`${field}_en`] || '';
 
-const FLY = { en: (c: string) => `Flights to ${c}`, ar: (c: string) => `رحلات إلى ${c}`, fr: (c: string) => `Vols : ${c}`, es: (c: string) => `Vuelos a ${c}` };
-const HOTELS = { en: (c: string) => `Hotels in ${c}`, ar: (c: string) => `فنادق في ${c}`, fr: (c: string) => `Hôtels : ${c}`, es: (c: string) => `Hoteles en ${c}` };
-const ARTICLES_ABOUT = { en: (c: string) => `Articles about ${c}`, ar: (c: string) => `مقالات عن ${c}`, fr: (c: string) => `Articles : ${c}`, es: (c: string) => `Artículos sobre ${c}` };
+const FLY = { en: (c: string) => `Flights to ${c}`, ar: (c: string) => `رحلات إلى ${c}`, fr: (c: string) => `Vols : ${c}`, es: (c: string) => `Vuelos a ${c}`, de: (c: string) => `Flüge: ${c}` };
+const HOTELS = { en: (c: string) => `Hotels in ${c}`, ar: (c: string) => `فنادق في ${c}`, fr: (c: string) => `Hôtels : ${c}`, es: (c: string) => `Hoteles en ${c}`, de: (c: string) => `Hotels: ${c}` };
+const ARTICLES_ABOUT = { en: (c: string) => `Articles about ${c}`, ar: (c: string) => `مقالات عن ${c}`, fr: (c: string) => `Articles : ${c}`, es: (c: string) => `Artículos sobre ${c}`, de: (c: string) => `Artikel: ${c}` };
 
 export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: string; lang?: Lang }) {
   const [, setLocation] = useLocation();
@@ -81,7 +81,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
       setDestination(localizeDest(dest));
       const { data: arts } = await supabase
         .from('articles')
-        .select('id,slug,title_ar,title_en,title_fr,title_es,featured_image,category')
+        .select('id,slug,title_ar,title_en,title_fr,title_es,title_de,featured_image,category')
         .eq('destination_id', dest.id)
         .eq('status', 'published')
         .limit(6);

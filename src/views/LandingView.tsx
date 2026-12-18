@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'wouter';
-import { localizedPath, isLang } from '@/lib/i18n-url';
+import { LANGS, localizedPath, isLang } from '@/lib/i18n-url';
 
 import { I18N, PARTNERS } from '@/lib/data';
 import { trackClick } from '@/lib/tracking';
@@ -71,9 +71,9 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
   const loadContent = async () => {
     setLoadingContent(true);
     const [articlesRes, destinationsRes, settingsRes] = await Promise.all([
-      supabase.from('articles').select('id,slug,title_ar,title_en,title_fr,title_es,excerpt_ar,excerpt_en,excerpt_fr,excerpt_es,category,featured_image,views,published_at')
+      supabase.from('articles').select('id,slug,title_ar,title_en,title_fr,title_es,title_de,excerpt_ar,excerpt_en,excerpt_fr,excerpt_es,excerpt_de,category,featured_image,views,published_at')
         .eq('status', 'published').order('published_at', { ascending: false }).limit(6),
-      supabase.from('destinations').select('id,slug,name_ar,name_en,name_fr,name_es,country_ar,country_en,country_fr,country_es,image_url,rating')
+      supabase.from('destinations').select('id,slug,name_ar,name_en,name_fr,name_es,name_de,country_ar,country_en,country_fr,country_es,country_de,image_url,rating')
         .eq('status', 'published').order('rating', { ascending: false }).limit(24),
       supabase.from('settings').select('*').eq('id', 'site').single(),
     ]);
@@ -96,7 +96,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
 
       {/* ── Announcement: factual, no hype */}
       <a href={L('/car')} className="block bg-[#14204A] text-white text-center py-2.5 px-4 text-sm font-semibold hover:bg-[#3550C8] transition-colors">
-        {({ ar: 'جديد: فاستامور كار، قارن أسعار كراء السيارات حول العالم', fr: 'Nouveau : Fastamor Car, comparez la location de voiture dans le monde', es: 'Nuevo: Fastamor Car, compara el alquiler de coches en todo el mundo' } as Record<string, string>)[lang] || 'New: Fastamor Car, compare car rental worldwide'}
+        {ui('carBar', lang)}
       </a>
 
       {/* ── Navbar */}
@@ -125,7 +125,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
           </div>
           <div className="flex items-center gap-4">
             <div className="hidden sm:flex bg-[#f5f2e9] rounded-full p-1 border border-[#E1E4F0]/20">
-              {['en','ar','fr','es'].map(l => (
+              {LANGS.map(l => (
                 <button key={l} onClick={() => setLang(l)}
                   className={`px-3 py-1 text-xs font-black rounded-full transition-all ${lang === l ? 'bg-[#3550C8] text-white shadow' : 'text-[#353D5C] hover:text-[#3550C8]'}`}>
                   {l}
@@ -149,7 +149,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
             <ul className="flex flex-col">
               {[
                 { href: L('/blog'), label: ui('magazine', lang), spa: true },
-                { href: L('/flights'), label: ({ ar: 'خطوط الطيران', fr: 'Lignes aériennes', es: 'Rutas de vuelo' } as Record<string, string>)[lang] || 'Flight routes' },
+                { href: L('/flights'), label: ui('flightRoutes', lang) },
                 { href: L('/car'), label: 'Fastamor Car' },
               ].map(item => (
                 <li key={item.href}>
@@ -160,10 +160,10 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
               ))}
             </ul>
             <div className="mt-3 flex gap-2" role="group" aria-label={ui('language', lang)}>
-              {(['en', 'ar', 'fr', 'es'] as const).map(l => (
+              {LANGS.map(l => (
                 <a key={l} href={localizedPath('/', l)} hrefLang={l} lang={l}
                   className={`flex-1 grid place-items-center min-h-12 rounded-xl text-sm font-bold ${lang === l ? 'bg-[#3550C8] text-white' : 'bg-[#EEF0F8] text-[#14204A]'}`}>
-                  {{ en: 'English', ar: 'العربية', fr: 'Français', es: 'Español' }[l]}
+                  {{ en: 'English', ar: 'العربية', fr: 'Français', es: 'Español', de: 'Deutsch' }[l]}
                 </a>
               ))}
             </div>
@@ -425,7 +425,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
               </ul>
             </div>
             <div>
-              <h3 className="text-white font-bold mb-5 text-sm">{({ ar: 'معلومات', fr: 'Informations', es: 'Información' } as Record<string, string>)[lang] || 'Information'}</h3>
+              <h3 className="text-white font-bold mb-5 text-sm">{ui('information', lang)}</h3>
               <ul className="space-y-3">
                 <li><Link href={L('/privacy')} className="text-sm hover:text-[#F2A93B] transition-colors">{t.privacy || 'Privacy Policy'}</Link></li>
                 <li><a href="mailto:contact@fastamor.com" className="text-sm hover:text-[#F2A93B] transition-colors">{t.contact_us || 'Contact Us'}</a></li>
@@ -437,7 +437,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
               © 2026 Fastamor. {t.rights || 'All Rights Reserved.'}
             </p>
             <p className="text-sm text-white/70 max-w-xl">
-              {({ ar: 'فاستامور مجاني للمسافرين: قد نحصل على عمولة من شركائنا عند الحجز، دون أي تكلفة إضافية عليك.', fr: 'Fastamor est gratuit : nous pouvons percevoir une commission de nos partenaires quand vous réservez, sans coût supplémentaire pour vous.', es: 'Fastamor es gratis: podemos recibir una comisión de nuestros socios cuando reservas, sin coste adicional para ti.' } as Record<string, string>)[lang] || 'Fastamor is free to use: we may earn a commission from partners when you book, at no extra cost to you.'}
+              {ui('freeNote', lang)}
             </p>
           </div>
         </div>
