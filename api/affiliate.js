@@ -10,7 +10,7 @@ const TRS = process.env.TRAVELPAYOUTS_TRS || '514622';
 //   (rewritten to /api/affiliate?p=:partner)
 // Asks the Travelpayouts Links API for a partner link carrying our SubID, so each
 // click is attributed to the page/feature that produced it (Reports -> group by
-// SubID). Links are cached in memory and the 302 at the edge; if the API is
+// SubID). Links are cached in memory; if the API is
 // unavailable we fall back to the plain short link, so the user never hits an error.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -39,9 +39,30 @@ async function partnerLink(partner, subid, to) {
   return url;
 }
 
+// Robots followed these links by the hundred although robots.txt forbids it, and each visit
+// counted as a click in the partner reports. Robots that say so get no partner link.
+const BOT = /(?<!cu)bot|crawl|spider|slurp|scrap|preview|facebookexternalhit|meta-external|headless|lighthouse|python|curl|wget|okhttp|axios|node-fetch|undici|go-http|java\/|libwww|httpclient|scrapy|ahrefs|semrush|bytespider|claude-|perplexity-|chatgpt-/i;
+
+/** 'bot', 'unsure' (claims to be a browser but lacks what browsers send) or 'person'. */
+export function visitor(h = {}) {
+  const ua = String(h['user-agent'] || '');
+  if (!/^mozilla\//i.test(ua) || BOT.test(ua)) return 'bot';
+  return h['sec-fetch-mode'] === 'navigate' && h['accept-language'] ? 'person' : 'unsure';
+}
+
 async function go(req, res) {
   const partner = String(req.query.p || '').toLowerCase();
   if (!Object.hasOwn(PARTNERS, partner)) return res.status(404).end();
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+  // The answer depends on who asks, so it is never shared from the cache.
+  res.setHeader('Cache-Control', 'private, no-store');
+  const who = visitor(req.headers);
+  if (who === 'bot') return res.status(403).send('Partner links are for people only.');
+  // Older browsers land here too: a script sends them on at once, a simple robot stops.
+  if (who === 'unsure' && req.query.c !== '1') {
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    return res.status(200).send('<!doctype html><meta name="viewport" content="width=device-width"><title>Fastamor</title><p>Fastamor…</p><script>var u=new URL(location.href);u.searchParams.set("c","1");location.replace(u)</script>');
+  }
   const subid = String(req.query.s || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 60);
   // Deep links are only allowed on the partner's own domain.
   let to = '';
@@ -55,8 +76,6 @@ async function go(req, res) {
   let target = PARTNERS[partner].short;
   try { target = await partnerLink(partner, subid, to); } catch {}
   if (req.query.debug === '1' && process.env.VERCEL_ENV === 'preview') return res.json({ partner, subid, to, target });
-  res.setHeader('Cache-Control', 'public, s-maxage=86400, max-age=0');
-  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   return res.redirect(302, target);
 }
 

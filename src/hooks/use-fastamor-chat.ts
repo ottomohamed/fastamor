@@ -2,6 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import { money, longDate } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { ferrySearch, plain } from '@/lib/ferries';
+import { cityCode, knownCity } from '@/lib/cities';
 import { groundSearch, tripFromTag, landNotice, replyLang, askCities, complete } from '@/lib/ground';
 
 export type Message = { role: 'user' | 'assistant'; content: string; };
@@ -15,56 +16,6 @@ export type FlightResult = {
   booking_url: string; gate: string; is_direct?: boolean;
   departure_date?: string; day_gap?: number; stops_count?: number;
 };
-
-// City codes (all airports of a city) give the fare API the most results.
-const CITY_TO_IATA: Record<string, string> = {
-  "paris": "PAR", "باريس": "PAR", "london": "LON", "لندن": "LON", "brussels": "BRU", "bruxelles": "BRU", "بروكسل": "BRU",
-  "amsterdam": "AMS", "أمستردام": "AMS", "madrid": "MAD", "مدريد": "MAD", "barcelona": "BCN", "barcelone": "BCN", "برشلونة": "BCN",
-  "marseille": "MRS", "مرسيليا": "MRS", "lyon": "LYS", "ليون": "LYS", "nice": "NCE", "toulouse": "TLS", "dusseldorf": "DUS", "düsseldorf": "DUS", "دوسلدورف": "DUS",
-  "frankfurt": "FRA", "milan": "MIL", "ميلانو": "MIL", "rome": "ROM", "روما": "ROM", "malaga": "AGP", "seville": "SVQ", "sevilla": "SVQ",
-  "casablanca": "CMN", "الدار البيضاء": "CMN", "marrakech": "RAK", "مراكش": "RAK", "agadir": "AGA", "أكادير": "AGA", "nador": "NDR", "الناظور": "NDR",
-  "oujda": "OUD", "وجدة": "OUD", "tangier": "TNG", "tanger": "TNG", "طنجة": "TNG", "fes": "FEZ", "fès": "FEZ", "فاس": "FEZ", "rabat": "RBA", "الرباط": "RBA",
-  "dakhla": "VIL", "الداخلة": "VIL", "essaouira": "ESU", "الصويرة": "ESU", "ouarzazate": "OZZ", "ورزازات": "OZZ", "al hoceima": "AHU", "الحسيمة": "AHU", "tetouan": "TTU", "تطوان": "TTU",
-  "dubai": "DXB", "دبي": "DXB", "istanbul": "IST", "إسطنبول": "IST", "اسطنبول": "IST", "cairo": "CAI", "القاهرة": "CAI", "jeddah": "JED", "جدة": "JED",
-  "riyadh": "RUH", "الرياض": "RUH", "doha": "DOH", "الدوحة": "DOH", "tunis": "TUN", "تونس": "TUN", "algiers": "ALG", "الجزائر": "ALG",
-  "abu dhabi": "AUH", "أبوظبي": "AUH", "muscat": "MCT", "kuwait": "KWI", "bahrain": "BAH", "beirut": "BEY", "amman": "AMM", "new york": "NYC", "tokyo": "TYO",
-};
-
-const AIRPORT_TO_CITY: Record<string, string> = { CDG: "PAR", ORY: "PAR", BVA: "PAR", LHR: "LON", LGW: "LON", STN: "LON", CRL: "BRU", JFK: "NYC", NRT: "TYO", FCO: "ROM", MXP: "MIL", BGY: "MIL", SAW: "IST" };
-
-function getIATA(text: string): string | undefined {
-  if (!text) return undefined;
-  const up = text.trim().toUpperCase();
-  if (/^[A-Z]{3}$/.test(up)) return AIRPORT_TO_CITY[up] || up;
-  const lower = text.toLowerCase().trim();
-  for (const [city, iata] of Object.entries(CITY_TO_IATA)) {
-    if (lower.includes(city)) return iata;
-  }
-  return undefined;
-}
-
-/** English city name for a city/airport code, from the first Latin-script entry in CITY_TO_IATA. */
-function cityFromCode(code?: string): string | undefined {
-  if (!code) return undefined;
-  const c = AIRPORT_TO_CITY[code] || code;
-  for (const [city, iata] of Object.entries(CITY_TO_IATA)) {
-    if (iata === c && /^[a-z .'-]+$/.test(city)) return city.replace(/\b\w/g, ch => ch.toUpperCase());
-  }
-  return undefined;
-}
-
-/** Arabic city name for a code (first Arabic-script entry in CITY_TO_IATA). */
-function arabicCityFromCode(code?: string): string | undefined {
-  if (!code) return undefined;
-  const c = AIRPORT_TO_CITY[code] || code;
-  for (const [city, iata] of Object.entries(CITY_TO_IATA)) {
-    if (iata === c && /[\u0600-\u06FF]/.test(city)) return city;
-  }
-  return undefined;
-}
-
-/** German names of cities whose English name differs. */
-const GERMAN_CITY: Record<string, string> = { Marrakech: 'Marrakesch', Tangier: 'Tanger', Rome: 'Rom', Milan: 'Mailand', Nice: 'Nizza', Brussels: 'Brüssel', Seville: 'Sevilla', Cairo: 'Kairo', Dusseldorf: 'Düsseldorf', Algiers: 'Algier', Doha: 'Doha', Riyadh: 'Riad', Jeddah: 'Dschidda', Muscat: 'Maskat', Lisbon: 'Lissabon', Athens: 'Athen', Venice: 'Venedig', Florence: 'Florenz', Vienna: 'Wien', Tokyo: 'Tokio' };
 
 type Copy = { found: (p: string) => string; onDay: (d: string, p: string) => string; near: (d: string, p: string) => string; live: (d: string) => string; liveDesc: string; direct: string; error: string };
 const CHAT: Record<string, Copy> = {
@@ -175,8 +126,8 @@ export function useFastamorChat(service: string, lang: string) {
             // DAK is Dakar: a question about Dakhla must open Dakhla.
             if (/dakhla|داخل/.test(plain(content))) for (const k of ["origin", "destination"]) if (searchData[k] === "DAK") searchData[k] = "VIL";
             const rawDest = String(searchData.destination || '').trim();
-            if (searchData.origin) { const i = getIATA(searchData.origin); if (i) searchData.origin = i; }
-            if (searchData.destination) { const i = getIATA(searchData.destination); if (i) searchData.destination = i; }
+            searchData.origin = cityCode(searchData.origin, searchData.origin_city, searchData.origin_country) || searchData.origin;
+            searchData.destination = cityCode(searchData.destination, searchData.destination_city, searchData.destination_country) || searchData.destination;
             // "YYYY-MM-DD" (a day), "YYYY-MM" (a month) or "" (no date given)
             searchData.date = String(searchData.date || "");
 
@@ -185,14 +136,19 @@ export function useFastamorChat(service: string, lang: string) {
               const { flights, fallbackUrl } = await searchFlights(searchData.origin, searchData.destination, searchData.date);
               setShowSearchAnim(false);
 
-              if (rawDest) {
-                const city = cityFromCode(searchData.destination) || cityFromCode(rawDest.toUpperCase()) || rawDest;
-                // The model sometimes sends an airport code (e.g. FCO): show the city name instead.
-                const shown = /^[A-Za-z]{3}$/.test(rawDest) ? city : rawDest;
-                // An airport code we cannot name is no address for a hotel: offer no trip kit then.
-                if (/^[A-Za-z]{3}$/.test(city)) setTripDest(null); else
-                setTripDest({ name: lang === 'ar' ? (arabicCityFromCode(searchData.destination) || shown) : lang === 'de' ? (GERMAN_CITY[shown] || shown) : shown, city, checkin: searchData.date.length === 10 ? searchData.date : flights[0]?.departure_date });
-              }
+              // Trip kit for every destination: our own names when we know the city, else the assistant's.
+              const known = knownCity(searchData.destination);
+              const cityEn = String(searchData.destination_city || '').trim() || (/^[A-Za-z]{3}$/.test(rawDest) ? '' : rawDest);
+              const label = String(searchData.destination_label || '').trim();
+              const checkin = searchData.date.length === 10 ? searchData.date : flights[0]?.departure_date;
+              if (known) {
+                setTripDest({ name: lang === 'ar' ? known.ar : lang === 'de' ? known.de : said === lang && label ? label : known.en, city: known.en, checkin });
+              } else if (cityEn) {
+                // The country keeps hotels out of a city of the same name elsewhere.
+                const cc = String(searchData.destination_country || '').toUpperCase();
+                const country = /^[A-Z]{2}$/.test(cc) ? new Intl.DisplayNames(['en'], { type: 'region' }).of(cc) : '';
+                setTripDest({ name: said === lang && label ? label : cityEn, city: country ? `${cityEn}, ${country}` : cityEn, checkin });
+              } else setTripDest(null);
               if (flights.length > 0) {
                 const talk = CHAT[said] || say;
                 const day = /^\d{4}-\d{2}-\d{2}$/.test(searchData.date) ? longDate(searchData.date, said) : "";
