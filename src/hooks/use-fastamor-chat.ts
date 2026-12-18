@@ -189,6 +189,8 @@ export function useFastamorChat(service: string, lang: string) {
                 const city = cityFromCode(searchData.destination) || cityFromCode(rawDest.toUpperCase()) || rawDest;
                 // The model sometimes sends an airport code (e.g. FCO): show the city name instead.
                 const shown = /^[A-Za-z]{3}$/.test(rawDest) ? city : rawDest;
+                // An airport code we cannot name is no address for a hotel: offer no trip kit then.
+                if (/^[A-Za-z]{3}$/.test(city)) setTripDest(null); else
                 setTripDest({ name: lang === 'ar' ? (arabicCityFromCode(searchData.destination) || shown) : lang === 'de' ? (GERMAN_CITY[shown] || shown) : shown, city, checkin: searchData.date.length === 10 ? searchData.date : flights[0]?.departure_date });
               }
               if (flights.length > 0) {
