@@ -8,7 +8,8 @@ import { useDocumentMeta } from '@/hooks/use-document-meta';
 import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
 import { ArrowLeft, MapPin, Calendar, Globe, Sparkles } from 'lucide-react';
 import { ui } from '@/lib/ui-text';
-import { localizeDest, destTitle } from '../../api/_lib/dest-i18n.js';
+import { localizeDest } from '../../api/_lib/dest-i18n.js';
+import { seoArticle, destTitle } from '../../api/_lib/seo.js';
 import { trackClick, aff, sid, hotelSearchUrl } from '@/lib/tracking';
 
 interface Destination {
@@ -59,7 +60,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
 
   useDocumentMeta({
     title: destination
-      ? destTitle(pick(destination, 'name', lang), pick(destination, 'country', lang), ui('travelGuide', lang), lang)
+      ? destTitle(slug, pick(destination, 'name', lang), lang)
       : undefined,
     description: destination ? pick(destination, 'description', lang) : undefined,
     image: destination?.image_url,
@@ -86,7 +87,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
         .eq('destination_id', dest.id)
         .eq('status', 'published')
         .limit(6);
-      setArticles(arts || []);
+      setArticles((arts || []).map(seoArticle));
     }
     setLoading(false);
   };

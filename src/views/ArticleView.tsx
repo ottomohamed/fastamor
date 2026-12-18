@@ -10,6 +10,7 @@ import { ArrowLeft, Eye, Heart, Plane, Sparkles } from 'lucide-react';
 import { trackClick, aff, sid } from '@/lib/tracking';
 import { TripKit } from '@/components/TripKit';
 import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
+import { seoArticle } from '../../api/_lib/seo.js';
 import ARTICLE_DEST from '../../api/_data/article-dest.json';
 
 type DestEntry = { city: string; name: Record<string, string> };
@@ -86,7 +87,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
     const { data } = await supabase
       .from('articles').select('*').eq('slug', slug).eq('status', 'published').single();
     if (data) {
-      setArticle(data);
+      setArticle(seoArticle(data));
       // Server-side increment (see supabase/migrations). Falls back to the legacy update until the migration is applied.
       supabase.rpc('increment_article_views', { article_id: data.id });
     }

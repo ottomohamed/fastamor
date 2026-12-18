@@ -76,7 +76,8 @@ function sanitize(html) {
 
 import { LANGS, MIN_BODY, isLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
 import { PRIVACY, PRIVACY_DATE } from './_lib/privacy.js';
-import { localizeDest, destTitle } from './_lib/dest-i18n.js';
+import { localizeDest } from './_lib/dest-i18n.js';
+import { seoArticle, destTitle } from './_lib/seo.js';
 // ---------- trip kit for articles (same links as the SPA's TripKit) ----------
 let destMap = null;
 async function articleDest(slug) {
@@ -192,7 +193,7 @@ const redirect = to => ({ redirect: to });
 
 async function articlePage(slug, lang) {
   const rows = await rest('articles', `select=*&slug=eq.${encodeURIComponent(slug)}&status=eq.published&limit=1`);
-  const a = rows?.[0];
+  const a = seoArticle(rows?.[0]);
   if (!a) return null;
   const langs = articleLangs(a);
   if (!langs.length) return null;
@@ -246,12 +247,11 @@ async function destinationPage(slug, lang) {
   const path = `/destination/${encodeURIComponent(d.slug)}`;
   if (!langs.includes(lang)) return redirect(urlFor(path, defaultLang));
   const name = d[`name_${lang}`];
-  const country = d[`country_${lang}`] || '';
   const desc = d[`description_${lang}`];
   const attractions = d[`popular_attractions_${lang}`] || [];
-  const arts = (await rest('articles', `select=slug,title_${lang}&destination_id=eq.${encodeURIComponent(d.id)}&status=eq.published&limit=12`)) || [];
+  const arts = ((await rest('articles', `select=slug,title_${lang}&destination_id=eq.${encodeURIComponent(d.id)}&status=eq.published&limit=12`)) || []).map(seoArticle);
   const url = `${SITE}${urlFor(path, lang)}`;
-  const title = destTitle(name, country, UI[lang].guide, lang);
+  const title = destTitle(d.slug, name, lang);
   return {
     title, description: desc, url, image: absolute(d.image_url), lang, alternates: alternatesFor(path, langs, defaultLang),
     jsonLd: { '@context': 'https://schema.org', '@type': 'TouristDestination', name, description: text(desc).slice(0, 300), image: absolute(d.image_url) || DEFAULT_IMAGE, url },
@@ -269,7 +269,7 @@ async function destinationPage(slug, lang) {
 // Articles that have a publishable version in `lang` (titles only for listing).
 async function listArticles(lang, limit) {
   const rows = (await rest('articles', `select=slug,title_${lang},excerpt_${lang},body_${lang}&status=eq.published&order=published_at.desc&limit=${limit}`)) || [];
-  return rows.filter(a => (a[`body_${lang}`] || '').length >= MIN_BODY && a[`title_${lang}`]);
+  return rows.map(seoArticle).filter(a => (a[`body_${lang}`] || '').length >= MIN_BODY && a[`title_${lang}`]);
 }
 async function listDestinations(lang) {
   const dl = lang;

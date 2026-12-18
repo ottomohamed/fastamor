@@ -1,3 +1,4 @@
+import { seoArticle } from '../../api/_lib/seo.js';
 import { ui, categoryLabel, longDate } from '@/lib/ui-text';
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'wouter';
@@ -73,7 +74,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
     const { data } = await query;
     // List only the articles that exist in this language.
     const rows = (data || []) as Article[];
-    setArticles(rows.filter(a => (a as any)[`title_${lang}`] && ((a as any)[`body_${lang}`] || '').length >= 1500));
+    setArticles(rows.map(seoArticle).filter(a => (a as any)[`title_${lang}`] && ((a as any)[`body_${lang}`] || '').length >= 1500));
     setLoading(false);
   };
 
