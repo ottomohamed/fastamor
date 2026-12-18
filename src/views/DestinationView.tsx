@@ -155,7 +155,7 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
 
       {destination.image_credit && (
         <p className="max-w-6xl mx-auto px-4 pt-2 text-xs text-muted" dir="ltr">
-          Photo: <a href={destination.image_credit.page} target="_blank" rel="noopener" className="underline">{destination.image_credit.author}</a>, {destination.image_credit.license}
+          {({ ar: 'الصورة', es: 'Foto', de: 'Foto' } as Record<string, string>)[lang] || 'Photo'}: <a href={destination.image_credit.page} target="_blank" rel="noopener" className="underline">{destination.image_credit.author}</a>, {destination.image_credit.license}
         </p>
       )}
 
