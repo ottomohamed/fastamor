@@ -1,5 +1,6 @@
 import { applyCors, rateLimited } from './_lib/guard.js';
 import { getSystemPrompt } from './_lib/prompt.js';
+import { getSystemPrompt as nextPrompt } from './_lib/prompt-next.js';
 import { answerLinks } from './_lib/answer-links.js';
 import { getSiteIndex, guidesIn, placesIn } from './_lib/site-index.js';
 
@@ -48,7 +49,8 @@ export default async function handler(req, res) {
         model: MODEL,
         max_tokens: 700,
         temperature: 0.2,
-        system: getSystemPrompt(lang, service, site),
+        // "next" is only sent by our own tests, before a new prompt goes live.
+        system: (body.next === true ? nextPrompt : getSystemPrompt)(lang, service, site),
         messages,
       }),
     });

@@ -122,6 +122,9 @@ export async function answerLinks(reply, asked, lang, site) {
   try { const j = JSON.parse((tag?.[1] || '').trim()); items = Array.isArray(j) ? j : [j]; } catch { /* nothing usable */ }
   const built = (await Promise.all(items.filter(r => r && typeof r === 'object').slice(0, 5).map(r => build(r, lang, site)))).flat();
   const out = built.filter((l, i) => built.findIndex(o => o.url === l.url) === i).slice(0, 4);
+  // A question back to the traveller needs an answer, not a search for their own words.
+  const asks = /[?؟]\s*$/.test(reply.replace(/<links>[\s\S]*/, '').trim());
+  if (asks && out.every(l => l.icon === 'web')) return [];
   if (out.length) return out;
   const question = text(asked, 150);
   if (question.split(' ').length < 3 || (!tag && /[?؟]\s*$/.test(reply.trim()))) return [];
