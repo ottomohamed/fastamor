@@ -83,6 +83,9 @@ const AIRLINES: Record<string, string> = { AT: 'Royal Air Maroc', '3O': 'Air Ara
   LH: 'Lufthansa', W6: 'Wizz Air', TK: 'Turkish Airlines', PC: 'Pegasus', EK: 'Emirates', QR: 'Qatar Airways', MS: 'EgyptAir', SV: 'Saudia', FZ: 'flydubai' };
 const airlineName = (c: string) => AIRLINES[c] || c;
 
+/** A page of this site (opens in the same tab), not a partner redirect. */
+const isOwnPage = (url: string) => url.startsWith('/') && !url.startsWith('/go/');
+
 const TABS = [
   { id: 'flight', Icon: Plane },
   { id: 'ferry', Icon: Ship },
@@ -326,14 +329,15 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               <ul className="fa-print mt-3 space-y-2">
                 {dynamicLinks.map((d, i) => (
                   <li key={i}>
-                    <a href={aff(d.url, sid('home', 'ai', service, d.name, l))} target="_blank" rel="nofollow sponsored noopener" onClick={() => trackClick(d.url)}
+                    <a href={aff(d.url, sid('home', 'ai', service, d.name, l))} onClick={() => trackClick(d.url)}
+                      {...(isOwnPage(d.url) ? {} : { target: '_blank', rel: 'nofollow sponsored noopener' })}
                       className="row-link">
                       <IconTile kind={d.icon || service} size={40} />
                       <span className="flex-1 min-w-0">
-                        <span className="block font-extrabold text-[15px] truncate">{d.name}</span>
-                        <span className="block text-xs text-[#14204A]/60 truncate">{d.desc}</span>
+                        <span className="block font-extrabold text-[15px] leading-snug line-clamp-2">{d.name}</span>
+                        <span className="block text-xs text-[#14204A]/70 leading-snug">{d.desc}</span>
                       </span>
-                      <span className="sr-only">{c.open}</span><Go />
+                      <span className="sr-only">{c.open}</span><Go external={!isOwnPage(d.url)} />
                     </a>
                   </li>
                 ))}

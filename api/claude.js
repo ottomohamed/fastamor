@@ -1,5 +1,6 @@
 import { applyCors, rateLimited } from './_lib/guard.js';
 import { getSystemPrompt } from './_lib/prompt.js';
+import { getSiteIndex, titlesIn } from './_lib/site-index.js';
 
 const MODEL = 'claude-haiku-4-5-20251001';
 const MAX_MESSAGES = 20;
@@ -30,6 +31,7 @@ export default async function handler(req, res) {
       return res.status(400).json({ error: 'A user message is required' });
     }
 
+    const site = await getSiteIndex();
     const response = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: {
@@ -39,8 +41,8 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         model: MODEL,
-        max_tokens: 512,
-        system: getSystemPrompt(lang, service),
+        max_tokens: 700,
+        system: getSystemPrompt(lang, service, site),
         messages,
       }),
     });
@@ -49,7 +51,12 @@ export default async function handler(req, res) {
       console.error('[claude] upstream error', response.status, data?.error?.type);
       return res.status(502).json({ error: 'Assistant temporarily unavailable' });
     }
-    return res.status(200).json({ content: data.content });
+    const text = data.content?.[0]?.text || '';
+    return res.status(200).json({
+      content: data.content,
+      articles: titlesIn(site.articles, 'title', lang, text),
+      destinations: titlesIn(site.destinations, 'name', lang, text),
+    });
   } catch (e) {
     console.error('[claude] error', e);
     return res.status(500).json({ error: 'Assistant error' });

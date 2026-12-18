@@ -324,12 +324,12 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
             {hasResults && dynamicLinks.length > 0 && flightResults.length === 0 && (
               <div className="grid grid-cols-1 gap-2">
                 {dynamicLinks.map((link, i) => (
-                  <button key={i} onClick={() => { openTracked(link.url, sid('app', activeSvc || 'chat', link.name, lang)); }}
+                  <button key={i} onClick={() => { if (link.url.startsWith('/') && !link.url.startsWith('/go/')) window.location.assign(link.url); else openTracked(link.url, sid('app', activeSvc || 'chat', link.name, lang)); }}
                     className="row-link">
                     <IconTile kind={link.icon || activeSvc || 'flight'} />
                     <div className="flex-1 min-w-0">
                       <div className="font-bold text-sm text-[#14204A]">{link.name}</div>
-                      <div className="text-xs text-[#5B6488] truncate">{link.desc}</div>
+                      <div className="text-xs text-[#5B6488]">{link.desc}</div>
                     </div>
                     <Go />
                   </button>

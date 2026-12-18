@@ -1,7 +1,7 @@
 import { useState, useCallback, useRef } from 'react';
 import { money } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
-import { toAffiliateLink } from '@/lib/convertLinks';
+import { answerLinks, fallbackLink } from '@/lib/answer-links';
 import { ferrySearch, plain } from '@/lib/ferries';
 
 export type Message = { role: 'user' | 'assistant'; content: string; };
@@ -28,28 +28,6 @@ const CITY_TO_IATA: Record<string, string> = {
   "dubai": "DXB", "دبي": "DXB", "istanbul": "IST", "إسطنبول": "IST", "اسطنبول": "IST", "cairo": "CAI", "القاهرة": "CAI", "jeddah": "JED", "جدة": "JED",
   "riyadh": "RUH", "الرياض": "RUH", "doha": "DOH", "الدوحة": "DOH", "tunis": "TUN", "تونس": "TUN", "algiers": "ALG", "الجزائر": "ALG",
   "abu dhabi": "AUH", "أبوظبي": "AUH", "muscat": "MCT", "kuwait": "KWI", "bahrain": "BAH", "beirut": "BEY", "amman": "AMM", "new york": "NYC", "tokyo": "TYO",
-};
-
-const SERVICE_LINKS: Record<string, AffiliateLink[]> = {
-  hotel: [{ name: "Hotels (Stay22)", desc: "Hotels and apartments, best price across sites", url: "https://www.stay22.com/allez/booking?aid=fastamor&link=https%3A%2F%2Fwww.booking.com%2F", icon: "" }],
-  taxi: [
-    { name: "Kiwitaxi", desc: "Pre-booked airport transfers", url: "https://kiwitaxi.tpx.gr/Y6yrFeYN", icon: "" },
-    { name: "Welcome Pickups", desc: "Airport pickup with a local driver", url: "https://tpx.gr/n6krgEY3", icon: "" },
-    { name: "Economybookings", desc: "Compare car hire", url: "https://economybookings.tpx.gr/ONZ6dOjM", icon: "" },
-  ],
-  experience: [
-    { name: "Klook", desc: "Tours & experiences", url: "https://klook.tpx.gr/vRUzaJbI", icon: "" },
-    { name: "Tiqets", desc: "Museums & attractions", url: "https://tiqets.tpx.gr/ot4HK9Pf", icon: "" },
-  ],
-  bus: [{ name: "Rome2Rio", desc: "Compare buses and trains", url: "https://www.rome2rio.com/", icon: "bus" }],
-  ferry: [{ name: "Ferryhopper", desc: "Compare all ferry companies", url: "https://www.ferryhopper.com/en/", icon: "ferry" }],
-  cruise: [{ name: "Klook", desc: "Boat trips and day cruises", url: "https://klook.tpx.gr/vRUzaJbI", icon: "" }],
-  esim: [{ name: "Yesim", desc: "eSIM for travelers", url: "https://yesim.tpx.gr/9gzdax7m", icon: "" }],
-  compensation: [
-    { name: "Compensair", desc: "Flight compensation", url: "https://compensair.tpx.gr/MGUDRrY2", icon: "" },
-    { name: "AirHelp", desc: "Get your refund", url: "https://airhelp.tpx.gr/baeI5YIf", icon: "" },
-  ],
-  flight: [{ name: "Aviasales", desc: "Search all airlines", url: "https://aviasales.tpx.gr/yQxrYmk7", icon: "" }],
 };
 
 const AIRPORT_TO_CITY: Record<string, string> = { CDG: "PAR", ORY: "PAR", BVA: "PAR", LHR: "LON", LGW: "LON", STN: "LON", CRL: "BRU", JFK: "NYC", NRT: "TYO", FCO: "ROM", MXP: "MIL", BGY: "MIL", SAW: "IST" };
@@ -95,14 +73,6 @@ const CHAT: Record<string, Copy> = {
   fr: { bus: (a, b) => `Bus et trains de ${a} à ${b} : comparez durées, compagnies et prix avec le lien.`, found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
   es: { bus: (a, b) => `Autobuses y trenes de ${a} a ${b}: compara duración, compañías y precios en el enlace.`, found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
   de: { bus: (a, b) => `Busse und Züge von ${a} nach ${b}: Über den Link vergleichst du Dauer, Anbieter und Preise.`, found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
-};
-
-// Descriptions of the partner links, by their English text.
-const LINK_DESC: Record<string, Record<string, string>> = {
-  ar: { "Compare buses and trains": "قارن الحافلات والقطارات", "Compare all ferry companies": "قارن كل شركات البواخر", "Hotels and apartments, best price across sites": "فنادق وشقق من عدة مواقع", "Pre-booked airport transfers": "نقل من المطار بحجز مسبق", "Airport pickup with a local driver": "استقبال في المطار مع سائق محلي", "Compare car hire": "قارن كراء السيارات", "Tours & experiences": "جولات وأنشطة", "Museums & attractions": "متاحف ومعالم", "Transfers from the station or airport": "نقل من المحطة أو المطار", "Boat trips and day cruises": "رحلات بحرية", "eSIM for travelers": "شريحة eSIM للمسافرين", "Flight compensation": "تعويض عن الرحلات", "Get your refund": "استرجع حقك", "Search all airlines": "ابحث في كل شركات الطيران" },
-  fr: { "Compare buses and trains": "Comparez bus et trains", "Compare all ferry companies": "Comparez toutes les compagnies de ferry", "Hotels and apartments, best price across sites": "Hôtels et appartements sur plusieurs sites", "Pre-booked airport transfers": "Transferts aéroport réservés à l’avance", "Airport pickup with a local driver": "Accueil à l’aéroport par un chauffeur local", "Compare car hire": "Comparez la location de voiture", "Tours & experiences": "Visites et activités", "Museums & attractions": "Musées et monuments", "Transfers from the station or airport": "Transferts depuis la gare ou l’aéroport", "Boat trips and day cruises": "Sorties en bateau", "eSIM for travelers": "eSIM pour voyageurs", "Flight compensation": "Indemnisation de vol", "Get your refund": "Obtenez votre indemnisation", "Search all airlines": "Toutes les compagnies" },
-  de: { "Compare buses and trains": "Busse und Züge vergleichen", "Compare all ferry companies": "Alle Fährgesellschaften vergleichen", "Hotels and apartments, best price across sites": "Hotels und Apartments auf mehreren Portalen", "Pre-booked airport transfers": "Flughafentransfer vorab buchen", "Airport pickup with a local driver": "Abholung am Flughafen mit lokalem Fahrer", "Compare car hire": "Mietwagen vergleichen", "Tours & experiences": "Touren und Aktivitäten", "Museums & attractions": "Museen und Sehenswürdigkeiten", "Transfers from the station or airport": "Transfer ab Bahnhof oder Flughafen", "Boat trips and day cruises": "Bootsausflüge", "eSIM for travelers": "eSIM für Reisende", "Flight compensation": "Entschädigung bei Flugproblemen", "Get your refund": "Entschädigung einfordern", "Search all airlines": "Flüge aller Airlines suchen" },
-  es: { "Compare buses and trains": "Compara autobuses y trenes", "Compare all ferry companies": "Compara todas las navieras", "Hotels and apartments, best price across sites": "Hoteles y apartamentos en varios sitios", "Pre-booked airport transfers": "Traslados al aeropuerto con reserva", "Airport pickup with a local driver": "Recogida en el aeropuerto con conductor local", "Compare car hire": "Compara alquiler de coches", "Tours & experiences": "Tours y experiencias", "Museums & attractions": "Museos y monumentos", "Transfers from the station or airport": "Traslados desde la estación o el aeropuerto", "Boat trips and day cruises": "Paseos en barco", "eSIM for travelers": "eSIM para viajeros", "Flight compensation": "Compensación por vuelos", "Get your refund": "Reclama tu dinero", "Search all airlines": "Busca en todas las aerolíneas" },
 };
 
 export function useFastamorChat(service: string, lang: string) {
@@ -152,6 +122,7 @@ export function useFastamorChat(service: string, lang: string) {
         }),
       });
 
+      if (!response.ok) throw new Error(`assistant ${response.status}`);
       const data = await response.json();
       const fullText: string = data.content?.[0]?.text || "";
       const searchMatch = fullText.match(/<search>([\s\S]*?)<\/search>/);
@@ -183,7 +154,7 @@ export function useFastamorChat(service: string, lang: string) {
           }
 
           // Buses and trains: Rome2Rio opens the route from plain city names.
-          if (searchData.type === "bus" && searchData.origin && searchData.destination) {
+          if ((searchData.type === "bus" || searchData.type === "train") && searchData.origin && searchData.destination) {
             const slug = (c: string) => encodeURIComponent(c.trim().replace(/\s+/g, "-"));
             const origin = String(searchData.origin), destination = String(searchData.destination);
             setFlightResults([]);
@@ -232,36 +203,22 @@ export function useFastamorChat(service: string, lang: string) {
                 messagesRef.current = [...withReply, { role: "assistant", content: noMsg }];
                 setMessages([...messagesRef.current]);
               }
+              return;
             }
           }
         } catch (e) { console.error("Parse error:", e); }
       }
 
-      // ✅ معالجة الروابط (Links Processing) - للخدمات الأخرى
-      if (linksMatch) {
-        try {
-          const links = JSON.parse(linksMatch[1].trim());
-          // معالجة الروابط لتحويلها إلى Affiliate Links بشكل حي
-          const processedLinks = await Promise.all(links.map(async (link: any) => ({
-            ...link,
-            url: await toAffiliateLink(link.url)
-          })));
-          setFlightResults([]);
-          setDynamicLinks(processedLinks);
-          setHasResults(true);
-          trackSearch();
-        } catch (e) { console.error("Links parsing error:", e); }
-      }
-
-      if (!searchMatch && !linksMatch && service && service !== "flight") {
-        const links = SERVICE_LINKS[service];
-        if (links) {
-          const shown = await Promise.all(links.map(async link => ({
-            ...link, desc: LINK_DESC[lang]?.[link.desc] || link.desc, url: await toAffiliateLink(link.url),
-          })));
-          setDynamicLinks(shown);
-          setHasResults(true);
-        }
+      // Every other question: real links for what the traveller asked about.
+      const links = answerLinks(linksMatch?.[1], lang, 'chat', { articles: data.articles, destinations: data.destinations });
+      const asking = /[?؟]\s*$/.test(cleanText);
+      const shown = links.length ? links : asking && !linksMatch ? [] : fallbackLink(content, lang);
+      if (shown.length) {
+        setFlightResults([]);
+        setTripDest(null);
+        setDynamicLinks(shown);
+        setHasResults(true);
+        trackSearch();
       }
 
     } catch (err) {
