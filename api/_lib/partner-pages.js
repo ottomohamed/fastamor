@@ -5,7 +5,7 @@ const map = s => Object.fromEntries(s.trim().split(/\s+/).map(x => x.split('='))
 const TIQETS = map(`paris=things-to-do-in-paris-c66746 istanbul=istanbul-attractions-c79079 rome=rome-attractions-c71631
   barcelona=barcelona-attractions-c66342 seville=seville-attractions-c65870 london=london-attractions-c67458
   lisbon=lisbon-attractions-c76528 amsterdam=amsterdam-attractions-c75061 dubai=dubai-attractions-c60005
-  florence=florence-attractions-c71854 alhambra=alhambra-tickets-l145851`);
+  florence=florence-attractions-c71854 alhambra=alhambra-tickets-l145851 granada=alhambra-tickets-l145851`);
 const GOCITY = new Set('new-york paris san-diego las-vegas london oahu chicago boston los-angeles miami new-orleans orlando philadelphia san-antonio san-francisco barcelona dublin madrid rome stockholm dubai hong-kong singapore sydney'.split(' '));
 const BAGS = new Set('rome paris barcelona seville porto madrid brussels florence london venice milan amsterdam istanbul prague athens'.split(' '));
 const SCOOTER = map(`marrakech=rent-a-scooter-in-Marrakesh marrakesh=rent-a-scooter-in-Marrakesh agadir=rent-a-scooter-in-Agadir essaouira=rent-a-scooter-in-Essaouira

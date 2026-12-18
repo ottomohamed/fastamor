@@ -103,7 +103,13 @@ async function build(r, lang, site) {
         ...(tickets ? [{ name: `${t.nTickets}: ${shown || text(r.city) || q}`, desc: t.tiqets, url: go('tiqets', 'tickets', lang, tickets), icon: 'experience', extra: true }] : []),
         ...(pass ? [{ name: `${t.nPass}: ${shown || text(r.city) || q}`, desc: t.pass, url: go('gocity', 'pass', lang, pass), icon: 'experience', extra: true }] : [])];
     }
-    case 'bags': return [{ name: label || `${t.nBags}${shown ? `: ${shown}` : ''}`, desc: t.bags, url: go('radicalstorage', 'bags', lang, bagsPage(slug(place.split(',')[0]))), icon: 'bags' }];
+    case 'bags': {
+      const page = bagsPage(slug(place.split(',')[0]));
+      const book = { name: `${t.nBags}${page && shown ? `: ${shown}` : ''}`, desc: t.bags, url: go('radicalstorage', 'bags', lang, page), icon: 'bags' };
+      const map = place ? [{ name: `${t.nMap}: ${shown}`, desc: t.map, url: mapSearch(`luggage storage ${place}`, lang), icon: 'map' }] : [];
+      // The partner is not in every city: where we have not seen its page, the map comes first.
+      return page ? [book, ...map] : [...map, book];
+    }
     case 'scooter': return [{ name: label || `${t.nScooter}${shown ? `: ${shown}` : ''}`, desc: t.scooter, url: go('bikesbooking', 'scooter', lang, scooterPage(slug(place.split(',')[0]))), icon: 'scooter' }];
     case 'car': return carLinks(r, lang, t, label, place, L);
     case 'transfer': return [{ name: label || t.nTransfer, desc: t.transfer, url: go('kiwitaxi', 'transfer', lang), icon: 'taxi' }];
