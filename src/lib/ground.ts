@@ -221,6 +221,7 @@ export function landNotice(question: string, noLand: unknown, lang: string): str
   const q = ` ${plain(question)} `;
   const land = BUS.test(q) || TRAIN.test(q);
   const other = / (fly|flight|flights|plane|vol|vols|avion|vuelo|vuelos|flug|fluge|ferry|ferries|ferri|boat|bateau|barco|fahre) |طيار|طائر|باخر|عبار/.test(q);
+  if (other && !land) return ''; // asked for a flight or a ferry in the first place
   if (noLand === true) return `${NO_LAND[asL(lang)]} `;
   return land && !other ? `${OTHER_WAY[asL(lang)]} ` : '';
 }
