@@ -99,7 +99,7 @@ const LOCALE: Record<string, string> = { en: 'en-GB', ar: 'ar-MA', fr: 'fr-FR', 
 /** "18 December 2026" in the page's language. */
 export function longDate(iso: string, lang: string): string {
   const d = new Date(iso);
-  return isNaN(d.getTime()) ? '' : new Intl.DateTimeFormat(LOCALE[lang] || 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(d);
+  return isNaN(d.getTime()) ? '' : new Intl.DateTimeFormat(LOCALE[lang] || 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', ...(iso.length === 10 ? { timeZone: 'UTC' } : {}) }).format(d);
 }
 
 /** "Sun 8 Mar" in the page's language, from YYYY-MM-DD (no time-zone shift). */

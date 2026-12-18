@@ -2,7 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import { money } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { ferrySearch, plain } from '@/lib/ferries';
-import { groundSearch } from '@/lib/ground';
+import { groundSearch, tripFromTag, landNotice, replyLang, askCities, complete } from '@/lib/ground';
 
 export type Message = { role: 'user' | 'assistant'; content: string; };
 export type AffiliateLink = { name: string; desc: string; url: string; icon: string; };
@@ -140,26 +140,27 @@ export function useFastamorChat(service: string, lang: string) {
       if (searchMatch) {
         try {
           const searchData = JSON.parse(searchMatch[1].trim());
+          // The answer follows the language of the question, on any page.
+          const said = replyLang(content, searchData.lang, lang);
+          const noLand = searchData.type === "bus" || searchData.type === "train" ? "" : landNotice(content, searchData.no_land, said);
 
           if (searchData.type === "ferry" && searchData.from && searchData.to) {
-            const f = ferrySearch(String(searchData.from), String(searchData.to), String(searchData.date || ""), lang);
+            const f = ferrySearch(String(searchData.from), String(searchData.to), String(searchData.date || ""), said);
             setFlightResults([]);
-            setDynamicLinks([{ name: "Ferryhopper", desc: f.route, url: f.url, icon: "ferry" }]);
+            // No line on file: Rome2Rio knows many small crossings that Ferryhopper does not sell.
+            const other = f.known ? [] : [{ name: "Rome2Rio", desc: f.route, url: `https://www.rome2rio.com/map/${encodeURIComponent(String(searchData.from).replace(/[,\s]+/g, "-"))}/${encodeURIComponent(String(searchData.to).replace(/[,\s]+/g, "-"))}`, icon: "map" }];
+            setDynamicLinks([...other, { name: "Ferryhopper", desc: f.route, url: f.url, icon: "ferry" }]);
             if (f.dest) setTripDest(f.dest);
             setHasResults(true);
             trackSearch();
-            messagesRef.current = [...updatedHistory, { role: "assistant", content: f.message }];
+            messagesRef.current = [...updatedHistory, { role: "assistant", content: noLand + f.message }];
             setMessages([...messagesRef.current]);
             return;
           }
 
           // Buses and trains: real times for the routes we know, and links that open the exact route.
-          if ((searchData.type === "bus" || searchData.type === "train") && searchData.origin && searchData.destination) {
-            // Like the server: a question written in Arabic gets an Arabic answer on any page.
-            const g = groundSearch({
-              origin: String(searchData.origin), destination: String(searchData.destination),
-              originLabel: String(searchData.origin_label || ""), destinationLabel: String(searchData.destination_label || ""),
-            }, /[\u0600-\u06FF]{2}/.test(content) ? "ar" : lang);
+          if ((searchData.type === "bus" || searchData.type === "train") && complete(searchData.origin, searchData.destination)) {
+            const g = groundSearch(tripFromTag(searchData, content), said);
             setFlightResults([]);
             setTripDest(null);
             setDynamicLinks(g.links);
@@ -171,6 +172,8 @@ export function useFastamorChat(service: string, lang: string) {
           }
 
           if (searchData.type === "flight") {
+            // DAK is Dakar: a question about Dakhla must open Dakhla.
+            if (/dakhla|داخل/.test(plain(content))) for (const k of ["origin", "destination"]) if (searchData[k] === "DAK") searchData[k] = "VIL";
             const rawDest = String(searchData.destination || '').trim();
             if (searchData.origin) { const i = getIATA(searchData.origin); if (i) searchData.origin = i; }
             if (searchData.destination) { const i = getIATA(searchData.destination); if (i) searchData.destination = i; }
@@ -194,22 +197,27 @@ export function useFastamorChat(service: string, lang: string) {
                 setHasResults(true);
                 trackSearch();
                 const cheapest = Math.round(Math.min(...flights.map((f: FlightResult) => f.price)));
-                const confirmMsg = say.found(money(cheapest, flights[0].currency, lang));
-                messagesRef.current = [...withReply, { role: "assistant", content: confirmMsg }];
+                const confirmMsg = noLand + (CHAT[said] || say).found(money(cheapest, flights[0].currency, said));
+                messagesRef.current = [...updatedHistory, { role: "assistant", content: confirmMsg }];
                 setMessages([...messagesRef.current]);
               } else {
                 const searchUrl = fallbackUrl || `https://www.aviasales.com/search/${searchData.origin}${searchData.destination}1?marker=709105`;
                 setFlightResults([]);
                 setDynamicLinks([{ name: "Aviasales", desc: `${searchData.origin} → ${searchData.destination}`, url: searchUrl, icon: "flight" }]);
                 setHasResults(true);
-                const noMsg = lang === "ar" ? "اطّلع على الأسعار الحالية لهذه الرحلة مباشرة على Aviasales." : lang === "fr" ? "Voyez les prix actuels de ce trajet directement sur Aviasales." : lang === "es" ? "Consulta los precios actuales de este trayecto directamente en Aviasales." : lang === "de" ? "Aktuelle Preise für diese Strecke siehst du direkt bei Aviasales." : "See live prices for this route on Aviasales.";
-                messagesRef.current = [...withReply, { role: "assistant", content: noMsg }];
+                const noMsg = said === "ar" ? "اطّلع على الأسعار الحالية لهذه الرحلة مباشرة على Aviasales." : said === "fr" ? "Voyez les prix actuels de ce trajet directement sur Aviasales." : said === "es" ? "Consulta los precios actuales de este trayecto directamente en Aviasales." : said === "de" ? "Aktuelle Preise für diese Strecke siehst du direkt bei Aviasales." : "See live prices for this route on Aviasales.";
+                messagesRef.current = [...updatedHistory, { role: "assistant", content: noLand + noMsg }];
                 setMessages([...messagesRef.current]);
               }
               return;
             }
           }
         } catch (e) { console.error("Parse error:", e); }
+        // A tag we could not use and no sentence with it: never leave the question unanswered.
+        if (!cleanText) {
+          messagesRef.current = [...updatedHistory, { role: "assistant", content: askCities(replyLang(content, "", lang)) }];
+          setMessages([...messagesRef.current]);
+        }
       }
 
       // Every other question: links built and checked by the server.

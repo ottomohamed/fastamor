@@ -91,7 +91,7 @@ const SAY: Record<string, { ferry: (a: string, b: string) => string; time: (t: s
     unknown: 'I don’t have a direct ferry on file for this route. Check here which crossings run, with times and prices.' },
   ar: { ferry: (a, b) => `باخرة من ${a} إلى ${b}`, time: (t, l) => l ? `مدة العبور ابتداءً من ${t}` : `مدة العبور حوالي ${t}`, by: c => `مع ${c}`, open: d => `افتح الرابط لترى ${d ? `مواعيد يوم ${d}` : 'المواعيد'} والأسعار وتحجز.`,
     unknown: 'لا يوجد لدي خط بحري مباشر مسجل بين هاتين المدينتين. تحقق هنا من الخطوط المتاحة ومواعيدها وأسعارها.' },
-  fr: { ferry: (a, b) => `Ferry de ${a} à ${b}`, time: (t, l) => l ? `traversée à partir de ${t}` : `environ ${t} de traversée`, by: c => `avec ${c}`, open: d => `Ouvrez le lien pour voir les départs${d ? ` du ${d}` : ''} et les prix, et réserver.`,
+  fr: { ferry: (a, b) => `Ferry ${/^[AEIOUÉÈÎÔ]/i.test(a) ? 'd’' : 'de '}${a} à ${b}`, time: (t, l) => l ? `traversée à partir de ${t}` : `environ ${t} de traversée`, by: c => `avec ${c}`, open: d => `Ouvrez le lien pour voir les départs${d ? ` du ${d}` : ''} et les prix, et réserver.`,
     unknown: 'Je n’ai pas de ligne directe enregistrée pour ce trajet. Vérifiez ici les traversées disponibles, avec horaires et prix.' },
   es: { ferry: (a, b) => `Ferri de ${a} a ${b}`, time: (t, l) => l ? `travesía desde ${t}` : `unas ${t} de travesía`.replace('unas 1 hora', 'una hora'), by: c => `con ${c}`, open: d => `Abre el enlace para ver las salidas${d ? ` del ${d}` : ''} y los precios, y reservar.`,
     unknown: 'No tengo registrada una línea directa para este trayecto. Consulta aquí qué travesías hay, con horarios y precios.' },
@@ -99,7 +99,7 @@ const SAY: Record<string, { ferry: (a: string, b: string) => string; time: (t: s
     unknown: 'Für diese Strecke habe ich keine direkte Fähre gespeichert. Hier siehst du, welche Überfahrten es gibt, mit Zeiten und Preisen.' },
 };
 
-export type FerryAnswer = { url: string; route: string; message: string; dest?: { name: string; city: string; checkin?: string } };
+export type FerryAnswer = { known: boolean; url: string; route: string; message: string; dest?: { name: string; city: string; checkin?: string } };
 
 export function ferrySearch(from: string, to: string, date: string, lang: string): FerryAnswer {
   const l = SAY[lang] ? lang : 'en';
@@ -120,10 +120,11 @@ export function ferrySearch(from: string, to: string, date: string, lang: string
   const nameA = pa ? label(pa.name, l) : from, nameB = pb ? label(pb.name, l) : to;
   const dest = pb ? { name: label(pb.city || pb.name, l), city: (pb.city || pb.name).en.replace(/\s*\(.*\)/, ''), checkin: given || undefined } : undefined;
   const info = pa && pb && (ROUTES[`${pa.code}-${pb.code}`] || ROUTES[`${pb.code}-${pa.code}`]);
-  if (!pa || !pb || !info) return { url: site, route: `${nameA} – ${nameB}`, message: say.unknown, dest };
+  if (!pa || !pb || !info) return { known: false, url: site, route: `${nameA} – ${nameB}`, message: say.unknown, dest };
 
   const facts = [info.h && say.time(hours(info.h, l), info.h >= 4), info.by && say.by(list(info.by, l))].filter(Boolean).join(l === 'ar' ? '، ' : ', ');
   return {
+    known: true,
     url: `${site}booking/results?itinerary=${pa.code},${pb.code}&dates=${(given || month || tomorrow).replace(/-/g, '')}`,
     route: `${nameA} – ${nameB}`,
     message: `${say.ferry(nameA, nameB)}${facts ? `: ${facts}` : ''}. ${say.open(given ? longDate(given, l) : '')}`,

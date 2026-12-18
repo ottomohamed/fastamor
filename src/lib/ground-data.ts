@@ -2,8 +2,10 @@
 // Typical direct journeys, read in December 2026 from Trainline, Omio, Rome2Rio, Wanderu,
 // seat61 and operators' own pages. A route without a reliable figure has no time here.
 
-/** English | Arabic | French | Spanish | German | other spellings (comma separated). Empty = same as English. */
+/** English | Arabic | French | Spanish | German | other spellings (comma separated). Empty = same as English.
+ *  "#ES" starts the cities of a country: the facts are only used for the city in that country. */
 export const CITY_LIST = `
+#ES
 Madrid|مدريد
 Seville|إشبيلية|Séville|Sevilla|Sevilla
 Barcelona|برشلونة|Barcelone
@@ -14,9 +16,11 @@ Cordoba|قرطبة|Cordoue|Córdoba|Córdoba
 Toledo|طليطلة|Tolède
 Bilbao|بلباو
 Vigo|فيغو
+#PT
 Lisbon|لشبونة|Lisbonne|Lisboa|Lissabon
 Porto|بورتو||Oporto||oporto
 Faro|فارو
+#MA
 Casablanca|الدار البيضاء||||كازابلانكا,casa
 Rabat|الرباط
 Tangier|طنجة|Tanger|Tánger|Tanger
@@ -28,18 +32,23 @@ Chefchaouen|شفشاون||Chauen||chaouen
 Oujda|وجدة||Uchda
 Nador|الناظور||||الناضور
 Ouarzazate|ورزازات
+#SA
 Mecca|مكة المكرمة|La Mecque|La Meca|Mekka|makkah,مكة
 Medina|المدينة المنورة|Médine|||madinah,al madinah,المدينة
 Jeddah|جدة|Djeddah|Yeda|Dschidda|jedda
+#EG
 Cairo|القاهرة|Le Caire|El Cairo|Kairo
 Alexandria|الإسكندرية|Alexandrie|Alejandría
 Luxor|الأقصر|Louxor|Lúxor
+#TR
 Istanbul|إسطنبول||Estambul||اسطنبول
 Ankara|أنقرة
 Izmir|إزمير||Esmirna
 Konya|قونية
+#AE
 Dubai|دبي|Dubaï|Dubái
 Abu Dhabi|أبوظبي|Abou Dabi|Abu Dabi||ابو ظبي
+#FR
 Paris|باريس||París
 Lyon|ليون
 Marseille|مرسيليا||Marsella
@@ -51,11 +60,15 @@ Strasbourg|ستراسبورغ||Estrasburgo|Straßburg
 Nantes|نانت
 Rennes|رين
 Montpellier|مونبلييه
+#BE
 Brussels|بروكسل|Bruxelles|Bruselas|Brüssel
+#NL
 Amsterdam|أمستردام||Ámsterdam
 Rotterdam|روتردام||Róterdam
+#BE
 Bruges|بروج||Brujas|Brügge|brugge
 Antwerp|أنتويرب|Anvers|Amberes|Antwerpen
+#GB
 London|لندن|Londres|Londres
 Manchester|مانشستر||Mánchester
 Edinburgh|إدنبرة|Édimbourg|Edimburgo
@@ -64,10 +77,14 @@ Liverpool|ليفربول
 Birmingham|برمنغهام
 Bristol|بريستول
 Cardiff|كارديف
+#IE
 Dublin|دبلن||Dublín
+#GB
 Belfast|بلفاست
+#IE
 Cork|كورك
 Galway|غالواي
+#DE
 Berlin|برلين||Berlín
 Munich|ميونخ||Múnich|München|ميونيخ
 Hamburg|هامبورغ|Hambourg|Hamburgo
@@ -77,22 +94,33 @@ Dresden|دريسدن|Dresde|Dresde
 Leipzig|لايبزيغ
 Stuttgart|شتوتغارت
 Nuremberg|نورمبرغ||Núremberg|Nürnberg
+#AT
 Salzburg|سالزبورغ|Salzbourg|Salzburgo
 Vienna|فيينا|Vienne|Viena|Wien
+#HU
 Budapest|بودابست
+#CZ
 Prague|براغ||Praga|Prag
+#SK
 Bratislava|براتيسلافا
+#CH
 Zurich|زيورخ||Zúrich|Zürich
 Geneva|جنيف|Genève|Ginebra|Genf
+#PL
 Warsaw|وارسو|Varsovie|Varsovia|Warschau
 Krakow|كراكوف|Cracovie|Cracovia|Krakau
 Gdansk|غدانسك||Gdansk|Danzig
+#DK
 Copenhagen|كوبنهاغن|Copenhague|Copenhague|Kopenhagen
+#SE
 Stockholm|ستوكهولم||Estocolmo
+#NO
 Oslo|أوسلو
 Bergen|بيرغن
+#GR
 Athens|أثينا|Athènes|Atenas|Athen
 Thessaloniki|سالونيك|Thessalonique|Tesalónica
+#IT
 Milan|ميلانو||Milán|Mailand|milano
 Rome|روما||Roma|Rom
 Florence|فلورنسا||Florencia|Florenz|firenze
@@ -102,15 +130,18 @@ Salerno|ساليرنو|Salerne
 Pisa|بيزا|Pise
 Bologna|بولونيا|Bologne|Bolonia
 Turin|تورينو||Turín||torino
+#US
 New York|نيويورك||Nueva York||new york city,nyc
 Washington|واشنطن||||washington dc,washington d c
 Boston|بوسطن
 Philadelphia|فيلادلفيا|Philadelphie|Filadelfia
 Niagara Falls|شلالات نياغارا|Chutes du Niagara|Cataratas del Niágara|Niagarafälle|niagara
+#CA
 Montreal|مونتريال|Montréal
 Toronto|تورونتو
 Ottawa|أوتاوا
 Quebec City|مدينة كيبيك|Québec|Quebec|Québec|quebec
+#US
 Los Angeles|لوس أنجلوس||Los Ángeles
 San Diego|سان دييغو
 San Francisco|سان فرانسيسكو
@@ -118,39 +149,83 @@ Las Vegas|لاس فيغاس
 Sacramento|ساكرامنتو
 Seattle|سياتل
 Portland|بورتلاند
+#CA
 Vancouver|فانكوفر
+#US
 Miami|ميامي
 Orlando|أورلاندو
 Chicago|شيكاغو
 Milwaukee|ميلووكي
 Dallas|دالاس
 Houston|هيوستن
+#JP
 Tokyo|طوكيو||Tokio|Tokio
 Kyoto|كيوتو||Kioto
 Osaka|أوساكا
 Hiroshima|هيروشيما
+#KR
 Seoul|سيول|Séoul|Seúl
 Busan|بوسان
+#CN
 Beijing|بكين|Pékin|Pekín|Peking
 Shanghai|شنغهاي||Shanghái
+#HK
 Hong Kong|هونغ كونغ|||Hongkong
+#CN
 Guangzhou|غوانزو|Canton|Cantón||قوانغتشو
+#TH
 Bangkok|بانكوك
 Chiang Mai|شيانغ ماي
+#VN
 Hanoi|هانوي|Hanoï|Hanói
 Ho Chi Minh City|مدينة هو تشي منه|Hô Chi Minh-Ville|Ciudad Ho Chi Minh|Ho-Chi-Minh-Stadt|saigon,ho chi minh
+#IN
 Delhi|دلهي||||new delhi,نيودلهي
 Agra|أغرا
 Jaipur|جايبور
+#ID
 Jakarta|جاكرتا||Yakarta
 Bandung|باندونغ
+#AU
 Sydney|سيدني||Sídney
 Melbourne|ملبورن
-Canberra|كانبرا`;
+Canberra|كانبرا
+#SA
+Riyadh|الرياض|Riyad|Riad|Riad
+Dammam|الدمام
+Qassim|القصيم||||buraydah,buraidah,بريدة
+Taif|الطائف
+#BH
+Manama|المنامة
+#QA
+Doha|الدوحة
+#KW
+Kuwait City|مدينة الكويت|Koweït|Kuwait|Kuwait-Stadt|kuwait,الكويت
+#OM
+Muscat|مسقط|Mascate|Mascate|Maskat
+#JO
+Amman|عمّان||Amán
+#LB
+Beirut|بيروت|Beyrouth|Beirut|Beirut
+#TN
+Tunis|تونس||Túnez
+Sfax|صفاقس
+Sousse|سوسة||Susa
+#DZ
+Algiers|الجزائر العاصمة|Alger|Argel|Algier
+Oran|وهران||Orán
+Constantine|قسنطينة||Constantina
+#MA
+Dakhla|الداخلة||Dajla
+Laayoune|العيون|Laâyoune|El Aaiún||el aaiun
+Tetouan|تطوان|Tétouan|Tetuán
+Meknes|مكناس|Meknès|Mequinez|Meknès
+Al Hoceima|الحسيمة||Alhucemas||hoceima`;
 
 /**
  * City-City|train|bus|note. A leg is "minutes operators": 0 = it runs, no checked time;
- * "+" after the minutes = with a change. Notes are explained in ground.ts.
+ * "+" after the minutes = with a change;
+ * "-" = checked, no direct service; empty = not checked. Notes are explained in ground.ts.
  */
 export const ROUTE_LIST = `
 Madrid-Seville|160 Renfe,Ouigo,Iryo|380 Socibus,FlixBus|andalusia
@@ -180,12 +255,12 @@ Rabat-Fes|180 ONCF|180 CTM
 Fes-Marrakech|425 ONCF|610 CTM
 Tangier-Marrakech|315+ ONCF
 Tangier-Fes|255 ONCF|405 CTM
-Marrakech-Agadir||210 Supratours,CTM
-Marrakech-Essaouira||180 Supratours,CTM
-Marrakech-Ouarzazate||245 Supratours,CTM
-Tangier-Chefchaouen||150 CTM
-Fes-Chefchaouen||280 CTM
-Casablanca-Agadir||360 CTM,Supratours
+Marrakech-Agadir|-|210 Supratours,CTM
+Marrakech-Essaouira|-|180 Supratours,CTM
+Marrakech-Ouarzazate|-|245 Supratours,CTM
+Tangier-Chefchaouen|-|150 CTM
+Fes-Chefchaouen|-|280 CTM
+Casablanca-Agadir|-|360 CTM,Supratours
 Fes-Oujda|330 ONCF|300 CTM
 Fes-Nador|0 ONCF
 Mecca-Medina|140 Haramain
@@ -293,13 +368,13 @@ New York-Niagara Falls|555 Amtrak|515 OurBus
 New York-Montreal|665 Amtrak|590 Greyhound,Adirondack Trailways
 Los Angeles-San Diego|175 Amtrak|205 Greyhound,FlixBus
 Los Angeles-San Francisco||485 FlixBus
-Los Angeles-Las Vegas||310 Tufesa,Las Vegas Shuttles
+Los Angeles-Las Vegas|-|310 Tufesa,Las Vegas Shuttles
 San Francisco-Sacramento||150 Greyhound
 Seattle-Portland|210 Amtrak|230 FlixBus,Greyhound
 Seattle-Vancouver|240 Amtrak|235 FlixBus,Greyhound
 Miami-Orlando|220 Brightline|265 RedCoach
 Chicago-Milwaukee|80 Amtrak|100 Coach USA
-Dallas-Houston||260 RedCoach
+Dallas-Houston|-|260 RedCoach
 Toronto-Montreal|330 VIA Rail|435 Megabus
 Toronto-Ottawa|265 VIA Rail|315 FlixBus
 Montreal-Quebec City|0 VIA Rail
