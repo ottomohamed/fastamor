@@ -1,7 +1,6 @@
 import { useState, useCallback, useRef } from 'react';
 import { money } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
-import { answerLinks, fallbackLink } from '@/lib/answer-links';
 import { ferrySearch, plain } from '@/lib/ferries';
 
 export type Message = { role: 'user' | 'assistant'; content: string; };
@@ -209,10 +208,8 @@ export function useFastamorChat(service: string, lang: string) {
         } catch (e) { console.error("Parse error:", e); }
       }
 
-      // Every other question: real links for what the traveller asked about.
-      const links = answerLinks(linksMatch?.[1], lang, 'chat', { articles: data.articles, destinations: data.destinations });
-      const asking = /[?؟]\s*$/.test(cleanText);
-      const shown = links.length ? links : asking && !linksMatch ? [] : fallbackLink(content, lang);
+      // Every other question: links built and checked by the server.
+      const shown: AffiliateLink[] = Array.isArray(data.links) ? data.links : [];
       if (shown.length) {
         setFlightResults([]);
         setTripDest(null);

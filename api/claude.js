@@ -1,5 +1,6 @@
 import { applyCors, rateLimited } from './_lib/guard.js';
 import { getSystemPrompt } from './_lib/prompt.js';
+import { answerLinks } from './_lib/answer-links.js';
 import { getSiteIndex, titlesIn, placesIn } from './_lib/site-index.js';
 
 const MODEL = 'claude-haiku-4-5-20251001';
@@ -19,7 +20,7 @@ export default async function handler(req, res) {
 
   try {
     const body = req.body || {};
-    const lang = ALLOWED_LANGS.includes(body.lang) ? body.lang : 'en';
+    let lang = ALLOWED_LANGS.includes(body.lang) ? body.lang : 'en';
     const service = typeof body.service === 'string' ? body.service.slice(0, 40) : '';
 
     const messages = (Array.isArray(body.messages) ? body.messages : [])
@@ -30,6 +31,10 @@ export default async function handler(req, res) {
     if (!messages.length || messages[messages.length - 1].role !== 'user') {
       return res.status(400).json({ error: 'A user message is required' });
     }
+
+    // Someone writing Arabic on the German page gets an Arabic answer and Arabic links.
+    const asked = messages[messages.length - 1].content;
+    if (/[\u0600-\u06FF]{2}/.test(asked)) lang = 'ar';
 
     const site = await getSiteIndex();
     const response = await fetch('https://api.anthropic.com/v1/messages', {
@@ -53,11 +58,16 @@ export default async function handler(req, res) {
       return res.status(502).json({ error: 'Assistant temporarily unavailable' });
     }
     const text = data.content?.[0]?.text || '';
-    const asked = messages[messages.length - 1].content;
-    return res.status(200).json({
-      content: data.content,
+    const links = await answerLinks(text, asked, lang, {
       articles: titlesIn(site.articles, 'title', lang, text),
       destinations: placesIn(site.destinations, lang, text, asked),
+    });
+    // Tabs opened before a release read the links from the text: give them complete ones.
+    const full = links.map(({ name, desc, url }) => ({ name, desc, url: url.startsWith('/') ? `https://www.fastamor.com${url}` : url, icon: '' }));
+    const clean = text.replace(/<links>[\s\S]*?(<\/links>|$)/g, '').trim();
+    return res.status(200).json({
+      content: [{ type: 'text', text: full.length ? `${clean}\n\n<links>${JSON.stringify(full)}</links>` : clean }],
+      links,
     });
   } catch (e) {
     console.error('[claude] error', e);
