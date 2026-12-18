@@ -1,6 +1,6 @@
 import { applyCors, rateLimited } from './_lib/guard.js';
 import { getSystemPrompt } from './_lib/prompt.js';
-import { getSiteIndex, titlesIn } from './_lib/site-index.js';
+import { getSiteIndex, titlesIn, placesIn } from './_lib/site-index.js';
 
 const MODEL = 'claude-haiku-4-5-20251001';
 const MAX_MESSAGES = 20;
@@ -42,6 +42,7 @@ export default async function handler(req, res) {
       body: JSON.stringify({
         model: MODEL,
         max_tokens: 700,
+        temperature: 0.2,
         system: getSystemPrompt(lang, service, site),
         messages,
       }),
@@ -52,10 +53,11 @@ export default async function handler(req, res) {
       return res.status(502).json({ error: 'Assistant temporarily unavailable' });
     }
     const text = data.content?.[0]?.text || '';
+    const asked = messages[messages.length - 1].content;
     return res.status(200).json({
       content: data.content,
       articles: titlesIn(site.articles, 'title', lang, text),
-      destinations: titlesIn(site.destinations, 'name', lang, text),
+      destinations: placesIn(site.destinations, lang, text, asked),
     });
   } catch (e) {
     console.error('[claude] error', e);

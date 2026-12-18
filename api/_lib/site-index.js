@@ -26,3 +26,10 @@ export async function getSiteIndex() {
 /** {slug: title in lang} for the slugs that appear in the text. */
 export const titlesIn = (rows, col, lang, text) =>
   Object.fromEntries(rows.filter(r => text.includes(`"${r.slug}"`) && r[`${col}_${lang}`]).map(r => [r.slug, r[`${col}_${lang}`]]));
+
+/** Same for destinations, but only when the place itself is being talked about (no Maldives page for a Japan question). */
+export function placesIn(rows, lang, text, asked) {
+  const talk = `${asked} ${text.replace(/\{[^{}]*"kind"\s*:\s*"destination"[^{}]*\}/g, '')}`.toLowerCase();
+  const named = rows.filter(r => [r.slug.replace(/-/g, ' '), ...LANGS.map(l => r[`name_${l}`])].some(n => n && talk.includes(n.toLowerCase())));
+  return titlesIn(named, 'name', lang, text);
+}
