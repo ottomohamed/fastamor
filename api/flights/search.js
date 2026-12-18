@@ -105,6 +105,18 @@ export default async function handler(req, res) {
       selected = indirect.slice(0, 8);
     }
 
+    // Only flights with a stop on the day asked for: add the two nearest direct ones,
+    // the cheapest of each day, at most a week away.
+    if (pool === onDay && !direct.length) {
+      const days = new Set();
+      const near = all.filter(f => f.transfers === 0 && gap(f) > 0 && gap(f) <= 7)
+        .sort((a, b) => gap(a) - gap(b) || a.price - b.price)
+        .filter(f => { const d = f.departure_at.split('T')[0]; return !days.has(d) && days.add(d); })
+        .slice(0, 2);
+      // The home page shows four results: two of the day, two direct.
+      if (near.length) selected = [...selected.slice(0, 4 - near.length), ...near];
+    }
+
     const flights = selected.map((flight, idx) => {
       const flightDate = flight.departure_at?.split('T')[0] || '';
       const flightTime = flight.departure_at?.split('T')[1]?.substring(0, 5) || '';
@@ -141,6 +153,8 @@ export default async function handler(req, res) {
 
     // Final sort: direct first, then by price
     flights.sort((a, b) => {
+      // The day asked for always comes first.
+      if (exactDay && (a.day_gap === 0) !== (b.day_gap === 0)) return a.day_gap - b.day_gap;
       if (a.is_direct && !b.is_direct) return -1;
       if (!a.is_direct && b.is_direct) return 1;
       return a.day_gap - b.day_gap || a.price - b.price;
