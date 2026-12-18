@@ -21,6 +21,7 @@ const T = {
   language: { en: 'Language', ar: 'اللغة', fr: 'Langue', es: 'Idioma', de: 'Sprache' },
   rights: { en: 'All rights reserved.', ar: 'جميع الحقوق محفوظة.', fr: 'Tous droits réservés.', es: 'Todos los derechos reservados.', de: 'Alle Rechte vorbehalten.' },
 
+  voicePage: { en: 'Ask by voice', ar: 'اسأل بصوتك', fr: 'Recherche vocale', es: 'Pregunta con la voz', de: 'Per Stimme fragen' },
   flightRoutes: { en: 'Flight routes', ar: 'خطوط الطيران', fr: 'Lignes aériennes', es: 'Rutas de vuelo', de: 'Flugstrecken' },
   information: { en: 'Information', ar: 'معلومات', fr: 'Informations', es: 'Información', de: 'Informationen' },
   carBar: { en: 'New: Fastamor Car, compare car rental worldwide', ar: 'جديد: فاستامور كار، قارن أسعار كراء السيارات حول العالم', fr: 'Nouveau : Fastamor Car, comparez la location de voiture dans le monde', es: 'Nuevo: Fastamor Car, compara el alquiler de coches en todo el mundo', de: 'Neu: Fastamor Car, Mietwagen weltweit vergleichen' },

@@ -75,6 +75,7 @@ function sanitize(html) {
 }
 
 import { LANGS, MIN_BODY, isLang, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { VOICE_HELP, askUrl } from './_lib/voice-help.js';
 import { PRIVACY, PRIVACY_DATE } from './_lib/privacy.js';
 import { localizeDest } from './_lib/dest-i18n.js';
 import { seoArticle, destTitle } from './_lib/seo.js';
@@ -226,6 +227,18 @@ async function relatedHtml(lang, exclude, n = 8) {
 
 const absolute = u => (u && u.startsWith('/') ? SITE + u : u);
 
+async function voicePage(lang) {
+  const v = VOICE_HELP[lang];
+  const list = (tag, items) => `<${tag}>${items.map(x => `<li>${esc(x)}</li>`).join('')}</${tag}>`;
+  return {
+    title: v.title, description: v.intro, url: `${SITE}${urlFor('/voice', lang)}`, lang,
+    alternates: alternatesFor('/voice', LANGS, 'en'),
+    body: `${nav(lang)}<main><h1>${esc(v.title)}</h1><p>${esc(v.intro)}</p>` +
+      `<h2>${esc(v.mic[0])}</h2>${list('ol', v.mic[1])}<h2>${esc(v.siri[0])}</h2><p>${esc(v.siri[1])}</p>${list('ol', v.siri[2])}` +
+      `<p>${esc(v.address)}: ${esc(askUrl(lang))}</p><h2>${esc(v.use[0])}</h2>${list('ul', v.use[1])}<h2>${esc(v.link[0])}</h2><p>${esc(v.link[1])}</p></main>`,
+  };
+}
+
 async function privacyPage(lang) {
   const p = PRIVACY[lang];
   return {
@@ -326,6 +339,7 @@ export default async function handler(req, res) {
   else if (type === 'destination' && slug) page = await destinationPage(slug, lang);
   else if (type === 'blog') page = await blogPage(lang);
   else if (type === 'home') page = await homePage(lang);
+  else if (type === 'voice') page = await voicePage(lang);
   else if (type === 'privacy') page = await privacyPage(lang);
 
   if (page?.redirect) {

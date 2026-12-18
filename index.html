@@ -27,6 +27,20 @@
         });
       });
     </script>
+    <script>
+      // fastamor.com/?q=... opens with that question already asked (see HeroAssistant).
+      // Taken out of the address first, so statistics and partner scripts never see it.
+      (function () {
+        try {
+          if (!/^\/(ar|fr|es|de)?\/?$/.test(location.pathname)) return;
+          var u = new URL(location.href), q = (u.searchParams.get('q') || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+          if (!u.searchParams.has('q')) return;
+          if (q) window.__faAsk = q;
+          u.searchParams.delete('q');
+          history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+        } catch (e) {}
+      })();
+    </script>
     <!-- Vercel Web Analytics: privacy-friendly visit counting (no cookies). -->
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };

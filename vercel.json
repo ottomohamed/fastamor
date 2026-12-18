@@ -69,6 +69,14 @@
       "destination": "/api/affiliate?p=:p"
     },
     {
+      "source": "/voice",
+      "destination": "/api/render?type=voice"
+    },
+    {
+      "source": "/:lang(ar|fr|es|de)/voice",
+      "destination": "/api/render?type=voice&lang=:lang"
+    },
+    {
       "source": "/privacy",
       "destination": "/api/render?type=privacy"
     },

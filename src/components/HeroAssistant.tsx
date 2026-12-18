@@ -147,6 +147,14 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
     setPending(t);
   };
 
+  // A question that came with the address (?q=, read in index.html): ask it once.
+  useEffect(() => {
+    const w = window as unknown as { __faAsk?: string };
+    const ask = w.__faAsk;
+    delete w.__faAsk;
+    if (ask) submit(ask);
+  }, []);
+
   const started = messages.length > 0;
   const hasStub = flightResults.length > 0 || dynamicLinks.length > 0;
   // On phones the results sit below the chat: bring them into view.

@@ -7,6 +7,7 @@ import { lazy, Suspense, useLayoutEffect } from "react";
 const BlogView = lazy(() => import("@/views/BlogView"));
 const ArticleView = lazy(() => import("@/views/ArticleView"));
 const DestinationView = lazy(() => import("@/views/DestinationView"));
+const VoiceView = lazy(() => import("@/views/VoiceView"));
 const PrivacyView = lazy(() => import("@/views/PrivacyView"));
 
 function LoadingSpinner() {
@@ -38,6 +39,11 @@ function LangRoutes({ lang, base }: { lang: Lang; base: string }) {
             <DestinationView key={`${lang}-${params.slug}`} slug={params.slug} lang={lang} />
           </Suspense>
         ) : <Redirect to={`/destination/${params.slug}`} replace />}
+      </Route>
+      <Route path={`${base}/voice`}>
+        {isLang(lang) ? (
+          <Suspense fallback={<LoadingSpinner />}><VoiceView lang={lang} /></Suspense>
+        ) : <Redirect to="/voice" replace />}
       </Route>
       <Route path={`${base}/privacy`}>
         {isLang(lang) ? (
