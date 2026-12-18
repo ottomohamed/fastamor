@@ -105,6 +105,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
   const [pending, setPending] = useState<string | null>(null);
   const { messages, isTyping, showSearchAnim, dynamicLinks, flightResults, tripDest, sendMessage, clearChat } = useFastamorChat(service, l);
   const scrollRef = useRef<HTMLDivElement>(null);
+  const stubRef = useRef<HTMLElement>(null);
   const [voiceReplies, setVoiceReplies] = useState(false);
   const voice = useVoice(l, text => { setVoiceReplies(true); submit(text); });
   const spokenUpTo = useRef(0);
@@ -145,6 +146,10 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
 
   const started = messages.length > 0;
   const hasStub = flightResults.length > 0 || dynamicLinks.length > 0;
+  // On phones the results sit below the chat: bring them into view.
+  useEffect(() => {
+    if (hasStub && window.innerWidth < 1024) stubRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }, [hasStub, flightResults, dynamicLinks]);
   const firstAsk = messages.find(m => m.role === 'user')?.content || '';
   const tripLabel = firstAsk ? (firstAsk.length > 28 ? firstAsk.slice(0, 27) + '…' : firstAsk) : c.anywhere;
 
@@ -282,7 +287,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
           </div>
 
           {/* Stub: results */}
-          <aside className={`bg-[#F7F8FC] flex-col ${hasStub ? 'flex' : 'hidden lg:flex'}`} aria-label={c.stubTitle}>
+          <aside ref={stubRef} className={`bg-[#F7F8FC] flex-col ${hasStub ? 'flex' : 'hidden lg:flex'}`} aria-label={c.stubTitle}>
             <div className="fa-band flex items-center justify-between px-5 py-2 text-white text-[12px] font-extrabold uppercase tracking-[.16em]">
               <span>{c.boarding}</span><Plane size={15} className={isRtl ? '-scale-x-100' : ''} aria-hidden />
             </div>

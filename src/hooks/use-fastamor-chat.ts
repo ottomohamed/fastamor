@@ -2,8 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import { money } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { toAffiliateLink } from '@/lib/convertLinks';
-import { buildFerryBookingLink, isValidRoute, formatFerrySummary } from '@/lib/ferryBooking';
-import { findPort, autoCorrectPortName } from '@/lib/ferryPorts';
+import { ferrySearch, plain } from '@/lib/ferries';
 
 export type Message = { role: 'user' | 'assistant'; content: string; };
 export type AffiliateLink = { name: string; desc: string; url: string; icon: string; };
@@ -15,31 +14,6 @@ export type FlightResult = {
   duration: string; stops: string; price: number; currency: string;
   booking_url: string; gate: string; is_direct?: boolean;
   departure_date?: string; stops_count?: number;
-};
-
-const PORT_CODES: Record<string, string> = {
-  "tangier": "TNG",
-  "tanger med": "TNM",
-  "tanger ville": "TAV",
-  "nador": "NDR",
-  "algeciras": "ALG",
-  "malaga": "MLG",
-  "almeria": "ALM",
-  "barcelona": "BCN",
-  "tarifa": "TAR",
-  "ceuta": "CEU",
-  "motril": "MOT",
-  "gran canaria": "LPA",
-  "las palmas": "LPA",
-  "tenerife": "TFS",
-  "marseille": "MRS",
-  "sete": "SET",
-  "genoa": "GOA",
-  "naples": "NAP",
-  "tunis": "TUN",
-  "la goulette": "LAG",
-  "oran": "ORN",
-  "algiers": "ALG",
 };
 
 // City codes (all airports of a city) give the fare API the most results.
@@ -67,11 +41,8 @@ const SERVICE_LINKS: Record<string, AffiliateLink[]> = {
     { name: "Klook", desc: "Tours & experiences", url: "https://klook.tpx.gr/vRUzaJbI", icon: "" },
     { name: "Tiqets", desc: "Museums & attractions", url: "https://tiqets.tpx.gr/ot4HK9Pf", icon: "" },
   ],
-  bus: [{ name: "Intui", desc: "Transfers from the station or airport", url: "https://intui.tpx.gr/kguAoKIU", icon: "" }],
-  ferry: [
-    { name: "DirectFerries", desc: "Spain/France/Italy  Morocco", url: "https://www.directferries.com", icon: "" },
-    { name: "Balearia", desc: "Spain  Morocco ferries", url: "https://www.balearia.com", icon: "" },
-  ],
+  bus: [{ name: "Rome2Rio", desc: "Compare buses and trains", url: "https://www.rome2rio.com/", icon: "bus" }],
+  ferry: [{ name: "Ferryhopper", desc: "Compare all ferry companies", url: "https://www.ferryhopper.com/en/", icon: "ferry" }],
   cruise: [{ name: "Klook", desc: "Boat trips and day cruises", url: "https://klook.tpx.gr/vRUzaJbI", icon: "" }],
   esim: [{ name: "Yesim", desc: "eSIM for travelers", url: "https://yesim.tpx.gr/9gzdax7m", icon: "" }],
   compensation: [
@@ -117,36 +88,21 @@ function arabicCityFromCode(code?: string): string | undefined {
 /** German names of cities whose English name differs. */
 const GERMAN_CITY: Record<string, string> = { Marrakech: 'Marrakesch', Tangier: 'Tanger', Rome: 'Rom', Milan: 'Mailand', Nice: 'Nizza', Brussels: 'Brüssel', Seville: 'Sevilla', Cairo: 'Kairo', Dusseldorf: 'Düsseldorf', Algiers: 'Algier', Doha: 'Doha', Riyadh: 'Riad', Jeddah: 'Dschidda', Muscat: 'Maskat', Lisbon: 'Lissabon', Athens: 'Athen', Venice: 'Venedig', Florence: 'Florenz', Vienna: 'Wien', Tokyo: 'Tokio' };
 
-function getDefaultDate(): string {
-  const d = new Date();
-  d.setDate(d.getDate() + 7);
-  return d.toISOString().split("T")[0];
-}
-
-function buildFerryLink(from: string, to: string, date: string): string {
-  const correctedFrom = autoCorrectPortName(from);
-  const correctedTo = autoCorrectPortName(to);
-  const encodedFrom = encodeURIComponent(correctedFrom);
-  const encodedTo = encodeURIComponent(correctedTo);
-  return `https://www.balearia.com/es/web/balearia-booking/funnel?origin=${encodedFrom}&destination=${encodedTo}`;
-}
-
-
-type Copy = { ferry: string; bus: (a: string, b: string, d: string) => string; found: (p: string) => string; error: string };
+type Copy = { bus: (a: string, b: string) => string; found: (p: string) => string; error: string };
 const CHAT: Record<string, Copy> = {
-  en: { ferry: "Here is your ferry booking link", bus: (a, b, d) => `Buses from ${a} to ${b} on ${d}. See times and prices with the link below.`, found: p => `I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
-  ar: { ferry: "إليك رابط حجز الباخرة", bus: (a, b, d) => `حافلات من ${a} إلى ${b} يوم ${d}. اطّلع على المواعيد والأسعار من الرابط أدناه.`, found: p => `وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
-  fr: { ferry: "Voici votre lien de réservation de ferry", bus: (a, b, d) => `Bus de ${a} à ${b} le ${d}. Voyez horaires et prix avec le lien ci-dessous.`, found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
-  es: { ferry: "Aquí tienes el enlace para reservar el ferri", bus: (a, b, d) => `Autobuses de ${a} a ${b} el ${d}. Consulta horarios y precios en el enlace de abajo.`, found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
-  de: { ferry: "Hier ist dein Link zur Fährbuchung", bus: (a, b, d) => `Busse von ${a} nach ${b} am ${d}. Zeiten und Preise findest du über den Link unten.`, found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
+  en: { bus: (a, b) => `Buses and trains from ${a} to ${b}: compare journey times, operators and prices with the link.`, found: p => `I found flights from ${p}. Check the date on each one.`, error: "Connection problem. Please try again." },
+  ar: { bus: (a, b) => `الحافلات والقطارات من ${a} إلى ${b}: قارن المدة والشركات والأسعار من الرابط.`, found: p => `وجدت رحلات تبدأ من ${p}. انتبه إلى تاريخ كل رحلة.`, error: "عذراً، مشكلة في الاتصال. الرجاء المحاولة مرة أخرى." },
+  fr: { bus: (a, b) => `Bus et trains de ${a} à ${b} : comparez durées, compagnies et prix avec le lien.`, found: p => `J’ai trouvé des vols dès ${p}. Vérifiez la date de chacun.`, error: "Problème de connexion. Veuillez réessayer." },
+  es: { bus: (a, b) => `Autobuses y trenes de ${a} a ${b}: compara duración, compañías y precios en el enlace.`, found: p => `He encontrado vuelos desde ${p}. Fíjate en la fecha de cada uno.`, error: "Problema de conexión. Inténtalo de nuevo." },
+  de: { bus: (a, b) => `Busse und Züge von ${a} nach ${b}: Über den Link vergleichst du Dauer, Anbieter und Preise.`, found: p => `Ich habe Flüge ab ${p} gefunden. Achte bei jedem auf das Datum.`, error: "Verbindungsproblem. Bitte versuche es noch einmal." },
 };
 
 // Descriptions of the partner links, by their English text.
 const LINK_DESC: Record<string, Record<string, string>> = {
-  ar: { "Hotels and apartments, best price across sites": "فنادق وشقق من عدة مواقع", "Pre-booked airport transfers": "نقل من المطار بحجز مسبق", "Airport pickup with a local driver": "استقبال في المطار مع سائق محلي", "Compare car hire": "قارن كراء السيارات", "Tours & experiences": "جولات وأنشطة", "Museums & attractions": "متاحف ومعالم", "Transfers from the station or airport": "نقل من المحطة أو المطار", "Boat trips and day cruises": "رحلات بحرية", "eSIM for travelers": "شريحة eSIM للمسافرين", "Flight compensation": "تعويض عن الرحلات", "Get your refund": "استرجع حقك", "Search all airlines": "ابحث في كل شركات الطيران" },
-  fr: { "Hotels and apartments, best price across sites": "Hôtels et appartements sur plusieurs sites", "Pre-booked airport transfers": "Transferts aéroport réservés à l’avance", "Airport pickup with a local driver": "Accueil à l’aéroport par un chauffeur local", "Compare car hire": "Comparez la location de voiture", "Tours & experiences": "Visites et activités", "Museums & attractions": "Musées et monuments", "Transfers from the station or airport": "Transferts depuis la gare ou l’aéroport", "Boat trips and day cruises": "Sorties en bateau", "eSIM for travelers": "eSIM pour voyageurs", "Flight compensation": "Indemnisation de vol", "Get your refund": "Obtenez votre indemnisation", "Search all airlines": "Toutes les compagnies" },
-  de: { "Hotels and apartments, best price across sites": "Hotels und Apartments auf mehreren Portalen", "Pre-booked airport transfers": "Flughafentransfer vorab buchen", "Airport pickup with a local driver": "Abholung am Flughafen mit lokalem Fahrer", "Compare car hire": "Mietwagen vergleichen", "Tours & experiences": "Touren und Aktivitäten", "Museums & attractions": "Museen und Sehenswürdigkeiten", "Transfers from the station or airport": "Transfer ab Bahnhof oder Flughafen", "Boat trips and day cruises": "Bootsausflüge", "eSIM for travelers": "eSIM für Reisende", "Flight compensation": "Entschädigung bei Flugproblemen", "Get your refund": "Entschädigung einfordern", "Search all airlines": "Flüge aller Airlines suchen" },
-  es: { "Hotels and apartments, best price across sites": "Hoteles y apartamentos en varios sitios", "Pre-booked airport transfers": "Traslados al aeropuerto con reserva", "Airport pickup with a local driver": "Recogida en el aeropuerto con conductor local", "Compare car hire": "Compara alquiler de coches", "Tours & experiences": "Tours y experiencias", "Museums & attractions": "Museos y monumentos", "Transfers from the station or airport": "Traslados desde la estación o el aeropuerto", "Boat trips and day cruises": "Paseos en barco", "eSIM for travelers": "eSIM para viajeros", "Flight compensation": "Compensación por vuelos", "Get your refund": "Reclama tu dinero", "Search all airlines": "Busca en todas las aerolíneas" },
+  ar: { "Compare buses and trains": "قارن الحافلات والقطارات", "Compare all ferry companies": "قارن كل شركات البواخر", "Hotels and apartments, best price across sites": "فنادق وشقق من عدة مواقع", "Pre-booked airport transfers": "نقل من المطار بحجز مسبق", "Airport pickup with a local driver": "استقبال في المطار مع سائق محلي", "Compare car hire": "قارن كراء السيارات", "Tours & experiences": "جولات وأنشطة", "Museums & attractions": "متاحف ومعالم", "Transfers from the station or airport": "نقل من المحطة أو المطار", "Boat trips and day cruises": "رحلات بحرية", "eSIM for travelers": "شريحة eSIM للمسافرين", "Flight compensation": "تعويض عن الرحلات", "Get your refund": "استرجع حقك", "Search all airlines": "ابحث في كل شركات الطيران" },
+  fr: { "Compare buses and trains": "Comparez bus et trains", "Compare all ferry companies": "Comparez toutes les compagnies de ferry", "Hotels and apartments, best price across sites": "Hôtels et appartements sur plusieurs sites", "Pre-booked airport transfers": "Transferts aéroport réservés à l’avance", "Airport pickup with a local driver": "Accueil à l’aéroport par un chauffeur local", "Compare car hire": "Comparez la location de voiture", "Tours & experiences": "Visites et activités", "Museums & attractions": "Musées et monuments", "Transfers from the station or airport": "Transferts depuis la gare ou l’aéroport", "Boat trips and day cruises": "Sorties en bateau", "eSIM for travelers": "eSIM pour voyageurs", "Flight compensation": "Indemnisation de vol", "Get your refund": "Obtenez votre indemnisation", "Search all airlines": "Toutes les compagnies" },
+  de: { "Compare buses and trains": "Busse und Züge vergleichen", "Compare all ferry companies": "Alle Fährgesellschaften vergleichen", "Hotels and apartments, best price across sites": "Hotels und Apartments auf mehreren Portalen", "Pre-booked airport transfers": "Flughafentransfer vorab buchen", "Airport pickup with a local driver": "Abholung am Flughafen mit lokalem Fahrer", "Compare car hire": "Mietwagen vergleichen", "Tours & experiences": "Touren und Aktivitäten", "Museums & attractions": "Museen und Sehenswürdigkeiten", "Transfers from the station or airport": "Transfer ab Bahnhof oder Flughafen", "Boat trips and day cruises": "Bootsausflüge", "eSIM for travelers": "eSIM für Reisende", "Flight compensation": "Entschädigung bei Flugproblemen", "Get your refund": "Entschädigung einfordern", "Search all airlines": "Flüge aller Airlines suchen" },
+  es: { "Compare buses and trains": "Compara autobuses y trenes", "Compare all ferry companies": "Compara todas las navieras", "Hotels and apartments, best price across sites": "Hoteles y apartamentos en varios sitios", "Pre-booked airport transfers": "Traslados al aeropuerto con reserva", "Airport pickup with a local driver": "Recogida en el aeropuerto con conductor local", "Compare car hire": "Compara alquiler de coches", "Tours & experiences": "Tours y experiencias", "Museums & attractions": "Museos y monumentos", "Transfers from the station or airport": "Traslados desde la estación o el aeropuerto", "Boat trips and day cruises": "Paseos en barco", "eSIM for travelers": "eSIM para viajeros", "Flight compensation": "Compensación por vuelos", "Get your refund": "Reclama tu dinero", "Search all airlines": "Busca en todas las aerolíneas" },
 };
 
 export function useFastamorChat(service: string, lang: string) {
@@ -214,50 +170,31 @@ export function useFastamorChat(service: string, lang: string) {
         try {
           const searchData = JSON.parse(searchMatch[1].trim());
 
-          if (searchData.type === "ferry") {
-            const rawUrl = buildFerryLink(searchData.from, searchData.to, searchData.date);
-            if (rawUrl) {
-              const affUrl = await toAffiliateLink(rawUrl);
-              setDynamicLinks([{ name: "Balearia", desc: `${searchData.from} → ${searchData.to}`, url: affUrl, icon: "ferry" }]);
-              setHasResults(true);
-              trackSearch();
-              const confirmMsg = say.ferry;
-              messagesRef.current = [...withReply, { role: "assistant", content: confirmMsg }];
-              setMessages([...messagesRef.current]);
-              return;
-            }
-          }
-
-          // ✅ البحث عن الحافلات مع Deep Link المباشر
-          if (searchData.type === "bus") {
-            const origin = encodeURIComponent(searchData.origin);
-            const destination = encodeURIComponent(searchData.destination);
-            const date = searchData.date || getDefaultDate();
-            
-            // رابط FlixBus مع معلمات البحث المباشرة
-            const directUrl = `https://www.flixbus.com/search?departureCity=${origin}&arrivalCity=${destination}&rideDate=${date}&adult=1`;
-            
-            // تحويل إلى رابط عمولة
-            const affiliateUrl = await toAffiliateLink(directUrl);
-            
-            console.log("Bus search URL:", affiliateUrl);
-            
-            setDynamicLinks([{ 
-              name: "FlixBus", 
-              desc: `${searchData.origin} → ${searchData.destination} • ${date}`, 
-              url: affiliateUrl, 
-              icon: "bus" 
-            }]);
-            
+          if (searchData.type === "ferry" && searchData.from && searchData.to) {
+            const f = ferrySearch(String(searchData.from), String(searchData.to), String(searchData.date || ""), lang);
+            setFlightResults([]);
+            setDynamicLinks([{ name: "Ferryhopper", desc: f.route, url: f.url, icon: "ferry" }]);
+            if (f.dest) setTripDest(f.dest);
             setHasResults(true);
             trackSearch();
-            
-            const confirmMsg = say.bus(searchData.origin, searchData.destination, date);
-            
-            messagesRef.current = [...messagesRef.current, { role: "assistant", content: confirmMsg }];
+            messagesRef.current = [...updatedHistory, { role: "assistant", content: f.message }];
             setMessages([...messagesRef.current]);
             return;
           }
+
+          // Buses and trains: Rome2Rio opens the route from plain city names.
+          if (searchData.type === "bus" && searchData.origin && searchData.destination) {
+            const slug = (c: string) => encodeURIComponent(c.trim().replace(/\s+/g, "-"));
+            const origin = String(searchData.origin), destination = String(searchData.destination);
+            setFlightResults([]);
+            setDynamicLinks([{ name: "Rome2Rio", desc: `${origin} – ${destination}`, url: `https://www.rome2rio.com/map/${slug(origin)}/${slug(destination)}`, icon: "bus" }]);
+            setHasResults(true);
+            trackSearch();
+            messagesRef.current = [...updatedHistory, { role: "assistant", content: say.bus(origin, destination) }];
+            setMessages([...messagesRef.current]);
+            return;
+          }
+
 
           if (searchData.type === "flight") {
             const rawDest = String(searchData.destination || '').trim();
@@ -351,14 +288,14 @@ export function useFastamorChat(service: string, lang: string) {
 }
 
 export function detectService(text: string): string {
-  const l = text.toLowerCase();
-  if (/ferry|bakhra|عبارة/.test(l)) return "ferry";
-  if (/cruise|كروز/.test(l)) return "cruise";
-  if (/bus|autobus|باص|حافلة/.test(l)) return "bus";
-  if (/hotel|فندق/.test(l)) return "hotel";
+  const l = ` ${plain(text)} `;
+  if (/ (ferry|ferries|ferri|ferris|ferrys|barco|bateau|fahre|fahren|boat) |باخر|بواخر|عبار|بابور| باره /.test(l)) return "ferry";
+  if (/cruise|crucero|croisiere|kreuzfahrt|كروز/.test(l)) return "cruise";
+  if (/ (bus|buses|autobus|autobuses|train|trains|tren|trenes|zug|zuge|busse) |باص|حافل|قطار/.test(l)) return "bus";
+  if (/hotel|فندق|فنادق/.test(l)) return "hotel";
   if (/taxi|transfer|تاكسي/.test(l)) return "taxi";
-  if (/tour|experience|جولة|رحلة سياحية/.test(l)) return "experience";
-  if (/esim|شريحة/.test(l)) return "esim";
-  if (/delay|cancel|تأخير|إلغاء/.test(l)) return "compensation";
+  if (/ (tour|tours|touren|experiences?) |جوله|رحله سياحيه/.test(l)) return "experience";
+  if (/esim|شريحه/.test(l)) return "esim";
+  if (/delay|cancel|تاخير|الغاء/.test(l)) return "compensation";
   return "flight";
 }
