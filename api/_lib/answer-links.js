@@ -59,7 +59,8 @@ function carLinks(r, lang, t, label, place, L) {
     url: go('economybookings', 'car', lang, `https://www.economybookings.com/car-rental/${page.path}`), icon: 'car' });
   // The map always knows the exact place, so it comes first when the partner page is only for the country.
   if (place) out.splice(page?.exact ? 1 : 0, 0, { name: `${t.nCarMap}: ${where}`, desc: t.carMap, url: mapSearch(`car rental ${place}`, lang), icon: 'map' });
-  out.push({ name: 'Fastamor Car', desc: t.carAll, url: L('/car'), icon: 'car' });
+  // Our own comparison page always comes first.
+  out.unshift({ name: 'Fastamor Car', desc: t.carAll, url: L('/car'), icon: 'car' });
   return out;
 }
 
