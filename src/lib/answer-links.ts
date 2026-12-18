@@ -55,7 +55,7 @@ function build(r: LinkRequest, lang: string, page: string, site: SiteTitles): An
     case 'article': { const title = site.articles?.[r.slug || '']; return title ? { name: title, desc: t.guide, url: L(`/article/${r.slug}`), icon: 'guide' } : null; }
     case 'destination': { const name = site.destinations?.[r.slug || '']; return name ? { name, desc: t.guide, url: L(`/destination/${r.slug}`), icon: 'guide' } : null; }
     case 'web': return q ? { name: label || `${t.nWeb}: ${q}`, desc: t.web, url: webSearch(q, lang), icon: 'web' } : null;
-    default: return null;
+    default: { const about = q || label; return about ? { name: label || `${t.nWeb}: ${about}`, desc: t.web, url: webSearch(about, lang), icon: 'web' } : null; }
   }
 }
 
