@@ -80,13 +80,13 @@ function carLinks(r, lang, t, label, place, L) {
 async function build(r, lang, site) {
   const t = T[lang] || T.en;
   const L = p => (lang === 'en' ? p : `/${lang}${p}`);
-  const place = text(r.place), q = text(r.q) || place, label = text(r.label, 70);
+  const place = text(r.place), shown = text(r.place_label) || place, q = text(r.q) || place, label = text(r.label, 70);
   switch (r.kind) {
     case 'hotel': {
       if (!place) return [];
       const p = new URLSearchParams({ aid: 'fastamor', campaign: `chat_ai-hotel_${lang}`, address: place });
       if (/^\d{4}-\d{2}-\d{2}$/.test(r.date || '')) p.set('checkin', r.date);
-      return [{ name: label || `${t.nHotel}: ${place}`, desc: t.hotel, url: `https://www.stay22.com/allez/roam?${p}`, icon: 'hotel' }];
+      return [{ name: label || `${t.nHotel}: ${shown}`, desc: t.hotel, url: `https://www.stay22.com/allez/roam?${p}`, icon: 'hotel' }];
     }
     case 'tours': return q ? [{ name: label || `${t.nTours}: ${q}`, desc: t.tours, url: go('klook', 'tours', lang, `https://www.klook.com/search/result/?query=${enc(q)}`), icon: 'experience' }] : [];
     case 'car': return carLinks(r, lang, t, label, place, L);
