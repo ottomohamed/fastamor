@@ -1,5 +1,6 @@
 import { Switch, Route, Redirect, Router as WouterRouter, useLocation } from "wouter";
 import { langFromPath, isLang, type Lang } from "@/lib/i18n-url";
+import { LangHint } from "@/components/LangHint";
 import FastamorMain from "@/pages/FastamorMain";
 import NotFound from "@/pages/not-found";
 import { lazy, Suspense, useLayoutEffect } from "react";
@@ -69,6 +70,7 @@ function App() {
   useLayoutEffect(() => { document.getElementById("root")?.removeAttribute("data-ssr"); }, []);
   return (
     <WouterRouter>
+      <LangHint />
       <Router />
     </WouterRouter>
   );

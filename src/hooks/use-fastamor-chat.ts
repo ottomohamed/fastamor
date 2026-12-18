@@ -2,6 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import { money, longDate } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { ferrySearch, plain } from '@/lib/ferries';
+import { linkIntro } from '@/lib/link-intro';
 import { cityCode, knownCity } from '@/lib/cities';
 import { groundSearch, tripFromTag, landNotice, replyLang, askCities, complete } from '@/lib/ground';
 
@@ -187,6 +188,11 @@ export function useFastamorChat(service: string, lang: string) {
       // Every other question: links built and checked by the server.
       const shown: AffiliateLink[] = Array.isArray(data.links) ? data.links : [];
       if (shown.length) {
+        // Buttons alone are no answer: always say what they open.
+        if (!cleanText && !searchMatch) {
+          messagesRef.current = [...updatedHistory, { role: "assistant", content: linkIntro(shown[0].icon, replyLang(content, "", lang)) }];
+          setMessages([...messagesRef.current]);
+        }
         setFlightResults([]);
         setTripDest(null);
         setDynamicLinks(shown);
