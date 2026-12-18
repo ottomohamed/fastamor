@@ -48,6 +48,8 @@ const GUIDE_ABOUT = {
 };
 /** Article titles for the reply, without country guides that have nothing to do with the question. */
 export function guidesIn(rows, lang, text, asked) {
-  const talk = `${asked} ${text.replace(/\{[^{}]*"kind"\s*:\s*"(?:article|destination)"[^{}]*\}/g, '')}`;
+  // Judge by the question and the first real link (its place or country), not by the model's wording.
+  const main = (text.match(/\{[^{}]*\}/g) || []).find(x => !/"(?:article|destination)"/.test(x)) || '';
+  const talk = `${asked} ${main}`;
   return titlesIn(rows.filter(r => !GUIDE_ABOUT[r.slug] || GUIDE_ABOUT[r.slug].test(talk)), 'title', lang, text);
 }
