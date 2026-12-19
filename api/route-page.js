@@ -10,6 +10,7 @@ import path from 'node:path';
 import { LANGS, isLang, urlFor } from './_lib/i18n.js';
 import { staticShell } from './_lib/static-shell.js';
 import { healthPage } from './_lib/health-page.js';
+import { foodPage, foodHub } from './_lib/food-page.js';
 import { tripPage, tripHub } from './_lib/trip-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -148,7 +149,7 @@ body{margin:0;background:#F7F8FC}.rp{max-width:1040px;margin:0 auto;padding:24px
 .rp .grid{display:flex;flex-wrap:wrap;gap:8px}.rp .grid a{display:inline-flex;align-items:center;min-height:44px;background:#fff;border:1.5px solid #E1E4F0;border-radius:13px;padding:0 16px;text-decoration:none;color:#14204A;font-size:14px;font-weight:700;transition:border-color .18s,color .18s}.rp .grid a:hover{border-color:#3550C8;color:#3550C8}
 </style>`;
 
-function shell(template, { lang, title, description, url, alternates, jsonLd, body, robots }) {
+function shell(template, { lang, title, description, url, alternates, jsonLd, body, robots, image }) {
   const head = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
@@ -158,7 +159,7 @@ function shell(template, { lang, title, description, url, alternates, jsonLd, bo
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:type" content="website" />`,
-    `<meta property="og:image" content="${DEFAULT_IMAGE}" />`,
+    `<meta property="og:image" content="${esc(image || DEFAULT_IMAGE)}" />`,
     `<meta property="og:locale" content="${{ en: 'en_US', ar: 'ar_AR', fr: 'fr_FR', es: 'es_ES', de: 'de_DE' }[lang]}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     robots ? `<meta name="robots" content="${robots}" />` : '',
@@ -273,7 +274,9 @@ export default async function handler(req, res) {
   const trip = travel && (String(req.query.trip) ? await tripPage(String(req.query.trip).toLowerCase().slice(0, 80), lang) : await tripHub(lang));
   // ?health= (empty for the general guide): health cover and hospitals by country.
   const health = req.query.health !== undefined && { page: await healthPage(String(req.query.health).toLowerCase().slice(0, 80), lang) };
-  const page = health ? health.page && { html: shell(template, health.page) } : travel ? trip && { html: shell(template, trip) } : slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
+  // ?dish= (empty for the list): Moroccan food.
+  const dish = req.query.dish !== undefined && { page: String(req.query.dish) ? await foodPage(String(req.query.dish).toLowerCase().slice(0, 80), lang) : await foodHub(lang) };
+  const page = health ? health.page && { html: shell(template, health.page) } : dish ? dish.page && { html: shell(template, dish.page) } : travel ? trip && { html: shell(template, trip) } : slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
   if (page?.redirect) {
     res.setHeader('Location', page.redirect);
     res.setHeader('Cache-Control', 's-maxage=3600');

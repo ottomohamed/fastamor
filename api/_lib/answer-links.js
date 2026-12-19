@@ -134,6 +134,7 @@ async function build(r, lang, site) {
       const name = { en: 'Health and insurance', ar: 'الصحة والتأمين', fr: 'Santé et assurance', es: 'Salud y seguro', de: 'Gesundheit und Versicherung' }[lang], c = HEALTH_PAGES.has(slug(place)) ? slug(place) : '';
       return [{ name: c && shown ? `${name}: ${shown}` : name, desc: t.guide, url: L(c ? `/health/${c}` : '/health'), icon: 'guide' }];
     }
+    case 'tagine': return [{ name: { en: 'Moroccan tagine: kinds and recipes', ar: 'الطاجين المغربي: أنواعه ووصفاته', fr: 'Tajine marocain : types et recettes', es: 'Tajín marroquí: tipos y recetas', de: 'Marokkanische Tajine: Arten und Rezepte' }[lang] || 'Tagine', desc: t.guide, url: L('/food/moroccan-tagine'), icon: 'guide' }];
     case 'marhaba': return [{ name: { en: 'Marhaba 2027: our guide', ar: 'دليل مرحبا 2027', fr: 'Marhaba 2027 : notre guide', es: 'Marhaba 2027: nuestra guía', de: 'Marhaba 2027: alle Infos' }[lang] || 'Marhaba 2027', desc: t.guide, url: L('/travel/marhaba-2027'), icon: 'guide' }];
     case 'article': return site.articles[r.slug] ? [{ name: site.articles[r.slug], desc: t.guide, url: L(`/article/${r.slug}`), icon: 'guide' }] : [];
     case 'destination': return site.destinations[r.slug] ? [{ name: site.destinations[r.slug], desc: t.guide, url: L(`/destination/${r.slug}`), icon: 'guide' }] : [];

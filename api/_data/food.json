@@ -1,0 +1,1436 @@
+{
+ "moroccan-tagine": {
+  "country": "morocco",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "calflier001",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:TAGINE_COOKED_CHICKEN_AND_VEGETABLES_WITH_MINT_TEA_IN_JEMAA_EL_FNA_SQUARE_MARRAKECH_MOROCCO_APRIL_2013_(8704488002).jpg",
+   "alt": {
+    "en": "Chicken and vegetable tagine in a clay dish with bread and mint tea, Jemaa el-Fna, Marrakech",
+    "ar": "طاجين بالدجاج والخضر في إناء من الطين مع الخبز والشاي بالنعناع، جامع الفنا، مراكش",
+    "fr": "Tajine de poulet aux légumes dans un plat en terre, avec pain et thé à la menthe, place Jemaa el-Fna, Marrakech",
+    "es": "Tajín de pollo con verduras en plato de barro, con pan y té a la menta, plaza Yamaa el Fna, Marrakech",
+    "de": "Hähnchen-Tajine mit Gemüse im Tontopf, dazu Brot und Minztee, Djemaa el Fna, Marrakesch"
+   }
+  },
+  "sources": [
+   {
+    "name": "Scoping study on the gastronomic tourism sector in Morocco, K. Rahal Essoulami (WIPO, 2021)",
+    "url": "https://www.wipo.int/export/sites/www/ip-development/en/docs/Scoping_Study_en_Morocco.pdf"
+   },
+   {
+    "name": "Taste of Maroc: cooking styles and sauces",
+    "url": "https://tasteofmaroc.com/cooking-styles-sauces-moroccan-cuisine/"
+   },
+   {
+    "name": "Taste of Maroc: mqualli",
+    "url": "https://tasteofmaroc.com/mqualli-moroccan-cooking/"
+   },
+   {
+    "name": "Taste of Maroc: qadra",
+    "url": "https://tasteofmaroc.com/qadra-kadra-moroccan-cooking/"
+   },
+   {
+    "name": "Taste of Maroc: mrouzia",
+    "url": "https://tasteofmaroc.com/mrouzia-lamb-with-raisins-almonds-honey/"
+   },
+   {
+    "name": "Taste of Maroc: fish tagine with chermoula",
+    "url": "https://tasteofmaroc.com/moroccan-fish-tagine-with-chermoula-and-vegetables/"
+   },
+   {
+    "name": "Taste of Maroc: kefta tagine",
+    "url": "https://tasteofmaroc.com/moroccan-meatball-tagine-tomato-sauce/"
+   },
+   {
+    "name": "The Guardian (F. Cloake, via inkl): tagine styles after N. Benkabbou",
+    "url": "https://www.inkl.com/news/how-to-cook-the-perfect-vegetable-tagine-recipe"
+   },
+   {
+    "name": "AOL news: Casablanca chef on regional differences",
+    "url": "https://www.aol.com/news/tagine-dreams-casablanca-morocco-most-060000778.html"
+   },
+   {
+    "name": "Hespress: regional dishes",
+    "url": "https://fr.hespress.com/198966-198966.html"
+   },
+   {
+    "name": "National Geographic Traveller: tagine in the High Atlas",
+    "url": "https://www.nationalgeographic.com/travel/article/taste-tagines-and-traditions-in-moroccos-atlas-mountains"
+   },
+   {
+    "name": "Smithsonian Magazine: tanjia in Marrakech",
+    "url": "https://www.smithsonianmag.com/travel/how-tanjia-a-meat-stew-slow-cooked-in-bathhouses-shaped-marrekeshs-social-life-180988921/"
+   },
+   {
+    "name": "Morocco World News: Friday couscous",
+    "url": "https://www.moroccoworldnews.com/2026/08/335168/more-than-a-meal-why-friday-couscous-still-brings-moroccan-families-together/"
+   },
+   {
+    "name": "Fine Dining Lovers: seasoning a clay tagine",
+    "url": "https://www.finedininglovers.com/explore/articles/how-clean-season-and-cook-moroccan-tagine"
+   },
+   {
+    "name": "FoodSafety.gov: safe minimum internal temperatures",
+    "url": "https://www.foodsafety.gov/print/pdf/node/10"
+   },
+   {
+    "name": "NYC Health: lead in traditional ceramic ware",
+    "url": "https://www.nyc.gov/site/doh/health/health-topics/hazardous-ceramics.page"
+   },
+   {
+    "name": "US FDA: lead-glazed traditional pottery",
+    "url": "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Tagine",
+    "title": "Moroccan tagine: kinds, cities and 4 recipes",
+    "description": "What a Moroccan tagine is, how mqualli, mhammer and qadra differ, what changes from Tangier to Agadir, and four recipes with exact quantities.",
+    "intro": [
+     "A tagine is two things: a round clay dish with a cone-shaped lid, and the food cooked slowly in it. Meat, chicken, fish or vegetables simmer with onions, oil and spices until little liquid is left and the sauce is thick enough to pick up with bread.",
+     "There is no single Moroccan tagine. The sauce, the spices and the local ingredients change, and so does the habit of each house."
+    ],
+    "facts": [
+     [
+      "Two sauce families",
+      "Yellow (saffron, ginger) and red (paprika, cumin)"
+     ],
+     [
+      "Cooking time",
+      "About 45 minutes for kefta, over 2 hours for lamb or beef"
+     ],
+     [
+      "Heat",
+      "Low, with a diffuser under clay"
+     ],
+     [
+      "Not the same as",
+      "Tangia, a Marrakech dish cooked in a tall jar"
+     ],
+     [
+      "Safe temperature",
+      "Poultry 74°C, minced meat 71°C, fish 63°C"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The pot and how to use it",
+      "p": [
+       "You do not need the clay pot: many Moroccan homes now use an ordinary pot or a pressure cooker. Clay is worth it for gentle heat and for serving, but sudden heat or cold cracks it."
+      ],
+      "ul": [
+       "First use of unglazed clay: soak base and lid in water for 2 to 6 hours, dry them, rub with olive oil, then put them in a cold oven. Heat to 150°C for 2 hours and let them cool inside.",
+       "On the hob: put a metal diffuser under the base, start low and stay low. Allow 10 to 15 minutes more than the recipe while the clay warms up. Never pour cold water into a hot tagine or set it on a cold wet surface.",
+       "Glaze and lead: New York City's health department lists Morocco among the countries whose traditional ceramics may contain high levels of lead. It advises against pieces that are decorative, damaged, worn or of unknown maker.",
+       "The US FDA says no washing or boiling removes lead from pottery. If you are not sure about a pot, do not cook, serve or store food in it."
+      ]
+     },
+     {
+      "h": "The main kinds of tagine",
+      "p": [
+       "Moroccan cooks often name a dish by its sauce. These are the styles you will meet most."
+      ],
+      "ul": [
+       "Mqualli: yellow, with ginger and saffron, usually turmeric, and oil. The onions melt into a thick sauce called daghmira. Chicken with preserved lemon and olives is the best-known example.",
+       "Mhammer: red, with plenty of sweet paprika, and cumin. Butter is common, and the meat is often browned in the oven at the end.",
+       "Mchermel: red and full of herbs, built on chermoula, the mix of coriander, garlic, cumin, paprika and lemon.",
+       "Qadra: pale yellow, with many onions, saffron, pepper and butter or smen (aged butter). Strictly, it is cooked in a deep pot and not in a tagine.",
+       "Kefta with eggs: small meatballs in tomato, cumin and paprika, with eggs set on top.",
+       "Fish: marinated in chermoula and laid on vegetables so that it does not stick.",
+       "Sweet and savoury: lamb or beef with prunes, or mrouzia, with raisins, almonds, honey and ras el hanout. Mrouzia belongs to Eid al-Adha, when honey, fat and spices once helped to keep the meat."
+      ]
+     },
+     {
+      "h": "What changes from city to city",
+      "p": [
+       "One chef in Casablanca told the press that regional differences are usually small and follow local products."
+      ],
+      "ul": [
+       "Marrakech: the city's own dish is tangia, which is not a tagine. Beef or lamb goes into a tall clay jar with preserved lemon, garlic, cumin and saffron, and cooks for about 4 hours or overnight in the embers of a hammam furnace. Among tagines, chicken mqualli with oranges is a local speciality.",
+       "Fes: cooks keep the yellow and red sauces apart. A traditional Fes qadra has no ginger and no preserved lemon.",
+       "Tangier, Tetouan and the north: look for tagra, a deeper clay dish with two handles that is made mainly by Jebala women. The name also means the fish dish baked in it, often sardines or anchovies with chermoula.",
+       "Safi and Essaouira: Safi is a centre of Moroccan pottery, and its decorated tagine, the mesfioui, is for serving. Conger eel with onions and raisins is cooked in Essaouira, and also in El Jadida.",
+       "Agadir and the Souss: the Amazigh fish tagine of Mirleft puts argan oil and saffron in the chermoula. Soussi tagine combines onions, raisins and prunes with seasonal vegetables.",
+       "High Atlas: a family tagine near Ouirgane has goat, potatoes, carrots, green beans and gourd over onion and herbs, and simmers for 2 hours.",
+       "Casablanca and Rabat: Casablanca tagines sometimes use fish and seafood, while Marrakech keeps more to meat. Rabat shares the taste for qadra with Fes, Meknes and Marrakech.",
+       "Oujda and the east: a study of Moroccan food lists beranya in the Beni Iznassen area, with fried aubergine and chickpeas.",
+       "The Saharan south: from Tan-Tan to Dakhla, marou bel hout is fish with chermoula served with rice."
+      ]
+     },
+     {
+      "h": "How it is eaten",
+      "p": [
+       "The dish goes in the middle of the table and everyone eats from it with bread, without a plate. Tear off a small piece of bread, use it to take sauce and vegetables, and keep to the part in front of you. Using the right hand is the custom.",
+       "One host in the High Atlas gives the rule: vegetables first, then the meat. Friday lunch is traditionally for couscous."
+      ],
+      "ul": []
+     },
+     {
+      "h": "In a restaurant, with or without meat",
+      "p": [
+       "Most tagines need an hour or more, so a restaurant often starts them before you arrive."
+      ],
+      "ul": [
+       "Ask what was cooked today, and take that.",
+       "Ask for the dish by name: mqualli with lemon and olives, lamb with prunes, kefta with eggs.",
+       "For fish or tangia, call in the morning or the day before.",
+       "Vegetarian: ask for a tagine with vegetables only, and check that no meat or meat stock went in. In French: sans viande et sans bouillon de viande.",
+       "At home, make the chicken recipe below without the chicken. Use potatoes, carrots, courgettes and cooked or tinned chickpeas, and cook for about 45 minutes."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Chicken with preserved lemon and olives",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 75,
+      "intro": "The classic mqualli: yellow, salty and a little sour.",
+      "ingredients": [
+       "1200 g chicken pieces on the bone, thighs and drumsticks if possible",
+       "2 large onions, finely chopped",
+       "3 garlic cloves, crushed",
+       "4 tbsp olive oil",
+       "1 tsp ground ginger",
+       "1/2 tsp turmeric",
+       "1 pinch of saffron in 2 tbsp warm water",
+       "1/2 tsp black pepper and 1/2 tsp salt",
+       "1 small bunch of coriander and parsley, tied",
+       "200 ml warm water",
+       "1 preserved lemon",
+       "120 g green or purple olives"
+      ],
+      "steps": [
+       "Rub the chicken with the garlic, ginger, turmeric, pepper, salt and saffron water. Leave it in the fridge for 60 minutes if you have time.",
+       "Cook the onions in the oil over low heat for 10 minutes, until soft but not brown.",
+       "Add the chicken and turn it in the onions for 10 minutes. Add the herbs and the warm water, cover, and simmer gently for 40 minutes. Turn the pieces once.",
+       "Rinse the lemon, remove the pulp and slice the peel. Rinse the olives. Add both and cook for 15 minutes more with the lid ajar, so that the sauce thickens.",
+       "Check that the thickest part of the chicken has reached 74°C, away from the bone. Take out the herbs and serve."
+      ],
+      "tip": "Taste before you add more salt. The lemon and the olives bring plenty."
+     },
+     {
+      "name": "Lamb or beef with prunes and almonds",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 135,
+      "intro": "The sweet and savoury tagine of family celebrations.",
+      "ingredients": [
+       "1 kg lamb shoulder or beef shin, in large pieces",
+       "2 onions, finely chopped",
+       "3 tbsp olive oil",
+       "1 tsp ground ginger",
+       "1/2 tsp turmeric",
+       "1 pinch of saffron",
+       "1/2 tsp black pepper and 1 tsp salt",
+       "1 cinnamon stick",
+       "500 ml warm water",
+       "250 g pitted prunes",
+       "2 tbsp honey",
+       "1/2 tsp ground cinnamon",
+       "80 g blanched almonds",
+       "1 tbsp toasted sesame seeds"
+      ],
+      "steps": [
+       "Put the meat, onions, oil, ginger, turmeric, saffron, pepper and salt in the pot. Turn over low heat for 15 minutes, without burning the onions.",
+       "Add the cinnamon stick and the warm water. Cover and simmer gently for 105 minutes, until the meat gives way to a fork. Beef can need 30 to 60 minutes more. Add a little hot water if it dries out.",
+       "Put the prunes in a small pan with 2 ladles of the sauce, the honey and the ground cinnamon. Cook over low heat for 15 minutes, until glossy. Add a little water if they stick.",
+       "At the same time, take the lid off the meat and reduce the sauce for 15 minutes. Toast the almonds in a dry pan for 5 minutes, until golden.",
+       "Arrange the prunes on the meat, pour over their syrup, and scatter with the almonds and sesame."
+      ],
+      "tip": "You can make it the day before: put it in the fridge within 2 hours and reheat it to 74°C. Add the almonds at the last minute."
+     },
+     {
+      "name": "Kefta with tomato and eggs",
+      "serves": 4,
+      "prep_min": 25,
+      "cook_min": 45,
+      "intro": "The quickest of the four, and a good first tagine.",
+      "ingredients": [
+       "500 g minced beef or lamb",
+       "1 small onion, grated",
+       "1 medium onion, finely chopped",
+       "3 garlic cloves, crushed",
+       "3 tbsp chopped parsley",
+       "3 tbsp chopped coriander",
+       "2 tsp sweet paprika",
+       "2 tsp ground cumin",
+       "1 tsp salt and 1/2 tsp black pepper",
+       "800 g ripe tomatoes, grated, or tinned",
+       "3 tbsp olive oil",
+       "4 eggs"
+      ],
+      "steps": [
+       "Mix the meat with the grated onion and half of the herbs, paprika, cumin, salt and pepper. Roll balls the size of a walnut and keep them in the fridge.",
+       "Soften the chopped onion in the oil over low heat for 5 minutes. Add the tomatoes, the garlic and the remaining spices. Cook without a lid for 20 minutes, until thick.",
+       "Lay the meatballs in the sauce, cover and cook for 12 minutes. Turn them once. The centre must reach 71°C.",
+       "Make 4 hollows in the sauce and break an egg into each. Cover and cook for 8 minutes, until whites and yolks are set.",
+       "Scatter with the remaining herbs and serve in the pan, with bread."
+      ],
+      "tip": "Keep the meatballs small and do not cook them longer than needed, or they turn hard."
+     },
+     {
+      "name": "Fish with chermoula and vegetables",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 60,
+      "intro": "A dish of the coast.",
+      "ingredients": [
+       "800 g firm fish in thick pieces: sea bream, sea bass, hake or conger eel",
+       "1 large bunch of coriander, chopped",
+       "4 garlic cloves, crushed",
+       "2 tsp sweet paprika",
+       "2 tsp ground cumin",
+       "1 tsp salt",
+       "3 tbsp lemon juice",
+       "4 tbsp olive oil",
+       "500 g potatoes, in slices of 5 mm",
+       "2 carrots, in thin sticks",
+       "1 onion, sliced",
+       "2 peppers, in strips",
+       "3 tomatoes, sliced",
+       "80 g olives",
+       "100 ml warm water"
+      ],
+      "steps": [
+       "Mix the coriander, garlic, paprika, cumin, salt, lemon juice and oil. This is the chermoula. Coat the fish with half of it and keep it in the fridge for 30 minutes.",
+       "Toss the potatoes and carrots in the rest of the chermoula.",
+       "Layer the onion and carrots in the pot, then the potatoes, the peppers and half of the tomatoes. Add the water, cover, and cook over low heat for 40 minutes, until the potatoes are nearly tender.",
+       "Lay the fish on top with its marinade, then the remaining tomatoes and the olives. Cover and cook for 20 minutes.",
+       "The fish is ready at 63°C, or when the flesh is opaque and flakes with a fork. Do not stir. Serve from the pot."
+      ],
+      "tip": "Ask the fishmonger for thick pieces. Thin fillets fall apart before the potatoes are done."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Hakim Ziyech",
+      "role": "Moroccan footballer, then at Ajax",
+      "date": "29 March 2020",
+      "text": "Ajax published his mother's tagine recipe, with chicken, carrots and squash. He said the dish had been his favourite since childhood.",
+      "quote": "favorite dish since childhood",
+      "source": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2020/04/298299/hakim-ziyech-shares-family-recipe-for-moroccan-tagine/"
+     },
+     {
+      "who": "Fatéma Hal",
+      "role": "Moroccan chef of the restaurant La Mansouria in Paris",
+      "date": "20 April 2021",
+      "text": "On kefta tagine with eggs: “It is the scent of a country, tinged with parsley, coriander, mint and cumin” (our translation from French).",
+      "quote": "C’est le parfum d’un pays qui se teinte de persil, de coriandre, de menthe et de cumin",
+      "source": "TelQuel",
+      "url": "https://telquel.ma/2021/04/20/a-la-recherche-du-gout-perdu-le-tagine-de-kefta-aux-oeufs-par-fatema-hal_1719115"
+     },
+     {
+      "who": "Claudia Roden",
+      "role": "Food writer, born in Cairo, living in London",
+      "date": "2 October 2020",
+      "text": "Writing about a chicken dish she often makes, inspired by a Moroccan tagine: “I love the sharp, lemony flavours and the enticing aroma of mingled garlic, turmeric and ginger.”",
+      "quote": "I love the sharp, lemony flavours and the enticing aroma of mingled garlic, turmeric and ginger.",
+      "source": "Frieze Week Magazine",
+      "url": "https://frieze.com/article/claudia-rodens-sociable-take-tagine"
+     },
+     {
+      "who": "Anthony Bourdain",
+      "role": "American chef and television host",
+      "date": "12 May 2013",
+      "text": "In the Tangier episode of Parts Unknown, over a scene in a fish restaurant: “It's a traditional Moroccan stew that can include vegetables, meat or fish.”",
+      "quote": "It's a traditional Moroccan stew that can include vegetables, meat or fish.",
+      "source": "CNN",
+      "url": "https://transcripts.cnn.com/show/abpu/date/2013-05-12/segment/02"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Can a clay tagine go on an electric or induction hob?",
+      "a": "On electric, use a diffuser and low heat. Plain clay does not work on induction: you need a model with a metal base, or a steel pot."
+     },
+     {
+      "q": "Is tagine very spicy?",
+      "a": "Usually not. It is aromatic rather than hot. Chilli is optional."
+     }
+    ]
+   },
+   "ar": {
+    "name": "الطاجين",
+    "title": "الطاجين المغربي: أنواعه واختلافه بين المدن و4 وصفات",
+    "description": "ما هو الطاجين المغربي، وما الفرق بين المقلي والمحمر والقدرة، وماذا يتغير من طنجة إلى أكادير، مع أربع وصفات كاملة بمقادير دقيقة.",
+    "intro": [
+     "الطاجين اسم لشيئين: إناء مستدير من الطين بغطاء مخروطي، والأكلة التي تطهى فيه ببطء. يطهى اللحم أو الدجاج أو الحوت أو الخضر مع البصل والزيت والتوابل حتى يقل الماء وتصير المرقة خاثرة يمكن أخذها بالخبز.",
+     "لا يوجد طاجين مغربي واحد. تتغير المرقة والتوابل والمنتجات حسب المنطقة، وتتغير العادة من بيت إلى بيت."
+    ],
+    "facts": [
+     [
+      "عائلتان من المرق",
+      "أصفر (زعفران وزنجبيل) وأحمر (تحميرة وكمون)"
+     ],
+     [
+      "مدة الطهي",
+      "نحو 45 دقيقة للكفتة، وأكثر من ساعتين للغنم أو البقر"
+     ],
+     [
+      "النار",
+      "هادئة، مع موزع حرارة تحت الطين"
+     ],
+     [
+      "لا تخلط بينه وبين",
+      "الطنجية، أكلة مراكشية تطهى في جرة عالية"
+     ],
+     [
+      "الحرارة الآمنة",
+      "الدواجن 74 درجة مئوية، اللحم المفروم 71 درجة مئوية، الحوت 63 درجة مئوية"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "الإناء وطريقة استعماله",
+      "p": [
+       "لست محتاجا إلى إناء الطين: في بيوت مغربية كثيرة يطهى الطاجين اليوم في طنجرة عادية أو في الكوكوت. يمتاز الطين بحرارته اللطيفة وبجماله على المائدة، لكنه يتشقق إذا سخن أو برد فجأة."
+      ],
+      "ul": [
+       "أول استعمال للطين غير المطلي: انقع القاعدة والغطاء في الماء من 2 إلى 6 ساعات، ثم جففهما وادهنهما بزيت الزيتون وضعهما في فرن بارد. سخن الفرن إلى 150 درجة مئوية لمدة ساعتين، واتركهما يبردان داخله.",
+       "فوق النار: ضع موزع حرارة معدنيا تحت القاعدة، وابدأ بنار هادئة ولا ترفعها. أضف من 10 إلى 15 دقيقة إلى وقت الوصفة حتى يسخن الطين. لا تصب ماء باردا في طاجين ساخن، ولا تضعه فوق سطح بارد ومبلل.",
+       "الطلاء والرصاص: تذكر مصلحة الصحة في مدينة نيويورك المغرب ضمن البلدان التي قد يحتوي خزفها التقليدي على نسب عالية من الرصاص. وتنصح بتجنب القطع المخصصة للزينة والقطع المكسورة أو البالية أو مجهولة الصانع.",
+       "تقول إدارة الغذاء والدواء الأمريكية FDA إن الغسل والغلي لا يزيلان الرصاص من الفخار. إذا شككت في إناء فلا تطه فيه ولا تقدم فيه طعاما ولا تحفظه فيه."
+      ]
+     },
+     {
+      "h": "أشهر أنواع الطاجين",
+      "p": [
+       "كثيرا ما يسمي المغاربة الأكلة باسم مرقتها. هذه هي الأنواع التي ستصادفها أكثر."
+      ],
+      "ul": [
+       "المقلي: أصفر، بالزنجبيل والزعفران، وغالبا الخرقوم، وبالزيت. يذوب البصل فيصير مرقة خاثرة تسمى الدغميرة. وأشهر مثال عليه الدجاج بالحامض المصير والزيتون.",
+       "المحمر: أحمر، بكثير من التحميرة الحلوة ومعها الكمون. تستعمل فيه الزبدة كثيرا، وغالبا ما يحمر اللحم في الفرن في النهاية.",
+       "المشرمل: أحمر وغني بالأعشاب، وأساسه الشرمولة، أي خليط القزبر والثوم والكمون والتحميرة والحامض.",
+       "القدرة: صفراء فاتحة، بكثير من البصل والزعفران والإبزار والزبدة أو السمن. والأصل أن تطهى في قدر عميقة لا في طاجين.",
+       "الكفتة بالبيض: كويرات صغيرة في مرقة الطماطم والكمون والتحميرة، وفوقها البيض.",
+       "الحوت: يتبل في الشرمولة ويوضع فوق الخضر حتى لا يلتصق.",
+       "الحلو والمالح: لحم الغنم أو البقر بالبرقوق، أو المروزية بالزبيب واللوز والعسل ورأس الحانوت. ترتبط المروزية بعيد الأضحى، لأن العسل والشحم والتوابل كانت تساعد قديما على حفظ اللحم."
+      ]
+     },
+     {
+      "h": "ما الذي يتغير من مدينة إلى أخرى",
+      "p": [
+       "قال طباخ يعمل في الدار البيضاء للصحافة إن الفروق بين المناطق صغيرة في الغالب وتتبع المنتجات المحلية."
+      ],
+      "ul": [
+       "مراكش: أكلة المدينة هي الطنجية، وهي ليست طاجينا. يوضع لحم البقر أو الغنم في جرة عالية من الطين مع الحامض المصير والثوم والكمون والزعفران، ويطهى نحو 4 ساعات أو طول الليل في جمر فرناتشي الحمام. ومن طواجين المدينة المعروفة دجاج بالبرتقال على طريقة المقلي.",
+       "فاس: يفرق الطباخون هناك بوضوح بين المرق الأصفر والمرق الأحمر. القدرة الفاسية التقليدية بلا زنجبيل وبلا حامض مصير.",
+       "طنجة وتطوان والشمال: ابحث عن التاغرة، وهي إناء أعمق من الطين بمقبضين تصنعه خصوصا نساء جبالة. ويطلق الاسم أيضا على الحوت الذي يطهى فيها في الفرن، وغالبا ما يكون سردينا أو شطونا بالشرمولة.",
+       "آسفي والصويرة: آسفي مركز من مراكز الفخار المغربي، وطاجينها المزخرف المسفيوي مخصص للتقديم. ويطهى الفرخ (ثعبان البحر) بالبصل والزبيب في الصويرة، وكذلك في الجديدة.",
+       "أكادير وسوس: يضع طاجين الحوت الأمازيغي في ميرلفت زيت أركان والزعفران في الشرمولة. ويجمع الطاجين السوسي البصل والزبيب والبرقوق مع خضر الموسم.",
+       "الأطلس الكبير: قرب ويركان طاجين عائلي بلحم الماعز والبطاطس والجزر واللوبية الخضراء والقرع السلاوي فوق البصل والأعشاب، يطهى ساعتين.",
+       "الدار البيضاء والرباط: يدخل الحوت وفواكه البحر أحيانا في طواجين الدار البيضاء، بينما تميل مراكش إلى اللحم. وتشترك الرباط مع فاس ومكناس ومراكش في شهرة القدرة.",
+       "وجدة والشرق: تذكر دراسة عن الطبخ المغربي البرانية في منطقة بني يزناسن، بالباذنجان المقلي والحمص.",
+       "الجنوب الصحراوي: من طانطان إلى الداخلة، مارو بالحوت هو حوت بالشرمولة يقدم مع الأرز."
+      ]
+     },
+     {
+      "h": "كيف يؤكل",
+      "p": [
+       "يوضع الإناء وسط المائدة ويأكل منه الجميع بالخبز، من غير صحون فردية. خذ قطعة صغيرة من الخبز، وتناول بها المرقة والخضر، وكل مما يليك. والعادة أن تأكل باليد اليمنى.",
+       "يلخص مضيف من الأطلس الكبير القاعدة هكذا: الخضر أولا ثم اللحم. أما غداء الجمعة فهو تقليديا للكسكس."
+      ],
+      "ul": []
+     },
+     {
+      "h": "في المطعم، باللحم أو بدونه",
+      "p": [
+       "تحتاج معظم الطواجين إلى ساعة أو أكثر، لذلك يبدأ المطعم غالبا في إعدادها قبل وصولك."
+      ],
+      "ul": [
+       "اسأل عما طهي اليوم واطلبه.",
+       "اطلب الأكلة باسمها: مقلي بالحامض والزيتون، لحم بالبرقوق، كفتة بالبيض.",
+       "للحوت أو الطنجية، اتصل في الصباح أو في اليوم السابق.",
+       "للنباتيين: اطلب طاجينا بالخضر فقط، وتأكد من أنه بلا لحم وبلا مرق لحم. وبالفرنسية: sans viande et sans bouillon de viande.",
+       "في البيت، اطه وصفة الدجاج أدناه من غير دجاج. ضع البطاطس والجزر والكرعة الخضراء والحمص المسلوق أو المعلب، واترك الكل نحو 45 دقيقة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "الدجاج بالحامض المصير والزيتون",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 75,
+      "intro": "المقلي المعروف: أصفر ومالح وفيه قليل من الحموضة.",
+      "ingredients": [
+       "1200 غرام من قطع الدجاج بالعظم، ويفضل الأفخاذ",
+       "2 من البصل الكبير مفرومة ناعما",
+       "3 فصوص ثوم مهروسة",
+       "4 ملاعق كبيرة من زيت الزيتون",
+       "1 ملعقة صغيرة من الزنجبيل المطحون",
+       "1/2 ملعقة صغيرة من الخرقوم",
+       "1 قبصة زعفران في 2 ملاعق كبيرة من الماء الدافئ",
+       "1/2 ملعقة صغيرة من الإبزار و1/2 ملعقة صغيرة من الملح",
+       "1 ربطة صغيرة من القزبر والمعدنوس",
+       "200 مل من الماء الدافئ",
+       "1 حامض مصير",
+       "120 غرام من الزيتون الأخضر أو البنفسجي"
+      ],
+      "steps": [
+       "ادلك الدجاج بالثوم والزنجبيل والخرقوم والإبزار والملح وماء الزعفران. اتركه 60 دقيقة في الثلاجة إذا كان عندك وقت.",
+       "اطه البصل في الزيت على نار هادئة 10 دقائق حتى يلين دون أن يحمر.",
+       "أضف الدجاج وقلبه مع البصل 10 دقائق. أضف الأعشاب والماء الدافئ، وغط الإناء، واتركه على نار هادئة 40 دقيقة. اقلب القطع مرة واحدة.",
+       "اغسل الحامض وأزل لبه وقطع القشرة شرائح. اغسل الزيتون. أضفهما واترك الطاجين 15 دقيقة أخرى والغطاء مفتوح قليلا حتى تخثر المرقة.",
+       "تأكد من أن أسمك جزء من الدجاج وصل إلى 74 درجة مئوية، بعيدا عن العظم. أزل الأعشاب وقدم الطاجين."
+      ],
+      "tip": "ذق قبل أن تزيد الملح، ففي الحامض والزيتون ملح كثير."
+     },
+     {
+      "name": "لحم الغنم أو البقر بالبرقوق واللوز",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 135,
+      "intro": "الطاجين الحلو المالح الذي يحضر في مناسبات العائلة.",
+      "ingredients": [
+       "1 كيلوغرام من كتف الغنم أو ملج البقر، قطعا كبيرة",
+       "2 من البصل مفرومة ناعما",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "1 ملعقة صغيرة من الزنجبيل المطحون",
+       "1/2 ملعقة صغيرة من الخرقوم",
+       "1 قبصة زعفران",
+       "1/2 ملعقة صغيرة من الإبزار و1 ملعقة صغيرة من الملح",
+       "1 عود قرفة",
+       "500 مل من الماء الدافئ",
+       "250 غرام من البرقوق المجفف بلا عظم",
+       "2 ملاعق كبيرة من العسل",
+       "1/2 ملعقة صغيرة من القرفة المطحونة",
+       "80 غرام من اللوز المقشر",
+       "1 ملعقة كبيرة من الجلجلان المحمص"
+      ],
+      "steps": [
+       "ضع اللحم والبصل والزيت والزنجبيل والخرقوم والزعفران والإبزار والملح في الإناء. قلب على نار هادئة 15 دقيقة دون أن يحترق البصل.",
+       "أضف عود القرفة والماء الدافئ. غط الإناء واتركه على نار هادئة 105 دقائق، حتى يلين اللحم تحت الشوكة. قد يحتاج لحم البقر إلى 30 أو 60 دقيقة أخرى. أضف قليلا من الماء الساخن إذا جف.",
+       "ضع البرقوق في طنجرة صغيرة مع 2 مغارف من المرقة والعسل والقرفة المطحونة. اطهه على نار هادئة 15 دقيقة حتى يتعسل ويلمع. أضف قليلا من الماء إذا التصق.",
+       "في الوقت نفسه، أزل الغطاء عن اللحم واترك المرقة تخثر 15 دقيقة. حمص اللوز في مقلاة بلا زيت 5 دقائق حتى يصير ذهبيا.",
+       "رتب البرقوق فوق اللحم، وصب عليه مرقته المعسلة، ثم وزع اللوز والجلجلان."
+      ],
+      "tip": "يمكنك إعداده في اليوم السابق: ضعه في الثلاجة قبل مرور ساعتين، ثم سخنه حتى يصل إلى 74 درجة مئوية. وأضف اللوز في آخر لحظة."
+     },
+     {
+      "name": "الكفتة بالطماطم والبيض",
+      "serves": 4,
+      "prep_min": 25,
+      "cook_min": 45,
+      "intro": "أسرع الوصفات الأربع، ومناسبة لمن يبدأ.",
+      "ingredients": [
+       "500 غرام من لحم البقر أو الغنم المفروم",
+       "1 بصلة صغيرة محكوكة",
+       "1 بصلة متوسطة مفرومة ناعما",
+       "3 فصوص ثوم مهروسة",
+       "3 ملاعق كبيرة من المعدنوس المفروم",
+       "3 ملاعق كبيرة من القزبر المفروم",
+       "2 ملاعق صغيرة من التحميرة الحلوة",
+       "2 ملاعق صغيرة من الكمون المطحون",
+       "1 ملعقة صغيرة من الملح و1/2 ملعقة صغيرة من الإبزار",
+       "800 غرام من الطماطم الناضجة المحكوكة، أو المعلبة",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "4 بيضات"
+      ],
+      "steps": [
+       "اخلط اللحم مع البصلة المحكوكة ونصف الأعشاب والتحميرة والكمون والملح والإبزار. شكل كويرات في حجم الجوزة واحفظها في الثلاجة.",
+       "لين البصلة المفرومة في الزيت على نار هادئة 5 دقائق. أضف الطماطم والثوم وباقي التوابل. اطه بلا غطاء 20 دقيقة حتى تخثر المرقة.",
+       "ضع الكويرات في المرقة، وغط الإناء، واطهها 12 دقيقة. اقلبها مرة واحدة. يجب أن يصل وسطها إلى 71 درجة مئوية.",
+       "اصنع 4 حفر في المرقة واكسر بيضة في كل واحدة. غط واطه 8 دقائق حتى يتماسك البياض والصفار.",
+       "انثر باقي الأعشاب وقدم الكفتة في إنائها مع الخبز."
+      ],
+      "tip": "اجعل الكويرات صغيرة ولا تطل طهيها، وإلا صارت قاسية."
+     },
+     {
+      "name": "الحوت بالشرمولة والخضر",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 60,
+      "intro": "أكلة من أكلات الساحل.",
+      "ingredients": [
+       "800 غرام من حوت متماسك، قطعا سميكة: دوراد أو لوبار أو ميرلا أو فرخ",
+       "1 ربطة كبيرة من القزبر المفروم",
+       "4 فصوص ثوم مهروسة",
+       "2 ملاعق صغيرة من التحميرة الحلوة",
+       "2 ملاعق صغيرة من الكمون المطحون",
+       "1 ملعقة صغيرة من الملح",
+       "3 ملاعق كبيرة من عصير الحامض",
+       "4 ملاعق كبيرة من زيت الزيتون",
+       "500 غرام من البطاطس، دوائر بسمك 5 ملم",
+       "2 من الجزر مقطعة عيدانا رقيقة",
+       "1 بصلة مقطعة دوائر",
+       "2 من الفلفل مقطعة شرائح",
+       "3 حبات طماطم مقطعة دوائر",
+       "80 غرام من الزيتون",
+       "100 مل من الماء الدافئ"
+      ],
+      "steps": [
+       "اخلط القزبر والثوم والتحميرة والكمون والملح وعصير الحامض والزيت. هذه هي الشرمولة. ادهن الحوت بنصفها واتركه 30 دقيقة في الثلاجة.",
+       "اخلط البطاطس والجزر مع باقي الشرمولة.",
+       "رتب البصل والجزر في القاع، ثم البطاطس والفلفل ونصف الطماطم. أضف الماء، وغط الإناء، واطه على نار هادئة 40 دقيقة حتى تكاد البطاطس تنضج.",
+       "ضع الحوت فوقها مع شرمولته، ثم باقي الطماطم والزيتون. غط واطه 20 دقيقة.",
+       "ينضج الحوت عند 63 درجة مئوية، أو حين يفقد لحمه شفافيته ويتفتت بالشوكة. لا تحرك. قدمه في إنائه."
+      ],
+      "tip": "اطلب من بائع الحوت قطعا سميكة. الشرائح الرقيقة تتفتت قبل أن تنضج البطاطس."
+     }
+    ],
+    "voices": [
+     {
+      "who": "حكيم زياش",
+      "role": "لاعب كرة قدم مغربي، وكان وقتها في أياكس",
+      "date": "29 مارس 2020",
+      "text": "نشر نادي أياكس وصفة طاجين والدته، بالدجاج والجزر والقرع. وقال زياش إنها أكلته المفضلة منذ الطفولة (ترجمة).",
+      "quote": "favorite dish since childhood",
+      "source": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2020/04/298299/hakim-ziyech-shares-family-recipe-for-moroccan-tagine/"
+     },
+     {
+      "who": "فاطمة حال",
+      "role": "طباخة مغربية في مطعم المنصورية بباريس",
+      "date": "20 أبريل 2021",
+      "text": "عن طاجين الكفتة بالبيض: «إنه عطر بلد يتلون بالمعدنوس والقزبر والنعناع والكمون» (ترجمة).",
+      "quote": "C’est le parfum d’un pays qui se teinte de persil, de coriandre, de menthe et de cumin",
+      "source": "TelQuel",
+      "url": "https://telquel.ma/2021/04/20/a-la-recherche-du-gout-perdu-le-tagine-de-kefta-aux-oeufs-par-fatema-hal_1719115"
+     },
+     {
+      "who": "كلوديا رودن",
+      "role": "كاتبة في الطبخ ولدت في القاهرة وتعيش في لندن",
+      "date": "2 أكتوبر 2020",
+      "text": "عن أكلة دجاج تطهوها كثيرا واستوحتها من طاجين مغربي: «أحب النكهات الحامضة القوية والرائحة الشهية للثوم والخرقوم والزنجبيل معا» (ترجمة).",
+      "quote": "I love the sharp, lemony flavours and the enticing aroma of mingled garlic, turmeric and ginger.",
+      "source": "Frieze Week Magazine",
+      "url": "https://frieze.com/article/claudia-rodens-sociable-take-tagine"
+     },
+     {
+      "who": "أنتوني بوردان",
+      "role": "طباخ ومقدم برامج تلفزيونية أمريكي",
+      "date": "12 ماي 2013",
+      "text": "في حلقة طنجة من برنامج Parts Unknown، معلقا على مشهد في مطعم للحوت: «إنها يخنة مغربية تقليدية يمكن أن تضم الخضر أو اللحم أو الحوت» (ترجمة).",
+      "quote": "It's a traditional Moroccan stew that can include vegetables, meat or fish.",
+      "source": "CNN",
+      "url": "https://transcripts.cnn.com/show/abpu/date/2013-05-12/segment/02"
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل يصلح طاجين الطين للصفيحة الكهربائية أو صفيحة الحث؟",
+      "a": "فوق الصفيحة الكهربائية استعمل موزع حرارة ونارا هادئة. أما الطين وحده فلا يعمل على صفيحة الحث (induction): تحتاج إلى نوع بقاعدة معدنية أو إلى طنجرة من الفولاذ."
+     },
+     {
+      "q": "هل الطاجين حار جدا؟",
+      "a": "في الغالب لا. هو غني بالتوابل أكثر مما هو حار. والفلفل الحار اختياري."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Tajine",
+    "title": "Tajine marocain : types, villes et 4 recettes",
+    "description": "Le tajine marocain expliqué : mqualli, mhammer, qadra, ce qui change de Tanger à Agadir, et quatre recettes avec des quantités précises.",
+    "intro": [
+     "Le mot tajine désigne deux choses : un plat rond en terre avec un couvercle conique, et ce qu'on y cuit lentement. Viande, poulet, poisson ou légumes mijotent avec des oignons, de l'huile et des épices, jusqu'à ce qu'il reste peu de liquide et que la sauce se prenne avec du pain.",
+     "Il n'existe pas un seul tajine marocain. La sauce, les épices et les produits changent selon la région, et les habitudes selon la maison."
+    ],
+    "facts": [
+     [
+      "Deux familles de sauces",
+      "Jaune (safran, gingembre) et rouge (paprika, cumin)"
+     ],
+     [
+      "Temps de cuisson",
+      "Environ 45 minutes pour la kefta, plus de 2 heures pour l'agneau ou le bœuf"
+     ],
+     [
+      "Feu",
+      "Doux, avec un diffuseur sous la terre cuite"
+     ],
+     [
+      "À ne pas confondre avec",
+      "La tangia, plat de Marrakech cuit dans une jarre haute"
+     ],
+     [
+      "Température sûre",
+      "Volaille 74°C, viande hachée 71°C, poisson 63°C"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Le plat en terre et son utilisation",
+      "p": [
+       "Le plat en terre n'est pas indispensable : beaucoup de foyers marocains utilisent aujourd'hui une casserole ou une cocotte-minute. La terre cuite est agréable pour la cuisson douce et pour le service, mais un choc de chaleur ou de froid la fend."
+      ],
+      "ul": [
+       "Première utilisation d'une terre non émaillée : faites tremper le plat et le couvercle de 2 à 6 heures, séchez-les, frottez-les d'huile d'olive, puis mettez-les dans un four froid. Chauffez à 150°C pendant 2 heures et laissez refroidir dans le four.",
+       "Sur le feu : posez un diffuseur en métal sous le plat, commencez doucement et restez à feu doux. Comptez 10 à 15 minutes de plus que dans la recette, le temps que la terre chauffe. Ne versez jamais d'eau froide dans un tajine chaud et ne le posez pas sur une surface froide et mouillée.",
+       "Émail et plomb : le service de santé de la ville de New York cite le Maroc parmi les pays dont la céramique traditionnelle peut contenir beaucoup de plomb. Il déconseille les pièces décoratives, abîmées, usées ou de fabricant inconnu.",
+       "Selon la FDA américaine, ni le lavage ni l'ébullition n'enlèvent le plomb d'une poterie. En cas de doute sur un plat, n'y cuisez, n'y servez et n'y conservez rien."
+      ]
+     },
+     {
+      "h": "Les principaux types de tajine",
+      "p": [
+       "Au Maroc, on nomme souvent un plat d'après sa sauce. Voici les styles les plus courants."
+      ],
+      "ul": [
+       "Mqualli : jaune, avec du gingembre et du safran, le plus souvent du curcuma, et de l'huile. Les oignons fondent en une sauce épaisse, la daghmira. Le poulet au citron confit et aux olives en est l'exemple le plus connu.",
+       "Mhammer : rouge, avec beaucoup de paprika doux, et du cumin. On y met souvent du beurre et la viande est souvent dorée au four à la fin.",
+       "Mchermel : rouge et riche en herbes, à base de chermoula, le mélange de coriandre, d'ail, de cumin, de paprika et de citron.",
+       "Qadra : jaune pâle, avec beaucoup d'oignons, du safran, du poivre et du beurre ou du smen (beurre vieilli). En principe, elle cuit dans une marmite et non dans un tajine.",
+       "Kefta aux œufs : petites boulettes dans une sauce à la tomate, au cumin et au paprika, avec des œufs cuits dessus.",
+       "Poisson : mariné dans la chermoula et posé sur des légumes pour ne pas attacher.",
+       "Sucré-salé : agneau ou bœuf aux pruneaux, ou mrouzia, avec raisins secs, amandes, miel et ras el hanout. La mrouzia est liée à l'Aïd al-Adha : le miel, le gras et les épices servaient autrefois à conserver la viande."
+      ]
+     },
+     {
+      "h": "Ce qui change d'une ville à l'autre",
+      "p": [
+       "Un chef de Casablanca a expliqué à la presse que les différences régionales sont en général faibles et suivent les produits locaux."
+      ],
+      "ul": [
+       "Marrakech : le plat de la ville est la tangia, qui n'est pas un tajine. Le bœuf ou l'agneau va dans une haute jarre en terre avec du citron confit, de l'ail, du cumin et du safran, et cuit environ 4 heures ou toute la nuit dans les braises du four d'un hammam. Côté tajines, le poulet mqualli aux oranges est une spécialité locale.",
+       "Fès : on y sépare bien les sauces jaunes et les sauces rouges. La qadra fassie traditionnelle se fait sans gingembre ni citron confit.",
+       "Tanger, Tétouan et le nord : cherchez la tagra, un plat en terre plus profond, à deux anses, fabriqué surtout par les femmes jebala. Le mot désigne aussi le poisson qu'on y cuit au four, souvent des sardines ou des anchois à la chermoula.",
+       "Safi et Essaouira : Safi est un grand centre de la poterie marocaine, et son tajine décoré, le mesfioui, sert à présenter les plats. Le congre aux oignons et aux raisins secs se cuisine à Essaouira, et aussi à El Jadida.",
+       "Agadir et le Souss : le tajine de poisson amazigh de Mirleft met de l'huile d'argan et du safran dans la chermoula. Le tajine soussi réunit oignons, raisins secs et pruneaux avec des légumes de saison.",
+       "Haut Atlas : près d'Ouirgane, un tajine familial réunit chèvre, pommes de terre, carottes, haricots verts et courge sur un lit d'oignon et d'herbes, et mijote 2 heures.",
+       "Casablanca et Rabat : à Casablanca, on met parfois du poisson et des fruits de mer dans le tajine, alors que Marrakech préfère la viande. Rabat partage le goût de la qadra avec Fès, Meknès et Marrakech.",
+       "Oujda et l'Oriental : une étude sur la cuisine marocaine cite la beranya chez les Beni Iznassen, avec des aubergines frites et des pois chiches.",
+       "Le sud saharien : de Tan-Tan à Dakhla, le marou bel hout est un poisson à la chermoula servi avec du riz."
+      ]
+     },
+     {
+      "h": "Comment on le mange",
+      "p": [
+       "Le plat se pose au milieu de la table et chacun y mange avec du pain, sans assiette. Déchirez un petit morceau de pain, prenez de la sauce et des légumes, et restez dans la partie devant vous. L'usage est de manger de la main droite.",
+       "Un hôte du Haut Atlas résume la règle ainsi : les légumes d'abord, la viande ensuite. Le déjeuner du vendredi est traditionnellement celui du couscous."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Au restaurant, avec ou sans viande",
+      "p": [
+       "La plupart des tajines demandent une heure ou plus, et un restaurant les commence donc souvent avant votre arrivée."
+      ],
+      "ul": [
+       "Demandez ce qui a été cuisiné aujourd'hui, et prenez cela.",
+       "Demandez le plat par son nom : mqualli au citron et aux olives, agneau aux pruneaux, kefta aux œufs.",
+       "Pour du poisson ou une tangia, appelez le matin ou la veille.",
+       "Végétarien : demandez un tajine uniquement aux légumes et vérifiez qu'il n'y a ni viande ni bouillon. La formule utile : sans viande et sans bouillon de viande.",
+       "Chez vous, faites la recette du poulet ci-dessous sans le poulet. Mettez des pommes de terre, des carottes, des courgettes et des pois chiches cuits ou en boîte, et laissez cuire environ 45 minutes."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Poulet au citron confit et aux olives",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 75,
+      "intro": "Le mqualli classique : jaune, salé et un peu acide.",
+      "ingredients": [
+       "1200 g de morceaux de poulet avec os, de préférence hauts de cuisse et pilons",
+       "2 gros oignons hachés finement",
+       "3 gousses d'ail écrasées",
+       "4 cuillères à soupe d'huile d'olive",
+       "1 cuillère à café de gingembre moulu",
+       "1/2 cuillère à café de curcuma",
+       "1 pincée de safran dans 2 cuillères à soupe d'eau tiède",
+       "1/2 cuillère à café de poivre noir et 1/2 cuillère à café de sel",
+       "1 petit bouquet de coriandre et de persil, ficelé",
+       "200 ml d'eau tiède",
+       "1 citron confit",
+       "120 g d'olives vertes ou violettes"
+      ],
+      "steps": [
+       "Frottez le poulet avec l'ail, le gingembre, le curcuma, le poivre, le sel et l'eau safranée. Laissez-le 60 minutes au réfrigérateur si vous avez le temps.",
+       "Faites cuire les oignons dans l'huile à feu doux pendant 10 minutes : ils doivent être tendres, sans brunir.",
+       "Ajoutez le poulet et retournez-le dans les oignons pendant 10 minutes. Ajoutez les herbes et l'eau tiède, couvrez et laissez mijoter doucement 40 minutes. Retournez les morceaux une fois.",
+       "Rincez le citron, retirez la pulpe et coupez l'écorce en lamelles. Rincez les olives. Ajoutez le tout et poursuivez 15 minutes, couvercle entrouvert, pour épaissir la sauce.",
+       "Vérifiez que la partie la plus épaisse du poulet atteint 74°C, loin de l'os. Retirez les herbes et servez."
+      ],
+      "tip": "Goûtez avant de resaler. Le citron et les olives apportent déjà beaucoup de sel."
+     },
+     {
+      "name": "Agneau ou bœuf aux pruneaux et aux amandes",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 135,
+      "intro": "Le tajine sucré-salé des fêtes de famille.",
+      "ingredients": [
+       "1 kg d'épaule d'agneau ou de jarret de bœuf, en gros morceaux",
+       "2 oignons hachés finement",
+       "3 cuillères à soupe d'huile d'olive",
+       "1 cuillère à café de gingembre moulu",
+       "1/2 cuillère à café de curcuma",
+       "1 pincée de safran",
+       "1/2 cuillère à café de poivre noir et 1 cuillère à café de sel",
+       "1 bâton de cannelle",
+       "500 ml d'eau tiède",
+       "250 g de pruneaux dénoyautés",
+       "2 cuillères à soupe de miel",
+       "1/2 cuillère à café de cannelle moulue",
+       "80 g d'amandes mondées",
+       "1 cuillère à soupe de graines de sésame grillées"
+      ],
+      "steps": [
+       "Mettez la viande, les oignons, l'huile, le gingembre, le curcuma, le safran, le poivre et le sel dans le plat. Remuez à feu doux pendant 15 minutes, sans brûler les oignons.",
+       "Ajoutez le bâton de cannelle et l'eau tiède. Couvrez et laissez mijoter 105 minutes, jusqu'à ce que la viande cède sous la fourchette. Le bœuf peut demander 30 à 60 minutes de plus. Ajoutez un peu d'eau chaude si le plat sèche.",
+       "Mettez les pruneaux dans une petite casserole avec 2 louches de sauce, le miel et la cannelle moulue. Faites cuire 15 minutes à feu doux, jusqu'à ce qu'ils brillent. Ajoutez un peu d'eau s'ils attachent.",
+       "Pendant ce temps, découvrez la viande et faites réduire la sauce 15 minutes. Grillez les amandes à sec dans une poêle pendant 5 minutes, jusqu'à ce qu'elles soient dorées.",
+       "Disposez les pruneaux sur la viande, versez leur sirop, puis parsemez d'amandes et de sésame."
+      ],
+      "tip": "Vous pouvez le préparer la veille : mettez-le au réfrigérateur dans les 2 heures et réchauffez-le à 74°C. Ajoutez les amandes au dernier moment."
+     },
+     {
+      "name": "Kefta à la tomate et aux œufs",
+      "serves": 4,
+      "prep_min": 25,
+      "cook_min": 45,
+      "intro": "La plus rapide des quatre recettes, parfaite pour débuter.",
+      "ingredients": [
+       "500 g de bœuf ou d'agneau haché",
+       "1 petit oignon râpé",
+       "1 oignon moyen haché finement",
+       "3 gousses d'ail écrasées",
+       "3 cuillères à soupe de persil haché",
+       "3 cuillères à soupe de coriandre hachée",
+       "2 cuillères à café de paprika doux",
+       "2 cuillères à café de cumin moulu",
+       "1 cuillère à café de sel et 1/2 cuillère à café de poivre noir",
+       "800 g de tomates mûres râpées, ou en boîte",
+       "3 cuillères à soupe d'huile d'olive",
+       "4 œufs"
+      ],
+      "steps": [
+       "Mélangez la viande avec l'oignon râpé et la moitié des herbes, du paprika, du cumin, du sel et du poivre. Formez des boulettes de la taille d'une noix et gardez-les au réfrigérateur.",
+       "Faites fondre l'oignon haché dans l'huile à feu doux pendant 5 minutes. Ajoutez les tomates, l'ail et le reste des épices. Laissez cuire 20 minutes sans couvercle, jusqu'à épaississement.",
+       "Posez les boulettes dans la sauce, couvrez et cuisez 12 minutes. Retournez-les une fois. Le cœur doit atteindre 71°C.",
+       "Formez 4 creux dans la sauce et cassez un œuf dans chacun. Couvrez et cuisez 8 minutes, jusqu'à ce que les blancs et les jaunes soient pris.",
+       "Parsemez du reste des herbes et servez dans le plat, avec du pain."
+      ],
+      "tip": "Faites de petites boulettes et ne prolongez pas la cuisson, sinon elles durcissent."
+     },
+     {
+      "name": "Poisson à la chermoula et aux légumes",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 60,
+      "intro": "Un plat de la côte.",
+      "ingredients": [
+       "800 g de poisson ferme en morceaux épais : dorade, bar, merlu ou congre",
+       "1 gros bouquet de coriandre haché",
+       "4 gousses d'ail écrasées",
+       "2 cuillères à café de paprika doux",
+       "2 cuillères à café de cumin moulu",
+       "1 cuillère à café de sel",
+       "3 cuillères à soupe de jus de citron",
+       "4 cuillères à soupe d'huile d'olive",
+       "500 g de pommes de terre en rondelles de 5 mm",
+       "2 carottes en fins bâtonnets",
+       "1 oignon émincé",
+       "2 poivrons en lanières",
+       "3 tomates en rondelles",
+       "80 g d'olives",
+       "100 ml d'eau tiède"
+      ],
+      "steps": [
+       "Mélangez la coriandre, l'ail, le paprika, le cumin, le sel, le jus de citron et l'huile. C'est la chermoula. Enrobez le poisson avec la moitié et gardez-le 30 minutes au réfrigérateur.",
+       "Mélangez les pommes de terre et les carottes avec le reste de la chermoula.",
+       "Disposez l'oignon et les carottes au fond, puis les pommes de terre, les poivrons et la moitié des tomates. Ajoutez l'eau, couvrez et cuisez à feu doux 40 minutes, jusqu'à ce que les pommes de terre soient presque tendres.",
+       "Posez le poisson dessus avec sa marinade, puis le reste des tomates et les olives. Couvrez et cuisez 20 minutes.",
+       "Le poisson est prêt à 63°C, ou quand la chair est opaque et se détache à la fourchette. Ne remuez pas. Servez dans le plat."
+      ],
+      "tip": "Demandez des morceaux épais au poissonnier. Les filets fins se défont avant que les pommes de terre soient cuites."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Hakim Ziyech",
+      "role": "Footballeur marocain, alors à l'Ajax",
+      "date": "29 mars 2020",
+      "text": "L'Ajax a publié la recette de tajine de sa mère, avec du poulet, des carottes et de la courge. Il y dit que c'est son plat préféré depuis l'enfance (traduction).",
+      "quote": "favorite dish since childhood",
+      "source": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2020/04/298299/hakim-ziyech-shares-family-recipe-for-moroccan-tagine/"
+     },
+     {
+      "who": "Fatéma Hal",
+      "role": "Cheffe marocaine du restaurant La Mansouria à Paris",
+      "date": "20 avril 2021",
+      "text": "À propos du tajine de kefta aux œufs : « C’est le parfum d’un pays qui se teinte de persil, de coriandre, de menthe et de cumin ».",
+      "quote": "C’est le parfum d’un pays qui se teinte de persil, de coriandre, de menthe et de cumin",
+      "source": "TelQuel",
+      "url": "https://telquel.ma/2021/04/20/a-la-recherche-du-gout-perdu-le-tagine-de-kefta-aux-oeufs-par-fatema-hal_1719115"
+     },
+     {
+      "who": "Claudia Roden",
+      "role": "Autrice culinaire née au Caire, installée à Londres",
+      "date": "2 octobre 2020",
+      "text": "À propos d'un plat de poulet qu'elle cuisine souvent, inspiré d'un tajine marocain : « J'aime les saveurs vives et citronnées, et l'arôme envoûtant de l'ail, du curcuma et du gingembre mêlés » (traduction).",
+      "quote": "I love the sharp, lemony flavours and the enticing aroma of mingled garlic, turmeric and ginger.",
+      "source": "Frieze Week Magazine",
+      "url": "https://frieze.com/article/claudia-rodens-sociable-take-tagine"
+     },
+     {
+      "who": "Anthony Bourdain",
+      "role": "Chef et animateur de télévision américain",
+      "date": "12 mai 2013",
+      "text": "Dans l'épisode de Parts Unknown consacré à Tanger, en voix off, dans un restaurant de poisson : « C'est un ragoût marocain traditionnel qui peut contenir des légumes, de la viande ou du poisson » (traduction).",
+      "quote": "It's a traditional Moroccan stew that can include vegetables, meat or fish.",
+      "source": "CNN",
+      "url": "https://transcripts.cnn.com/show/abpu/date/2013-05-12/segment/02"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Un tajine en terre va-t-il sur une plaque électrique ou à induction ?",
+      "a": "Sur une plaque électrique, utilisez un diffuseur et un feu doux. La terre seule ne fonctionne pas à l'induction : il faut un modèle à fond métallique, ou une cocotte en acier."
+     },
+     {
+      "q": "Le tajine est-il très piquant ?",
+      "a": "En général non. Il est parfumé plutôt que piquant. Le piment est facultatif."
+     }
+    ]
+   },
+   "es": {
+    "name": "Tajín",
+    "title": "Tajín marroquí: tipos, ciudades y 4 recetas",
+    "description": "Qué es el tajín marroquí, en qué se diferencian mqualli, mhammer y qadra, qué cambia de Tánger a Agadir y cuatro recetas con cantidades exactas.",
+    "intro": [
+     "Tajín significa dos cosas: un plato redondo de barro con tapa cónica y la comida que se cocina despacio en él. La carne, el pollo, el pescado o las verduras se hacen con cebolla, aceite y especias hasta que queda poco líquido y la salsa se puede coger con pan.",
+     "No hay un único tajín marroquí. Cambian la salsa, las especias y los productos de cada zona, y también la costumbre de cada casa."
+    ],
+    "facts": [
+     [
+      "Dos familias de salsas",
+      "Amarilla (azafrán, jengibre) y roja (pimentón, comino)"
+     ],
+     [
+      "Tiempo de cocción",
+      "Unos 45 minutos para la kefta, más de 2 horas para el cordero o la ternera"
+     ],
+     [
+      "Fuego",
+      "Bajo, con difusor debajo del barro"
+     ],
+     [
+      "No es lo mismo que",
+      "La tangia, un plato de Marrakech hecho en una vasija alta"
+     ],
+     [
+      "Temperatura segura",
+      "Aves 74°C, carne picada 71°C, pescado 63°C"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "El plato de barro y cómo usarlo",
+      "p": [
+       "No necesitas el plato de barro: en muchas casas marroquíes se usa hoy una olla normal o una olla a presión. El barro merece la pena por el calor suave y para servir, pero se raja con los cambios bruscos de temperatura."
+      ],
+      "ul": [
+       "Primer uso del barro sin esmaltar: deja la base y la tapa en agua de 2 a 6 horas, sécalas, úntalas con aceite de oliva y mételas en el horno frío. Calienta a 150°C durante 2 horas y deja que se enfríen dentro.",
+       "En el fuego: pon un difusor de metal debajo, empieza con poco calor y no lo subas. Cuenta de 10 a 15 minutos más que en la receta, mientras el barro se calienta. No eches agua fría en un tajín caliente ni lo apoyes en una superficie fría y mojada.",
+       "Esmalte y plomo: el departamento de salud de Nueva York incluye a Marruecos entre los países cuya cerámica tradicional puede tener niveles altos de plomo. Desaconseja las piezas decorativas, dañadas, gastadas o de fabricante desconocido.",
+       "La FDA de Estados Unidos dice que ni lavar ni hervir elimina el plomo de la cerámica. Si dudas de una pieza, no cocines, sirvas ni guardes nada en ella."
+      ]
+     },
+     {
+      "h": "Los principales tipos de tajín",
+      "p": [
+       "En Marruecos el plato se nombra a menudo por la salsa. Estos son los estilos que más verás."
+      ],
+      "ul": [
+       "Mqualli: amarillo, con jengibre y azafrán, casi siempre cúrcuma, y aceite. La cebolla se deshace en una salsa espesa llamada daghmira. El ejemplo más conocido es el pollo con limón en conserva y aceitunas.",
+       "Mhammer: rojo, con mucho pimentón dulce, y comino. Es habitual la mantequilla, y la carne suele dorarse al final en el horno.",
+       "Mchermel: rojo y con muchas hierbas, a base de chermoula, la mezcla de cilantro, ajo, comino, pimentón y limón.",
+       "Qadra: amarillo pálido, con mucha cebolla, azafrán, pimienta y mantequilla o smen (mantequilla curada). En rigor se hace en una olla honda, no en un tajín.",
+       "Kefta con huevos: albóndigas pequeñas en salsa de tomate, comino y pimentón, con huevos cuajados encima.",
+       "Pescado: marinado en chermoula y colocado sobre verduras para que no se pegue.",
+       "Dulce y salado: cordero o ternera con ciruelas pasas, o mrouzia, con pasas, almendras, miel y ras el hanout. La mrouzia es propia del Aid al-Adha: la miel, la grasa y las especias ayudaban antes a conservar la carne."
+      ]
+     },
+     {
+      "h": "Qué cambia de una ciudad a otra",
+      "p": [
+       "Un chef de Casablanca explicó a la prensa que las diferencias regionales suelen ser pequeñas y dependen de los productos locales."
+      ],
+      "ul": [
+       "Marrakech: el plato propio de la ciudad es la tangia, que no es un tajín. La ternera o el cordero va en una vasija alta de barro con limón en conserva, ajo, comino y azafrán, y se hace unas 4 horas o toda la noche en las brasas del horno de un hammam. Entre los tajines, el pollo mqualli con naranja es una especialidad local.",
+       "Fez: allí se separan bien las salsas amarillas y las rojas. La qadra tradicional de Fez no lleva jengibre ni limón en conserva.",
+       "Tánger, Tetuán y el norte: busca la tagra, un plato de barro más hondo, con dos asas, que hacen sobre todo las mujeres yebala. El nombre vale también para el pescado que se asa en él, a menudo sardinas o boquerones con chermoula.",
+       "Safi y Esauira: Safi es un centro de la cerámica marroquí, y su tajín decorado, el mesfioui, se usa para servir. El congrio con cebolla y pasas se cocina en Esauira, y también en El Yadida.",
+       "Agadir y el Sus: el tajín de pescado amazigh de Mirleft lleva aceite de argán y azafrán en la chermoula. El tajín susí junta cebolla, pasas y ciruelas pasas con verduras de temporada.",
+       "Alto Atlas: un tajín familiar cerca de Ouirgane lleva cabra, patatas, zanahorias, judías verdes y calabaza sobre cebolla y hierbas, y se hace en 2 horas.",
+       "Casablanca y Rabat: en Casablanca el tajín lleva a veces pescado y marisco, mientras que en Marrakech se prefiere la carne. Rabat comparte el gusto por la qadra con Fez, Mequinez y Marrakech.",
+       "Uchda y el este: un estudio sobre la cocina marroquí cita la beranya en la zona de los Beni Iznassen, con berenjena frita y garbanzos.",
+       "El sur sahariano: de Tan-Tan a Dajla, el marou bel hout es pescado con chermoula servido con arroz."
+      ]
+     },
+     {
+      "h": "Cómo se come",
+      "p": [
+       "El plato va al centro de la mesa y todos comen de él con pan, sin plato individual. Corta un trozo pequeño de pan, coge salsa y verdura y quédate en la parte que tienes delante. La costumbre es usar la mano derecha.",
+       "Un anfitrión del Alto Atlas lo resume así: primero las verduras, luego la carne. El almuerzo del viernes es por tradición el del cuscús."
+      ],
+      "ul": []
+     },
+     {
+      "h": "En un restaurante, con carne o sin ella",
+      "p": [
+       "Casi todos los tajines necesitan una hora o más, así que el restaurante suele empezarlos antes de que llegues."
+      ],
+      "ul": [
+       "Pregunta qué se ha cocinado hoy y pide eso.",
+       "Pide el plato por su nombre: mqualli con limón y aceitunas, cordero con ciruelas pasas, kefta con huevos.",
+       "Para pescado o tangia, llama por la mañana o el día antes.",
+       "Vegetariano: pide un tajín solo de verduras y comprueba que no lleva carne ni caldo de carne. En francés: sans viande et sans bouillon de viande.",
+       "En casa, haz la receta de pollo de abajo sin el pollo. Pon patatas, zanahorias, calabacín y garbanzos cocidos o de bote, y cocina unos 45 minutos."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pollo con limón en conserva y aceitunas",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 75,
+      "intro": "El mqualli clásico: amarillo, salado y un poco ácido.",
+      "ingredients": [
+       "1200 g de pollo troceado con hueso, mejor contramuslos y muslos",
+       "2 cebollas grandes, muy picadas",
+       "3 dientes de ajo machacados",
+       "4 cucharadas de aceite de oliva",
+       "1 cucharadita de jengibre molido",
+       "1/2 cucharadita de cúrcuma",
+       "1 pizca de azafrán en 2 cucharadas de agua templada",
+       "1/2 cucharadita de pimienta negra y 1/2 cucharadita de sal",
+       "1 manojo pequeño de cilantro y perejil, atado",
+       "200 ml de agua templada",
+       "1 limón en conserva",
+       "120 g de aceitunas verdes o moradas"
+      ],
+      "steps": [
+       "Frota el pollo con el ajo, el jengibre, la cúrcuma, la pimienta, la sal y el agua de azafrán. Si tienes tiempo, déjalo 60 minutos en la nevera.",
+       "Cocina la cebolla en el aceite a fuego bajo durante 10 minutos, hasta que esté blanda pero sin dorarse.",
+       "Añade el pollo y dale vueltas con la cebolla durante 10 minutos. Agrega las hierbas y el agua templada, tapa y cuece a fuego suave 40 minutos. Gira los trozos una vez.",
+       "Enjuaga el limón, quita la pulpa y corta la piel en tiras. Enjuaga las aceitunas. Añade todo y cocina 15 minutos más con la tapa entreabierta para que la salsa espese.",
+       "Comprueba que la parte más gruesa del pollo ha llegado a 74°C, lejos del hueso. Retira las hierbas y sirve."
+      ],
+      "tip": "Prueba antes de añadir más sal. El limón y las aceitunas ya aportan mucha."
+     },
+     {
+      "name": "Cordero o ternera con ciruelas pasas y almendras",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 135,
+      "intro": "El tajín dulce y salado de las celebraciones familiares.",
+      "ingredients": [
+       "1 kg de paletilla de cordero o morcillo de ternera, en trozos grandes",
+       "2 cebollas, muy picadas",
+       "3 cucharadas de aceite de oliva",
+       "1 cucharadita de jengibre molido",
+       "1/2 cucharadita de cúrcuma",
+       "1 pizca de azafrán",
+       "1/2 cucharadita de pimienta negra y 1 cucharadita de sal",
+       "1 rama de canela",
+       "500 ml de agua templada",
+       "250 g de ciruelas pasas sin hueso",
+       "2 cucharadas de miel",
+       "1/2 cucharadita de canela molida",
+       "80 g de almendras peladas",
+       "1 cucharada de sésamo tostado"
+      ],
+      "steps": [
+       "Pon en la olla la carne, la cebolla, el aceite, el jengibre, la cúrcuma, el azafrán, la pimienta y la sal. Remueve a fuego bajo durante 15 minutos, sin quemar la cebolla.",
+       "Añade la rama de canela y el agua templada. Tapa y cuece a fuego suave 105 minutos, hasta que la carne ceda al tenedor. La ternera puede necesitar de 30 a 60 minutos más. Agrega un poco de agua caliente si se seca.",
+       "Pon las ciruelas en un cazo con 2 cucharones de la salsa, la miel y la canela molida. Cocina 15 minutos a fuego bajo, hasta que brillen. Añade un poco de agua si se pegan.",
+       "Mientras tanto, destapa la carne y reduce la salsa 15 minutos. Tuesta las almendras en una sartén sin aceite durante 5 minutos, hasta que estén doradas.",
+       "Coloca las ciruelas sobre la carne, vierte su almíbar y reparte las almendras y el sésamo."
+      ],
+      "tip": "Puedes hacerlo el día antes: mételo en la nevera antes de 2 horas y recaliéntalo a 74°C. Pon las almendras en el último momento."
+     },
+     {
+      "name": "Kefta con tomate y huevos",
+      "serves": 4,
+      "prep_min": 25,
+      "cook_min": 45,
+      "intro": "La más rápida de las cuatro y buena para empezar.",
+      "ingredients": [
+       "500 g de carne picada de ternera o cordero",
+       "1 cebolla pequeña, rallada",
+       "1 cebolla mediana, muy picada",
+       "3 dientes de ajo machacados",
+       "3 cucharadas de perejil picado",
+       "3 cucharadas de cilantro picado",
+       "2 cucharaditas de pimentón dulce",
+       "2 cucharaditas de comino molido",
+       "1 cucharadita de sal y 1/2 cucharadita de pimienta negra",
+       "800 g de tomates maduros rallados, o de lata",
+       "3 cucharadas de aceite de oliva",
+       "4 huevos"
+      ],
+      "steps": [
+       "Mezcla la carne con la cebolla rallada y la mitad de las hierbas, del pimentón, del comino, de la sal y de la pimienta. Forma bolas del tamaño de una nuez y guárdalas en la nevera.",
+       "Ablanda la cebolla picada en el aceite a fuego bajo durante 5 minutos. Añade el tomate, el ajo y el resto de las especias. Cocina 20 minutos sin tapa, hasta que espese.",
+       "Pon las albóndigas en la salsa, tapa y cocina 12 minutos. Dales la vuelta una vez. El centro debe llegar a 71°C.",
+       "Haz 4 huecos en la salsa y casca un huevo en cada uno. Tapa y cocina 8 minutos, hasta que cuajen claras y yemas.",
+       "Reparte el resto de las hierbas y sirve en la misma sartén, con pan."
+      ],
+      "tip": "Haz las albóndigas pequeñas y no las cuezas de más, o se pondrán duras."
+     },
+     {
+      "name": "Pescado con chermoula y verduras",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 60,
+      "intro": "Un plato de costa.",
+      "ingredients": [
+       "800 g de pescado firme en trozos gruesos: dorada, lubina, merluza o congrio",
+       "1 manojo grande de cilantro, picado",
+       "4 dientes de ajo machacados",
+       "2 cucharaditas de pimentón dulce",
+       "2 cucharaditas de comino molido",
+       "1 cucharadita de sal",
+       "3 cucharadas de zumo de limón",
+       "4 cucharadas de aceite de oliva",
+       "500 g de patatas en rodajas de 5 mm",
+       "2 zanahorias en bastones finos",
+       "1 cebolla en rodajas",
+       "2 pimientos en tiras",
+       "3 tomates en rodajas",
+       "80 g de aceitunas",
+       "100 ml de agua templada"
+      ],
+      "steps": [
+       "Mezcla el cilantro, el ajo, el pimentón, el comino, la sal, el zumo de limón y el aceite. Esto es la chermoula. Cubre el pescado con la mitad y déjalo 30 minutos en la nevera.",
+       "Mezcla las patatas y las zanahorias con el resto de la chermoula.",
+       "Pon la cebolla y las zanahorias en el fondo, luego las patatas, los pimientos y la mitad de los tomates. Añade el agua, tapa y cocina a fuego bajo 40 minutos, hasta que las patatas estén casi tiernas.",
+       "Coloca encima el pescado con su marinada, el resto de los tomates y las aceitunas. Tapa y cocina 20 minutos.",
+       "El pescado está listo a 63°C, o cuando la carne está opaca y se separa con el tenedor. No remuevas. Sirve en el mismo plato."
+      ],
+      "tip": "Pide trozos gruesos en la pescadería. Los filetes finos se deshacen antes de que se hagan las patatas."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Hakim Ziyech",
+      "role": "Futbolista marroquí, entonces en el Ajax",
+      "date": "29 de marzo de 2020",
+      "text": "El Ajax publicó la receta de tajín de su madre, con pollo, zanahorias y calabaza. Él dijo que era su plato favorito desde la infancia (traducción).",
+      "quote": "favorite dish since childhood",
+      "source": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2020/04/298299/hakim-ziyech-shares-family-recipe-for-moroccan-tagine/"
+     },
+     {
+      "who": "Fatéma Hal",
+      "role": "Chef marroquí del restaurante La Mansouria de París",
+      "date": "20 de abril de 2021",
+      "text": "Sobre el tajín de kefta con huevos: «Es el perfume de un país que se tiñe de perejil, cilantro, menta y comino» (traducción).",
+      "quote": "C’est le parfum d’un pays qui se teinte de persil, de coriandre, de menthe et de cumin",
+      "source": "TelQuel",
+      "url": "https://telquel.ma/2021/04/20/a-la-recherche-du-gout-perdu-le-tagine-de-kefta-aux-oeufs-par-fatema-hal_1719115"
+     },
+     {
+      "who": "Claudia Roden",
+      "role": "Escritora gastronómica nacida en El Cairo, vive en Londres",
+      "date": "2 de octubre de 2020",
+      "text": "Sobre un plato de pollo que hace a menudo, inspirado en un tajín marroquí: «Me encantan los sabores vivos y alimonados y el aroma tentador de ajo, cúrcuma y jengibre mezclados» (traducción).",
+      "quote": "I love the sharp, lemony flavours and the enticing aroma of mingled garlic, turmeric and ginger.",
+      "source": "Frieze Week Magazine",
+      "url": "https://frieze.com/article/claudia-rodens-sociable-take-tagine"
+     },
+     {
+      "who": "Anthony Bourdain",
+      "role": "Chef y presentador de televisión estadounidense",
+      "date": "12 de mayo de 2013",
+      "text": "En el episodio de Parts Unknown sobre Tánger, en off, en la escena de un restaurante de pescado: «Es un guiso marroquí tradicional que puede llevar verduras, carne o pescado» (traducción).",
+      "quote": "It's a traditional Moroccan stew that can include vegetables, meat or fish.",
+      "source": "CNN",
+      "url": "https://transcripts.cnn.com/show/abpu/date/2013-05-12/segment/02"
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Sirve un tajín de barro en vitrocerámica o inducción?",
+      "a": "En una placa eléctrica, usa un difusor y poco calor. El barro solo no funciona en inducción: necesitas un modelo con base metálica o una olla de acero."
+     },
+     {
+      "q": "¿El tajín pica mucho?",
+      "a": "Normalmente no. Es aromático más que picante. El picante es opcional."
+     }
+    ]
+   },
+   "de": {
+    "name": "Tajine",
+    "title": "Marokkanische Tajine: Arten, Städte, 4 Rezepte",
+    "description": "Was eine marokkanische Tajine ist, wie sich Mqualli, Mhammer und Qadra unterscheiden, was von Tanger bis Agadir anders ist, und vier Rezepte.",
+    "intro": [
+     "Tajine bedeutet zweierlei: ein rundes Tongefäß mit kegelförmigem Deckel und das Gericht, das darin langsam gart. Fleisch, Hähnchen, Fisch oder Gemüse schmoren mit Zwiebeln, Öl und Gewürzen, bis wenig Flüssigkeit übrig ist und du die Soße mit Brot aufnehmen kannst.",
+     "Die eine marokkanische Tajine gibt es nicht. Soße, Gewürze und Zutaten wechseln je nach Region, und jede Familie hat ihre Gewohnheiten."
+    ],
+    "facts": [
+     [
+      "Zwei Soßenfamilien",
+      "Gelb (Safran, Ingwer) und rot (Paprika, Kreuzkümmel)"
+     ],
+     [
+      "Garzeit",
+      "Rund 45 Minuten für Kefta, über 2 Stunden für Lamm oder Rind"
+     ],
+     [
+      "Hitze",
+      "Niedrig, mit Wärmeverteiler unter dem Ton"
+     ],
+     [
+      "Nicht verwechseln mit",
+      "Tangia, einem Gericht aus Marrakesch im hohen Krug"
+     ],
+     [
+      "Sichere Kerntemperatur",
+      "Geflügel 74°C, Hackfleisch 71°C, Fisch 63°C"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Der Topf und wie du ihn benutzt",
+      "p": [
+       "Einen Tontopf brauchst du nicht: In vielen marokkanischen Küchen steht heute ein normaler Topf oder ein Schnellkochtopf. Ton lohnt sich für sanfte Hitze und zum Servieren, er reißt aber bei plötzlicher Hitze oder Kälte."
+      ],
+      "ul": [
+       "Erster Gebrauch bei unglasiertem Ton: Unterteil und Deckel 2 bis 6 Stunden wässern, trocknen, mit Olivenöl einreiben und in den kalten Ofen stellen. Auf 150°C heizen, 2 Stunden darin lassen und im Ofen abkühlen lassen.",
+       "Auf dem Herd: Leg einen Wärmeverteiler aus Metall unter, fang niedrig an und bleib niedrig. Rechne 10 bis 15 Minuten mehr als im Rezept, bis der Ton warm ist. Gieß nie kaltes Wasser in eine heiße Tajine und stell sie nicht auf eine kalte, nasse Fläche.",
+       "Glasur und Blei: Die Gesundheitsbehörde von New York nennt Marokko unter den Ländern, deren traditionelle Keramik viel Blei enthalten kann. Sie rät von Dekostücken, beschädigten oder abgenutzten Stücken und unbekannten Herstellern ab.",
+       "Laut der US-Behörde FDA entfernt weder Waschen noch Kochen das Blei aus Keramik. Bist du bei einem Topf unsicher, dann koch, servier und lagere nichts darin."
+      ]
+     },
+     {
+      "h": "Die wichtigsten Arten",
+      "p": [
+       "In Marokko heißt ein Gericht oft nach seiner Soße. Diese Stile begegnen dir am häufigsten."
+      ],
+      "ul": [
+       "Mqualli: gelb, mit Ingwer und Safran, meist Kurkuma, und Öl. Die Zwiebeln zerfallen zu einer dicken Soße, der Daghmira. Das bekannteste Beispiel ist Hähnchen mit Salzzitrone und Oliven.",
+       "Mhammer: rot, mit viel edelsüßem Paprika, und Kreuzkümmel. Butter ist üblich, und das Fleisch wird am Ende oft im Ofen gebräunt.",
+       "Mchermel: rot und voller Kräuter, auf Basis von Chermoula, der Mischung aus Koriander, Knoblauch, Kreuzkümmel, Paprika und Zitrone.",
+       "Qadra: blassgelb, mit vielen Zwiebeln, Safran, Pfeffer und Butter oder Smen (gereifte Butter). Genau genommen gart sie in einem tiefen Topf und nicht in einer Tajine.",
+       "Kefta mit Ei: kleine Hackbällchen in Soße aus Tomate, Kreuzkümmel und Paprika, darauf gestockte Eier.",
+       "Fisch: in Chermoula mariniert und auf Gemüse gelegt, damit er nicht ansetzt.",
+       "Süß und herzhaft: Lamm oder Rind mit Backpflaumen oder Mrouzia mit Rosinen, Mandeln, Honig und Ras el Hanout. Mrouzia gehört zum Opferfest Eid al-Adha: Honig, Fett und Gewürze machten das Fleisch früher haltbar."
+      ]
+     },
+     {
+      "h": "Was sich von Stadt zu Stadt ändert",
+      "p": [
+       "Ein Koch in Casablanca sagte der Presse, die regionalen Unterschiede seien meist klein und richteten sich nach den Produkten vor Ort."
+      ],
+      "ul": [
+       "Marrakesch: Das typische Gericht der Stadt ist Tangia, und das ist keine Tajine. Rind oder Lamm kommt mit Salzzitrone, Knoblauch, Kreuzkümmel und Safran in einen hohen Tonkrug und gart rund 4 Stunden oder über Nacht in der Glut eines Hammam-Ofens. Unter den Tajines ist Hähnchen-Mqualli mit Orangen eine Spezialität der Stadt.",
+       "Fes: Hier trennt man gelbe und rote Soßen klar. In die traditionelle Qadra aus Fes gehören weder Ingwer noch Salzzitrone.",
+       "Tanger, Tetouan und der Norden: Achte auf Tagra, ein tieferes Tongefäß mit zwei Griffen, das vor allem Frauen der Jebala herstellen. So heißt auch der Fisch, der darin im Ofen gart, oft Sardinen oder Sardellen mit Chermoula.",
+       "Safi und Essaouira: Safi ist ein Zentrum der marokkanischen Töpferei, und seine verzierte Tajine, die Mesfioui, dient zum Servieren. Meeraal mit Zwiebeln und Rosinen kocht man in Essaouira und auch in El Jadida.",
+       "Agadir und das Souss: In die Chermoula der amazighischen Fisch-Tajine aus Mirleft kommen Arganöl und Safran. Die Soussi-Tajine verbindet Zwiebeln, Rosinen und Backpflaumen mit Gemüse der Saison.",
+       "Hoher Atlas: In eine Familien-Tajine bei Ouirgane kommen Ziege, Kartoffeln, Karotten, grüne Bohnen und Kürbis auf Zwiebeln und Kräuter. Sie schmort 2 Stunden.",
+       "Casablanca und Rabat: In Casablanca kommen manchmal Fisch und Meeresfrüchte in die Tajine, in Marrakesch eher Fleisch. Die Vorliebe für Qadra teilt Rabat mit Fes, Meknes und Marrakesch.",
+       "Oujda und der Osten: Eine Studie zur marokkanischen Küche nennt Beranya aus dem Gebiet der Beni Iznassen, mit gebratenen Auberginen und Kichererbsen.",
+       "Der Süden in der Sahara: Von Tan-Tan bis Dakhla ist Marou bel Hout Fisch mit Chermoula, der mit Reis serviert wird."
+      ]
+     },
+     {
+      "h": "Wie man sie isst",
+      "p": [
+       "Der Topf steht in der Mitte, und alle essen mit Brot daraus, ohne eigenen Teller. Reiß ein kleines Stück Brot ab, nimm damit Soße und Gemüse und bleib in dem Teil, der vor dir liegt. Üblich ist die rechte Hand.",
+       "Ein Gastgeber im Hohen Atlas fasst die Regel so: zuerst das Gemüse, dann das Fleisch. Der Freitagmittag gehört traditionell dem Couscous."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Im Restaurant, mit oder ohne Fleisch",
+      "p": [
+       "Die meisten Tajines brauchen eine Stunde oder mehr, darum fängt das Restaurant oft damit an, bevor du kommst."
+      ],
+      "ul": [
+       "Frag, was heute gekocht wurde, und nimm das.",
+       "Bestell das Gericht beim Namen: Mqualli mit Zitrone und Oliven, Lamm mit Backpflaumen, Kefta mit Ei.",
+       "Für Fisch oder Tangia ruf am Morgen oder am Vortag an.",
+       "Vegetarisch: Bestell eine Tajine nur mit Gemüse und frag nach, ob Fleisch oder Fleischbrühe drin ist. Auf Französisch: sans viande et sans bouillon de viande.",
+       "Zu Hause kochst du das Hähnchenrezept unten ohne Hähnchen. Nimm Kartoffeln, Karotten, Zucchini und gekochte Kichererbsen oder welche aus der Dose und lass alles rund 45 Minuten garen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Hähnchen mit Salzzitrone und Oliven",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 75,
+      "intro": "Das klassische Mqualli: gelb, salzig und leicht sauer.",
+      "ingredients": [
+       "1200 g Hähnchenteile mit Knochen, am besten Ober- und Unterschenkel",
+       "2 große Zwiebeln, fein gehackt",
+       "3 Knoblauchzehen, zerdrückt",
+       "4 EL Olivenöl",
+       "1 TL gemahlener Ingwer",
+       "1/2 TL Kurkuma",
+       "1 Prise Safran in 2 EL warmem Wasser",
+       "1/2 TL schwarzer Pfeffer und 1/2 TL Salz",
+       "1 kleiner Bund Koriander und Petersilie, zusammengebunden",
+       "200 ml warmes Wasser",
+       "1 Salzzitrone",
+       "120 g grüne oder violette Oliven"
+      ],
+      "steps": [
+       "Reib das Hähnchen mit Knoblauch, Ingwer, Kurkuma, Pfeffer, Salz und Safranwasser ein. Lass es 60 Minuten im Kühlschrank ziehen, wenn du Zeit hast.",
+       "Gare die Zwiebeln im Öl bei niedriger Hitze 10 Minuten, bis sie weich, aber nicht braun sind.",
+       "Gib das Hähnchen dazu und wende es 10 Minuten in den Zwiebeln. Kräuter und warmes Wasser zugeben, zudecken und 40 Minuten sanft schmoren. Wende die Stücke einmal.",
+       "Spül die Zitrone ab, entfern das Fruchtfleisch und schneide die Schale in Streifen. Spül die Oliven ab. Gib beides dazu und gare alles weitere 15 Minuten mit leicht geöffnetem Deckel, damit die Soße eindickt.",
+       "Prüf, ob die dickste Stelle 74°C erreicht hat, nicht direkt am Knochen. Nimm die Kräuter heraus und servier."
+      ],
+      "tip": "Probier, bevor du nachsalzt. Zitrone und Oliven bringen schon viel Salz mit."
+     },
+     {
+      "name": "Lamm oder Rind mit Backpflaumen und Mandeln",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 135,
+      "intro": "Die süß-herzhafte Tajine für Familienfeste.",
+      "ingredients": [
+       "1 kg Lammschulter oder Rinderbeinscheibe, in großen Stücken",
+       "2 Zwiebeln, fein gehackt",
+       "3 EL Olivenöl",
+       "1 TL gemahlener Ingwer",
+       "1/2 TL Kurkuma",
+       "1 Prise Safran",
+       "1/2 TL schwarzer Pfeffer und 1 TL Salz",
+       "1 Zimtstange",
+       "500 ml warmes Wasser",
+       "250 g entsteinte Trockenpflaumen",
+       "2 EL Honig",
+       "1/2 TL gemahlener Zimt",
+       "80 g blanchierte Mandeln",
+       "1 EL gerösteter Sesam"
+      ],
+      "steps": [
+       "Gib Fleisch, Zwiebeln, Öl, Ingwer, Kurkuma, Safran, Pfeffer und Salz in den Topf. Wende alles 15 Minuten bei niedriger Hitze, ohne dass die Zwiebeln anbrennen.",
+       "Zimtstange und warmes Wasser zugeben. Zudecken und 105 Minuten sanft schmoren, bis das Fleisch unter der Gabel nachgibt. Rind kann 30 bis 60 Minuten länger brauchen. Gib etwas heißes Wasser nach, wenn es trocken wird.",
+       "Gib die Pflaumen mit 2 Kellen Soße, dem Honig und dem gemahlenen Zimt in einen kleinen Topf. Koch sie 15 Minuten bei niedriger Hitze, bis sie glänzen. Gib etwas Wasser zu, wenn sie ansetzen.",
+       "Nimm in dieser Zeit den Deckel vom Fleisch und lass die Soße 15 Minuten einkochen. Röste die Mandeln ohne Fett 5 Minuten in der Pfanne, bis sie goldbraun sind.",
+       "Leg die Pflaumen auf das Fleisch, gieß ihren Sirup darüber und streu Mandeln und Sesam darauf."
+      ],
+      "tip": "Du kannst sie am Vortag kochen: Stell sie innerhalb von 2 Stunden in den Kühlschrank und erhitze sie wieder auf 74°C. Die Mandeln kommen erst ganz zum Schluss darauf."
+     },
+     {
+      "name": "Kefta mit Tomate und Ei",
+      "serves": 4,
+      "prep_min": 25,
+      "cook_min": 45,
+      "intro": "Das schnellste der vier Rezepte und gut für den Anfang.",
+      "ingredients": [
+       "500 g Hackfleisch vom Rind oder Lamm",
+       "1 kleine Zwiebel, gerieben",
+       "1 mittlere Zwiebel, fein gehackt",
+       "3 Knoblauchzehen, zerdrückt",
+       "3 EL gehackte Petersilie",
+       "3 EL gehackter Koriander",
+       "2 TL edelsüßer Paprika",
+       "2 TL gemahlener Kreuzkümmel",
+       "1 TL Salz und 1/2 TL schwarzer Pfeffer",
+       "800 g reife Tomaten, gerieben, oder aus der Dose",
+       "3 EL Olivenöl",
+       "4 Eier"
+      ],
+      "steps": [
+       "Misch das Fleisch mit der geriebenen Zwiebel und der Hälfte von Kräutern, Paprika, Kreuzkümmel, Salz und Pfeffer. Form walnussgroße Bällchen und stell sie in den Kühlschrank.",
+       "Dünste die gehackte Zwiebel 5 Minuten bei niedriger Hitze im Öl. Tomaten, Knoblauch und die restlichen Gewürze zugeben. Ohne Deckel 20 Minuten kochen, bis die Soße dick ist.",
+       "Leg die Bällchen in die Soße, deck sie zu und gare sie 12 Minuten. Wende sie einmal. Die Mitte muss 71°C erreichen.",
+       "Drück 4 Mulden in die Soße und schlag in jede ein Ei. Zugedeckt 8 Minuten garen, bis Eiweiß und Eigelb fest sind.",
+       "Streu die restlichen Kräuter darüber und servier in der Pfanne, mit Brot."
+      ],
+      "tip": "Form die Bällchen klein und gare sie nicht länger als nötig, sonst werden sie hart."
+     },
+     {
+      "name": "Fisch mit Chermoula und Gemüse",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 60,
+      "intro": "Ein Gericht von der Küste.",
+      "ingredients": [
+       "800 g fester Fisch in dicken Stücken: Dorade, Wolfsbarsch, Seehecht oder Meeraal",
+       "1 großer Bund Koriander, gehackt",
+       "4 Knoblauchzehen, zerdrückt",
+       "2 TL edelsüßer Paprika",
+       "2 TL gemahlener Kreuzkümmel",
+       "1 TL Salz",
+       "3 EL Zitronensaft",
+       "4 EL Olivenöl",
+       "500 g Kartoffeln, in Scheiben von 5 mm",
+       "2 Karotten, in dünnen Stiften",
+       "1 Zwiebel, in Ringen",
+       "2 Paprikaschoten, in Streifen",
+       "3 Tomaten, in Scheiben",
+       "80 g Oliven",
+       "100 ml warmes Wasser"
+      ],
+      "steps": [
+       "Misch Koriander, Knoblauch, Paprika, Kreuzkümmel, Salz, Zitronensaft und Öl. Das ist die Chermoula. Bestreich den Fisch mit der Hälfte davon und stell ihn 30 Minuten in den Kühlschrank.",
+       "Misch Kartoffeln und Karotten mit der restlichen Chermoula.",
+       "Leg Zwiebel und Karotten nach unten, darauf Kartoffeln, Paprikaschoten und die Hälfte der Tomaten. Wasser zugeben, zudecken und bei niedriger Hitze 40 Minuten garen, bis die Kartoffeln fast weich sind.",
+       "Leg den Fisch mit seiner Marinade darauf, dann die restlichen Tomaten und die Oliven. Zugedeckt 20 Minuten garen.",
+       "Der Fisch ist bei 63°C fertig, oder wenn er nicht mehr glasig ist und sich mit der Gabel zerteilen lässt. Nicht umrühren. Servier ihn im Topf."
+      ],
+      "tip": "Lass dir dicke Stücke geben. Dünne Filets zerfallen, bevor die Kartoffeln gar sind."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Hakim Ziyech",
+      "role": "Marokkanischer Fußballer, damals bei Ajax",
+      "date": "29. März 2020",
+      "text": "Ajax veröffentlichte das Tajine-Rezept seiner Mutter, mit Hähnchen, Karotten und Kürbis. Er sagte, es sei seit seiner Kindheit sein Lieblingsgericht (Übersetzung).",
+      "quote": "favorite dish since childhood",
+      "source": "Morocco World News",
+      "url": "https://www.moroccoworldnews.com/2020/04/298299/hakim-ziyech-shares-family-recipe-for-moroccan-tagine/"
+     },
+     {
+      "who": "Fatéma Hal",
+      "role": "Marokkanische Köchin im Restaurant La Mansouria in Paris",
+      "date": "20. April 2021",
+      "text": "Über Kefta-Tajine mit Ei: „Es ist der Duft eines Landes, gefärbt von Petersilie, Koriander, Minze und Kreuzkümmel“ (Übersetzung).",
+      "quote": "C’est le parfum d’un pays qui se teinte de persil, de coriandre, de menthe et de cumin",
+      "source": "TelQuel",
+      "url": "https://telquel.ma/2021/04/20/a-la-recherche-du-gout-perdu-le-tagine-de-kefta-aux-oeufs-par-fatema-hal_1719115"
+     },
+     {
+      "who": "Claudia Roden",
+      "role": "Kochbuchautorin, in Kairo geboren, lebt in London",
+      "date": "2. Oktober 2020",
+      "text": "Über ein Hähnchengericht, das sie oft kocht und das von einer marokkanischen Tajine angeregt ist: „Ich liebe die kräftigen, zitronigen Aromen und den verlockenden Duft von Knoblauch, Kurkuma und Ingwer zusammen“ (Übersetzung).",
+      "quote": "I love the sharp, lemony flavours and the enticing aroma of mingled garlic, turmeric and ginger.",
+      "source": "Frieze Week Magazine",
+      "url": "https://frieze.com/article/claudia-rodens-sociable-take-tagine"
+     },
+     {
+      "who": "Anthony Bourdain",
+      "role": "US-amerikanischer Koch und Fernsehmoderator",
+      "date": "12. Mai 2013",
+      "text": "In der Tanger-Folge von Parts Unknown, als Sprecher zu einer Szene im Fischrestaurant: „Es ist ein traditioneller marokkanischer Eintopf, der Gemüse, Fleisch oder Fisch enthalten kann“ (Übersetzung).",
+      "quote": "It's a traditional Moroccan stew that can include vegetables, meat or fish.",
+      "source": "CNN",
+      "url": "https://transcripts.cnn.com/show/abpu/date/2013-05-12/segment/02"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Geht eine Ton-Tajine auf Elektroherd oder Induktion?",
+      "a": "Auf dem Elektroherd nimmst du einen Wärmeverteiler und wenig Hitze. Reiner Ton funktioniert nicht auf Induktion: Du brauchst ein Modell mit Metallboden oder einen Stahltopf."
+     },
+     {
+      "q": "Ist Tajine sehr scharf?",
+      "a": "Meist nicht. Sie ist eher aromatisch als scharf. Chili ist kein Muss."
+     }
+    ]
+   }
+  }
+ }
+}

@@ -69,6 +69,22 @@
       "destination": "/api/route-page?lang=:lang&trip=:trip"
     },
     {
+      "source": "/food",
+      "destination": "/api/route-page?dish="
+    },
+    {
+      "source": "/food/:dish",
+      "destination": "/api/route-page?dish=:dish"
+    },
+    {
+      "source": "/:lang(ar|fr|es|de)/food",
+      "destination": "/api/route-page?lang=:lang&dish="
+    },
+    {
+      "source": "/:lang(ar|fr|es|de)/food/:dish",
+      "destination": "/api/route-page?lang=:lang&dish=:dish"
+    },
+    {
       "source": "/health",
       "destination": "/api/route-page?health="
     },
