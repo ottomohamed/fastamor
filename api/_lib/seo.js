@@ -40,11 +40,37 @@ const ARTICLES = {
   'pet-travel-guide': { ar: ['السفر مع الحيوانات الأليفة: القوانين والوثائق ونصائح الطيران'] },
 };
 
-/** Copy of an articles row with the search titles (and descriptions) applied. */
+// Dishes of the Moroccan cuisine article that have a page of their own (api/_data/food.json).
+// The link goes at the end of the dish's section, before the next heading.
+const DISHES = [{
+  path: '/food/moroccan-tagine',
+  heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:le |el |die )?(?:tagine|tajine|tajín|الطاجين)\s*</i,
+  label: {
+    en: 'Moroccan tagine: kinds, cities and 4 recipes', ar: 'الطاجين المغربي: أنواعه واختلافه بين المدن و4 وصفات',
+    fr: 'Tajine marocain : types, villes et 4 recettes', es: 'Tajín marroquí: tipos, ciudades y 4 recetas',
+    de: 'Marokkanische Tajine: Arten, Städte, 4 Rezepte',
+  },
+}];
+function linkDishes(body, lang) {
+  for (const d of DISHES) {
+    const at = body.search(d.heading);
+    if (at < 0 || body.includes(d.path)) continue;
+    const next = body.slice(at + 4).search(/<h[23][\s>]/i);
+    if (next < 0) continue;
+    const i = at + 4 + next;
+    body = `${body.slice(0, i)}<p><a href="${lang === 'en' ? '' : `/${lang}`}${d.path}">${d.label[lang]}</a></p>${body.slice(i)}`;
+  }
+  return body;
+}
+
+/** Copy of an articles row with the search titles, descriptions and dish links applied. */
 export function seoArticle(a) {
   const own = a && ARTICLES[a.slug];
   if (!own) return a;
   const out = { ...a };
+  if (a.slug === 'moroccan-cuisine-maghreb-table') {
+    for (const lang of ['en', 'ar', 'fr', 'es', 'de']) if (out[`body_${lang}`]) out[`body_${lang}`] = linkDishes(out[`body_${lang}`], lang);
+  }
   for (const [lang, [title, description]] of Object.entries(own)) {
     // Only where that language exists, so no half-empty version is ever published.
     if (out[`title_${lang}`]) out[`title_${lang}`] = title;
