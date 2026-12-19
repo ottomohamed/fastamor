@@ -69,6 +69,22 @@
       "destination": "/api/route-page?lang=:lang&trip=:trip"
     },
     {
+      "source": "/health",
+      "destination": "/api/route-page?health="
+    },
+    {
+      "source": "/health/:country",
+      "destination": "/api/route-page?health=:country"
+    },
+    {
+      "source": "/:lang(ar|fr|es|de)/health",
+      "destination": "/api/route-page?lang=:lang&health="
+    },
+    {
+      "source": "/:lang(ar|fr|es|de)/health/:country",
+      "destination": "/api/route-page?lang=:lang&health=:country"
+    },
+    {
       "source": "/car",
       "destination": "/api/car-page"
     },

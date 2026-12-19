@@ -9,6 +9,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { LANGS, isLang, urlFor } from './_lib/i18n.js';
 import { staticShell } from './_lib/static-shell.js';
+import { healthPage } from './_lib/health-page.js';
 import { tripPage, tripHub } from './_lib/trip-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -270,7 +271,9 @@ export default async function handler(req, res) {
   // ?trip= (empty for the hub): ferry, train and bus guides.
   const travel = req.query.trip !== undefined;
   const trip = travel && (String(req.query.trip) ? await tripPage(String(req.query.trip).toLowerCase().slice(0, 80), lang) : await tripHub(lang));
-  const page = travel ? trip && { html: shell(template, trip) } : slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
+  // ?health= (empty for the general guide): health cover and hospitals by country.
+  const health = req.query.health !== undefined && { page: await healthPage(String(req.query.health).toLowerCase().slice(0, 80), lang) };
+  const page = health ? health.page && { html: shell(template, health.page) } : travel ? trip && { html: shell(template, trip) } : slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
   if (page?.redirect) {
     res.setHeader('Location', page.redirect);
     res.setHeader('Cache-Control', 's-maxage=3600');

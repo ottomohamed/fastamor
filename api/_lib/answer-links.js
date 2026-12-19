@@ -22,6 +22,9 @@ export const T = {
 };
 
 
+// Countries with a page in api/_data/health.json.
+const HEALTH_PAGES = new Set(['morocco', 'spain', 'france', 'germany', 'tunisia', 'turkey', 'egypt', 'saudi-arabia', 'united-arab-emirates', 'united-states']);
+
 // Countries with their own Yesim page (others open the country search on the home page).
 const YESIM = new Set(['thailand', 'egypt', 'turkey', 'united-arab-emirates', 'united-kingdom', 'united-states', 'cape-verde', 'cuba', 'china', 'germany', 'vietnam', 'japan']);
 
@@ -127,6 +130,10 @@ async function build(r, lang, site) {
     case 'rights': return [{ name: label || t.nRights, desc: t.rights, url: `https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_${['fr', 'es', 'de'].includes(lang) ? lang : 'en'}.htm`, icon: 'rights' },
       // Paid claim services come after the official page, and only when EU or UK rules may apply.
       ...(r.luggage || rightsCase(r) === 'none' ? [] : [['airhelp', 'AirHelp'], ['compensair', 'Compensair']].map(([p, n]) => ({ name: `${t.nClaim} ${n}`, desc: t.claim, url: go(p, 'claim', lang), icon: 'rights' })))];
+    case 'health': {
+      const name = { en: 'Health and insurance', ar: 'الصحة والتأمين', fr: 'Santé et assurance', es: 'Salud y seguro', de: 'Gesundheit und Versicherung' }[lang], c = HEALTH_PAGES.has(slug(place)) ? slug(place) : '';
+      return [{ name: c && shown ? `${name}: ${shown}` : name, desc: t.guide, url: L(c ? `/health/${c}` : '/health'), icon: 'guide' }];
+    }
     case 'marhaba': return [{ name: { en: 'Marhaba 2027: our guide', ar: 'دليل مرحبا 2027', fr: 'Marhaba 2027 : notre guide', es: 'Marhaba 2027: nuestra guía', de: 'Marhaba 2027: alle Infos' }[lang] || 'Marhaba 2027', desc: t.guide, url: L('/travel/marhaba-2027'), icon: 'guide' }];
     case 'article': return site.articles[r.slug] ? [{ name: site.articles[r.slug], desc: t.guide, url: L(`/article/${r.slug}`), icon: 'guide' }] : [];
     case 'destination': return site.destinations[r.slug] ? [{ name: site.destinations[r.slug], desc: t.guide, url: L(`/destination/${r.slug}`), icon: 'guide' }] : [];

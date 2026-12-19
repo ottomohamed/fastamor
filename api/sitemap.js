@@ -2,6 +2,7 @@
 // and xhtml:link hreflang alternates.
 import { LANGS, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
 import { getTrips, getGuides } from './_lib/trip-page.js';
+import { getHealth } from './_lib/health-page.js';
 import { getRoutes, routeLangs } from './route-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -58,6 +59,7 @@ export default async function handler(req, res) {
   } catch {}
   urls.push(...group('/travel', LANGS, 'en', { changefreq: 'weekly', priority: '0.8' }));
   for (const [slug, r] of Object.entries({ ...(await getTrips()), ...(await getGuides()) })) urls.push(...group(`/travel/${slug}`, LANGS, 'en', { lastmod: r.checked, changefreq: 'weekly', priority: '0.9' }));
+  for (const [slug, r] of Object.entries(await getHealth())) urls.push(...group(slug === 'travel-health-insurance' ? '/health' : `/health/${slug}`, LANGS, 'en', { lastmod: r.checked, changefreq: 'monthly', priority: '0.8' }));
   for (const d of destinations) {
     if (!d.slug || REDIRECTED.has(d.slug)) continue;
     const langs = destinationLangs(d);

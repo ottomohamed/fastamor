@@ -110,6 +110,7 @@ async function tripKitHtml(slug, lang) {
 }
 
 
+const HEALTH = { en: 'Health and insurance', ar: 'الصحة والتأمين', fr: 'Santé et assurance', es: 'Salud y seguro', de: 'Gesundheit und Versicherung' };
 const TRAVEL = { en: 'Ferries, trains and buses', ar: 'بواخر وقطارات وحافلات', fr: 'Ferries, trains et bus', es: 'Ferris, trenes y autobuses', de: 'Fähren, Züge und Busse' };
 const UI = {
   en: { flights: 'Flights to Morocco', blog: 'Blog', home: 'Home', guides: 'Travel guides', dests: 'Popular destinations', latest: 'Latest travel guides', attractions: 'Top attractions',
@@ -187,7 +188,7 @@ function alternatesFor(path, langs, defaultLang) {
 }
 
 const nav = lang =>
-  `<nav><a href="${urlFor('/', lang)}">Fastamor</a> · <a href="${urlFor('/blog', lang)}">${UI[lang].blog}</a> · <a href="${urlFor('/flights', lang)}">${UI[lang].flights}</a> · <a href="${urlFor('/travel', lang)}">${TRAVEL[lang]}</a> · <a href="${urlFor('/car', lang)}">Fastamor Car</a> · ` +
+  `<nav><a href="${urlFor('/', lang)}">Fastamor</a> · <a href="${urlFor('/blog', lang)}">${UI[lang].blog}</a> · <a href="${urlFor('/flights', lang)}">${UI[lang].flights}</a> · <a href="${urlFor('/travel', lang)}">${TRAVEL[lang]}</a> · <a href="${urlFor('/health', lang)}">${HEALTH[lang]}</a> · <a href="${urlFor('/car', lang)}">Fastamor Car</a> · ` +
   LANGS.filter(l => l !== lang).map(l => `<a href="${urlFor('/', l)}" hreflang="${l}">${l.toUpperCase()}</a>`).join(' ') +
   `</nav>`;
 

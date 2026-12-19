@@ -22,6 +22,7 @@ const T = {
   rights: { en: 'All rights reserved.', ar: 'جميع الحقوق محفوظة.', fr: 'Tous droits réservés.', es: 'Todos los derechos reservados.', de: 'Alle Rechte vorbehalten.' },
 
   voicePage: { en: 'Ask by voice', ar: 'اسأل بصوتك', fr: 'Recherche vocale', es: 'Pregunta con la voz', de: 'Per Stimme fragen' },
+  healthPages: { en: 'Health and insurance', ar: 'الصحة والتأمين', fr: 'Santé et assurance', es: 'Salud y seguro', de: 'Gesundheit und Versicherung' },
   travelRoutes: { en: 'Ferries, trains and buses', ar: 'بواخر وقطارات وحافلات', fr: 'Ferries, trains et bus', es: 'Ferris, trenes y autobuses', de: 'Fähren, Züge und Busse' },
   flightRoutes: { en: 'Flight routes', ar: 'خطوط الطيران', fr: 'Lignes aériennes', es: 'Rutas de vuelo', de: 'Flugstrecken' },
   information: { en: 'Information', ar: 'معلومات', fr: 'Informations', es: 'Información', de: 'Informationen' },

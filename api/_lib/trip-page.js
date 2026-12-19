@@ -6,7 +6,7 @@ import path from 'node:path';
 import { LANGS, urlFor } from './i18n.js';
 
 const SITE = 'https://www.fastamor.com';
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let cache = null, guideCache = null;
 /** Longer guides on the same pages (Marhaba): sections instead of booking links and tips. */
@@ -24,22 +24,25 @@ const T = {
   es: { read: 'Lee también', facts: 'De un vistazo', book: 'Horarios y billetes', free: 'No ganamos comisión con estos enlaces. Los horarios y precios cambian: manda la página oficial.', tips: 'Consejos prácticos', faq: 'Preguntas frecuentes', sources: 'Fuentes', checked: 'Comprobado el', other: 'Otras rutas', ask: 'Pregunta al asistente de Fastamor por este viaje', q: { ferry: (a, b) => `Ferry de ${a} a ${b}`, train: (a, b) => `Tren de ${a} a ${b}`, bus: (a, b) => `Autobús de ${a} a ${b}` }, kinds: { ferry: 'Ferris', train: 'Trenes', bus: 'Autobuses' }, hub: 'Ferris, trenes y autobuses a Marruecos y dentro del país', hubDesc: 'Guías comprobadas de los principales ferris de España y Francia a Marruecos y de los trenes y autobuses entre ciudades marroquíes: duración, compañías y consejos.' },
   de: { read: 'Auch interessant', facts: 'Auf einen Blick', book: 'Zeiten und Tickets', free: 'Für diese Links bekommen wir keine Provision. Zeiten und Preise ändern sich: Es gilt die offizielle Seite.', tips: 'Praktische Tipps', faq: 'Häufige Fragen', sources: 'Quellen', checked: 'Geprüft am', other: 'Weitere Strecken', ask: 'Frag den Fastamor-Assistenten zu dieser Reise', q: { ferry: (a, b) => `Fähre von ${a} nach ${b}`, train: (a, b) => `Zug von ${a} nach ${b}`, bus: (a, b) => `Bus von ${a} nach ${b}` }, kinds: { ferry: 'Fähren', train: 'Züge', bus: 'Busse' }, hub: 'Fähren, Züge und Busse nach und in Marokko', hubDesc: 'Geprüfte Infos zu den wichtigsten Fähren von Spanien und Frankreich nach Marokko und zu Zügen und Bussen zwischen marokkanischen Städten: Dauer, Anbieter, Tipps.' },
 };
+const HEALTH = { en: 'Health and insurance', ar: 'الصحة والتأمين', fr: 'Santé et assurance', es: 'Salud y seguro', de: 'Gesundheit und Versicherung' };
+const MOROCCO = { en: 'Hospitals in Morocco', ar: 'المستشفيات في المغرب', fr: 'Hôpitaux au Maroc', es: 'Hospitales en Marruecos', de: 'Krankenhäuser in Marokko' };
 const LOCALE = { en: 'en-GB', ar: 'ar-MA-u-nu-latn', fr: 'fr-FR', es: 'es-ES', de: 'de-DE' };
 const day = (iso, lang) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const name = (r, lang) => `${r.from[lang]} ${lang === 'ar' ? '←' : '→'} ${r.to[lang]}`;
-const alternates = p => [...LANGS.map(l => ({ hreflang: l, href: SITE + urlFor(p, l) })), { hreflang: 'x-default', href: SITE + p }];
+export const alternates = p => [...LANGS.map(l => ({ hreflang: l, href: SITE + urlFor(p, l) })), { hreflang: 'x-default', href: SITE + p }];
 const nav = (p, lang) => `<nav><a href="${urlFor('/', lang)}">Fastamor</a><a href="${urlFor('/travel', lang)}">${esc(T[lang].hub)}</a>` +
   LANGS.filter(l => l !== lang).map(l => `<a href="${urlFor(p, l)}" hreflang="${l}">${l.toUpperCase()}</a>`).join('') + `</nav>`;
 
 const guideLinks = (guides, lang) => `<div class="grid">${Object.entries(guides).map(([s, g]) => `<a href="${urlFor(`/travel/${s}`, lang)}">${esc(g.content[lang].title)}</a>`).join('')}</div>`;
-const faqHtml = (c, t) => `<h2>${t.faq}</h2>${c.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}`;
-const factsHtml = (c, t) => `<h2>${t.facts}</h2><table class="facts"><tbody>${c.facts.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>`;
-const sourcesHtml = (r, t) => `<h2>${t.sources}</h2><p class="note">${r.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join(' · ')}</p>`;
-const checkedHtml = (r, t, lang) => `<p class="note">${t.checked} <time datetime="${r.checked}">${esc(day(r.checked, lang))}</time></p>`;
-function structured(c, url, lang) {
+export const sectionsHtml = c => c.sections.map(s => `<h2>${esc(s.h)}</h2>${(s.p || []).map(x => `<p>${esc(x)}</p>`).join('')}${s.ul?.length ? `<ul>${s.ul.map(x => `<li>${esc(x).replace(/\b(\d{10,14})\b/g, '<a href="tel:$1" dir="ltr">$1</a>')}</li>`).join('')}</ul>` : ''}`).join('');
+export const faqHtml = (c, lang) => `<h2>${T[lang].faq}</h2>${c.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}`;
+export const factsHtml = (c, lang) => `<h2>${T[lang].facts}</h2><table class="facts"><tbody>${c.facts.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>`;
+export const sourcesHtml = (r, lang) => `<h2>${T[lang].sources}</h2><p class="note">${r.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join(' · ')}</p>`;
+export const checkedHtml = (r, lang) => `<p class="note">${T[lang].checked} <time datetime="${r.checked}">${esc(day(r.checked, lang))}</time></p>`;
+export function structured(c, url, lang, hub) {
   const t = T[lang];
   return [
-    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Fastamor', SITE + urlFor('/', lang)], [t.hub, SITE + urlFor('/travel', lang)], [c.title, url]].map(([n, item], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item })) },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Fastamor', SITE + urlFor('/', lang)], ...(hub === null ? [] : [hub || [t.hub, SITE + urlFor('/travel', lang)]]), [c.title, url]].map(([n, item], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang, mainEntity: c.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   ];
 }
@@ -47,10 +50,11 @@ function structured(c, url, lang) {
 async function guidePage(slug, g, lang) {
   const t = T[lang], c = g.content[lang], p = `/travel/${slug}`, url = SITE + urlFor(p, lang);
   const ferries = Object.entries(await getTrips()).filter(([, r]) => r.mode === 'ferry');
-  const body = `<div class="rp">${nav(p, lang)}<h1>${esc(c.title)}</h1>` + c.intro.map(x => `<p>${esc(x)}</p>`).join('') + checkedHtml(g, t, lang) + factsHtml(c, t) +
-    c.sections.map(s => `<h2>${esc(s.h)}</h2>${(s.p || []).map(x => `<p>${esc(x)}</p>`).join('')}${s.ul?.length ? `<ul>${s.ul.map(x => `<li>${esc(x).replace(/\b(\d{10,14})\b/g, '<a href="tel:$1" dir="ltr">$1</a>')}</li>`).join('')}</ul>` : ''}`).join('') +
-    faqHtml(c, t) + `<h2>${t.kinds.ferry}</h2><div class="grid">${ferries.map(([s, r]) => `<a href="${urlFor(`/travel/${s}`, lang)}">${esc(name(r, lang))}</a>`).join('')}</div>` +
-    `<p><a class="cta ai" href="${urlFor('/', lang)}">${t.ask}</a></p>${sourcesHtml(g, t)}</div>`;
+  const body = `<div class="rp">${nav(p, lang)}<h1>${esc(c.title)}</h1>` + c.intro.map(x => `<p>${esc(x)}</p>`).join('') + checkedHtml(g, lang) + factsHtml(c, lang) +
+    sectionsHtml(c) +
+    faqHtml(c, lang) + `<h2>${t.kinds.ferry}</h2><div class="grid">${ferries.map(([s, r]) => `<a href="${urlFor(`/travel/${s}`, lang)}">${esc(name(r, lang))}</a>`).join('')}</div>` +
+    `<h2>${HEALTH[lang]}</h2><div class="grid"><a href="${urlFor('/health', lang)}">${HEALTH[lang]}</a><a href="${urlFor('/health/morocco', lang)}">${MOROCCO[lang]}</a></div>` +
+    `<p><a class="cta ai" href="${urlFor('/', lang)}">${t.ask}</a></p>${sourcesHtml(g, lang)}</div>`;
   return { lang, title: c.title, description: c.description, url, alternates: alternates(p), jsonLd: structured(c, url, lang), body };
 }
 
@@ -64,14 +68,14 @@ export async function tripPage(slug, lang) {
   // Same kind of trip first, then the rest.
   const others = Object.entries(trips).filter(([s]) => s !== slug).sort((a, b) => (b[1].mode === r.mode) - (a[1].mode === r.mode));
   const body = `<div class="rp">${nav(p, lang)}<h1>${esc(c.title)}</h1>` + c.intro.map(x => `<p>${esc(x)}</p>`).join('') +
-    checkedHtml(r, t, lang) + factsHtml(c, t) +
+    checkedHtml(r, lang) + factsHtml(c, lang) +
     `<h2>${t.book}</h2><ul class="links">${r.links.map(l => `<li><a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>${l.note?.[lang] ? ` <span>${esc(l.note[lang])}</span>` : ''}</li>`).join('')}</ul><p class="note">${t.free}</p>` +
     `<h2>${t.tips}</h2><ul>${c.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` +
-    faqHtml(c, t) +
+    faqHtml(c, lang) +
     `<p><a class="cta ai" href="${urlFor('/', lang)}?q=${encodeURIComponent(t.q[r.mode](r.from[lang], r.to[lang]))}">${t.ask}</a></p>` +
     (r.mode === 'ferry' ? `<h2>${t.read}</h2>${guideLinks(guides, lang)}` : '') +
     `<h2>${t.other}</h2><div class="grid">${others.map(([s, x]) => `<a href="${urlFor(`/travel/${s}`, lang)}">${esc(t.kinds[x.mode])}: ${esc(name(x, lang))}</a>`).join('')}</div>` +
-    `${sourcesHtml(r, t)}</div>`;
+    `${sourcesHtml(r, lang)}</div>`;
   const jsonLd = structured(c, url, lang);
   return { lang, title: c.title, description: c.description, url, alternates: alternates(p), jsonLd, body };
 }
