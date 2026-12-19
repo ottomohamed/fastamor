@@ -41,6 +41,13 @@ const CUISINES = {
     es: { hub: 'Cocina italiana', hubTitle: 'Cocina italiana: platos, ciudades y recetas', hubDesc: 'Los platos italianos uno a uno: de dónde es cada uno, qué cambia de una ciudad a otra y recetas con cantidades exactas para hacer en casa.', cuisine: 'La cocina italiana: qué comer y dónde', trip: 'Planifica un viaje a Italia con el asistente' },
     de: { hub: 'Italienische Küche', hubTitle: 'Italienische Küche: Gerichte, Städte, Rezepte', hubDesc: 'Italienische Gerichte einzeln erklärt: woher sie kommen, die Unterschiede von Stadt zu Stadt und Rezepte mit genauen Mengen für zu Hause.', cuisine: 'Italienische Küche: was du wo isst', trip: 'Plane eine Italien-Reise mit dem Assistenten' },
   },
+  turkey: { adjective: 'Turkish', article: '',
+    en: { hub: 'Turkish food', hubTitle: 'Turkish food: dishes, cities and recipes', hubDesc: 'Turkish dishes one by one: where each one comes from, how it changes from city to city, how to order it, and recipes with exact quantities.', trip: 'Plan a trip to Turkey with the assistant' },
+    ar: { hub: 'المطبخ التركي', hubTitle: 'المطبخ التركي: الأكلات والمدن والوصفات', hubDesc: 'الأكلات التركية واحدة واحدة: موطن كل منها، وكيف تتغير من مدينة إلى أخرى، وكيف تطلبها في المطعم، ووصفات بمقادير دقيقة.', trip: 'خطط لرحلة إلى تركيا مع المساعد' },
+    fr: { hub: 'Cuisine turque', hubTitle: 'Cuisine turque : plats, villes et recettes', hubDesc: 'Les plats turcs un par un : d’où vient chacun, ce qui change d’une ville à l’autre, comment les commander et des recettes aux quantités précises.', trip: 'Préparez un voyage en Turquie avec l’assistant' },
+    es: { hub: 'Cocina turca', hubTitle: 'Cocina turca: platos, ciudades y recetas', hubDesc: 'Los platos turcos uno a uno: de dónde es cada uno, qué cambia de una ciudad a otra, cómo pedirlos y recetas con cantidades exactas.', trip: 'Planifica un viaje a Turquía con el asistente' },
+    de: { hub: 'Türkische Küche', hubTitle: 'Türkische Küche: Gerichte, Städte, Rezepte', hubDesc: 'Türkische Gerichte einzeln erklärt: woher sie kommen, die Unterschiede von Stadt zu Stadt, richtig bestellen und Rezepte mit genauen Mengen.', trip: 'Plane eine Türkei-Reise mit dem Assistenten' },
+  },
 };
 const WORLD = {
   en: { hub: 'World food', hubTitle: 'World food: famous dishes, their cities and recipes', hubDesc: 'Famous dishes from the great cuisines of the world: their kinds, where each one is at home, and recipes with exact quantities.' },
@@ -68,6 +75,7 @@ const CSS = `<style>.fd img{display:block;width:100%;height:auto;border-radius:1
 @media(min-width:600px){.fh .cards{grid-template-columns:1fr 1fr}}@media(min-width:1040px){.fh .cards{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:760px){.fd .two{display:grid;grid-template-columns:1fr 1.5fr;gap:24px}}</style>`;
 const articleLink = (c, lang) => CUISINES[c].article ? `<a href="${urlFor(`/article/${CUISINES[c].article}`, lang)}">${CUISINES[c][lang].cuisine}</a>` : '';
+const minutes = (n, lang) => `${n} ${lang === 'ar' && n > 2 && n < 11 ? 'دقائق' : T[lang].min}`;
 const slugId = i => `recipe-${i + 1}`;
 
 /** Arguments for the page shell, or null. */
@@ -77,7 +85,7 @@ export async function foodPage(slug, lang) {
   if (!d) return null;
   const t = T[lang], k = CUISINES[d.country], kt = k[lang], c = d.content[lang], p = `/food/${slug}`, url = SITE + urlFor(p, lang), img = `/food/${slug}.jpg`;
   const recipe = (r, i) => `<section class="rc" id="${slugId(i)}"><h3>${esc(r.name)}</h3><p>${esc(r.intro)}</p>` +
-    `<p class="note">${t.serves(r.serves)} · ${t.prep}: ${r.prep_min} ${t.min} · ${t.cook}: ${r.cook_min} ${t.min}</p>` +
+    `<p class="note">${t.serves(r.serves)} · ${t.prep}: ${minutes(r.prep_min, lang)} · ${t.cook}: ${minutes(r.cook_min, lang)}</p>` +
     `<div class="two"><div><h4>${t.ingredients}</h4><ul>${r.ingredients.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` +
     `<div><h4>${t.steps}</h4><ol>${r.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol><p><strong>${t.tip}:</strong> ${esc(r.tip)}</p></div></div></section>`;
   // The quote in its own language is shown only when the text above it is a translation.

@@ -16400,5 +16400,4528 @@
     "description": "Warum Palermo Arancina sagt und Catania Arancino, Formen und Füllungen, der Tag, an dem Sizilien sie ständig isst, und ein Rezept, das hält."
    }
   }
+ },
+ "turkish-kebab": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "E4024",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Dana_%C3%A7%C3%B6p_%C5%9Fi%C5%9F.jpg",
+   "alt": {
+    "en": "Meat skewers on flatbread with grilled pepper and tomato in Turkey",
+    "ar": "أسياخ لحم على خبز رقيق مع فلفل وطماطم مشوية في تركيا",
+    "fr": "Brochettes de viande sur du pain plat avec poivron et tomate grillés en Turquie",
+    "es": "Brochetas de carne sobre pan plano con pimiento y tomate asados en Turquía",
+    "de": "Fleischspieße auf Fladenbrot mit gegrillter Paprika und Tomate in der Türkei"
+   }
+  },
+  "sources": [
+   {
+    "name": "NTV: Adana and Şanlıurfa, what differs",
+    "url": "https://www.ntv.com.tr/galeri/n-life/n-lezzetler/adana-ve-sanliurfanin-kebap-rekabeti,0lwlzC7RBEmDB1M291HtIg"
+   },
+   {
+    "name": "Habertürk: Adana, Urfa or Antep",
+    "url": "https://www.haberturk.com/htgastro/lezzetli-hatlar/adana-mi-urfa-mi-antep-mi-hangi-kebabi-tercih-edersiniz-3894207"
+   },
+   {
+    "name": "Küre Ansiklopedi: Adana kebap",
+    "url": "https://kureansiklopedi.com/tr/detay/adana-kebap"
+   },
+   {
+    "name": "Habertürk: cağ kebabı and other meats",
+    "url": "https://www.haberturk.com/htgastro/lezzetli-hatlar/etin-en-lezzetli-12-hali-3040277"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "In Turkey, kebap covers dozens of dishes. Most are meat cooked over charcoal, but some are baked in a tray or stewed. Nearly every city in the south-east has its own.",
+     "The two most famous, Adana and Urfa, look like twins: minced lamb pressed by hand onto wide skewers. The difference is mostly one ingredient, red pepper."
+    ],
+    "facts": [
+     [
+      "Meat",
+      "Lamb for Adana and Urfa. Beef and chicken are common elsewhere"
+     ],
+     [
+      "Fire",
+      "Charcoal, never flames"
+     ],
+     [
+      "Served with",
+      "Thin lavash, grilled tomato and pepper, onion with sumac"
+     ],
+     [
+      "To drink",
+      "Ayran, salted yoghurt with water, or şalgam in Adana"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Adana or Urfa",
+      "p": [
+       "Ask for the wrong one and you may get a surprise."
+      ],
+      "ul": [
+       "Adana: lamb, tail fat, salt and red pepper. It is warm to hot.",
+       "Urfa: the same idea with salt only. Choose it for children or if you do not like heat.",
+       "Real masters chop the meat by hand with a zırh, a big curved blade. It stays juicier than minced meat.",
+       "Adana kebabı is a registered name in Turkey, with rules on the meat and the fat."
+      ]
+     },
+     {
+      "h": "Others worth knowing",
+      "p": [
+       "Read the menu from left to right and you will meet these."
+      ],
+      "ul": [
+       "Şiş: cubes of meat on a skewer. Çöp şiş: tiny cubes on thin wooden sticks.",
+       "Antep style: minced lamb with garlic and parsley.",
+       "Patlıcan kebabı: minced lamb between slices of aubergine.",
+       "Cağ kebabı, from Erzurum: meat turned on a horizontal spit and cut onto small skewers.",
+       "Tepsi kebabı: baked in a tray."
+      ]
+     },
+     {
+      "h": "How to order",
+      "p": [
+       "A few words are enough."
+      ],
+      "ul": [
+       "Acılı means hot, acısız means mild.",
+       "Porsiyon is a plate, dürüm is rolled in lavash. Bir buçuk means one and a half portions.",
+       "Salad, ezme (a spicy tomato paste) and bread often come without being asked. Ask if they are free: Ücretsiz mi?",
+       "Pork is very rare in Turkey. If you avoid beef or want to be sure, ask: Kuzu mu, dana mı? Lamb or veal?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Adana kebab at home",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 12,
+      "intro": "With flat metal skewers, on charcoal or a very hot grill.",
+      "ingredients": [
+       "700 g lamb shoulder, coarsely minced, with about 20% fat",
+       "1 sweet red pepper",
+       "2 tsp red pepper flakes, pul biber",
+       "1 tsp sweet paprika",
+       "1 and 1/2 tsp salt",
+       "4 sheets of lavash",
+       "2 tomatoes and 4 long green peppers",
+       "1 red onion, parsley and 1 tsp sumac"
+      ],
+      "steps": [
+       "Chop the red pepper very finely and squeeze it hard in a cloth, so that no water is left.",
+       "Knead the meat with the pepper, the flakes, the paprika and the salt for 5 minutes, until it sticks to your hand. Chill for at least 1 hour.",
+       "Wet your hands. Divide the meat into 4 and press each piece onto a wide skewer in a long flat strip. Pinch it every 2 cm.",
+       "Slice the onion thinly and mix it with the sumac and the parsley.",
+       "Grill over glowing charcoal for 10 to 12 minutes, turning often, until cooked through, 71 °C in the middle. Grill the tomatoes and peppers beside it.",
+       "Press the lavash on the meat for a moment to catch the fat, and serve with the onion."
+      ],
+      "tip": "If it falls off the skewer, the meat was too warm or too wet. Chill it again."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I make it in the oven?",
+      "a": "Yes: shape it on a tray and use the grill at full heat for 10 minutes, turning once."
+     },
+     {
+      "q": "Is it very hot?",
+      "a": "Adana is moderate. Urfa has no chilli, but isot, the dark pepper flakes, may be on the table."
+     }
+    ],
+    "name": "Turkish kebab",
+    "title": "Turkish kebab: Adana, Urfa and the rest, with a recipe",
+    "description": "The main Turkish kebabs, the one real difference between Adana and Urfa, how to order without surprises, and an Adana kebab recipe for home."
+   },
+   "ar": {
+    "intro": [
+     "كلمة «كباب» في تركيا تشمل عشرات الأطباق. معظمها لحم على الفحم، وبعضها يخبز في صينية أو يطبخ في قدر. ولكل مدينة تقريبا في الجنوب الشرقي كبابها.",
+     "أشهر نوعين، أضنة وأورفا، يشبهان التوأم: لحم غنم مفروم يضغط باليد على أسياخ عريضة. والفرق بينهما مكون واحد تقريبا: الفلفل الأحمر."
+    ],
+    "facts": [
+     [
+      "اللحم",
+      "الغنم في أضنة وأورفا. والبقر والدجاج شائعان في غيرهما"
+     ],
+     [
+      "النار",
+      "جمر بلا لهب"
+     ],
+     [
+      "يقدم مع",
+      "خبز لافاش رقيق وطماطم وفلفل مشويين وبصل بالسماق"
+     ],
+     [
+      "الشراب",
+      "العيران، أو «شالغام» في أضنة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أضنة أم أورفا",
+      "p": [
+       "إذا طلبت الخطأ فقد تفاجأ."
+      ],
+      "ul": [
+       "أضنة: لحم غنم ودهن الألية وملح وفلفل أحمر. طعمه بين الدافئ والحار.",
+       "أورفا: الفكرة نفسها بالملح فقط. اختره للأطفال أو إن كنت لا تحب الحار.",
+       "يفرم المعلمون اللحم باليد بالـ«زرخ»، وهو نصل كبير مقوس، فيبقى أكثر عصارة.",
+       "«أضنة كبابي» اسم مسجل في تركيا، وله قواعد في اللحم والدهن."
+      ]
+     },
+     {
+      "h": "أنواع أخرى تستحق المعرفة",
+      "p": [
+       "ستجد هذه الأسماء في القائمة."
+      ],
+      "ul": [
+       "«شيش»: مكعبات لحم في سيخ. و«تشوب شيش»: مكعبات صغيرة جدا في أعواد رقيقة.",
+       "على طريقة عنتاب: لحم غنم مفروم بالثوم والبقدونس.",
+       "«باتلجان كبابي»: لحم مفروم بين شرائح الباذنجان.",
+       "«جاغ كبابي» من أرضروم: لحم يدور على سيخ أفقي ويقطع على أسياخ صغيرة.",
+       "«تبسي كبابي»: يخبز في صينية."
+      ]
+     },
+     {
+      "h": "كيف تطلب",
+      "p": [
+       "تكفيك كلمات قليلة."
+      ],
+      "ul": [
+       "«أجلي» تعني حارا، و«أجيسيز» تعني بلا حرارة.",
+       "«بورسيون» طبق، و«دوروم» ملفوف في الخبز. و«بير بوتشوك» تعني حصة ونصفا.",
+       "السلطة و«إزمه» الحارة والخبز تأتي غالبا دون طلب. اسأل هل هي مجانية: «أوجرتسيز مي؟».",
+       "لحم الخنزير نادر جدا في تركيا. ولمعرفة نوع اللحم اسأل: «كوزو مو، دانا مي؟» أي غنم أم عجل؟"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كباب أضنة في البيت",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 12,
+      "intro": "بأسياخ معدنية عريضة، على الفحم أو شواية شديدة الحرارة.",
+      "ingredients": [
+       "700 غرام من كتف الغنم المفروم خشنا، فيه نحو 20% دهنا",
+       "حبة فلفل أحمر حلو",
+       "ملعقتان صغيرتان من رقائق الفلفل الأحمر",
+       "ملعقة صغيرة من البابريكا الحلوة",
+       "ملعقة صغيرة ونصف من الملح",
+       "4 أرغفة لافاش",
+       "حبتا طماطم و4 حبات فلفل أخضر طويل",
+       "بصلة حمراء وبقدونس وملعقة صغيرة من السماق"
+      ],
+      "steps": [
+       "افرم الفلفل الأحمر ناعما جدا واعصره بقوة في قماش حتى لا يبقى فيه ماء.",
+       "اعجن اللحم مع الفلفل والرقائق والبابريكا والملح 5 دقائق حتى يلتصق بيدك. برده ساعة على الأقل.",
+       "بلل يديك. قسم اللحم 4 أقسام واضغط كل قسم على سيخ عريض شريطا طويلا مسطحا. اضغطه بأصابعك كل 2 سنتيمتر.",
+       "قطع البصل رقيقا واخلطه مع السماق والبقدونس.",
+       "اشوه على جمر متوهج من 10 إلى 12 دقيقة مع تقليبه كثيرا حتى ينضج تماما، 71 درجة في الوسط. اشو الطماطم والفلفل بجانبه.",
+       "اضغط الخبز على اللحم لحظة ليأخذ من دهنه، وقدمه مع البصل."
+      ],
+      "tip": "إذا سقط اللحم عن السيخ فقد كان دافئا أو رطبا أكثر من اللازم. برده من جديد."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل أستطيع تحضيره في الفرن؟",
+      "a": "نعم: شكله على صينية واستعمل الشواية على أعلى حرارة 10 دقائق مع قلبه مرة."
+     },
+     {
+      "q": "هل هو حار جدا؟",
+      "a": "أضنة متوسط. وأورفا بلا فلفل حار، لكن قد تجد على المائدة «إيسوت»، وهي رقائق فلفل داكنة."
+     }
+    ],
+    "name": "الكباب التركي",
+    "title": "الكباب التركي: الفرق بين أضنة وأورفا ووصفة للبيت",
+    "description": "أشهر أنواع الكباب التركي، والفرق الحقيقي بين كباب أضنة وكباب أورفا، وكيف تطلب بلا مفاجآت، ووصفة كباب أضنة في البيت بمقادير دقيقة."
+   },
+   "fr": {
+    "intro": [
+     "En Turquie, kebap désigne des dizaines de plats. La plupart sont des viandes cuites au charbon de bois, mais certains cuisent au four ou en cocotte. Presque chaque ville du sud-est a le sien.",
+     "Les deux plus célèbres, Adana et Urfa, se ressemblent comme des jumeaux : de l'agneau haché, pressé à la main sur de larges broches. La différence tient surtout à un ingrédient, le piment rouge."
+    ],
+    "facts": [
+     [
+      "Viande",
+      "Agneau pour Adana et Urfa. Bœuf et poulet ailleurs"
+     ],
+     [
+      "Feu",
+      "Des braises, jamais de flammes"
+     ],
+     [
+      "Accompagnement",
+      "Lavash fin, tomate et poivron grillés, oignon au sumac"
+     ],
+     [
+      "Boisson",
+      "L'ayran, yaourt salé à l'eau, ou le şalgam à Adana"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Adana ou Urfa",
+      "p": [
+       "Trompez-vous de nom et vous aurez une surprise."
+      ],
+      "ul": [
+       "Adana : agneau, gras de queue, sel et piment rouge. C'est relevé.",
+       "Urfa : la même idée, avec du sel seulement. À choisir pour les enfants ou si vous n'aimez pas le piquant.",
+       "Les vrais maîtres hachent la viande à la main avec un zırh, une grande lame courbe. Elle reste plus juteuse.",
+       "Adana kebabı est un nom enregistré en Turquie, avec des règles sur la viande et le gras."
+      ]
+     },
+     {
+      "h": "D'autres à connaître",
+      "p": [
+       "Vous les croiserez sur la carte."
+      ],
+      "ul": [
+       "Şiş : des cubes de viande en brochette. Çöp şiş : de tout petits cubes sur de fins bâtonnets.",
+       "Façon Antep : agneau haché avec ail et persil.",
+       "Patlıcan kebabı : agneau haché entre des tranches d'aubergine.",
+       "Cağ kebabı, d'Erzurum : viande tournée sur une broche horizontale et coupée sur de petites brochettes.",
+       "Tepsi kebabı : cuit au four dans un plateau."
+      ]
+     },
+     {
+      "h": "Comment commander",
+      "p": [
+       "Quelques mots suffisent."
+      ],
+      "ul": [
+       "Acılı veut dire piquant, acısız doux.",
+       "Porsiyon, c'est une assiette ; dürüm, roulé dans du lavash. Bir buçuk : une portion et demie.",
+       "Salade, ezme (une pâte de tomate relevée) et pain arrivent souvent sans qu'on les demande. Pour savoir s'ils sont offerts : Ücretsiz mi ?",
+       "Le porc est très rare en Turquie. Pour connaître la viande : Kuzu mu, dana mı ? Agneau ou veau ?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Adana kebab à la maison",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 12,
+      "intro": "Avec des broches plates en métal, sur braises ou gril très chaud.",
+      "ingredients": [
+       "700 g d'épaule d'agneau hachée gros, avec environ 20 % de gras",
+       "1 poivron rouge",
+       "2 c. à café de piment en flocons, pul biber",
+       "1 c. à café de paprika doux",
+       "1 c. à café et demie de sel",
+       "4 feuilles de lavash",
+       "2 tomates et 4 longs poivrons verts",
+       "1 oignon rouge, du persil et 1 c. à café de sumac"
+      ],
+      "steps": [
+       "Hachez le poivron rouge très fin et pressez-le fort dans un torchon pour retirer toute l'eau.",
+       "Pétrissez la viande avec le poivron, le piment, le paprika et le sel 5 minutes, jusqu'à ce qu'elle colle à la main. Réfrigérez au moins 1 heure.",
+       "Mouillez vos mains. Divisez la viande en 4 et pressez chaque part sur une large broche, en longue bande plate. Pincez-la tous les 2 cm.",
+       "Émincez l'oignon et mélangez-le au sumac et au persil.",
+       "Grillez sur des braises vives 10 à 12 minutes en tournant souvent, jusqu'à cuisson complète, 71 °C à cœur. Grillez tomates et poivrons à côté.",
+       "Pressez un instant le lavash sur la viande pour prendre le gras, et servez avec l'oignon."
+      ],
+      "tip": "Si la viande tombe de la broche, elle était trop tiède ou trop humide. Remettez-la au froid."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on le faire au four ?",
+      "a": "Oui : façonnez-le sur une plaque et passez-le sous le gril au maximum 10 minutes, en le retournant une fois."
+     },
+     {
+      "q": "Est-ce très piquant ?",
+      "a": "Adana l'est modérément. Urfa n'a pas de piment, mais l'isot, en flocons sombres, peut être sur la table."
+     }
+    ],
+    "name": "Kebab turc",
+    "title": "Kebab turc : Adana, Urfa et les autres, avec recette",
+    "description": "Les grands kebabs turcs, la vraie différence entre Adana et Urfa, comment commander sans surprise, et une recette d'Adana kebab à la maison."
+   },
+   "es": {
+    "intro": [
+     "En Turquía, kebap abarca decenas de platos. La mayoría son carnes a la brasa, pero algunos se hacen al horno o guisados. Casi cada ciudad del sureste tiene el suyo.",
+     "Los dos más famosos, Adana y Urfa, parecen gemelos: cordero picado que se aprieta a mano en brochetas anchas. La diferencia es casi solo un ingrediente, el pimiento rojo picante."
+    ],
+    "facts": [
+     [
+      "Carne",
+      "Cordero en Adana y Urfa. Ternera y pollo en otros"
+     ],
+     [
+      "Fuego",
+      "Brasa, nunca llama"
+     ],
+     [
+      "Se sirve con",
+      "Lavash fino, tomate y pimiento asados, cebolla con zumaque"
+     ],
+     [
+      "Para beber",
+      "Ayran, yogur salado con agua, o şalgam en Adana"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Adana o Urfa",
+      "p": [
+       "Si te equivocas de nombre, puede haber sorpresa."
+      ],
+      "ul": [
+       "Adana: cordero, grasa de la cola, sal y pimiento rojo picante. Pica un poco o bastante.",
+       "Urfa: la misma idea, solo con sal. Elígelo para niños o si no te gusta el picante.",
+       "Los maestros pican la carne a mano con un zırh, una gran hoja curva. Queda más jugosa.",
+       "Adana kebabı es un nombre registrado en Turquía, con reglas sobre la carne y la grasa."
+      ]
+     },
+     {
+      "h": "Otros que conviene conocer",
+      "p": [
+       "Los encontrarás en la carta."
+      ],
+      "ul": [
+       "Şiş: dados de carne en brocheta. Çöp şiş: daditos en palillos finos.",
+       "Al estilo de Antep: cordero picado con ajo y perejil.",
+       "Patlıcan kebabı: cordero picado entre rodajas de berenjena.",
+       "Cağ kebabı, de Erzurum: carne que gira en un asador horizontal y se corta en brochetas pequeñas.",
+       "Tepsi kebabı: al horno, en bandeja."
+      ]
+     },
+     {
+      "h": "Cómo pedir",
+      "p": [
+       "Con pocas palabras basta."
+      ],
+      "ul": [
+       "Acılı es picante y acısız, sin picante.",
+       "Porsiyon es un plato y dürüm, enrollado en lavash. Bir buçuk es ración y media.",
+       "La ensalada, el ezme (pasta de tomate picante) y el pan suelen llegar sin pedirlos. Para saber si son gratis: Ücretsiz mi?",
+       "El cerdo es muy raro en Turquía. Para saber qué carne es: Kuzu mu, dana mı? ¿Cordero o ternera?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Adana kebab en casa",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 12,
+      "intro": "Con brochetas planas de metal, a la brasa o en una parrilla muy caliente.",
+      "ingredients": [
+       "700 g de paletilla de cordero picada gruesa, con un 20 % de grasa",
+       "1 pimiento rojo",
+       "2 cucharaditas de copos de pimiento picante, pul biber",
+       "1 cucharadita de pimentón dulce",
+       "1 cucharadita y media de sal",
+       "4 panes lavash",
+       "2 tomates y 4 pimientos verdes largos",
+       "1 cebolla roja, perejil y 1 cucharadita de zumaque"
+      ],
+      "steps": [
+       "Pica muy fino el pimiento rojo y estrújalo en un paño hasta que no suelte agua.",
+       "Amasa la carne con el pimiento, los copos, el pimentón y la sal 5 minutos, hasta que se pegue a la mano. Enfría 1 hora como mínimo.",
+       "Mójate las manos. Divide la carne en 4 y aprieta cada parte en una brocheta ancha, en una tira larga y plana. Pellízcala cada 2 cm.",
+       "Corta la cebolla fina y mézclala con el zumaque y el perejil.",
+       "Asa sobre brasas vivas de 10 a 12 minutos, dándole muchas vueltas, hasta que esté hecha por dentro, 71 °C. Asa al lado los tomates y los pimientos.",
+       "Aprieta un momento el lavash contra la carne para que coja la grasa y sirve con la cebolla."
+      ],
+      "tip": "Si la carne se cae de la brocheta, estaba templada o húmeda. Vuelve a enfriarla."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede hacer en el horno?",
+      "a": "Sí: dale forma en una bandeja y ponlo bajo el grill al máximo 10 minutos, con una vuelta."
+     },
+     {
+      "q": "¿Pica mucho?",
+      "a": "Adana, moderadamente. Urfa no lleva picante, pero en la mesa puede haber isot, unos copos oscuros."
+     }
+    ],
+    "name": "Kebab turco",
+    "title": "Kebab turco: Adana, Urfa y los demás, con receta",
+    "description": "Los principales kebabs de Turquía, la diferencia real entre Adana y Urfa, cómo pedir sin sorpresas y una receta de Adana kebab para casa."
+   },
+   "de": {
+    "intro": [
+     "In der Türkei meint Kebap Dutzende Gerichte. Die meisten sind Fleisch vom Holzkohlegrill, manche kommen aus dem Ofen oder dem Topf. Fast jede Stadt im Südosten hat ihren eigenen.",
+     "Die zwei bekanntesten, Adana und Urfa, sehen aus wie Zwillinge: gehacktes Lamm, von Hand auf breite Spieße gedrückt. Der Unterschied ist vor allem eine Zutat, der rote Pfeffer."
+    ],
+    "facts": [
+     [
+      "Fleisch",
+      "Lamm bei Adana und Urfa. Rind und Huhn sind anderswo üblich"
+     ],
+     [
+      "Feuer",
+      "Glut, nie Flammen"
+     ],
+     [
+      "Dazu",
+      "Dünnes Lavash, gegrillte Tomate und Paprika, Zwiebel mit Sumach"
+     ],
+     [
+      "Getränk",
+      "Ayran oder in Adana Şalgam"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Adana oder Urfa",
+      "p": [
+       "Wer den falschen bestellt, erlebt eine Überraschung."
+      ],
+      "ul": [
+       "Adana: Lamm, Schwanzfett, Salz und rote Paprikaflocken. Er ist würzig bis scharf.",
+       "Urfa: dieselbe Idee nur mit Salz. Gut für Kinder oder wenn du nichts Scharfes magst.",
+       "Echte Meister hacken das Fleisch von Hand mit dem Zırh, einer großen gebogenen Klinge. So bleibt es saftiger.",
+       "Adana kebabı ist in der Türkei ein eingetragener Name mit Regeln für Fleisch und Fett."
+      ]
+     },
+     {
+      "h": "Weitere, die du kennen solltest",
+      "p": [
+       "Diese Namen stehen oft auf der Karte."
+      ],
+      "ul": [
+       "Şiş: Fleischwürfel am Spieß. Çöp şiş: winzige Würfel auf dünnen Holzstäbchen.",
+       "Nach Antep-Art: Lammhack mit Knoblauch und Petersilie.",
+       "Patlıcan kebabı: Lammhack zwischen Auberginenscheiben.",
+       "Cağ kebabı aus Erzurum: Fleisch vom waagerechten Drehspieß, auf kleine Spieße geschnitten.",
+       "Tepsi kebabı: im Blech gebacken."
+      ]
+     },
+     {
+      "h": "So bestellst du",
+      "p": [
+       "Ein paar Wörter reichen."
+      ],
+      "ul": [
+       "Acılı heißt scharf, acısız mild.",
+       "Porsiyon ist ein Teller, Dürüm ist in Lavash gerollt. Bir buçuk heißt anderthalb Portionen.",
+       "Salat, Ezme (scharfe Tomatenpaste) und Brot kommen oft von selbst. Ob sie gratis sind, fragst du so: Ücretsiz mi?",
+       "Schwein ist in der Türkei sehr selten. Nach dem Fleisch fragst du: Kuzu mu, dana mı? Lamm oder Kalb?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Adana Kebab zu Hause",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 12,
+      "intro": "Mit flachen Metallspießen, über Glut oder auf sehr heißem Grill.",
+      "ingredients": [
+       "700 g Lammschulter, grob gehackt, mit etwa 20 % Fett",
+       "1 rote Paprika",
+       "2 TL Paprikaflocken, Pul Biber",
+       "1 TL edelsüßes Paprikapulver",
+       "1 1/2 TL Salz",
+       "4 Lavash-Brote",
+       "2 Tomaten und 4 lange grüne Paprika",
+       "1 rote Zwiebel, Petersilie und 1 TL Sumach"
+      ],
+      "steps": [
+       "Die rote Paprika sehr fein hacken und in einem Tuch kräftig ausdrücken, bis kein Wasser mehr kommt.",
+       "Das Fleisch mit Paprika, Flocken, Pulver und Salz 5 Minuten kneten, bis es an der Hand klebt. Mindestens 1 Stunde kühlen.",
+       "Hände anfeuchten. Das Fleisch in 4 Teile teilen und jeden lang und flach auf einen breiten Spieß drücken. Alle 2 cm eindrücken.",
+       "Die Zwiebel dünn schneiden und mit Sumach und Petersilie mischen.",
+       "Über heller Glut 10 bis 12 Minuten grillen, oft wenden, bis es durchgegart ist, innen 71 °C. Tomaten und Paprika daneben grillen.",
+       "Das Lavash kurz auf das Fleisch drücken, damit es Fett aufnimmt, und mit der Zwiebel servieren."
+      ],
+      "tip": "Fällt das Fleisch vom Spieß, war es zu warm oder zu feucht. Kühl es noch einmal."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Geht es im Backofen?",
+      "a": "Ja: auf einem Blech formen und 10 Minuten unter dem Grill bei höchster Stufe garen, einmal wenden."
+     },
+     {
+      "q": "Ist er sehr scharf?",
+      "a": "Adana mäßig. Urfa enthält keine Schärfe, aber auf dem Tisch kann Isot stehen, dunkle Chiliflocken."
+     }
+    ],
+    "name": "Türkischer Kebab",
+    "title": "Türkischer Kebab: Adana, Urfa und mehr, mit Rezept",
+    "description": "Die wichtigsten türkischen Kebabs, der echte Unterschied zwischen Adana und Urfa, richtig bestellen und ein Rezept für Adana Kebab zu Hause."
+   }
+  }
+ },
+ "doner-kebab": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "Tim Reckmann",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_Kebab.jpg",
+   "alt": {
+    "en": "Döner kebab sandwich in flatbread with meat, red cabbage, salad and tomato",
+    "ar": "شطيرة دونر كباب بالخبز المسطح واللحم والملفوف الأحمر والسلطة والطماطم",
+    "fr": "Sandwich döner kebab avec viande, chou rouge, salade et tomate",
+    "es": "Bocadillo de döner kebab con carne, lombarda, ensalada y tomate",
+    "de": "Döner im Fladenbrot mit Fleisch, Rotkohl, Salat und Tomate"
+   }
+  },
+  "sources": [
+   {
+    "name": "National Geographic: what is Turkish doner kebab",
+    "url": "https://www.nationalgeographic.com/travel/article/what-is-turkish-doner-kebab"
+   },
+   {
+    "name": "Berlin.de: the Berlin story",
+    "url": "https://www.berlin.de/tourismus/insidertipps/2036421-2339440-doener-kebab-ist-eine-berliner-erfindung.html"
+   },
+   {
+    "name": "bne IntelliNews: the EU application withdrawn",
+    "url": "https://www.intellinews.com/turkey-agrees-to-take-its-hands-off-germany-s-kebab-403769"
+   },
+   {
+    "name": "Expatica: İskender and the sandwich",
+    "url": "https://expatica.com/de/lifestyle/food-drink/doner-kebab-in-germany-108307"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Döner means something that turns. Seasoned meat is stacked on a vertical spit, roasted from the side, and shaved off in thin slices as the outside browns.",
+     "In Turkey it is mostly a plate, with rice or on bread. In Germany it became a sandwich full of salad and sauce. Both are döner, and they taste quite different."
+    ],
+    "facts": [
+     [
+      "Meat",
+      "Lamb, veal or beef, and chicken"
+     ],
+     [
+      "In Turkey",
+      "On a plate, in bread or rolled, with little sauce"
+     ],
+     [
+      "In Germany",
+      "In flatbread, with salad, cabbage and sauces"
+     ],
+     [
+      "Relatives",
+      "Shawarma, gyros, tacos al pastor"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Who invented it",
+      "p": [
+       "The spit and the sandwich have different stories."
+      ],
+      "ul": [
+       "Two men are named for the vertical spit in the 19th century: İskender Efendi in Bursa and Hamdi Usta in Kastamonu.",
+       "A photograph by James Robertson, taken around 1855, already shows a döner seller. He is neither of the two.",
+       "The sandwich is linked to Kadir Nurman, who sold it in West Berlin in 1972. Others claim the same.",
+       "In 2024 a Turkish federation asked the EU to protect the name. The application was later withdrawn."
+      ]
+     },
+     {
+      "h": "How to order it in Turkey",
+      "p": [
+       "Say how you want it served."
+      ],
+      "ul": [
+       "Ekmek arası: in a half loaf. Dürüm: rolled in thin bread. Porsiyon: on a plate.",
+       "Pilav üstü: on rice, with butter.",
+       "İskender: slices on pieces of pide, with tomato sauce, melted butter and yoghurt. It comes from Bursa.",
+       "Et döner is red meat. Tavuk döner is chicken and costs less."
+      ]
+     },
+     {
+      "h": "How to spot a good one",
+      "p": [
+       "Look at the spit before you read the price."
+      ],
+      "ul": [
+       "You can see layers of real slices with fat between them. A smooth grey cone is mince.",
+       "The cook cuts only the browned outside and waits before the next cut.",
+       "The place is busy, so the meat keeps moving.",
+       "Late at night, skip a spit that is cold or no longer turning."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "İskender kebab without a spit",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 25,
+      "intro": "Very thin slices and a hot pan do the job.",
+      "ingredients": [
+       "700 g beef sirloin or lamb leg",
+       "1 onion, grated, only the juice",
+       "3 tbsp yoghurt",
+       "3 tbsp olive oil",
+       "1 tsp salt, 1/2 tsp black pepper and 1/2 tsp oregano",
+       "2 pide breads or thick flatbreads",
+       "400 ml tomato passata",
+       "1 tbsp tomato paste",
+       "80 g butter",
+       "300 g thick yoghurt",
+       "4 grilled green peppers"
+      ],
+      "steps": [
+       "Put the meat in the freezer for 1 hour, until firm, and slice it as thinly as you can.",
+       "Mix the onion juice, the 3 tablespoons of yoghurt, the oil, the salt and the spices. Leave the meat in it in the fridge for 4 hours or overnight.",
+       "Simmer the passata with the paste, 20 g of the butter and a pinch of salt for 12 minutes.",
+       "Cut the bread into cubes, toast it in the oven and divide it between 4 plates. Wet it with a little sauce.",
+       "Fry the meat in a very hot dry pan in several batches, 2 to 3 minutes each, until brown at the edges and no longer pink.",
+       "Put the meat on the bread, then the sauce, with yoghurt at the side. Brown the rest of the butter lightly and pour it over at the table."
+      ],
+      "tip": "Do not fill the pan: the meat would boil in its own water."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is there pork in döner?",
+      "a": "In Turkey practically never. In other countries read the menu, because a few places sell it."
+     },
+     {
+      "q": "Can I make it with chicken?",
+      "a": "Yes, with boned thighs. Cook it through, to 74 °C."
+     }
+    ],
+    "name": "Döner kebab",
+    "title": "Döner kebab: Turkey or Berlin? And an İskender recipe",
+    "description": "Who invented döner, how the plate in Turkey differs from the Berlin sandwich, how to spot good döner, and İskender kebab to make at home."
+   },
+   "ar": {
+    "intro": [
+     "كلمة «دونر» تعني ما يدور. يرص اللحم المتبل على سيخ عمودي ويشوى من الجانب، ثم يقطع شرائح رقيقة كلما تحمر سطحه.",
+     "في تركيا هو طبق غالبا، مع الأرز أو فوق الخبز. وفي ألمانيا صار شطيرة مليئة بالسلطة والصلصة. كلاهما دونر، وطعمهما مختلف كثيرا."
+    ],
+    "facts": [
+     [
+      "اللحم",
+      "غنم أو عجل أو بقر، ودجاج"
+     ],
+     [
+      "في تركيا",
+      "في طبق أو خبز أو ملفوف، بصلصة قليلة"
+     ],
+     [
+      "في ألمانيا",
+      "في خبز مسطح مع سلطة وملفوف وصلصات"
+     ],
+     [
+      "أقاربه",
+      "الشاورما والجيروس وتاكو الباستور"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "من اخترعه",
+      "p": [
+       "للسيخ قصة وللشطيرة قصة أخرى."
+      ],
+      "ul": [
+       "ينسب السيخ العمودي في القرن التاسع عشر إلى رجلين: إسكندر أفندي في بورصة وحمدي أوسطا في كاستامونو.",
+       "صورة التقطها جيمس روبرتسون نحو 1855 تظهر بائع دونر، وهو ليس أيا منهما.",
+       "أما الشطيرة فتنسب إلى قادر نورمان الذي باعها في برلين الغربية سنة 1972. ويقول آخرون إنهم سبقوه.",
+       "سنة 2024 طلب اتحاد تركي من الاتحاد الأوروبي حماية الاسم، ثم سحب الطلب."
+      ]
+     },
+     {
+      "h": "كيف تطلبه في تركيا",
+      "p": [
+       "قل كيف تريد تقديمه."
+      ],
+      "ul": [
+       "«إكمك أراسي»: في نصف رغيف. «دوروم»: ملفوف في خبز رقيق. «بورسيون»: في طبق.",
+       "«بيلاف أوستو»: فوق الأرز مع الزبدة.",
+       "«إسكندر»: شرائح فوق قطع الخبز مع صلصة طماطم وزبدة ذائبة ولبن. أصله من بورصة.",
+       "«إت دونر» لحم أحمر. و«تاووك دونر» دجاج وهو أرخص."
+      ]
+     },
+     {
+      "h": "كيف تعرف الجيد",
+      "p": [
+       "انظر إلى السيخ قبل السعر."
+      ],
+      "ul": [
+       "ترى طبقات من شرائح حقيقية بينها دهن. المخروط الرمادي الأملس لحم مفروم.",
+       "يقطع الطباخ السطح المحمر فقط وينتظر قبل أن يقطع من جديد.",
+       "المكان مزدحم، فاللحم يتجدد.",
+       "في آخر الليل ابتعد عن سيخ بارد أو متوقف عن الدوران."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كباب الإسكندر بلا سيخ",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 25,
+      "intro": "شرائح رقيقة جدا ومقلاة ساخنة تكفيان.",
+      "ingredients": [
+       "700 غرام من لحم البقر الطري أو فخذ الغنم",
+       "عصير بصلة مبشورة",
+       "3 ملاعق كبيرة من اللبن الزبادي",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "ملعقة صغيرة من الملح ونصف من الفلفل الأسود ونصف من الزعتر البري",
+       "رغيفان من خبز البيدا أو خبز مسطح سميك",
+       "400 مل من عصير الطماطم المصفى",
+       "ملعقة كبيرة من مركز الطماطم",
+       "80 غراما من الزبدة",
+       "300 غرام من اللبن الزبادي الكثيف",
+       "4 حبات فلفل أخضر مشوية"
+      ],
+      "steps": [
+       "ضع اللحم في المجمد ساعة حتى يتماسك، ثم قطعه أرق ما تستطيع.",
+       "اخلط عصير البصل و3 ملاعق اللبن والزيت والملح والتوابل. اترك اللحم فيه في الثلاجة 4 ساعات أو ليلة.",
+       "اترك عصير الطماطم مع المركز و20 غراما من الزبدة ورشة ملح على نار هادئة 12 دقيقة.",
+       "قطع الخبز مكعبات وحمصه في الفرن ووزعه على 4 أطباق. رطبه بقليل من الصلصة.",
+       "اقل اللحم في مقلاة شديدة الحرارة وجافة على عدة دفعات، من دقيقتين إلى 3 دقائق لكل دفعة، حتى تتحمر أطرافه ولا يبقى ورديا.",
+       "ضع اللحم فوق الخبز ثم الصلصة، واللبن بجانبه. حمر باقي الزبدة قليلا وصبها عند التقديم."
+      ],
+      "tip": "لا تملأ المقلاة، وإلا سلق اللحم في مائه."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل في الدونر لحم خنزير؟",
+      "a": "في تركيا لا يكاد يوجد. في بلدان أخرى اقرأ القائمة، فأماكن قليلة تبيعه. واسأل عن الحلال في أوروبا."
+     },
+     {
+      "q": "هل يصلح بالدجاج؟",
+      "a": "نعم، بأفخاذ منزوعة العظم. اطهه تماما حتى 74 درجة."
+     }
+    ],
+    "name": "الدونر كباب",
+    "title": "الدونر: تركي أم برليني؟ مع وصفة الإسكندر",
+    "description": "من اخترع الدونر، والفرق بين طبقه في تركيا وشطيرته في برلين، وكيف تعرف الجيد منه، ووصفة كباب الإسكندر في البيت بلا سيخ."
+   },
+   "fr": {
+    "intro": [
+     "Döner veut dire ce qui tourne. La viande assaisonnée est empilée sur une broche verticale, rôtie par le côté et coupée en fines tranches à mesure que l'extérieur dore.",
+     "En Turquie, c'est surtout une assiette, avec du riz ou sur du pain. En Allemagne, c'est devenu un sandwich plein de salade et de sauce. Les deux sont des döner, au goût très différent."
+    ],
+    "facts": [
+     [
+      "Viande",
+      "Agneau, veau ou bœuf, et poulet"
+     ],
+     [
+      "En Turquie",
+      "À l'assiette, dans du pain ou roulé, avec peu de sauce"
+     ],
+     [
+      "En Allemagne",
+      "En pain plat, avec salade, chou et sauces"
+     ],
+     [
+      "Parents",
+      "Shawarma, gyros, tacos al pastor"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qui l'a inventé",
+      "p": [
+       "La broche et le sandwich ont chacun leur histoire."
+      ],
+      "ul": [
+       "Deux hommes sont cités pour la broche verticale au XIXe siècle : İskender Efendi à Bursa et Hamdi Usta à Kastamonu.",
+       "Une photo de James Robertson, prise vers 1855, montre déjà un vendeur de döner. Ce n'est aucun des deux.",
+       "Le sandwich est attribué à Kadir Nurman, qui le vendait à Berlin-Ouest en 1972. D'autres revendiquent la même chose.",
+       "En 2024, une fédération turque a demandé à l'UE de protéger le nom. La demande a ensuite été retirée."
+      ]
+     },
+     {
+      "h": "Le commander en Turquie",
+      "p": [
+       "Dites comment vous le voulez."
+      ],
+      "ul": [
+       "Ekmek arası : dans un demi-pain. Dürüm : roulé dans un pain fin. Porsiyon : à l'assiette.",
+       "Pilav üstü : sur du riz, avec du beurre.",
+       "İskender : des tranches sur des morceaux de pide, avec sauce tomate, beurre fondu et yaourt. Il vient de Bursa.",
+       "Et döner est de la viande rouge. Tavuk döner est du poulet, moins cher."
+      ]
+     },
+     {
+      "h": "En reconnaître un bon",
+      "p": [
+       "Regardez la broche avant le prix."
+      ],
+      "ul": [
+       "On voit des couches de vraies tranches, avec du gras entre elles. Un cône gris et lisse, c'est de la viande hachée.",
+       "Le cuisinier ne coupe que l'extérieur doré et attend avant de recommencer.",
+       "Il y a du monde, donc la viande se renouvelle.",
+       "Tard le soir, évitez une broche froide ou arrêtée."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "İskender kebab sans broche",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 25,
+      "intro": "Des tranches très fines et une poêle brûlante suffisent.",
+      "ingredients": [
+       "700 g de faux-filet de bœuf ou de gigot d'agneau",
+       "Le jus de 1 oignon râpé",
+       "3 c. à soupe de yaourt",
+       "3 c. à soupe d'huile d'olive",
+       "1 c. à café de sel, 1/2 de poivre noir et 1/2 d'origan",
+       "2 pains pide ou pains plats épais",
+       "400 ml de purée de tomates",
+       "1 c. à soupe de concentré de tomate",
+       "80 g de beurre",
+       "300 g de yaourt épais",
+       "4 poivrons verts grillés"
+      ],
+      "steps": [
+       "Mettez la viande 1 heure au congélateur pour la raffermir, puis coupez-la le plus finement possible.",
+       "Mélangez le jus d'oignon, les 3 cuillères de yaourt, l'huile, le sel et les épices. Laissez-y la viande au réfrigérateur 4 heures ou une nuit.",
+       "Faites mijoter la purée de tomates avec le concentré, 20 g de beurre et une pincée de sel 12 minutes.",
+       "Coupez le pain en cubes, grillez-le au four et répartissez-le dans 4 assiettes. Mouillez-le d'un peu de sauce.",
+       "Saisissez la viande dans une poêle sèche très chaude, en plusieurs fois, 2 à 3 minutes chacune, jusqu'à ce que les bords soient dorés et qu'elle ne soit plus rose.",
+       "Posez la viande sur le pain, puis la sauce, et le yaourt à côté. Faites blondir le reste du beurre et versez-le à table."
+      ],
+      "tip": "Ne remplissez pas la poêle : la viande bouillirait dans son eau."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Y a-t-il du porc dans le döner ?",
+      "a": "En Turquie, pratiquement jamais. Ailleurs, lisez la carte, car quelques adresses en vendent."
+     },
+     {
+      "q": "Peut-on le faire au poulet ?",
+      "a": "Oui, avec des hauts de cuisse désossés. Cuisez-les à cœur, à 74 °C."
+     }
+    ],
+    "name": "Döner kebab",
+    "title": "Döner kebab : turc ou berlinois ? Et la recette İskender",
+    "description": "Qui a inventé le döner, en quoi l'assiette turque diffère du sandwich de Berlin, comment en reconnaître un bon, et l'İskender à faire chez soi."
+   },
+   "es": {
+    "intro": [
+     "Döner quiere decir lo que gira. La carne adobada se apila en un asador vertical, se asa de lado y se corta en lonchas finas según se dora por fuera.",
+     "En Turquía es sobre todo un plato, con arroz o sobre pan. En Alemania se convirtió en un bocadillo lleno de ensalada y salsa. Los dos son döner y saben muy distinto."
+    ],
+    "facts": [
+     [
+      "Carne",
+      "Cordero, ternera y pollo"
+     ],
+     [
+      "En Turquía",
+      "En plato, en pan o enrollado, con poca salsa"
+     ],
+     [
+      "En Alemania",
+      "En pan plano, con ensalada, col y salsas"
+     ],
+     [
+      "Parientes",
+      "Shawarma, gyros, tacos al pastor"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Quién lo inventó",
+      "p": [
+       "El asador y el bocadillo tienen historias distintas."
+      ],
+      "ul": [
+       "Para el asador vertical se citan dos hombres del siglo XIX: İskender Efendi, en Bursa, y Hamdi Usta, en Kastamonu.",
+       "Una foto de James Robertson, de alrededor de 1855, ya muestra a un vendedor de döner. No es ninguno de los dos.",
+       "El bocadillo se atribuye a Kadir Nurman, que lo vendía en Berlín Oeste en 1972. Otros dicen lo mismo de sí.",
+       "En 2024 una federación turca pidió a la UE proteger el nombre. Después se retiró la solicitud."
+      ]
+     },
+     {
+      "h": "Cómo pedirlo en Turquía",
+      "p": [
+       "Di cómo lo quieres."
+      ],
+      "ul": [
+       "Ekmek arası: en medio pan. Dürüm: enrollado en pan fino. Porsiyon: en plato.",
+       "Pilav üstü: sobre arroz, con mantequilla.",
+       "İskender: lonchas sobre trozos de pide, con salsa de tomate, mantequilla fundida y yogur. Es de Bursa.",
+       "Et döner es carne roja. Tavuk döner es pollo y cuesta menos."
+      ]
+     },
+     {
+      "h": "Cómo reconocer uno bueno",
+      "p": [
+       "Mira el asador antes que el precio."
+      ],
+      "ul": [
+       "Se ven capas de lonchas de verdad, con grasa entre ellas. Un cono gris y liso es carne picada.",
+       "El cocinero corta solo lo dorado y espera antes de volver a cortar.",
+       "Hay gente, así que la carne se renueva.",
+       "De madrugada, evita un asador frío o parado."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "İskender kebab sin asador",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 25,
+      "intro": "Con lonchas muy finas y una sartén muy caliente basta.",
+      "ingredients": [
+       "700 g de lomo de ternera o pierna de cordero",
+       "El jugo de 1 cebolla rallada",
+       "3 cucharadas de yogur",
+       "3 cucharadas de aceite de oliva",
+       "1 cucharadita de sal, 1/2 de pimienta negra y 1/2 de orégano",
+       "2 panes pide o panes planos gruesos",
+       "400 ml de tomate triturado",
+       "1 cucharada de concentrado de tomate",
+       "80 g de mantequilla",
+       "300 g de yogur espeso",
+       "4 pimientos verdes asados"
+      ],
+      "steps": [
+       "Mete la carne 1 hora en el congelador, hasta que esté firme, y córtala lo más fina que puedas.",
+       "Mezcla el jugo de cebolla, las 3 cucharadas de yogur, el aceite, la sal y las especias. Deja la carne ahí, en la nevera, 4 horas o toda la noche.",
+       "Cuece a fuego suave el tomate con el concentrado, 20 g de mantequilla y una pizca de sal 12 minutos.",
+       "Corta el pan en dados, tuéstalo en el horno y repártelo en 4 platos. Mójalo con un poco de salsa.",
+       "Fríe la carne en una sartén seca muy caliente, en varias tandas, de 2 a 3 minutos cada una, hasta que se doren los bordes y no quede rosada.",
+       "Pon la carne sobre el pan, después la salsa, y el yogur al lado. Tuesta un poco el resto de la mantequilla y échala en la mesa."
+      ],
+      "tip": "No llenes la sartén: la carne se cocería en su agua."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿El döner lleva cerdo?",
+      "a": "En Turquía, prácticamente nunca. En otros países lee la carta, porque algún sitio lo vende."
+     },
+     {
+      "q": "¿Se puede hacer con pollo?",
+      "a": "Sí, con contramuslos deshuesados. Hazlo bien por dentro, a 74 °C."
+     }
+    ],
+    "name": "Döner kebab",
+    "title": "Döner kebab: ¿turco o berlinés? Y receta de İskender",
+    "description": "Quién inventó el döner, en qué se diferencia el plato turco del bocadillo de Berlín, cómo reconocer uno bueno y el İskender para hacer en casa."
+   },
+   "de": {
+    "intro": [
+     "Döner heißt etwa: das sich Drehende. Gewürztes Fleisch wird auf einen senkrechten Spieß geschichtet, von der Seite geröstet und in dünnen Scheiben abgeschnitten, sobald es außen braun ist.",
+     "In der Türkei ist er meist ein Tellergericht, mit Reis oder auf Brot. In Deutschland wurde daraus eine Brottasche voller Salat und Soße. Beides ist Döner, und beides schmeckt ganz verschieden."
+    ],
+    "facts": [
+     [
+      "Fleisch",
+      "Lamm, Kalb oder Rind und Hähnchen"
+     ],
+     [
+      "In der Türkei",
+      "Auf dem Teller, im Brot oder gerollt, mit wenig Soße"
+     ],
+     [
+      "In Deutschland",
+      "Im Fladenbrot mit Salat, Kohl und Soßen"
+     ],
+     [
+      "Verwandte",
+      "Schawarma, Gyros, Tacos al pastor"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Wer ihn erfunden hat",
+      "p": [
+       "Der Spieß und die Brottasche haben verschiedene Geschichten."
+      ],
+      "ul": [
+       "Für den senkrechten Spieß werden zwei Männer aus dem 19. Jahrhundert genannt: İskender Efendi in Bursa und Hamdi Usta in Kastamonu.",
+       "Ein Foto von James Robertson von etwa 1855 zeigt schon einen Dönerverkäufer. Er ist keiner der beiden.",
+       "Der Döner im Brot wird mit Kadir Nurman verbunden, der ihn 1972 in West-Berlin verkaufte. Andere beanspruchen dasselbe.",
+       "2024 beantragte ein türkischer Verband bei der EU Schutz für den Namen. Der Antrag wurde später zurückgezogen."
+      ]
+     },
+     {
+      "h": "So bestellst du ihn in der Türkei",
+      "p": [
+       "Sag, wie du ihn haben willst."
+      ],
+      "ul": [
+       "Ekmek arası: im halben Brot. Dürüm: in dünnem Brot gerollt. Porsiyon: auf dem Teller.",
+       "Pilav üstü: auf Reis mit Butter.",
+       "İskender: Scheiben auf Pide-Stücken mit Tomatensoße, zerlassener Butter und Joghurt. Er kommt aus Bursa.",
+       "Et döner ist rotes Fleisch. Tavuk döner ist Hähnchen und günstiger."
+      ]
+     },
+     {
+      "h": "Woran du guten Döner erkennst",
+      "p": [
+       "Schau auf den Spieß, bevor du auf den Preis schaust."
+      ],
+      "ul": [
+       "Man sieht Schichten aus echten Scheiben mit Fett dazwischen. Ein glatter grauer Kegel ist Hackfleisch.",
+       "Der Koch schneidet nur das Gebräunte ab und wartet dann.",
+       "Es ist viel los, also bleibt das Fleisch in Bewegung.",
+       "Spät in der Nacht: Finger weg von einem Spieß, der kalt ist oder sich nicht mehr dreht."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "İskender Kebab ohne Spieß",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 25,
+      "intro": "Hauchdünne Scheiben und eine heiße Pfanne genügen.",
+      "ingredients": [
+       "700 g Roastbeef oder Lammkeule",
+       "Saft von 1 geriebenen Zwiebel",
+       "3 EL Joghurt",
+       "3 EL Olivenöl",
+       "1 TL Salz, 1/2 TL schwarzer Pfeffer und 1/2 TL Oregano",
+       "2 Pide oder dicke Fladenbrote",
+       "400 ml passierte Tomaten",
+       "1 EL Tomatenmark",
+       "80 g Butter",
+       "300 g fester Joghurt",
+       "4 gegrillte grüne Paprika"
+      ],
+      "steps": [
+       "Das Fleisch 1 Stunde ins Gefrierfach legen, bis es fest ist, und so dünn wie möglich schneiden.",
+       "Zwiebelsaft, 3 EL Joghurt, Öl, Salz und Gewürze mischen. Das Fleisch darin 4 Stunden oder über Nacht im Kühlschrank ziehen lassen.",
+       "Die Tomaten mit dem Mark, 20 g Butter und einer Prise Salz 12 Minuten köcheln.",
+       "Das Brot würfeln, im Ofen rösten und auf 4 Teller verteilen. Mit etwas Soße anfeuchten.",
+       "Das Fleisch in einer sehr heißen, trockenen Pfanne portionsweise je 2 bis 3 Minuten braten, bis die Ränder braun sind und nichts mehr rosa ist.",
+       "Das Fleisch auf das Brot geben, dann die Soße, Joghurt daneben. Die restliche Butter leicht bräunen und am Tisch darübergießen."
+      ],
+      "tip": "Füll die Pfanne nicht zu voll, sonst kocht das Fleisch im eigenen Saft."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Schwein im Döner?",
+      "a": "In der Türkei so gut wie nie. In anderen Ländern lies die Karte, denn einzelne Läden bieten es an."
+     },
+     {
+      "q": "Geht er mit Hähnchen?",
+      "a": "Ja, mit entbeinten Schenkeln. Gar sie durch, bis 74 °C."
+     }
+    ],
+    "name": "Döner Kebab",
+    "title": "Döner Kebab: türkisch oder Berlin? Mit İskender-Rezept",
+    "description": "Wer den Döner erfunden hat, was den Teller in der Türkei vom Berliner Döner trennt, woran du guten erkennst, und İskender Kebab für zu Hause."
+   }
+  }
+ },
+ "lahmacun": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "E4024",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lahmacun_and_lemon.jpg",
+   "alt": {
+    "en": "Lahmacun with parsley and a slice of lemon on a checked tablecloth",
+    "ar": "لحم بعجين مع البقدونس وشريحة ليمون على مفرش مربعات",
+    "fr": "Lahmacun avec persil et tranche de citron sur une nappe à carreaux",
+    "es": "Lahmacun con perejil y una rodaja de limón en un mantel de cuadros",
+    "de": "Lahmacun mit Petersilie und einer Zitronenscheibe auf karierter Tischdecke"
+   }
+  },
+  "sources": [
+   {
+    "name": "Star: garlic or onion",
+    "url": "https://star.com.tr/foto-galeri/gastronomi-dunyasinin-yeni-tartismasi-lahmacun-soganli-mi-olur-sarimsakli-mi-galeri-716935-sayfa-3"
+   },
+   {
+    "name": "TRT World: Gaziantep lahmacun registered in the EU",
+    "url": "https://www.trtworld.com/article/3e8cc48db5f7/amp"
+   },
+   {
+    "name": "Yemek.com: lahmacun in Urfa",
+    "url": "https://yemek.com/urfada-en-iyi-lahmacun-nerede-yenir/"
+   },
+   {
+    "name": "Istanbul.com: lahmacun",
+    "url": "https://istanbul.com/tr/blog/traditional-turkish-foods/turkish-style-pizza-lahmacun"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Lahmacun is a very thin round of dough with a layer of raw minced meat, vegetables and spices, baked for a few minutes in a hot stone oven. There is no cheese.",
+     "The name comes from Arabic, meat with dough. Syrians, Lebanese and Armenians make it too, each in their own way."
+    ],
+    "facts": [
+     [
+      "Dough",
+      "Flour, water, salt, rolled as thin as a coin"
+     ],
+     [
+      "Topping",
+      "Lamb or beef, tomato, red pepper, parsley, garlic or onion"
+     ],
+     [
+      "Baking",
+      "3 to 4 minutes in a stone oven"
+     ],
+     [
+      "Eat it with",
+      "Lemon, parsley and ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Garlic or onion",
+      "p": [
+       "Two neighbouring cities disagree, and neither will give in."
+      ],
+      "ul": [
+       "Gaziantep: garlic, plenty of parsley and peppers, never onion. Antep lahmacunu is registered in the European Union.",
+       "Şanlıurfa: onion and isot, the dark local chilli. It has its own registration in Turkey, since 2018.",
+       "Mersin: fındık lahmacun, small as the palm of a hand.",
+       "In the rest of Turkey you often find both onion and garlic."
+      ]
+     },
+     {
+      "h": "Not a pizza",
+      "p": [
+       "People call it Turkish pizza, but the idea is different."
+      ],
+      "ul": [
+       "The meat goes on raw and in a very thin layer, so it cooks with the dough.",
+       "It has no cheese. With cheese it is another dish.",
+       "Pide is thicker, shaped like a boat, and often has cheese or egg."
+      ]
+     },
+     {
+      "h": "How to eat it",
+      "p": [
+       "With your hands, while it is hot."
+      ],
+      "ul": [
+       "Squeeze lemon over it, add parsley and perhaps onion with sumac.",
+       "Roll it or fold it. No knife is needed.",
+       "One is a snack. For a meal people order two or three.",
+       "Ask for it az acılı, a little hot, or acısız, without chilli."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lahmacun in a home oven",
+      "serves": 3,
+      "prep_min": 45,
+      "cook_min": 25,
+      "intro": "Six pieces. The tray must be very hot.",
+      "ingredients": [
+       "400 g plain flour",
+       "240 ml water",
+       "1 tsp salt",
+       "1/2 tsp dried yeast",
+       "300 g minced lamb or beef, about 15% fat",
+       "1 onion, or 4 garlic cloves",
+       "2 tomatoes, peeled, seeds removed",
+       "1 red pepper",
+       "1 bunch of parsley",
+       "1 tbsp pepper paste or tomato paste",
+       "1 tsp red pepper flakes, 1 tsp salt and 1/2 tsp black pepper",
+       "Lemon, to serve"
+      ],
+      "steps": [
+       "Knead the flour, water, salt and yeast for 8 minutes. Cover and leave for 45 minutes.",
+       "Chop the onion or garlic, the tomatoes, the pepper and the parsley very finely and press out the liquid in a sieve.",
+       "Mix them with the meat, the paste and the spices. It should spread like a thick paste.",
+       "Heat the oven to 250 °C with a tray or stone inside for 30 minutes.",
+       "Divide the dough into 6 and roll each piece out as thinly as you can, about 22 cm. Spread 2 to 3 spoonfuls of topping right to the edge.",
+       "Slide one or two at a time onto the hot tray with baking paper. Bake for 6 to 8 minutes, until the edge is brown and the meat is cooked.",
+       "Stack them face to face so that they stay soft. Serve with lemon and parsley."
+      ],
+      "tip": "Too much topping makes the dough wet. You should nearly see the dough through it."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I make it without meat?",
+      "a": "Yes: use cooked green lentils or finely chopped mushrooms instead."
+     },
+     {
+      "q": "Can I freeze it?",
+      "a": "Yes, baked and cooled, with paper between. Reheat for 3 minutes in a hot oven."
+     }
+    ],
+    "name": "Lahmacun",
+    "title": "Lahmacun: garlic or onion? How to eat it, and a recipe",
+    "description": "What lahmacun is, why Antep uses garlic and Urfa onion, how it differs from pizza and pide, how to roll and eat it, and a recipe for a home oven."
+   },
+   "ar": {
+    "intro": [
+     "«لحمجون» قرص رقيق جدا من العجين عليه طبقة من اللحم المفروم النيئ والخضر والتوابل، يخبز دقائق قليلة في فرن حجري حار. لا جبن فيه.",
+     "واسمه من العربية: لحم بعجين. ويصنعه السوريون واللبنانيون والأرمن أيضا، كل بطريقته."
+    ],
+    "facts": [
+     [
+      "العجين",
+      "دقيق وماء وملح، رقيق مثل قطعة نقد"
+     ],
+     [
+      "الوجه",
+      "لحم غنم أو بقر وطماطم وفلفل أحمر وبقدونس وثوم أو بصل"
+     ],
+     [
+      "الخبز",
+      "من 3 إلى 4 دقائق في فرن حجري"
+     ],
+     [
+      "يؤكل مع",
+      "الليمون والبقدونس والعيران"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "بالثوم أم بالبصل",
+      "p": [
+       "مدينتان جارتان تختلفان، ولا تتنازل أي منهما."
+      ],
+      "ul": [
+       "غازي عنتاب: ثوم وكثير من البقدونس والفلفل، وبلا بصل أبدا. «عنتاب لحمجونو» مسجل في الاتحاد الأوروبي.",
+       "شانلي أورفا: بصل و«إيسوت»، وهو الفلفل الداكن المحلي. وله تسجيله الخاص في تركيا منذ 2018.",
+       "مرسين: «فندق لحمجون»، صغير بحجم الكف.",
+       "في باقي تركيا تجد غالبا البصل والثوم معا."
+      ]
+     },
+     {
+      "h": "ليس بيتزا",
+      "p": [
+       "يسميه الناس «البيتزا التركية»، لكن الفكرة مختلفة."
+      ],
+      "ul": [
+       "يوضع اللحم نيئا وبطبقة رقيقة جدا، فينضج مع العجين.",
+       "لا جبن فيه. ومع الجبن يصير طبقا آخر.",
+       "أما البيدا فأسمك وعلى شكل قارب، وفيها غالبا جبن أو بيض."
+      ]
+     },
+     {
+      "h": "كيف يؤكل",
+      "p": [
+       "باليد وهو ساخن."
+      ],
+      "ul": [
+       "اعصر عليه الليمون وأضف البقدونس، وربما البصل بالسماق.",
+       "لفه أو اطوه. لا تحتاج إلى سكين.",
+       "الواحد وجبة خفيفة. وللوجبة الكاملة يطلب الناس اثنين أو ثلاثة.",
+       "اطلبه «آز أجلي» أي قليل الحرارة، أو «أجيسيز» بلا حرارة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "لحم بعجين في فرن البيت",
+      "serves": 3,
+      "prep_min": 45,
+      "cook_min": 25,
+      "intro": "ست قطع. يجب أن تكون الصينية شديدة الحرارة.",
+      "ingredients": [
+       "400 غرام من الدقيق العادي",
+       "240 مل من الماء",
+       "ملعقة صغيرة من الملح",
+       "نصف ملعقة صغيرة من الخميرة الجافة",
+       "300 غرام من لحم الغنم أو البقر المفروم، فيه نحو 15% دهنا",
+       "بصلة، أو 4 فصوص ثوم",
+       "حبتا طماطم مقشرتان بلا بذور",
+       "حبة فلفل أحمر",
+       "ربطة بقدونس",
+       "ملعقة كبيرة من معجون الفلفل أو الطماطم",
+       "ملعقة صغيرة من رقائق الفلفل الأحمر وملعقة صغيرة من الملح ونصف من الفلفل الأسود",
+       "ليمون للتقديم"
+      ],
+      "steps": [
+       "اعجن الدقيق والماء والملح والخميرة 8 دقائق. غطه واتركه 45 دقيقة.",
+       "افرم البصل أو الثوم والطماطم والفلفل والبقدونس ناعما جدا، واضغطها في مصفاة ليخرج الماء.",
+       "اخلطها مع اللحم والمعجون والتوابل حتى تصير عجينة تفرد.",
+       "سخن الفرن إلى 250 درجة وفيه صينية أو حجر 30 دقيقة.",
+       "قسم العجين 6 قطع وافرد كل قطعة أرق ما تستطيع، نحو 22 سنتيمترا. افرد ملعقتين إلى 3 ملاعق من الخليط حتى الحافة.",
+       "أدخل قطعة أو اثنتين كل مرة مع ورق الخبز على الصينية الساخنة. اخبزها من 6 إلى 8 دقائق حتى تتحمر الحافة وينضج اللحم.",
+       "ضعها وجها لوجه بعضها فوق بعض لتبقى طرية. قدمها مع الليمون والبقدونس."
+      ],
+      "tip": "كثرة الخليط تبلل العجين. يجب أن تكاد ترى العجين من تحته."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يصنع بلا لحم؟",
+      "a": "نعم: استعمل العدس الأخضر المطبوخ أو الفطر المفروم ناعما."
+     },
+     {
+      "q": "هل يمكن تجميده؟",
+      "a": "نعم، بعد خبزه وتبريده، مع ورق بين القطع. سخنه 3 دقائق في فرن حار."
+     }
+    ],
+    "name": "اللحم بعجين",
+    "title": "اللحم بعجين التركي: بالثوم أم بالبصل؟ مع الوصفة",
+    "description": "ما هو «لحمجون» التركي، ولماذا تضع عنتاب الثوم وأورفا البصل، والفرق بينه وبين البيتزا والبيدا، وكيف يؤكل، ووصفة لفرن البيت."
+   },
+   "fr": {
+    "intro": [
+     "Le lahmacun est un disque de pâte très fine, couvert d'une couche de viande hachée crue, de légumes et d'épices, cuit quelques minutes dans un four en pierre très chaud. Il n'y a pas de fromage.",
+     "Le nom vient de l'arabe : viande et pâte. Syriens, Libanais et Arméniens en font aussi, chacun à sa manière."
+    ],
+    "facts": [
+     [
+      "Pâte",
+      "Farine, eau, sel, fine comme une pièce de monnaie"
+     ],
+     [
+      "Garniture",
+      "Agneau ou bœuf, tomate, poivron rouge, persil, ail ou oignon"
+     ],
+     [
+      "Cuisson",
+      "3 à 4 minutes au four en pierre"
+     ],
+     [
+      "Avec",
+      "Citron, persil et ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ail ou oignon",
+      "p": [
+       "Deux villes voisines ne sont pas d'accord, et aucune ne cède."
+      ],
+      "ul": [
+       "Gaziantep : de l'ail, beaucoup de persil et de poivron, jamais d'oignon. L'Antep lahmacunu est enregistré dans l'Union européenne.",
+       "Şanlıurfa : de l'oignon et de l'isot, le piment sombre local. Il a son propre enregistrement en Turquie depuis 2018.",
+       "Mersin : le fındık lahmacun, petit comme la paume.",
+       "Ailleurs en Turquie, on trouve souvent les deux ensemble."
+      ]
+     },
+     {
+      "h": "Ce n'est pas une pizza",
+      "p": [
+       "On l'appelle pizza turque, mais l'idée est autre."
+      ],
+      "ul": [
+       "La viande est posée crue, en couche très mince, et cuit avec la pâte.",
+       "Pas de fromage. Avec du fromage, c'est un autre plat.",
+       "Le pide est plus épais, en forme de barque, souvent avec fromage ou œuf."
+      ]
+     },
+     {
+      "h": "Comment le manger",
+      "p": [
+       "Avec les mains, tant qu'il est chaud."
+      ],
+      "ul": [
+       "Pressez du citron, ajoutez du persil et, si vous voulez, de l'oignon au sumac.",
+       "Roulez-le ou pliez-le. Pas besoin de couteau.",
+       "Un seul fait un en-cas. Pour un repas, on en commande deux ou trois.",
+       "Demandez-le az acılı, un peu piquant, ou acısız, sans piment."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lahmacun au four de la maison",
+      "serves": 3,
+      "prep_min": 45,
+      "cook_min": 25,
+      "intro": "Six pièces. La plaque doit être brûlante.",
+      "ingredients": [
+       "400 g de farine",
+       "240 ml d'eau",
+       "1 c. à café de sel",
+       "1/2 c. à café de levure sèche",
+       "300 g d'agneau ou de bœuf haché, environ 15 % de gras",
+       "1 oignon, ou 4 gousses d'ail",
+       "2 tomates pelées et épépinées",
+       "1 poivron rouge",
+       "1 bouquet de persil",
+       "1 c. à soupe de pâte de poivron ou de concentré de tomate",
+       "1 c. à café de piment en flocons, 1 de sel et 1/2 de poivre noir",
+       "Citron, pour servir"
+      ],
+      "steps": [
+       "Pétrissez la farine, l'eau, le sel et la levure 8 minutes. Couvrez et laissez 45 minutes.",
+       "Hachez très fin l'oignon ou l'ail, les tomates, le poivron et le persil, et pressez-les dans une passoire pour retirer le liquide.",
+       "Mélangez-les à la viande, à la pâte de poivron et aux épices. Cela doit s'étaler comme une pâte épaisse.",
+       "Chauffez le four à 250 °C avec une plaque ou une pierre dedans, 30 minutes.",
+       "Divisez la pâte en 6 et étalez chaque part le plus finement possible, environ 22 cm. Étalez 2 à 3 cuillerées de garniture jusqu'au bord.",
+       "Glissez-en un ou deux à la fois sur la plaque chaude, avec du papier cuisson. Cuisez 6 à 8 minutes, jusqu'à ce que le bord soit doré et la viande cuite.",
+       "Empilez-les face contre face pour qu'ils restent souples. Servez avec citron et persil."
+      ],
+      "tip": "Trop de garniture détrempe la pâte. On doit presque voir la pâte au travers."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on le faire sans viande ?",
+      "a": "Oui : prenez des lentilles vertes cuites ou des champignons hachés fin."
+     },
+     {
+      "q": "Peut-on le congeler ?",
+      "a": "Oui, cuit et refroidi, avec du papier entre chaque. Réchauffez 3 minutes à four chaud."
+     }
+    ],
+    "name": "Lahmacun",
+    "title": "Lahmacun : à l'ail ou à l'oignon ? Avec la recette",
+    "description": "Ce qu'est le lahmacun, pourquoi Antep met de l'ail et Urfa de l'oignon, en quoi il diffère de la pizza et du pide, comment le manger, et une recette."
+   },
+   "es": {
+    "intro": [
+     "El lahmacun es un disco de masa muy fina con una capa de carne picada cruda, verduras y especias, que se hace en pocos minutos en un horno de piedra muy caliente. No lleva queso.",
+     "El nombre viene del árabe, carne con masa. También lo hacen sirios, libaneses y armenios, cada uno a su manera."
+    ],
+    "facts": [
+     [
+      "Masa",
+      "Harina, agua y sal, fina como una moneda"
+     ],
+     [
+      "Encima",
+      "Cordero o ternera, tomate, pimiento rojo, perejil, ajo o cebolla"
+     ],
+     [
+      "Horno",
+      "De 3 a 4 minutos en horno de piedra"
+     ],
+     [
+      "Se come con",
+      "Limón, perejil y ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ajo o cebolla",
+      "p": [
+       "Dos ciudades vecinas no se ponen de acuerdo, y ninguna cede."
+      ],
+      "ul": [
+       "Gaziantep: ajo, mucho perejil y pimiento, nunca cebolla. El Antep lahmacunu está registrado en la Unión Europea.",
+       "Şanlıurfa: cebolla e isot, el pimiento picante oscuro de la zona. Tiene su propio registro en Turquía desde 2018.",
+       "Mersin: el fındık lahmacun, pequeño como la palma de la mano.",
+       "En el resto de Turquía suelen llevar las dos cosas."
+      ]
+     },
+     {
+      "h": "No es una pizza",
+      "p": [
+       "Lo llaman pizza turca, pero la idea es otra."
+      ],
+      "ul": [
+       "La carne va cruda y en una capa muy fina, y se hace a la vez que la masa.",
+       "No lleva queso. Con queso es otro plato.",
+       "El pide es más grueso, con forma de barca, y muchas veces lleva queso o huevo."
+      ]
+     },
+     {
+      "h": "Cómo se come",
+      "p": [
+       "Con las manos y caliente."
+      ],
+      "ul": [
+       "Exprime limón, añade perejil y, si quieres, cebolla con zumaque.",
+       "Enróllalo o dóblalo. No hace falta cuchillo.",
+       "Uno es un tentempié. Para comer se piden dos o tres.",
+       "Pídelo az acılı, un poco picante, o acısız, sin picante."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lahmacun en horno de casa",
+      "serves": 3,
+      "prep_min": 45,
+      "cook_min": 25,
+      "intro": "Seis piezas. La bandeja tiene que estar muy caliente.",
+      "ingredients": [
+       "400 g de harina común",
+       "240 ml de agua",
+       "1 cucharadita de sal",
+       "1/2 cucharadita de levadura seca",
+       "300 g de cordero o ternera picada, con un 15 % de grasa",
+       "1 cebolla, o 4 dientes de ajo",
+       "2 tomates pelados y sin pepitas",
+       "1 pimiento rojo",
+       "1 manojo de perejil",
+       "1 cucharada de pasta de pimiento o concentrado de tomate",
+       "1 cucharadita de copos de pimiento picante, 1 de sal y 1/2 de pimienta negra",
+       "Limón, para servir"
+      ],
+      "steps": [
+       "Amasa la harina, el agua, la sal y la levadura 8 minutos. Tapa y deja 45 minutos.",
+       "Pica muy fino la cebolla o el ajo, los tomates, el pimiento y el perejil, y apriétalos en un colador para quitar el líquido.",
+       "Mézclalos con la carne, la pasta y las especias. Tiene que extenderse como una pasta espesa.",
+       "Calienta el horno a 250 °C con una bandeja o piedra dentro, 30 minutos.",
+       "Divide la masa en 6 y estira cada parte lo más fina que puedas, unos 22 cm. Extiende 2 o 3 cucharadas de relleno hasta el borde.",
+       "Mete uno o dos cada vez en la bandeja caliente, con papel de horno. Hornea de 6 a 8 minutos, hasta que el borde esté dorado y la carne hecha.",
+       "Apílalos cara con cara para que sigan blandos. Sirve con limón y perejil."
+      ],
+      "tip": "Demasiado relleno moja la masa. Casi se tiene que ver la masa por debajo."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede hacer sin carne?",
+      "a": "Sí: con lentejas verdes cocidas o setas muy picadas."
+     },
+     {
+      "q": "¿Se puede congelar?",
+      "a": "Sí, horneado y frío, con papel entre uno y otro. Caliéntalo 3 minutos en horno fuerte."
+     }
+    ],
+    "name": "Lahmacun",
+    "title": "Lahmacun: ¿con ajo o con cebolla? Y la receta",
+    "description": "Qué es el lahmacun, por qué Antep le pone ajo y Urfa cebolla, en qué se diferencia de la pizza y del pide, cómo se come y receta para casa."
+   },
+   "de": {
+    "intro": [
+     "Lahmacun ist ein sehr dünner runder Fladen mit einer Schicht aus rohem Hackfleisch, Gemüse und Gewürzen, der wenige Minuten im heißen Steinofen backt. Käse ist keiner drauf.",
+     "Der Name kommt aus dem Arabischen: Fleisch mit Teig. Auch Syrer, Libanesen und Armenier backen ihn, jeder auf seine Art."
+    ],
+    "facts": [
+     [
+      "Teig",
+      "Mehl, Wasser, Salz, dünn wie eine Münze"
+     ],
+     [
+      "Belag",
+      "Lamm oder Rind, Tomate, rote Paprika, Petersilie, Knoblauch oder Zwiebel"
+     ],
+     [
+      "Backzeit",
+      "3 bis 4 Minuten im Steinofen"
+     ],
+     [
+      "Dazu",
+      "Zitrone, Petersilie und Ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Knoblauch oder Zwiebel",
+      "p": [
+       "Zwei Nachbarstädte streiten sich, und keine gibt nach."
+      ],
+      "ul": [
+       "Gaziantep: Knoblauch, viel Petersilie und Paprika, nie Zwiebel. Antep lahmacunu ist in der Europäischen Union eingetragen.",
+       "Şanlıurfa: Zwiebel und Isot, der dunkle Chili der Gegend. Er hat seit 2018 einen eigenen Eintrag in der Türkei.",
+       "Mersin: Fındık lahmacun, klein wie eine Handfläche.",
+       "Im Rest der Türkei findest du oft beides zusammen."
+      ]
+     },
+     {
+      "h": "Keine Pizza",
+      "p": [
+       "Man nennt ihn türkische Pizza, aber die Idee ist eine andere."
+      ],
+      "ul": [
+       "Das Fleisch kommt roh und hauchdünn darauf und gart zusammen mit dem Teig.",
+       "Käse gehört nicht drauf. Mit Käse ist es ein anderes Gericht.",
+       "Pide ist dicker, hat die Form eines Boots und oft Käse oder Ei."
+      ]
+     },
+     {
+      "h": "So isst man ihn",
+      "p": [
+       "Mit den Händen und heiß."
+      ],
+      "ul": [
+       "Zitrone darüberpressen, Petersilie dazu und vielleicht Zwiebel mit Sumach.",
+       "Rollen oder falten. Ein Messer brauchst du nicht.",
+       "Einer ist ein Imbiss. Für eine Mahlzeit bestellt man zwei oder drei.",
+       "Bestell ihn az acılı, leicht scharf, oder acısız, ohne Schärfe."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lahmacun im Haushaltsofen",
+      "serves": 3,
+      "prep_min": 45,
+      "cook_min": 25,
+      "intro": "Sechs Stück. Das Blech muss sehr heiß sein.",
+      "ingredients": [
+       "400 g Weizenmehl",
+       "240 ml Wasser",
+       "1 TL Salz",
+       "1/2 TL Trockenhefe",
+       "300 g Lamm- oder Rinderhack, etwa 15 % Fett",
+       "1 Zwiebel oder 4 Knoblauchzehen",
+       "2 Tomaten, gehäutet und entkernt",
+       "1 rote Paprika",
+       "1 Bund Petersilie",
+       "1 EL Paprikamark oder Tomatenmark",
+       "1 TL Paprikaflocken, 1 TL Salz und 1/2 TL schwarzer Pfeffer",
+       "Zitrone zum Servieren"
+      ],
+      "steps": [
+       "Mehl, Wasser, Salz und Hefe 8 Minuten kneten. Abdecken und 45 Minuten stehen lassen.",
+       "Zwiebel oder Knoblauch, Tomaten, Paprika und Petersilie sehr fein hacken und im Sieb ausdrücken.",
+       "Mit Fleisch, Mark und Gewürzen mischen. Die Masse soll sich streichen lassen.",
+       "Den Ofen mit Blech oder Stein 30 Minuten auf 250 °C vorheizen.",
+       "Den Teig in 6 Stücke teilen und jedes so dünn wie möglich ausrollen, etwa 22 cm. 2 bis 3 Löffel Belag bis zum Rand streichen.",
+       "Je ein oder zwei Stück mit Backpapier auf das heiße Blech ziehen. 6 bis 8 Minuten backen, bis der Rand braun und das Fleisch gar ist.",
+       "Mit den belegten Seiten aufeinanderlegen, damit sie weich bleiben. Mit Zitrone und Petersilie servieren."
+      ],
+      "tip": "Zu viel Belag macht den Teig nass. Man soll den Teig fast durchsehen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Geht er ohne Fleisch?",
+      "a": "Ja: mit gekochten grünen Linsen oder fein gehackten Pilzen."
+     },
+     {
+      "q": "Kann ich ihn einfrieren?",
+      "a": "Ja, gebacken und abgekühlt, mit Papier dazwischen. 3 Minuten im heißen Ofen aufwärmen."
+     }
+    ],
+    "name": "Lahmacun",
+    "title": "Lahmacun: mit Knoblauch oder Zwiebel? Mit Rezept",
+    "description": "Was Lahmacun ist, warum Antep Knoblauch nimmt und Urfa Zwiebel, was ihn von Pizza und Pide trennt, wie man ihn isst, und ein Rezept für den Ofen."
+   }
+  }
+ },
+ "turkish-pide": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "Maxim75",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pide_with_turkish_salami.jpg",
+   "alt": {
+    "en": "Turkish pide with cheese cut into pieces on a plate with lemon",
+    "ar": "بيدا تركية بالجبن مقطعة في طبق مع الليمون",
+    "fr": "Pide turc au fromage coupé en morceaux sur une assiette avec du citron",
+    "es": "Pide turco de queso cortado en trozos en un plato con limón",
+    "de": "Türkische Pide mit Käse, in Stücke geschnitten, auf einem Teller mit Zitrone"
+   }
+  },
+  "sources": [
+   {
+    "name": "Yemek.com: pide in Samsun",
+    "url": "https://yemek.com/samsunda-en-iyi-pide-nerede-yenir/"
+   },
+   {
+    "name": "Hürriyet: Samsun or Trabzon pide",
+    "url": "https://www.hurriyet.com.tr/kelebek/lezzetli-hayat/samsun-pidesi-mi-trabzon-pidesi-mi-42373192"
+   },
+   {
+    "name": "Registration of Çarşamba pidesi",
+    "url": "https://samsun.ktb.gov.tr/Eklenti/78877,cografi-isaret-sicil-belgesi--carsamba-pidesipdf.pdf?0"
+   },
+   {
+    "name": "Yemek.com: Bafra pidesi recipe",
+    "url": "https://yemek.com/tarif/bafra-pidesi"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Pide is a long flatbread baked with a filling, usually shaped like a boat with the edges folded up. It is quick, filling and cheap, and every town has a pideci that makes nothing else.",
+     "The home of pide is the Black Sea coast. There, each district cuts, folds and butters it in its own way."
+    ],
+    "facts": [
+     [
+      "Dough",
+      "Wheat flour, water, yeast, salt"
+     ],
+     [
+      "Fillings",
+      "Cheese, minced meat, diced meat, sucuk sausage, egg"
+     ],
+     [
+      "On top",
+      "Butter, straight from the oven"
+     ],
+     [
+      "Drink",
+      "Ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The fillings by name",
+      "p": [
+       "The menu is easy once you know five words."
+      ],
+      "ul": [
+       "Kıymalı: minced meat with onion and pepper.",
+       "Kaşarlı: with yellow cheese that melts.",
+       "Kuşbaşılı: small cubes of meat.",
+       "Sucuklu: with sucuk, a spicy beef sausage.",
+       "Karışık: a bit of everything. Yumurtalı: with an egg on top."
+      ]
+     },
+     {
+      "h": "The Black Sea, district by district",
+      "p": [
+       "Samsun alone has several kinds, and people take sides."
+      ],
+      "ul": [
+       "Bafra: long, narrow and closed. The filling steams inside and the crust is thin and crisp.",
+       "Çarşamba: 75 to 80 cm long, only 4 to 5 cm wide, about 200 g.",
+       "Terme: wider, with a generous filling.",
+       "Trabzon: open, with a lot of local cheese and butter. Richer and heavier."
+      ]
+     },
+     {
+      "h": "Two things called pide",
+      "p": [
+       "The same word also means a bread."
+      ],
+      "ul": [
+       "Ramazan pidesi: a round, soft loaf with a pattern of squares and sesame on top. Bakeries make it before sunset in Ramadan and people queue for it.",
+       "In a restaurant, pide can also be the plain bread under the meat."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Open pide, with cheese and with meat",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 30,
+      "intro": "Two of each.",
+      "ingredients": [
+       "500 g plain flour",
+       "320 ml lukewarm water",
+       "5 g dried yeast",
+       "1 tsp sugar",
+       "1 and 1/2 tsp salt",
+       "2 tbsp olive oil",
+       "300 g minced beef or lamb",
+       "1 onion, 1 green pepper and 1 tomato, finely chopped",
+       "300 g kaşar, or low-moisture mozzarella, grated",
+       "50 g butter",
+       "Salt, black pepper and red pepper flakes"
+      ],
+      "steps": [
+       "Mix the flour, yeast, sugar and salt, add the water and the oil and knead for 8 minutes. Cover and leave for 45 minutes.",
+       "Fry the onion and the pepper for 5 minutes. Add the meat and cook for 5 minutes, then the tomato and the spices, until it is nearly dry. Let it cool.",
+       "Heat the oven to 240 °C with a tray inside.",
+       "Divide the dough into 4. Roll each piece into an oval about 35 by 15 cm.",
+       "Put meat on two and cheese on two, leaving 2 cm free. Fold the long sides in and twist the ends to make a boat.",
+       "Bake on baking paper on the hot tray for 12 to 15 minutes, until brown. Brush the edges with butter and cut into strips."
+      ],
+      "tip": "For an egg pide, make a hollow after 10 minutes, break in an egg and bake until it is set."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is it the same as pizza?",
+      "a": "No. It has no tomato sauce, and the edges are folded over the filling."
+     },
+     {
+      "q": "Is the sausage pork?",
+      "a": "In Turkey sucuk is beef. In other countries read the label."
+     }
+    ],
+    "name": "Turkish pide",
+    "title": "Turkish pide: open or closed, Black Sea style, and a recipe",
+    "description": "The boat-shaped flatbread of Turkey: fillings by name, why Bafra closes it and Trabzon does not, the round Ramadan pide, and a recipe with two fillings."
+   },
+   "ar": {
+    "intro": [
+     "البيدا خبز طويل يخبز مع حشوته، وشكله غالبا قارب بحافتين مطويتين. سريع ومشبع ورخيص، وفي كل بلدة محل «بيداجي» لا يصنع غيره.",
+     "موطن البيدا هو ساحل البحر الأسود. وهناك تقطعها كل ناحية وتطويها وتدهنها بالزبدة على طريقتها."
+    ],
+    "facts": [
+     [
+      "العجين",
+      "دقيق قمح وماء وخميرة وملح"
+     ],
+     [
+      "الحشوات",
+      "جبن ولحم مفروم ومكعبات لحم ونقانق «سجق» وبيض"
+     ],
+     [
+      "على الوجه",
+      "زبدة عند الخروج من الفرن"
+     ],
+     [
+      "الشراب",
+      "العيران"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أسماء الحشوات",
+      "p": [
+       "القائمة سهلة إذا عرفت خمس كلمات."
+      ],
+      "ul": [
+       "«كيمالي»: لحم مفروم مع البصل والفلفل.",
+       "«كاشارلي»: بجبن أصفر يذوب.",
+       "«كوش باشيلي»: مكعبات لحم صغيرة.",
+       "«سجقلي»: بالسجق، وهي نقانق بقر متبلة.",
+       "«كاريشيك»: قليل من كل شيء. «يومورطالي»: ببيضة فوقها."
+      ]
+     },
+     {
+      "h": "البحر الأسود ناحية ناحية",
+      "p": [
+       "في سامسون وحدها عدة أنواع، ولكل نوع أنصاره."
+      ],
+      "ul": [
+       "بافرا: طويلة وضيقة ومغلقة. تنضج الحشوة بالبخار في الداخل والقشرة رقيقة مقرمشة.",
+       "تشارشامبا: طولها من 75 إلى 80 سنتيمترا وعرضها من 4 إلى 5 فقط، ووزنها نحو 200 غرام.",
+       "تيرمي: أعرض وحشوتها سخية.",
+       "طرابزون: مفتوحة، بكثير من الجبن المحلي والزبدة. أدسم وأثقل."
+      ]
+     },
+     {
+      "h": "شيئان اسمهما بيدا",
+      "p": [
+       "الكلمة نفسها تعني أيضا خبزا."
+      ],
+      "ul": [
+       "«رمضان بيداسي»: رغيف مستدير طري عليه مربعات وسمسم. تخبزه الأفران قبل المغرب في رمضان ويصطف الناس لشرائه.",
+       "وفي المطعم قد تكون البيدا الخبز العادي الذي يوضع تحت اللحم."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "بيدا مفتوحة بالجبن وباللحم",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 30,
+      "intro": "اثنتان من كل نوع.",
+      "ingredients": [
+       "500 غرام من الدقيق العادي",
+       "320 مل من الماء الدافئ",
+       "5 غرامات من الخميرة الجافة",
+       "ملعقة صغيرة من السكر",
+       "ملعقة صغيرة ونصف من الملح",
+       "ملعقتان كبيرتان من زيت الزيتون",
+       "300 غرام من لحم البقر أو الغنم المفروم",
+       "بصلة وحبة فلفل أخضر وحبة طماطم، مفرومة ناعما",
+       "300 غرام من جبن الكاشار أو الموزاريلا القليلة الماء، مبشورة",
+       "50 غراما من الزبدة",
+       "ملح وفلفل أسود ورقائق فلفل أحمر"
+      ],
+      "steps": [
+       "اخلط الدقيق والخميرة والسكر والملح، وأضف الماء والزيت واعجن 8 دقائق. غطه واتركه 45 دقيقة.",
+       "اقل البصل والفلفل 5 دقائق. أضف اللحم 5 دقائق ثم الطماطم والتوابل حتى يكاد يجف. اتركه يبرد.",
+       "سخن الفرن إلى 240 درجة وفيه صينية.",
+       "قسم العجين 4 أقسام. افرد كل قسم بيضويا، نحو 35 في 15 سنتيمترا.",
+       "ضع اللحم على اثنتين والجبن على اثنتين، واترك 2 سنتيمتر فارغة. اطو الجانبين الطويلين وافتل الطرفين لتصير قاربا.",
+       "اخبزها على ورق الخبز فوق الصينية الساخنة من 12 إلى 15 دقيقة حتى تحمر. ادهن الحواف بالزبدة وقطعها شرائح."
+      ],
+      "tip": "لبيدا البيض: اعمل حفرة بعد 10 دقائق، واكسر فيها بيضة، واخبزها حتى تتماسك."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل هي مثل البيتزا؟",
+      "a": "لا. ليس فيها صلصة طماطم، وحوافها مطوية فوق الحشوة."
+     },
+     {
+      "q": "هل السجق من لحم الخنزير؟",
+      "a": "في تركيا هو من لحم البقر. وفي بلدان أخرى اقرأ الملصق."
+     }
+    ],
+    "name": "البيدا التركية",
+    "title": "البيدا التركية: المفتوحة والمغلقة ووصفة بحشوتين",
+    "description": "خبز تركيا على شكل قارب: أسماء الحشوات، ولماذا تغلقه بافرا ولا تغلقه طرابزون، وبيدا رمضان المستديرة، ووصفة بالجبن وباللحم."
+   },
+   "fr": {
+    "intro": [
+     "Le pide est un long pain cuit avec sa garniture, souvent en forme de barque aux bords repliés. Rapide, nourrissant et bon marché : chaque ville a son pideci, qui ne fait que cela.",
+     "Sa patrie est la côte de la mer Noire. Là, chaque district le coupe, le plie et le beurre à sa façon."
+    ],
+    "facts": [
+     [
+      "Pâte",
+      "Farine de blé, eau, levure, sel"
+     ],
+     [
+      "Garnitures",
+      "Fromage, viande hachée, dés de viande, saucisson sucuk, œuf"
+     ],
+     [
+      "Dessus",
+      "Du beurre à la sortie du four"
+     ],
+     [
+      "Boisson",
+      "Ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les garnitures par leur nom",
+      "p": [
+       "La carte est simple quand on connaît cinq mots."
+      ],
+      "ul": [
+       "Kıymalı : viande hachée, oignon et poivron.",
+       "Kaşarlı : au fromage jaune qui fond.",
+       "Kuşbaşılı : petits dés de viande.",
+       "Sucuklu : au sucuk, un saucisson de bœuf épicé.",
+       "Karışık : un peu de tout. Yumurtalı : avec un œuf dessus."
+      ]
+     },
+     {
+      "h": "La mer Noire, district par district",
+      "p": [
+       "Samsun à elle seule en a plusieurs, et chacun défend le sien."
+      ],
+      "ul": [
+       "Bafra : long, étroit et fermé. La garniture cuit à la vapeur et la croûte est fine et croustillante.",
+       "Çarşamba : 75 à 80 cm de long, 4 à 5 cm de large seulement, environ 200 g.",
+       "Terme : plus large, garni généreusement.",
+       "Trabzon : ouvert, avec beaucoup de fromage local et de beurre. Plus riche et plus lourd."
+      ]
+     },
+     {
+      "h": "Deux choses nommées pide",
+      "p": [
+       "Le même mot désigne aussi un pain."
+      ],
+      "ul": [
+       "Ramazan pidesi : une miche ronde et moelleuse, quadrillée et parsemée de sésame. Les boulangers la font avant le coucher du soleil pendant le ramadan, et l'on fait la queue.",
+       "Au restaurant, le pide peut aussi être le pain nature sous la viande."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pide ouvert, au fromage et à la viande",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 30,
+      "intro": "Deux de chaque.",
+      "ingredients": [
+       "500 g de farine",
+       "320 ml d'eau tiède",
+       "5 g de levure sèche",
+       "1 c. à café de sucre",
+       "1 c. à café et demie de sel",
+       "2 c. à soupe d'huile d'olive",
+       "300 g de bœuf ou d'agneau haché",
+       "1 oignon, 1 poivron vert et 1 tomate, hachés fin",
+       "300 g de kaşar, ou de mozzarella peu humide, râpé",
+       "50 g de beurre",
+       "Sel, poivre noir et piment en flocons"
+      ],
+      "steps": [
+       "Mélangez farine, levure, sucre et sel, ajoutez l'eau et l'huile et pétrissez 8 minutes. Couvrez et laissez 45 minutes.",
+       "Faites revenir l'oignon et le poivron 5 minutes. Ajoutez la viande 5 minutes, puis la tomate et les épices, jusqu'à ce que ce soit presque sec. Laissez refroidir.",
+       "Chauffez le four à 240 °C avec une plaque dedans.",
+       "Divisez la pâte en 4. Étalez chaque part en ovale d'environ 35 x 15 cm.",
+       "Mettez la viande sur deux et le fromage sur deux, en laissant 2 cm libres. Repliez les longs bords et torsadez les bouts en forme de barque.",
+       "Cuisez sur du papier posé sur la plaque chaude 12 à 15 minutes, jusqu'à ce que ce soit doré. Beurrez les bords et coupez en bandes."
+      ],
+      "tip": "Pour un pide à l'œuf, creusez un puits au bout de 10 minutes, cassez-y un œuf et cuisez jusqu'à ce qu'il soit pris."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Est-ce comme une pizza ?",
+      "a": "Non. Pas de sauce tomate, et les bords sont repliés sur la garniture."
+     },
+     {
+      "q": "Le saucisson est-il au porc ?",
+      "a": "En Turquie, le sucuk est au bœuf. Ailleurs, lisez l'étiquette."
+     }
+    ],
+    "name": "Pide turc",
+    "title": "Pide turc : ouvert ou fermé, mer Noire et recette",
+    "description": "Le pain garni en forme de barque : les garnitures par leur nom, pourquoi Bafra le ferme et pas Trabzon, le pide rond du ramadan, et une recette."
+   },
+   "es": {
+    "intro": [
+     "El pide es un pan largo que se hornea con su relleno, casi siempre con forma de barca y los bordes doblados. Es rápido, llena y cuesta poco, y en cada pueblo hay un pideci que no hace otra cosa.",
+     "Su casa es la costa del mar Negro. Allí cada distrito lo corta, lo dobla y lo unta de mantequilla a su manera."
+    ],
+    "facts": [
+     [
+      "Masa",
+      "Harina de trigo, agua, levadura y sal"
+     ],
+     [
+      "Rellenos",
+      "Queso, carne picada, dados de carne, embutido sucuk, huevo"
+     ],
+     [
+      "Por encima",
+      "Mantequilla al salir del horno"
+     ],
+     [
+      "Bebida",
+      "Ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Los rellenos por su nombre",
+      "p": [
+       "La carta es fácil si conoces cinco palabras."
+      ],
+      "ul": [
+       "Kıymalı: carne picada con cebolla y pimiento.",
+       "Kaşarlı: con queso amarillo que se funde.",
+       "Kuşbaşılı: daditos de carne.",
+       "Sucuklu: con sucuk, un embutido de ternera especiado.",
+       "Karışık: un poco de todo. Yumurtalı: con un huevo encima."
+      ]
+     },
+     {
+      "h": "El mar Negro, distrito a distrito",
+      "p": [
+       "Solo Samsun tiene varios tipos y cada uno defiende el suyo."
+      ],
+      "ul": [
+       "Bafra: largo, estrecho y cerrado. El relleno se hace al vapor dentro y la corteza es fina y crujiente.",
+       "Çarşamba: de 75 a 80 cm de largo y solo 4 o 5 de ancho, unos 200 g.",
+       "Terme: más ancho, con mucho relleno.",
+       "Trabzon: abierto, con mucho queso de la zona y mantequilla. Más contundente."
+      ]
+     },
+     {
+      "h": "Dos cosas que se llaman pide",
+      "p": [
+       "La misma palabra es también un pan."
+      ],
+      "ul": [
+       "Ramazan pidesi: una hogaza redonda y tierna, con dibujo de cuadros y sésamo. Los hornos la hacen antes de la puesta de sol en Ramadán y hay cola para comprarla.",
+       "En un restaurante, pide puede ser también el pan que va debajo de la carne."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pide abierto, de queso y de carne",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 30,
+      "intro": "Dos de cada.",
+      "ingredients": [
+       "500 g de harina común",
+       "320 ml de agua templada",
+       "5 g de levadura seca",
+       "1 cucharadita de azúcar",
+       "1 cucharadita y media de sal",
+       "2 cucharadas de aceite de oliva",
+       "300 g de ternera o cordero picado",
+       "1 cebolla, 1 pimiento verde y 1 tomate, muy picados",
+       "300 g de kaşar, o mozzarella con poca agua, rallado",
+       "50 g de mantequilla",
+       "Sal, pimienta negra y copos de pimiento picante"
+      ],
+      "steps": [
+       "Mezcla la harina, la levadura, el azúcar y la sal, añade el agua y el aceite y amasa 8 minutos. Tapa y deja 45 minutos.",
+       "Sofríe la cebolla y el pimiento 5 minutos. Añade la carne 5 minutos y luego el tomate y las especias, hasta que quede casi seco. Deja que se enfríe.",
+       "Calienta el horno a 240 °C con una bandeja dentro.",
+       "Divide la masa en 4. Estira cada parte en óvalo, de unos 35 x 15 cm.",
+       "Pon carne en dos y queso en dos, dejando 2 cm libres. Dobla los lados largos y retuerce las puntas en forma de barca.",
+       "Hornea sobre papel, en la bandeja caliente, de 12 a 15 minutos, hasta que se dore. Unta los bordes de mantequilla y corta en tiras."
+      ],
+      "tip": "Para uno de huevo, haz un hueco a los 10 minutos, casca un huevo y hornea hasta que cuaje."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Es como una pizza?",
+      "a": "No. No lleva salsa de tomate y los bordes se doblan sobre el relleno."
+     },
+     {
+      "q": "¿El embutido es de cerdo?",
+      "a": "En Turquía el sucuk es de ternera. En otros países lee la etiqueta."
+     }
+    ],
+    "name": "Pide turco",
+    "title": "Pide turco: abierto o cerrado, mar Negro y receta",
+    "description": "El pan relleno con forma de barca: los rellenos por su nombre, por qué Bafra lo cierra y Trabzon no, el pide redondo de Ramadán y una receta."
+   },
+   "de": {
+    "intro": [
+     "Pide ist ein langes Fladenbrot, das mit seiner Füllung gebacken wird, meist in Schiffchenform mit eingeschlagenen Rändern. Sie ist schnell fertig, macht satt und kostet wenig. Jeder Ort hat einen Pideci, der nichts anderes macht.",
+     "Ihre Heimat ist die Schwarzmeerküste. Dort schneidet, faltet und buttert sie jeder Bezirk auf seine Art."
+    ],
+    "facts": [
+     [
+      "Teig",
+      "Weizenmehl, Wasser, Hefe, Salz"
+     ],
+     [
+      "Füllungen",
+      "Käse, Hackfleisch, Fleischwürfel, Sucuk, Ei"
+     ],
+     [
+      "Obendrauf",
+      "Butter, frisch aus dem Ofen"
+     ],
+     [
+      "Getränk",
+      "Ayran"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die Füllungen beim Namen",
+      "p": [
+       "Mit fünf Wörtern ist die Karte leicht zu lesen."
+      ],
+      "ul": [
+       "Kıymalı: Hackfleisch mit Zwiebel und Paprika.",
+       "Kaşarlı: mit gelbem Käse, der schmilzt.",
+       "Kuşbaşılı: kleine Fleischwürfel.",
+       "Sucuklu: mit Sucuk, einer würzigen Rindswurst.",
+       "Karışık: von allem etwas. Yumurtalı: mit einem Ei obendrauf."
+      ]
+     },
+     {
+      "h": "Das Schwarze Meer, Bezirk für Bezirk",
+      "p": [
+       "Allein Samsun hat mehrere Arten, und jeder schwört auf seine."
+      ],
+      "ul": [
+       "Bafra: lang, schmal und geschlossen. Die Füllung gart innen im Dampf, die Kruste ist dünn und knusprig.",
+       "Çarşamba: 75 bis 80 cm lang, nur 4 bis 5 cm breit, rund 200 g schwer.",
+       "Terme: breiter und üppig gefüllt.",
+       "Trabzon: offen, mit viel Käse aus der Gegend und Butter. Reicher und schwerer."
+      ]
+     },
+     {
+      "h": "Zwei Dinge namens Pide",
+      "p": [
+       "Dasselbe Wort meint auch ein Brot."
+      ],
+      "ul": [
+       "Ramazan pidesi: ein rundes, weiches Brot mit Karomuster und Sesam. Bäckereien backen es im Ramadan vor Sonnenuntergang, und die Leute stehen Schlange.",
+       "Im Restaurant kann Pide auch das einfache Brot unter dem Fleisch sein."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Offene Pide mit Käse und mit Fleisch",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 30,
+      "intro": "Von jeder zwei.",
+      "ingredients": [
+       "500 g Weizenmehl",
+       "320 ml lauwarmes Wasser",
+       "5 g Trockenhefe",
+       "1 TL Zucker",
+       "1 1/2 TL Salz",
+       "2 EL Olivenöl",
+       "300 g Rinder- oder Lammhack",
+       "1 Zwiebel, 1 grüne Paprika und 1 Tomate, fein gehackt",
+       "300 g Kaşar oder trockener Mozzarella, gerieben",
+       "50 g Butter",
+       "Salz, schwarzer Pfeffer und Paprikaflocken"
+      ],
+      "steps": [
+       "Mehl, Hefe, Zucker und Salz mischen, Wasser und Öl zugeben und 8 Minuten kneten. Abdecken und 45 Minuten gehen lassen.",
+       "Zwiebel und Paprika 5 Minuten braten. Das Hack 5 Minuten mitbraten, dann Tomate und Gewürze zugeben, bis alles fast trocken ist. Abkühlen lassen.",
+       "Den Ofen mit einem Blech auf 240 °C vorheizen.",
+       "Den Teig in 4 Stücke teilen und jedes oval ausrollen, etwa 35 x 15 cm.",
+       "Zwei mit Fleisch und zwei mit Käse belegen, 2 cm Rand frei lassen. Die langen Seiten einschlagen und die Enden zum Schiffchen zusammendrehen.",
+       "Auf Backpapier auf dem heißen Blech 12 bis 15 Minuten braun backen. Die Ränder mit Butter bestreichen und in Streifen schneiden."
+      ],
+      "tip": "Für Pide mit Ei nach 10 Minuten eine Mulde machen, ein Ei hineinschlagen und backen, bis es gestockt ist."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist das wie Pizza?",
+      "a": "Nein. Es gibt keine Tomatensoße, und die Ränder werden über die Füllung geschlagen."
+     },
+     {
+      "q": "Ist die Wurst aus Schwein?",
+      "a": "In der Türkei ist Sucuk aus Rind. In anderen Ländern lies das Etikett."
+     }
+    ],
+    "name": "Türkische Pide",
+    "title": "Türkische Pide: offen oder geschlossen, mit Rezept",
+    "description": "Das Schiffchen aus der Türkei: die Füllungen beim Namen, warum Bafra sie schließt und Trabzon nicht, die runde Ramadan-Pide und ein Rezept."
+   }
+  }
+ },
+ "turkish-manti": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "E4024",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Manti_of_Kayseri.jpg",
+   "alt": {
+    "en": "Bowl of Kayseri mantı with yoghurt, red butter, dried mint and sumac",
+    "ar": "طبق مانتي قيصري باللبن والزبدة الحمراء والنعناع اليابس والسماق",
+    "fr": "Assiette de mantı de Kayseri avec yaourt, beurre rouge, menthe séchée et sumac",
+    "es": "Plato de mantı de Kayseri con yogur, mantequilla roja, menta seca y zumaque",
+    "de": "Teller mit Kayseri Mantı, Joghurt, roter Butter, getrockneter Minze und Sumach"
+   }
+  },
+  "sources": [
+   {
+    "name": "Registration of Kayseri mantısı",
+    "url": "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/b2982161-08a3-4106-b698-00a6d5adf737.pdf"
+   },
+   {
+    "name": "Registration of Sinop mantısı",
+    "url": "https://sinop.ktb.gov.tr/Eklenti/135018,16a6ba4c-73d5-4179-a21f-d469403169e5pdf.pdf"
+   },
+   {
+    "name": "Yemek.com: mantı in Kayseri",
+    "url": "https://yemek.com/kayseride-manti-nerede-yenir/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Mantı are very small parcels of dough with a little raw minced meat inside. They are boiled and served under garlic yoghurt, hot red butter, dried mint and sumac.",
+     "The best known come from Kayseri, in central Anatolia. People there say that forty must fit on one spoon. It is a way of praising patience and fine hands."
+    ],
+    "facts": [
+     [
+      "Dough",
+      "Flour, egg, water, salt"
+     ],
+     [
+      "Filling",
+      "Minced beef or lamb, onion, pepper"
+     ],
+     [
+      "On top",
+      "Yoghurt, garlic, butter with red pepper, mint, sumac"
+     ],
+     [
+      "Time",
+      "About 2 hours by hand"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The Kayseri rules",
+      "p": [
+       "Kayseri mantısı is a registered name, and the document is precise."
+      ],
+      "ul": [
+       "The dough is rolled to about 1 mm and cut into squares of 15 to 16 mm.",
+       "The filling goes in raw, and the four corners are pinched together.",
+       "The sauce is butter with tomato paste and red pepper. Yoghurt and sumac are for each person to add.",
+       "It is served with a little of its liquid, almost like a soup."
+      ]
+     },
+     {
+      "h": "From city to city",
+      "p": [
+       "The word is the same, but the plate changes."
+      ],
+      "ul": [
+       "Sinop: bigger, folded like an ear. Half of the plate has yoghurt and the other half walnuts and butter.",
+       "Kayseri also has yağ mantısı, larger and fried.",
+       "Tepsi mantısı: baked in a tray until crisp, then covered with broth.",
+       "Boş mantı: without filling, with the meat in the sauce."
+      ]
+     },
+     {
+      "h": "How to order and eat it",
+      "p": [
+       "It is a main dish, not a starter."
+      ],
+      "ul": [
+       "Ask for the garlic apart if you want: Sarımsak ayrı olsun.",
+       "Mix everything with the spoon before you eat.",
+       "Vegetarians: ask for patatesli, with potato, or peynirli, with cheese.",
+       "Ev yapımı means homemade. In many places women roll the dough in the window."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Mantı at home",
+      "serves": 4,
+      "prep_min": 90,
+      "cook_min": 20,
+      "intro": "Squares of 2.5 cm: still small, but possible for a beginner.",
+      "ingredients": [
+       "400 g plain flour",
+       "1 egg",
+       "140 ml water",
+       "1 tsp salt",
+       "200 g minced beef or lamb, raw",
+       "1 onion, grated and squeezed",
+       "1/2 tsp black pepper and 1/2 tsp salt",
+       "500 g thick yoghurt",
+       "2 garlic cloves, crushed",
+       "60 g butter",
+       "1 tbsp tomato paste",
+       "1 tsp red pepper flakes",
+       "Dried mint and sumac"
+      ],
+      "steps": [
+       "Knead the flour, egg, water and salt for 10 minutes, until the dough is firm and smooth. Cover and rest for 30 minutes.",
+       "Mix the meat with the onion, the pepper and the salt.",
+       "Roll out half of the dough, about 1 mm thin. Cut squares of 2.5 cm. Keep the rest covered.",
+       "Put a piece of meat the size of a chickpea in each square and pinch the four corners together. Lay them on a floured tray.",
+       "Mix the yoghurt with the garlic and a pinch of salt. Leave it at room temperature.",
+       "Boil the mantı in plenty of salted water for 10 to 12 minutes. Taste one: the dough is soft and the meat cooked through.",
+       "Melt the butter, add the tomato paste and the flakes and stir for 1 minute. Serve the mantı with yoghurt, butter, mint and sumac."
+      ],
+      "tip": "Freeze them raw on the tray, then put them in a bag. Boil them from frozen, 3 to 4 minutes longer."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Are they like ravioli or manti from Central Asia?",
+      "a": "They are relatives. The ones from Uzbekistan and Kazakhstan are big and steamed."
+     },
+     {
+      "q": "Can I buy them ready?",
+      "a": "Yes, dried or chilled in every Turkish supermarket. Dried ones need about 15 to 20 minutes."
+     }
+    ],
+    "name": "Turkish mantı",
+    "title": "Turkish mantı: forty on a spoon, Kayseri style, and recipe",
+    "description": "Turkey's tiny dumplings with yoghurt and butter: the Kayseri rule of forty on a spoon, the walnut kind from Sinop, meatless ones, and a recipe."
+   },
+   "ar": {
+    "intro": [
+     "المانتي قطع عجين صغيرة جدا فيها قليل من اللحم المفروم النيئ. تسلق وتقدم تحت لبن بالثوم وزبدة حمراء ساخنة ونعناع يابس وسماق.",
+     "وأشهرها من قيصري في وسط الأناضول. يقول أهلها إن أربعين حبة يجب أن تتسع لها ملعقة واحدة، وهو مدح للصبر ومهارة اليد."
+    ],
+    "facts": [
+     [
+      "العجين",
+      "دقيق وبيض وماء وملح"
+     ],
+     [
+      "الحشوة",
+      "لحم بقر أو غنم مفروم وبصل وفلفل"
+     ],
+     [
+      "على الوجه",
+      "لبن وثوم وزبدة بالفلفل الأحمر ونعناع وسماق"
+     ],
+     [
+      "المدة",
+      "نحو ساعتين باليد"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "قواعد قيصري",
+      "p": [
+       "«قيصري مانتيسي» اسم مسجل، ووثيقته دقيقة."
+      ],
+      "ul": [
+       "يفرد العجين بسمك نحو 1 مليمتر ويقطع مربعات من 15 إلى 16 مليمترا.",
+       "توضع الحشوة نيئة، وتجمع الأركان الأربعة بالأصابع.",
+       "الصلصة زبدة مع معجون الطماطم والفلفل الأحمر. أما اللبن والسماق فيضيفهما كل شخص كما يحب.",
+       "يقدم مع قليل من مائه، يكاد يكون حساء."
+      ]
+     },
+     {
+      "h": "من مدينة إلى أخرى",
+      "p": [
+       "الكلمة واحدة لكن الطبق يتغير."
+      ],
+      "ul": [
+       "سينوب: أكبر ومطوي مثل الأذن. نصف الطبق باللبن ونصفه بالجوز والزبدة.",
+       "وفي قيصري أيضا «ياغ مانتيسي»، أكبر ومقلي.",
+       "«تبسي مانتيسي»: يخبز في صينية حتى يقرمش ثم يغمر بالمرق.",
+       "«بوش مانتي»: بلا حشوة، واللحم في الصلصة."
+      ]
+     },
+     {
+      "h": "كيف تطلبه وتأكله",
+      "p": [
+       "هو طبق رئيسي لا مقبلات."
+      ],
+      "ul": [
+       "اطلب الثوم منفصلا إن أردت: «ساريمساك أيري أولسون».",
+       "اخلط كل شيء بالملعقة قبل الأكل.",
+       "للنباتيين: «باتاتسلي» بالبطاطس أو «بينيرلي» بالجبن.",
+       "«إيف يابيمي» تعني صنع البيت. وفي أماكن كثيرة تفرد النساء العجين أمام الواجهة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "مانتي في البيت",
+      "serves": 4,
+      "prep_min": 90,
+      "cook_min": 20,
+      "intro": "مربعات من 2.5 سنتيمتر: صغيرة لكنها ممكنة للمبتدئ.",
+      "ingredients": [
+       "400 غرام من الدقيق العادي",
+       "بيضة",
+       "140 مل من الماء",
+       "ملعقة صغيرة من الملح",
+       "200 غرام من لحم البقر أو الغنم المفروم النيئ",
+       "بصلة مبشورة ومعصورة",
+       "نصف ملعقة صغيرة من الفلفل الأسود ونصف من الملح",
+       "500 غرام من اللبن الزبادي الكثيف",
+       "فصا ثوم مهروسان",
+       "60 غراما من الزبدة",
+       "ملعقة كبيرة من معجون الطماطم",
+       "ملعقة صغيرة من رقائق الفلفل الأحمر",
+       "نعناع يابس وسماق"
+      ],
+      "steps": [
+       "اعجن الدقيق والبيضة والماء والملح 10 دقائق حتى يصير العجين متماسكا ناعما. غطه وأرحه 30 دقيقة.",
+       "اخلط اللحم مع البصل والفلفل والملح.",
+       "افرد نصف العجين بسمك نحو 1 مليمتر. قطعه مربعات من 2.5 سنتيمتر، وأبق الباقي مغطى.",
+       "ضع في كل مربع لحما بحجم حبة حمص واجمع الأركان الأربعة. ضعها على صينية عليها دقيق.",
+       "اخلط اللبن مع الثوم ورشة ملح. اتركه بحرارة الغرفة.",
+       "اسلق المانتي في ماء كثير مملح من 10 إلى 12 دقيقة. ذق واحدة: العجين طري واللحم ناضج تماما.",
+       "أذب الزبدة وأضف معجون الطماطم والرقائق وحركها دقيقة. قدم المانتي باللبن والزبدة والنعناع والسماق."
+      ],
+      "tip": "جمده نيئا على الصينية ثم ضعه في كيس. اسلقه مجمدا مع زيادة 3 إلى 4 دقائق."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يشبه الرافيولي أو مانتي آسيا الوسطى؟",
+      "a": "هما قريبان منه. أما مانتي أوزبكستان وكازاخستان فكبير ومطهو بالبخار."
+     },
+     {
+      "q": "هل يباع جاهزا؟",
+      "a": "نعم، مجففا أو مبردا في كل متجر تركي. يحتاج المجفف إلى نحو 15 إلى 20 دقيقة."
+     }
+    ],
+    "name": "المانتي التركي",
+    "title": "المانتي التركي: أربعون حبة في ملعقة، مع الوصفة",
+    "description": "زلابية تركيا الصغيرة باللبن والزبدة: قاعدة قيصري أربعون حبة في ملعقة، ومانتي سينوب بالجوز، وأنواع بلا لحم، ووصفة للبيت."
+   },
+   "fr": {
+    "intro": [
+     "Les mantı sont de tout petits paquets de pâte avec un peu de viande hachée crue. On les fait bouillir et on les sert sous du yaourt à l'ail, du beurre rouge chaud, de la menthe séchée et du sumac.",
+     "Les plus connus viennent de Kayseri, en Anatolie centrale. On y dit que quarante doivent tenir dans une cuillère. C'est une façon de louer la patience et les doigts habiles."
+    ],
+    "facts": [
+     [
+      "Pâte",
+      "Farine, œuf, eau, sel"
+     ],
+     [
+      "Farce",
+      "Bœuf ou agneau haché, oignon, poivre"
+     ],
+     [
+      "Dessus",
+      "Yaourt, ail, beurre au piment rouge, menthe, sumac"
+     ],
+     [
+      "Temps",
+      "Environ 2 heures à la main"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les règles de Kayseri",
+      "p": [
+       "Kayseri mantısı est un nom enregistré, et le document est précis."
+      ],
+      "ul": [
+       "La pâte est étalée à 1 mm environ et coupée en carrés de 15 à 16 mm.",
+       "La farce est mise crue, et l'on pince les quatre coins ensemble.",
+       "La sauce est du beurre avec du concentré de tomate et du piment rouge. Yaourt et sumac sont ajoutés par chacun.",
+       "On le sert avec un peu de son eau, presque comme une soupe."
+      ]
+     },
+     {
+      "h": "D'une ville à l'autre",
+      "p": [
+       "Le mot reste, l'assiette change."
+      ],
+      "ul": [
+       "Sinop : plus gros, pliés en forme d'oreille. Une moitié de l'assiette au yaourt, l'autre aux noix et au beurre.",
+       "Kayseri a aussi le yağ mantısı, plus grand et frit.",
+       "Tepsi mantısı : cuits au four dans un plateau jusqu'à être croustillants, puis mouillés de bouillon.",
+       "Boş mantı : sans farce, avec la viande dans la sauce."
+      ]
+     },
+     {
+      "h": "Commander et manger",
+      "p": [
+       "C'est un plat principal, pas une entrée."
+      ],
+      "ul": [
+       "Demandez l'ail à part si vous voulez : Sarımsak ayrı olsun.",
+       "Mélangez tout à la cuillère avant de manger.",
+       "Végétariens : patatesli, à la pomme de terre, ou peynirli, au fromage.",
+       "Ev yapımı veut dire fait maison. Souvent, des femmes étalent la pâte en vitrine."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Mantı à la maison",
+      "serves": 4,
+      "prep_min": 90,
+      "cook_min": 20,
+      "intro": "Des carrés de 2,5 cm : petits, mais faisables pour un débutant.",
+      "ingredients": [
+       "400 g de farine",
+       "1 œuf",
+       "140 ml d'eau",
+       "1 c. à café de sel",
+       "200 g de bœuf ou d'agneau haché, cru",
+       "1 oignon râpé et pressé",
+       "1/2 c. à café de poivre noir et 1/2 de sel",
+       "500 g de yaourt épais",
+       "2 gousses d'ail écrasées",
+       "60 g de beurre",
+       "1 c. à soupe de concentré de tomate",
+       "1 c. à café de piment en flocons",
+       "Menthe séchée et sumac"
+      ],
+      "steps": [
+       "Pétrissez la farine, l'œuf, l'eau et le sel 10 minutes, jusqu'à obtenir une pâte ferme et lisse. Couvrez et laissez reposer 30 minutes.",
+       "Mélangez la viande, l'oignon, le poivre et le sel.",
+       "Étalez la moitié de la pâte, à 1 mm environ. Coupez des carrés de 2,5 cm. Gardez le reste couvert.",
+       "Posez une noisette de viande grosse comme un pois chiche dans chaque carré et pincez les quatre coins. Rangez-les sur un plateau fariné.",
+       "Mélangez le yaourt, l'ail et une pincée de sel. Laissez à température ambiante.",
+       "Faites bouillir les mantı dans beaucoup d'eau salée 10 à 12 minutes. Goûtez-en un : la pâte est tendre et la viande bien cuite.",
+       "Faites fondre le beurre, ajoutez le concentré et le piment et remuez 1 minute. Servez avec yaourt, beurre, menthe et sumac."
+      ],
+      "tip": "Congelez-les crus sur le plateau, puis mettez-les en sachet. Cuisez-les sans décongeler, 3 à 4 minutes de plus."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Sont-ils comme des raviolis ou les manti d'Asie centrale ?",
+      "a": "Ce sont des cousins. Ceux d'Ouzbékistan et du Kazakhstan sont gros et cuits à la vapeur."
+     },
+     {
+      "q": "S'achètent-ils tout prêts ?",
+      "a": "Oui, secs ou frais dans tous les supermarchés turcs. Les secs demandent 15 à 20 minutes."
+     }
+    ],
+    "name": "Mantı turcs",
+    "title": "Mantı turcs : quarante dans une cuillère, et la recette",
+    "description": "Les minuscules raviolis turcs au yaourt et au beurre : la règle de Kayseri, la version aux noix de Sinop, les mantı sans viande, et une recette."
+   },
+   "es": {
+    "intro": [
+     "Los mantı son paquetitos de masa muy pequeños con un poco de carne picada cruda dentro. Se cuecen y se sirven bajo yogur con ajo, mantequilla roja caliente, menta seca y zumaque.",
+     "Los más conocidos son de Kayseri, en Anatolia central. Allí dicen que en una cuchara tienen que caber cuarenta. Es una manera de elogiar la paciencia y las manos finas."
+    ],
+    "facts": [
+     [
+      "Masa",
+      "Harina, huevo, agua y sal"
+     ],
+     [
+      "Relleno",
+      "Ternera o cordero picado, cebolla y pimienta"
+     ],
+     [
+      "Por encima",
+      "Yogur, ajo, mantequilla con pimiento rojo, menta y zumaque"
+     ],
+     [
+      "Tiempo",
+      "Unas 2 horas a mano"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Las reglas de Kayseri",
+      "p": [
+       "Kayseri mantısı es un nombre registrado y el documento es preciso."
+      ],
+      "ul": [
+       "La masa se estira a 1 mm, más o menos, y se corta en cuadrados de 15 a 16 mm.",
+       "El relleno va crudo y se pellizcan las cuatro puntas juntas.",
+       "La salsa es mantequilla con concentrado de tomate y pimiento rojo. El yogur y el zumaque los añade cada uno.",
+       "Se sirve con un poco de su agua, casi como una sopa."
+      ]
+     },
+     {
+      "h": "De una ciudad a otra",
+      "p": [
+       "La palabra es la misma, pero el plato cambia."
+      ],
+      "ul": [
+       "Sinop: más grandes, doblados como una oreja. Medio plato con yogur y el otro medio con nueces y mantequilla.",
+       "En Kayseri también hay yağ mantısı, más grandes y fritos.",
+       "Tepsi mantısı: al horno en bandeja hasta que crujen, y luego con caldo.",
+       "Boş mantı: sin relleno, con la carne en la salsa."
+      ]
+     },
+     {
+      "h": "Cómo pedirlos y comerlos",
+      "p": [
+       "Son un plato principal, no un entrante."
+      ],
+      "ul": [
+       "Pide el ajo aparte si quieres: Sarımsak ayrı olsun.",
+       "Mézclalo todo con la cuchara antes de comer.",
+       "Vegetarianos: patatesli, de patata, o peynirli, de queso.",
+       "Ev yapımı quiere decir casero. En muchos sitios las mujeres estiran la masa en el escaparate."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Mantı en casa",
+      "serves": 4,
+      "prep_min": 90,
+      "cook_min": 20,
+      "intro": "Cuadrados de 2,5 cm: pequeños, pero posibles para quien empieza.",
+      "ingredients": [
+       "400 g de harina común",
+       "1 huevo",
+       "140 ml de agua",
+       "1 cucharadita de sal",
+       "200 g de ternera o cordero picado, crudo",
+       "1 cebolla rallada y escurrida",
+       "1/2 cucharadita de pimienta negra y 1/2 de sal",
+       "500 g de yogur espeso",
+       "2 dientes de ajo machacados",
+       "60 g de mantequilla",
+       "1 cucharada de concentrado de tomate",
+       "1 cucharadita de copos de pimiento picante",
+       "Menta seca y zumaque"
+      ],
+      "steps": [
+       "Amasa la harina, el huevo, el agua y la sal 10 minutos, hasta que la masa esté firme y lisa. Tapa y deja reposar 30 minutos.",
+       "Mezcla la carne con la cebolla, la pimienta y la sal.",
+       "Estira la mitad de la masa a 1 mm, más o menos. Corta cuadrados de 2,5 cm. Deja el resto tapado.",
+       "Pon en cada cuadrado carne del tamaño de un garbanzo y pellizca las cuatro puntas. Déjalos en una bandeja con harina.",
+       "Mezcla el yogur con el ajo y una pizca de sal. Déjalo a temperatura ambiente.",
+       "Cuece los mantı en abundante agua con sal de 10 a 12 minutos. Prueba uno: la masa blanda y la carne bien hecha.",
+       "Derrite la mantequilla, añade el concentrado y los copos y remueve 1 minuto. Sirve con yogur, mantequilla, menta y zumaque."
+      ],
+      "tip": "Congélalos crudos en la bandeja y luego mételos en una bolsa. Cuécelos sin descongelar, de 3 a 4 minutos más."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Son como los ravioli o los manti de Asia central?",
+      "a": "Son parientes. Los de Uzbekistán y Kazajistán son grandes y van al vapor."
+     },
+     {
+      "q": "¿Se compran hechos?",
+      "a": "Sí, secos o refrigerados en cualquier supermercado turco. Los secos necesitan de 15 a 20 minutos."
+     }
+    ],
+    "name": "Mantı turcos",
+    "title": "Mantı turcos: cuarenta en una cuchara, y la receta",
+    "description": "Las pequeñas pastas rellenas de Turquía con yogur y mantequilla: la regla de Kayseri, los de nuez de Sinop, los que no llevan carne y una receta."
+   },
+   "de": {
+    "intro": [
+     "Mantı sind sehr kleine Teigtaschen mit etwas rohem Hackfleisch. Man kocht sie und serviert sie unter Knoblauchjoghurt, heißer roter Butter, getrockneter Minze und Sumach.",
+     "Die bekanntesten kommen aus Kayseri in Zentralanatolien. Dort heißt es, vierzig müssten auf einen Löffel passen. Damit lobt man Geduld und geschickte Hände."
+    ],
+    "facts": [
+     [
+      "Teig",
+      "Mehl, Ei, Wasser, Salz"
+     ],
+     [
+      "Füllung",
+      "Rinder- oder Lammhack, Zwiebel, Pfeffer"
+     ],
+     [
+      "Obendrauf",
+      "Joghurt, Knoblauch, Butter mit Paprikaflocken, Minze, Sumach"
+     ],
+     [
+      "Zeit",
+      "Etwa 2 Stunden von Hand"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die Regeln aus Kayseri",
+      "p": [
+       "Kayseri mantısı ist ein eingetragener Name, und das Dokument ist genau."
+      ],
+      "ul": [
+       "Der Teig wird etwa 1 mm dünn ausgerollt und in Quadrate von 15 bis 16 mm geschnitten.",
+       "Die Füllung kommt roh hinein, dann drückt man die vier Ecken zusammen.",
+       "Die Soße ist Butter mit Tomatenmark und rotem Pfeffer. Joghurt und Sumach gibt jeder selbst dazu.",
+       "Man serviert sie mit etwas Kochwasser, fast wie eine Suppe."
+      ]
+     },
+     {
+      "h": "Von Stadt zu Stadt",
+      "p": [
+       "Das Wort bleibt, der Teller ändert sich."
+      ],
+      "ul": [
+       "Sinop: größer, wie ein Ohr gefaltet. Eine Hälfte des Tellers mit Joghurt, die andere mit Walnüssen und Butter.",
+       "In Kayseri gibt es auch Yağ mantısı, größer und frittiert.",
+       "Tepsi mantısı: im Blech knusprig gebacken und dann mit Brühe übergossen.",
+       "Boş mantı: ohne Füllung, das Fleisch ist in der Soße."
+      ]
+     },
+     {
+      "h": "Bestellen und essen",
+      "p": [
+       "Mantı sind ein Hauptgericht, keine Vorspeise."
+      ],
+      "ul": [
+       "Den Knoblauch bekommst du so extra: Sarımsak ayrı olsun.",
+       "Misch alles mit dem Löffel, bevor du isst.",
+       "Vegetarisch: patatesli mit Kartoffel oder peynirli mit Käse.",
+       "Ev yapımı heißt hausgemacht. Oft rollen Frauen den Teig im Schaufenster aus."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Mantı zu Hause",
+      "serves": 4,
+      "prep_min": 90,
+      "cook_min": 20,
+      "intro": "Quadrate von 2,5 cm: noch klein, aber für Anfänger machbar.",
+      "ingredients": [
+       "400 g Weizenmehl",
+       "1 Ei",
+       "140 ml Wasser",
+       "1 TL Salz",
+       "200 g rohes Rinder- oder Lammhack",
+       "1 Zwiebel, gerieben und ausgedrückt",
+       "1/2 TL schwarzer Pfeffer und 1/2 TL Salz",
+       "500 g fester Joghurt",
+       "2 Knoblauchzehen, zerdrückt",
+       "60 g Butter",
+       "1 EL Tomatenmark",
+       "1 TL Paprikaflocken",
+       "Getrocknete Minze und Sumach"
+      ],
+      "steps": [
+       "Mehl, Ei, Wasser und Salz 10 Minuten kneten, bis der Teig fest und glatt ist. Abdecken und 30 Minuten ruhen lassen.",
+       "Das Hack mit Zwiebel, Pfeffer und Salz mischen.",
+       "Die Hälfte des Teigs etwa 1 mm dünn ausrollen. Quadrate von 2,5 cm schneiden. Den Rest abgedeckt lassen.",
+       "In jedes Quadrat kichererbsengroß Fleisch setzen und die vier Ecken zusammendrücken. Auf ein bemehltes Blech legen.",
+       "Joghurt mit Knoblauch und einer Prise Salz verrühren. Bei Raumtemperatur stehen lassen.",
+       "Die Mantı in reichlich Salzwasser 10 bis 12 Minuten kochen. Eine probieren: Der Teig ist weich, das Fleisch durchgegart.",
+       "Butter schmelzen, Tomatenmark und Flocken 1 Minute einrühren. Mit Joghurt, Butter, Minze und Sumach servieren."
+      ],
+      "tip": "Friere sie roh auf dem Blech ein und füll sie dann in einen Beutel. Gefroren kochen, 3 bis 4 Minuten länger."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Sind sie wie Ravioli oder Manti aus Zentralasien?",
+      "a": "Sie sind verwandt. Die aus Usbekistan und Kasachstan sind groß und werden gedämpft."
+     },
+     {
+      "q": "Gibt es sie fertig?",
+      "a": "Ja, getrocknet oder gekühlt in jedem türkischen Supermarkt. Getrocknete brauchen 15 bis 20 Minuten."
+     }
+    ],
+    "name": "Türkische Mantı",
+    "title": "Türkische Mantı: vierzig auf einem Löffel, mit Rezept",
+    "description": "Die winzigen Teigtaschen der Türkei mit Joghurt und Butter: die Regel aus Kayseri, die Walnuss-Art aus Sinop, Mantı ohne Fleisch und ein Rezept."
+   }
+  }
+ },
+ "turkish-breakfast": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "Tanyel",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Vankahvalti.jpg",
+   "alt": {
+    "en": "Table covered with small plates of a Van breakfast: cheese, olives, eggs, honey and bread",
+    "ar": "مائدة مليئة بأطباق فطور وان الصغيرة: جبن وزيتون وبيض وعسل وخبز",
+    "fr": "Table couverte des petites assiettes d'un petit déjeuner de Van : fromage, olives, œufs, miel et pain",
+    "es": "Mesa llena de platitos de un desayuno de Van: queso, aceitunas, huevos, miel y pan",
+    "de": "Tisch voller kleiner Teller eines Van-Frühstücks: Käse, Oliven, Eier, Honig und Brot"
+   }
+  },
+  "sources": [
+   {
+    "name": "CNN Travel: Van, capital of breakfast",
+    "url": "https://amp.cnn.com/cnn/travel/article/van-turkey-world-capital-of-breakfasts"
+   },
+   {
+    "name": "Daily Sabah: why a Van breakfast is special",
+    "url": "https://www.dailysabah.com/life/food/expat-briefer-why-a-van-breakfast-is-special"
+   },
+   {
+    "name": "In Your Pocket: what to order",
+    "url": "https://www.inyourpocket.com/istanbul/turkish-breakfast-in-istanbul-where-to-go_81847f"
+   },
+   {
+    "name": "Culinary Backstreets: Van breakfast in Istanbul",
+    "url": "https://culinarybackstreets.com/?p=11274"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Breakfast in Turkey is a table full of small plates: cheeses, olives, tomato, cucumber, honey, jam, eggs, fresh bread, and tea that never ends. At the weekend it can last all morning.",
+     "The word kahvaltı means before coffee. The coffee comes at the end."
+    ],
+    "facts": [
+     [
+      "On the table",
+      "Cheese, olives, vegetables, honey and cream, jams, eggs, bread"
+     ],
+     [
+      "To drink",
+      "Black tea in small glasses, refilled again and again"
+     ],
+     [
+      "Best city",
+      "Van, in the far east"
+     ],
+     [
+      "When",
+      "Daily at home, long and slow on Sunday"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Van, the capital of breakfast",
+      "p": [
+       "In Van a whole street, Kahvaltıcılar Çarşısı, serves nothing but breakfast, and it opens before dawn."
+      ],
+      "ul": [
+       "In June 2014, 51,793 people had breakfast together in front of Van castle, a Guinness record.",
+       "Otlu peynir: cheese with wild mountain herbs. It is the city's pride.",
+       "Murtuğa: flour cooked in butter with egg. Kavut: toasted ground wheat, sweet and filling.",
+       "Istanbul has many Van breakfast rooms, so you can try it without flying east."
+      ]
+     },
+     {
+      "h": "What the plates are called",
+      "p": [
+       "Point and ask: Bu ne? What is this?"
+      ],
+      "ul": [
+       "Bal kaymak: honey with thick clotted cream. Start here.",
+       "Beyaz peynir: white cheese. Kaşar: yellow cheese.",
+       "Sucuklu yumurta: eggs with spicy beef sausage.",
+       "Simit: a bread ring with sesame. Pişi: fried dough.",
+       "Tahin pekmez: sesame paste with grape syrup, stirred together."
+      ]
+     },
+     {
+      "h": "How to order",
+      "p": [
+       "Two kinds of breakfast are on most menus."
+      ],
+      "ul": [
+       "Serpme kahvaltı: the spread, usually for at least two people. It is priced per person, so check first.",
+       "Kahvaltı tabağı: one plate with a little of everything. Enough for one.",
+       "Ask if the tea is included: Çay dahil mi?",
+       "Weekends are full between 10 and 13. Go earlier or on a weekday."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Menemen",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 15,
+      "intro": "Eggs in tomato and pepper, eaten from the pan with bread.",
+      "ingredients": [
+       "3 tbsp olive oil or butter",
+       "2 long green peppers, sliced",
+       "1 small onion, chopped, if you are on that side",
+       "4 ripe tomatoes, peeled and chopped",
+       "4 eggs",
+       "1/2 tsp salt, black pepper and red pepper flakes",
+       "50 g white cheese, optional",
+       "Fresh bread"
+      ],
+      "steps": [
+       "Cook the onion and the peppers in the oil over medium heat for 5 minutes, until soft.",
+       "Add the tomatoes and the salt and cook for 7 to 8 minutes, until most of the water is gone.",
+       "Break in the eggs. Wait 30 seconds, then stir slowly two or three times, so that you still see white and yellow.",
+       "Cook over low heat for 2 to 3 minutes, until the eggs are set.",
+       "Add pepper, flakes and cheese. Serve in the pan."
+      ],
+      "tip": "In winter use good tinned tomatoes. Watery fresh ones give a thin menemen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Onion or no onion?",
+      "a": "It is a national argument. Both are right, and restaurants ask: Soğanlı mı, soğansız mı?"
+     },
+     {
+      "q": "Is it halal and without pork?",
+      "a": "In Turkey, as a rule, yes. Sucuk and salam are beef or chicken."
+     }
+    ],
+    "name": "Turkish breakfast",
+    "title": "Turkish breakfast: what is on the table, and menemen",
+    "description": "What comes with a Turkish breakfast, why Van is its capital, how to order for two without waste, what each plate is called, and a menemen recipe."
+   },
+   "ar": {
+    "intro": [
+     "الفطور في تركيا مائدة مليئة بالأطباق الصغيرة: أجبان وزيتون وطماطم وخيار وعسل ومربى وبيض وخبز طازج، وشاي لا ينتهي. وفي نهاية الأسبوع قد يمتد طوال الصباح.",
+     "كلمة «كهفالتي» تعني «ما قبل القهوة». فالقهوة تأتي في النهاية."
+    ],
+    "facts": [
+     [
+      "على المائدة",
+      "جبن وزيتون وخضر وعسل وقشطة ومربيات وبيض وخبز"
+     ],
+     [
+      "الشراب",
+      "شاي أسود في كؤوس صغيرة تملأ مرة بعد مرة"
+     ],
+     [
+      "أفضل مدينة",
+      "وان في أقصى الشرق"
+     ],
+     [
+      "وقته",
+      "كل يوم في البيت، وطويل وهادئ يوم الأحد"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "وان عاصمة الفطور",
+      "p": [
+       "في وان شارع كامل، «كهفالتيجيلار تشارشيسي»، لا يقدم غير الفطور، ويفتح قبل الفجر."
+      ],
+      "ul": [
+       "في يونيو 2014 أفطر 51,793 شخصا معا أمام قلعة وان، وهو رقم قياسي في غينيس.",
+       "«أوتلو بينير»: جبن بأعشاب الجبل البرية، وهو فخر المدينة.",
+       "«مورتوغا»: دقيق يطهى بالزبدة مع البيض. «كافوت»: قمح محمص مطحون، حلو ومشبع.",
+       "في إسطنبول أماكن كثيرة لفطور وان، فتجربه بلا سفر إلى الشرق."
+      ]
+     },
+     {
+      "h": "أسماء الأطباق",
+      "p": [
+       "أشر واسأل: «بو ني؟» أي ما هذا؟"
+      ],
+      "ul": [
+       "«بال كايماك»: عسل مع قشطة كثيفة. ابدأ به.",
+       "«بياز بينير»: جبن أبيض. «كاشار»: جبن أصفر.",
+       "«سجقلي يومورطا»: بيض مع نقانق البقر المتبلة.",
+       "«سيميت»: حلقة خبز بالسمسم. «بيشي»: عجين مقلي.",
+       "«تاهين بيكميز»: طحينة مع دبس العنب، تخلطان معا."
+      ]
+     },
+     {
+      "h": "كيف تطلب",
+      "p": [
+       "في معظم القوائم نوعان."
+      ],
+      "ul": [
+       "«سيربمي كهفالتي»: المائدة الكاملة، لشخصين على الأقل عادة. السعر للشخص الواحد، فتحقق منه أولا.",
+       "«كهفالتي تاباغي»: طبق واحد فيه قليل من كل شيء. يكفي شخصا.",
+       "اسأل هل الشاي مشمول: «تشاي داهيل مي؟».",
+       "تزدحم الأماكن في نهاية الأسبوع بين 10 و13. اذهب أبكر أو في يوم عمل."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "المينيمين",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 15,
+      "intro": "بيض في الطماطم والفلفل، يؤكل من المقلاة بالخبز.",
+      "ingredients": [
+       "3 ملاعق كبيرة من زيت الزيتون أو الزبدة",
+       "حبتا فلفل أخضر طويل، مقطعتان",
+       "بصلة صغيرة مفرومة، إن كنت من أنصارها",
+       "4 حبات طماطم ناضجة، مقشرة ومقطعة",
+       "4 بيضات",
+       "نصف ملعقة صغيرة من الملح وفلفل أسود ورقائق فلفل أحمر",
+       "50 غراما من الجبن الأبيض، اختياري",
+       "خبز طازج"
+      ],
+      "steps": [
+       "لين البصل والفلفل في الزيت على نار متوسطة 5 دقائق.",
+       "أضف الطماطم والملح واطهها من 7 إلى 8 دقائق حتى يذهب معظم الماء.",
+       "اكسر البيض. انتظر 30 ثانية ثم حرك ببطء مرتين أو ثلاثا ليبقى الأبيض والأصفر ظاهرين.",
+       "اطهه على نار هادئة من دقيقتين إلى 3 دقائق حتى يتماسك البيض.",
+       "أضف الفلفل والرقائق والجبن. قدمه في المقلاة."
+      ],
+      "tip": "في الشتاء استعمل طماطم معلبة جيدة، فالطازجة المائية تعطي مينيمين خفيفا."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "بالبصل أم بدونه؟",
+      "a": "هو جدال وطني. كلاهما صحيح، والمطاعم تسأل: «سوانلي مي، سوانسيز مي؟»."
+     },
+     {
+      "q": "هل هو حلال وبلا خنزير؟",
+      "a": "في تركيا نعم في العادة. السجق والسلامي من البقر أو الدجاج."
+     }
+    ],
+    "name": "الفطور التركي",
+    "title": "الفطور التركي: ماذا على المائدة؟ مع وصفة المينيمين",
+    "description": "ماذا يأتي مع الفطور التركي، ولماذا «وان» عاصمته، وكيف تطلب لشخصين بلا هدر، وأسماء الأطباق، ووصفة المينيمين بالبيض والطماطم."
+   },
+   "fr": {
+    "intro": [
+     "En Turquie, le petit déjeuner est une table pleine de petites assiettes : fromages, olives, tomate, concombre, miel, confitures, œufs, pain frais, et du thé sans fin. Le week-end, il peut durer toute la matinée.",
+     "Le mot kahvaltı veut dire avant le café. Le café vient à la fin."
+    ],
+    "facts": [
+     [
+      "Sur la table",
+      "Fromage, olives, légumes, miel et crème, confitures, œufs, pain"
+     ],
+     [
+      "Boisson",
+      "Thé noir en petits verres, resservi sans cesse"
+     ],
+     [
+      "Meilleure ville",
+      "Van, à l'extrême est"
+     ],
+     [
+      "Quand",
+      "Chaque jour à la maison, long et lent le dimanche"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Van, capitale du petit déjeuner",
+      "p": [
+       "À Van, toute une rue, Kahvaltıcılar Çarşısı, ne sert que le petit déjeuner et ouvre avant l'aube."
+      ],
+      "ul": [
+       "En juin 2014, 51 793 personnes ont déjeuné ensemble devant la citadelle de Van, un record Guinness.",
+       "Otlu peynir : fromage aux herbes sauvages de montagne. La fierté de la ville.",
+       "Murtuğa : farine cuite au beurre avec de l'œuf. Kavut : blé grillé et moulu, sucré et nourrissant.",
+       "Istanbul compte beaucoup de salles à la mode de Van : on peut goûter sans aller à l'est."
+      ]
+     },
+     {
+      "h": "Le nom des assiettes",
+      "p": [
+       "Montrez et demandez : Bu ne ? Qu'est-ce que c'est ?"
+      ],
+      "ul": [
+       "Bal kaymak : miel et crème très épaisse. Commencez par là.",
+       "Beyaz peynir : fromage blanc salé. Kaşar : fromage jaune.",
+       "Sucuklu yumurta : œufs au saucisson de bœuf épicé.",
+       "Simit : anneau de pain au sésame. Pişi : pâte frite.",
+       "Tahin pekmez : crème de sésame et sirop de raisin, à mélanger."
+      ]
+     },
+     {
+      "h": "Comment commander",
+      "p": [
+       "La plupart des cartes en proposent deux sortes."
+      ],
+      "ul": [
+       "Serpme kahvaltı : la grande table, en général pour deux au moins. Le prix est par personne : vérifiez avant.",
+       "Kahvaltı tabağı : une assiette avec un peu de tout. Assez pour un.",
+       "Demandez si le thé est compris : Çay dahil mi ?",
+       "Le week-end, c'est plein entre 10 h et 13 h. Venez plus tôt ou en semaine."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Menemen",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 15,
+      "intro": "Des œufs à la tomate et au poivron, mangés dans la poêle avec du pain.",
+      "ingredients": [
+       "3 c. à soupe d'huile d'olive ou de beurre",
+       "2 longs poivrons verts, émincés",
+       "1 petit oignon haché, si vous êtes de ce camp",
+       "4 tomates mûres, pelées et coupées",
+       "4 œufs",
+       "1/2 c. à café de sel, poivre noir et piment en flocons",
+       "50 g de fromage blanc salé, facultatif",
+       "Pain frais"
+      ],
+      "steps": [
+       "Faites fondre l'oignon et les poivrons dans l'huile à feu moyen 5 minutes.",
+       "Ajoutez les tomates et le sel et cuisez 7 à 8 minutes, jusqu'à ce que presque toute l'eau soit partie.",
+       "Cassez les œufs. Attendez 30 secondes, puis remuez doucement deux ou trois fois, pour voir encore le blanc et le jaune.",
+       "Cuisez à feu doux 2 à 3 minutes, jusqu'à ce que les œufs soient pris.",
+       "Ajoutez poivre, piment et fromage. Servez dans la poêle."
+      ],
+      "tip": "En hiver, prenez de bonnes tomates en boîte. Des tomates fraîches trop aqueuses donnent un menemen liquide."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Avec ou sans oignon ?",
+      "a": "C'est une dispute nationale. Les deux sont justes, et les restaurants demandent : Soğanlı mı, soğansız mı ?"
+     },
+     {
+      "q": "Est-ce halal et sans porc ?",
+      "a": "En Turquie, en règle générale, oui. Sucuk et salami sont au bœuf ou au poulet."
+     }
+    ],
+    "name": "Petit déjeuner turc",
+    "title": "Petit déjeuner turc : ce qu'il contient, et le menemen",
+    "description": "Ce qui compose un petit déjeuner turc, pourquoi Van en est la capitale, commander à deux sans gaspiller, le nom des assiettes, et le menemen."
+   },
+   "es": {
+    "intro": [
+     "El desayuno en Turquía es una mesa llena de platitos: quesos, aceitunas, tomate, pepino, miel, mermeladas, huevos, pan recién hecho y té que no se acaba. El fin de semana puede durar toda la mañana.",
+     "La palabra kahvaltı quiere decir antes del café. El café llega al final."
+    ],
+    "facts": [
+     [
+      "En la mesa",
+      "Queso, aceitunas, verduras, miel y nata, mermeladas, huevos, pan"
+     ],
+     [
+      "Para beber",
+      "Té negro en vasitos, que se rellenan una y otra vez"
+     ],
+     [
+      "La mejor ciudad",
+      "Van, en el extremo este"
+     ],
+     [
+      "Cuándo",
+      "A diario en casa, largo y tranquilo el domingo"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Van, la capital del desayuno",
+      "p": [
+       "En Van hay una calle entera, Kahvaltıcılar Çarşısı, que solo sirve desayunos y abre antes del amanecer."
+      ],
+      "ul": [
+       "En junio de 2014 desayunaron juntas 51.793 personas delante de la fortaleza de Van, un récord Guinness.",
+       "Otlu peynir: queso con hierbas silvestres de montaña. Es el orgullo de la ciudad.",
+       "Murtuğa: harina cocinada en mantequilla con huevo. Kavut: trigo tostado y molido, dulce y contundente.",
+       "En Estambul hay muchos locales de desayuno de Van, así que puedes probarlo sin ir al este."
+      ]
+     },
+     {
+      "h": "Cómo se llama cada plato",
+      "p": [
+       "Señala y pregunta: Bu ne? ¿Qué es esto?"
+      ],
+      "ul": [
+       "Bal kaymak: miel con una nata muy espesa. Empieza por aquí.",
+       "Beyaz peynir: queso blanco. Kaşar: queso amarillo.",
+       "Sucuklu yumurta: huevos con embutido de ternera especiado.",
+       "Simit: rosca de pan con sésamo. Pişi: masa frita.",
+       "Tahin pekmez: crema de sésamo con sirope de uva, mezclados."
+      ]
+     },
+     {
+      "h": "Cómo pedir",
+      "p": [
+       "En casi todas las cartas hay dos tipos."
+      ],
+      "ul": [
+       "Serpme kahvaltı: la mesa completa, normalmente para dos como mínimo. El precio es por persona, míralo antes.",
+       "Kahvaltı tabağı: un plato con un poco de todo. Basta para uno.",
+       "Pregunta si el té está incluido: Çay dahil mi?",
+       "El fin de semana se llena entre las 10 y las 13. Ve antes o entre semana."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Menemen",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 15,
+      "intro": "Huevos con tomate y pimiento, que se comen de la sartén con pan.",
+      "ingredients": [
+       "3 cucharadas de aceite de oliva o mantequilla",
+       "2 pimientos verdes largos, en tiras",
+       "1 cebolla pequeña picada, si eres de ese bando",
+       "4 tomates maduros, pelados y troceados",
+       "4 huevos",
+       "1/2 cucharadita de sal, pimienta negra y copos de pimiento picante",
+       "50 g de queso blanco, opcional",
+       "Pan recién hecho"
+      ],
+      "steps": [
+       "Pocha la cebolla y los pimientos en el aceite a fuego medio 5 minutos.",
+       "Añade el tomate y la sal y cocina de 7 a 8 minutos, hasta que se vaya casi toda el agua.",
+       "Casca los huevos. Espera 30 segundos y remueve despacio dos o tres veces, para que se sigan viendo la clara y la yema.",
+       "Cocina a fuego suave de 2 a 3 minutos, hasta que cuajen.",
+       "Añade la pimienta, los copos y el queso. Sirve en la sartén."
+      ],
+      "tip": "En invierno usa buen tomate en conserva. El fresco con mucha agua deja un menemen líquido."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Con cebolla o sin cebolla?",
+      "a": "Es una discusión nacional. Las dos valen, y en los restaurantes preguntan: Soğanlı mı, soğansız mı?"
+     },
+     {
+      "q": "¿Es halal y sin cerdo?",
+      "a": "En Turquía, por regla general, sí. El sucuk y el salami son de ternera o pollo."
+     }
+    ],
+    "name": "Desayuno turco",
+    "title": "Desayuno turco: qué hay en la mesa, y menemen",
+    "description": "Qué lleva un desayuno turco, por qué Van es su capital, cómo pedir para dos sin que sobre, cómo se llama cada plato y una receta de menemen."
+   },
+   "de": {
+    "intro": [
+     "Frühstück in der Türkei ist ein Tisch voller kleiner Teller: Käse, Oliven, Tomate, Gurke, Honig, Marmelade, Eier, frisches Brot und Tee ohne Ende. Am Wochenende kann es den ganzen Vormittag dauern.",
+     "Das Wort Kahvaltı heißt: vor dem Kaffee. Der Kaffee kommt zum Schluss."
+    ],
+    "facts": [
+     [
+      "Auf dem Tisch",
+      "Käse, Oliven, Gemüse, Honig und Rahm, Marmeladen, Eier, Brot"
+     ],
+     [
+      "Getränk",
+      "Schwarzer Tee in kleinen Gläsern, immer wieder nachgefüllt"
+     ],
+     [
+      "Beste Stadt",
+      "Van, ganz im Osten"
+     ],
+     [
+      "Wann",
+      "Zu Hause täglich, am Sonntag lang und gemütlich"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Van, die Hauptstadt des Frühstücks",
+      "p": [
+       "In Van gibt es in einer ganzen Straße, Kahvaltıcılar Çarşısı, nur Frühstück. Sie öffnet vor Sonnenaufgang."
+      ],
+      "ul": [
+       "Im Juni 2014 frühstückten 51.793 Menschen gemeinsam vor der Festung Van, ein Guinness-Rekord.",
+       "Otlu peynir: Käse mit wilden Bergkräutern. Er ist der Stolz der Stadt.",
+       "Murtuğa: in Butter geröstetes Mehl mit Ei. Kavut: gerösteter, gemahlener Weizen, süß und sättigend.",
+       "In Istanbul gibt es viele Van-Frühstückslokale. Du musst also nicht in den Osten fliegen."
+      ]
+     },
+     {
+      "h": "Wie die Teller heißen",
+      "p": [
+       "Zeig darauf und frag: Bu ne? Was ist das?"
+      ],
+      "ul": [
+       "Bal kaymak: Honig mit dickem Rahm. Fang damit an.",
+       "Beyaz peynir: weißer Käse. Kaşar: gelber Käse.",
+       "Sucuklu yumurta: Eier mit würziger Rindswurst.",
+       "Simit: Sesamring. Pişi: frittierter Teig.",
+       "Tahin pekmez: Sesampaste mit Traubensirup, verrührt."
+      ]
+     },
+     {
+      "h": "So bestellst du",
+      "p": [
+       "Auf den meisten Karten stehen zwei Arten."
+      ],
+      "ul": [
+       "Serpme kahvaltı: die volle Tafel, meist ab zwei Personen. Der Preis gilt pro Person, also vorher nachsehen.",
+       "Kahvaltı tabağı: ein Teller mit von allem etwas. Reicht für einen.",
+       "Frag, ob der Tee dabei ist: Çay dahil mi?",
+       "Am Wochenende ist es zwischen 10 und 13 Uhr voll. Komm früher oder unter der Woche."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Menemen",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 15,
+      "intro": "Eier in Tomate und Paprika, mit Brot aus der Pfanne gegessen.",
+      "ingredients": [
+       "3 EL Olivenöl oder Butter",
+       "2 lange grüne Paprika, in Streifen",
+       "1 kleine Zwiebel, gehackt, falls du auf dieser Seite stehst",
+       "4 reife Tomaten, gehäutet und gehackt",
+       "4 Eier",
+       "1/2 TL Salz, schwarzer Pfeffer und Paprikaflocken",
+       "50 g weißer Käse, nach Wunsch",
+       "Frisches Brot"
+      ],
+      "steps": [
+       "Zwiebel und Paprika im Öl bei mittlerer Hitze 5 Minuten weich dünsten.",
+       "Tomaten und Salz zugeben und 7 bis 8 Minuten kochen, bis das meiste Wasser weg ist.",
+       "Die Eier hineinschlagen. 30 Sekunden warten, dann zwei- oder dreimal langsam rühren, sodass Weiß und Gelb zu sehen bleiben.",
+       "Bei kleiner Hitze 2 bis 3 Minuten garen, bis die Eier gestockt sind.",
+       "Pfeffer, Flocken und Käse zugeben. In der Pfanne servieren."
+      ],
+      "tip": "Nimm im Winter gute Dosentomaten. Wässrige frische ergeben dünnes Menemen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Mit oder ohne Zwiebel?",
+      "a": "Das ist ein nationaler Streit. Beides stimmt, und Restaurants fragen: Soğanlı mı, soğansız mı?"
+     },
+     {
+      "q": "Ist es halal und ohne Schwein?",
+      "a": "In der Türkei in der Regel ja. Sucuk und Salami sind aus Rind oder Huhn."
+     }
+    ],
+    "name": "Türkisches Frühstück",
+    "title": "Türkisches Frühstück: was auf den Tisch kommt, Menemen",
+    "description": "Was zu einem türkischen Frühstück gehört, warum Van seine Hauptstadt ist, richtig bestellen zu zweit, wie die Teller heißen, und Menemen."
+   }
+  }
+ },
+ "turkish-baklava": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "Maksym Kozlenko",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg",
+   "alt": {
+    "en": "Three pieces of Turkish baklava with ground pistachio on a white plate",
+    "ar": "ثلاث قطع من البقلاوة التركية بالفستق المطحون على طبق أبيض",
+    "fr": "Trois morceaux de baklava turc à la pistache moulue sur une assiette blanche",
+    "es": "Tres piezas de baklava turca con pistacho molido en un plato blanco",
+    "de": "Drei Stück türkisches Baklava mit gemahlenen Pistazien auf weißem Teller"
+   }
+  },
+  "sources": [
+   {
+    "name": "Antep baklavası: the product specification",
+    "url": "https://assets.publishing.service.gov.uk/media/6655d631d470e3279dd332c5/Antep_Baklavasi.pdf"
+   },
+   {
+    "name": "EU Delegation to Türkiye: Gaziantep products",
+    "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/taste-heritage-gazianteps-iconic-tastes-secure-eu-protection_en"
+   },
+   {
+    "name": "Anadolu Agency: how to judge baklava",
+    "url": "https://aa.com.tr/en/turkey/baklava-the-favorite-pastry-for-turkish-feasts/499203"
+   },
+   {
+    "name": "NPR: Gaziantep and its baklava",
+    "url": "https://www.npr.org/2025/06/07/nx-s1-5421290/turkey-gaziantep-baklava"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Baklava is sheets of dough as thin as paper, with butter and nuts between them, baked until golden and soaked in syrup. Many countries make it. In Turkey its capital is Gaziantep, known as Antep.",
+     "In 2013 Antep baklavası became the first Turkish product with a protected name in the European Union."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Filo dough, clarified butter, pistachio or walnut, sugar syrup"
+     ],
+     [
+      "Where",
+      "Gaziantep, in the south-east"
+     ],
+     [
+      "When",
+      "Holidays, weddings, visits, all year"
+     ],
+     [
+      "Keeps",
+      "About a week at room temperature, never in the fridge"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "What the protected recipe says",
+      "p": [
+       "The rules of Antep are short and strict."
+      ],
+      "ul": [
+       "Only Antep pistachio. The best is picked early, in August, and is very green.",
+       "Pure butter, with no water or salt.",
+       "The syrup is made with sugar. Honey and glucose are not allowed.",
+       "The fresh kind also has a thin layer of semolina cream. The dry kind does not, so it travels better."
+      ]
+     },
+     {
+      "h": "Five signs of a good piece",
+      "p": [
+       "Use your eyes and ears before your teeth."
+      ],
+      "ul": [
+       "The top is golden yellow and shines.",
+       "It crackles when the fork goes in.",
+       "The layers stand apart. They do not form a paste.",
+       "The bottom is moist, with no pool of syrup on the plate.",
+       "After one piece you taste butter and pistachio, not only sugar."
+      ]
+     },
+     {
+      "h": "Kinds to order by name",
+      "p": [
+       "In the shop you buy by weight. Say how many grams, or ask for a mixed plate: Karışık."
+      ],
+      "ul": [
+       "Havuç dilimi: a long triangle like a slice of carrot, eaten with ice cream.",
+       "Şöbiyet: a small parcel with cream and pistachio.",
+       "Dolama: a bright green roll, nearly all pistachio.",
+       "Cevizli: with walnut, common in the north and cheaper.",
+       "Soğuk baklava: cold, with milk and cocoa. It is a recent fashion."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Baklava with bought filo",
+      "serves": 12,
+      "prep_min": 45,
+      "cook_min": 50,
+      "intro": "About 24 pieces, in a 20 by 30 cm tin.",
+      "ingredients": [
+       "400 g filo sheets, at room temperature",
+       "300 g unsalted pistachios or walnuts, ground coarsely",
+       "220 g butter",
+       "400 g sugar",
+       "300 ml water",
+       "1 tbsp lemon juice"
+      ],
+      "steps": [
+       "Melt the butter slowly, take off the foam and pour off the clear part. Leave the white solids behind.",
+       "Cut the sheets to the size of the tin. Keep them under a damp cloth.",
+       "Butter the tin. Lay in half of the sheets one by one, brushing each with butter.",
+       "Spread the nuts in an even layer. Cover with the other sheets, buttering each one.",
+       "Cut into squares or diamonds right to the bottom, before baking. Pour over the rest of the butter.",
+       "Bake at 170 °C for 45 to 50 minutes, until golden all over.",
+       "Meanwhile boil the sugar and the water for 8 minutes, add the lemon and boil for 1 minute more. Let it cool until warm. Pour it over the hot baklava and leave it for at least 4 hours."
+      ],
+      "tip": "Pour the syrup slowly, also into the cuts. You should hear it hiss."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is baklava Turkish or Greek?",
+      "a": "Both claim it, and so do others. Only the kind from Gaziantep has the European protection."
+     },
+     {
+      "q": "Can I take it on a plane?",
+      "a": "Usually, as food in a closed box. Ask for dry baklava, kuru baklava, and check the customs rules of your country."
+     }
+    ],
+    "name": "Turkish baklava",
+    "title": "Turkish baklava: how to spot a good one, and a recipe",
+    "description": "What makes baklava from Gaziantep special, five signs of a good piece, the kinds to order by name, how to carry it home, and a recipe with bought filo."
+   },
+   "ar": {
+    "intro": [
+     "البقلاوة رقائق عجين رقيقة مثل الورق، بينها زبدة ومكسرات، تخبز حتى تصير ذهبية وتسقى بالقطر. تصنعها بلدان كثيرة، وعاصمتها في تركيا غازي عنتاب.",
+     "وفي سنة 2013 صارت «عنتاب بقلاواسي» أول منتج تركي يحمل اسما محميا في الاتحاد الأوروبي."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "رقائق عجين وسمن وفستق أو جوز وقطر السكر"
+     ],
+     [
+      "موطنها",
+      "غازي عنتاب في الجنوب الشرقي"
+     ],
+     [
+      "وقتها",
+      "الأعياد والأعراس والزيارات، وطوال السنة"
+     ],
+     [
+      "الحفظ",
+      "نحو أسبوع بحرارة الغرفة، لا في الثلاجة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "ماذا تقول الوصفة المحمية",
+      "p": [
+       "قواعد عنتاب قصيرة وصارمة."
+      ],
+      "ul": [
+       "فستق عنتاب فقط. أفضله ما يقطف مبكرا في أغسطس ويكون شديد الخضرة.",
+       "زبدة صافية بلا ماء ولا ملح.",
+       "القطر من السكر. لا يسمح بالعسل ولا بالغلوكوز.",
+       "في النوع الطازج طبقة رقيقة من كريمة السميد. أما الجاف فبلا كريمة، لذلك يتحمل السفر."
+      ]
+     },
+     {
+      "h": "خمس علامات للقطعة الجيدة",
+      "p": [
+       "استعمل عينيك وأذنيك قبل أسنانك."
+      ],
+      "ul": [
+       "وجهها أصفر ذهبي ولامع.",
+       "تسمع قرمشة حين تدخل الشوكة.",
+       "الطبقات منفصلة وليست عجينة واحدة.",
+       "قاعها رطب بلا بركة قطر في الطبق.",
+       "بعد قطعة واحدة تذوق الزبدة والفستق، لا السكر وحده."
+      ]
+     },
+     {
+      "h": "أنواع تطلبها بأسمائها",
+      "p": [
+       "تشتري في المحل بالوزن. قل كم غراما، أو اطلب تشكيلة: «كاريشيك»."
+      ],
+      "ul": [
+       "«هافوتش ديليمي»: مثلث طويل يشبه شريحة الجزر، يؤكل مع المثلجات.",
+       "«شوبيات»: لفافة صغيرة بالكريمة والفستق.",
+       "«دولاما»: لفة خضراء زاهية، تكاد تكون كلها فستقا.",
+       "«جيفيزلي»: بالجوز، شائعة في الشمال وأرخص.",
+       "«سووك بقلاوة»: باردة بالحليب والكاكاو. موضة حديثة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "بقلاوة بعجين جاهز",
+      "serves": 12,
+      "prep_min": 45,
+      "cook_min": 50,
+      "intro": "نحو 24 قطعة، في صينية 20 في 30 سنتيمترا.",
+      "ingredients": [
+       "400 غرام من رقائق الفيلو بحرارة الغرفة",
+       "300 غرام من الفستق أو الجوز غير المملح، مطحون خشنا",
+       "220 غراما من الزبدة",
+       "400 غرام من السكر",
+       "300 مل من الماء",
+       "ملعقة كبيرة من عصير الليمون"
+      ],
+      "steps": [
+       "أذب الزبدة ببطء وأزل الرغوة وصب الجزء الصافي. اترك الرواسب البيضاء.",
+       "قص الرقائق على قياس الصينية. أبقها تحت قماش رطب.",
+       "ادهن الصينية. ضع نصف الرقائق واحدة واحدة مع دهن كل منها بالزبدة.",
+       "افرد المكسرات طبقة متساوية. غطها بباقي الرقائق مع دهن كل منها.",
+       "قطعها مربعات أو معينات حتى القاع قبل الخبز. صب فوقها باقي الزبدة.",
+       "اخبزها على 170 درجة من 45 إلى 50 دقيقة حتى تصير كلها ذهبية.",
+       "في الوقت نفسه اغل السكر والماء 8 دقائق، وأضف الليمون واغله دقيقة أخرى. اتركه حتى يصير دافئا. صبه على البقلاوة الساخنة واتركها 4 ساعات على الأقل."
+      ],
+      "tip": "صب القطر ببطء، وفي الشقوق أيضا. يجب أن تسمع أزيزه."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل البقلاوة تركية أم يونانية؟",
+      "a": "ينسبها الاثنان إليهما، ومعهما بلدان أخرى. أما الحماية الأوروبية فهي لبقلاوة غازي عنتاب وحدها."
+     },
+     {
+      "q": "هل أحملها في الطائرة؟",
+      "a": "عادة نعم، طعاما في علبة مغلقة. اطلب «كورو بقلاوة» الجافة، وتحقق من قواعد الجمارك في بلدك."
+     }
+    ],
+    "name": "البقلاوة التركية",
+    "title": "البقلاوة التركية: كيف تعرف الجيدة؟ مع الوصفة",
+    "description": "ما يميز بقلاوة غازي عنتاب، وخمس علامات للقطعة الجيدة، وأنواعها بأسمائها، وكيف تحملها معك إلى البيت، ووصفة بعجين جاهز."
+   },
+   "fr": {
+    "intro": [
+     "Le baklava, ce sont des feuilles de pâte fines comme du papier, avec du beurre et des fruits secs entre elles, dorées au four puis imbibées de sirop. Beaucoup de pays en font. En Turquie, sa capitale est Gaziantep, dite Antep.",
+     "En 2013, l'Antep baklavası est devenu le premier produit turc au nom protégé dans l'Union européenne."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pâte filo, beurre clarifié, pistache ou noix, sirop de sucre"
+     ],
+     [
+      "Où",
+      "Gaziantep, au sud-est"
+     ],
+     [
+      "Quand",
+      "Fêtes, mariages, visites, toute l'année"
+     ],
+     [
+      "Conservation",
+      "Environ une semaine à température ambiante, jamais au réfrigérateur"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ce que dit la recette protégée",
+      "p": [
+       "Les règles d'Antep sont courtes et strictes."
+      ],
+      "ul": [
+       "Uniquement la pistache d'Antep. La meilleure est cueillie tôt, en août, et très verte.",
+       "Du beurre pur, sans eau ni sel.",
+       "Le sirop est au sucre. Miel et glucose sont interdits.",
+       "La version fraîche a aussi une fine couche de crème de semoule. La sèche n'en a pas, donc elle voyage mieux."
+      ]
+     },
+     {
+      "h": "Cinq signes d'un bon morceau",
+      "p": [
+       "Servez-vous des yeux et des oreilles avant les dents."
+      ],
+      "ul": [
+       "Le dessus est jaune doré et brillant.",
+       "Il craque quand la fourchette entre.",
+       "Les couches se détachent. Elles ne forment pas une pâte.",
+       "Le dessous est humide, sans flaque de sirop dans l'assiette.",
+       "Après un morceau, on sent le beurre et la pistache, pas seulement le sucre."
+      ]
+     },
+     {
+      "h": "Les sortes par leur nom",
+      "p": [
+       "En boutique, on achète au poids. Dites combien de grammes, ou demandez un assortiment : Karışık."
+      ],
+      "ul": [
+       "Havuç dilimi : un long triangle, comme une tranche de carotte, servi avec de la glace.",
+       "Şöbiyet : un petit paquet à la crème et à la pistache.",
+       "Dolama : un rouleau vert vif, presque tout en pistache.",
+       "Cevizli : aux noix, courant dans le nord et moins cher.",
+       "Soğuk baklava : froid, au lait et au cacao. Une mode récente."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Baklava avec de la filo du commerce",
+      "serves": 12,
+      "prep_min": 45,
+      "cook_min": 50,
+      "intro": "Environ 24 morceaux, dans un moule de 20 x 30 cm.",
+      "ingredients": [
+       "400 g de feuilles de filo, à température ambiante",
+       "300 g de pistaches ou de noix non salées, concassées",
+       "220 g de beurre",
+       "400 g de sucre",
+       "300 ml d'eau",
+       "1 c. à soupe de jus de citron"
+      ],
+      "steps": [
+       "Faites fondre le beurre doucement, retirez l'écume et versez la partie claire. Laissez le dépôt blanc.",
+       "Coupez les feuilles à la taille du moule. Gardez-les sous un torchon humide.",
+       "Beurrez le moule. Posez la moitié des feuilles une à une, en beurrant chacune.",
+       "Étalez les fruits secs en couche égale. Couvrez avec les autres feuilles, toutes beurrées.",
+       "Coupez en carrés ou en losanges jusqu'au fond, avant la cuisson. Versez le reste du beurre.",
+       "Cuisez à 170 °C pendant 45 à 50 minutes, jusqu'à ce que tout soit doré.",
+       "Pendant ce temps, faites bouillir le sucre et l'eau 8 minutes, ajoutez le citron et laissez encore 1 minute. Laissez tiédir. Versez sur le baklava brûlant et attendez au moins 4 heures."
+      ],
+      "tip": "Versez le sirop lentement, aussi dans les fentes. On doit l'entendre grésiller."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Le baklava est-il turc ou grec ?",
+      "a": "Les deux le revendiquent, et d'autres encore. Seul celui de Gaziantep a la protection européenne."
+     },
+     {
+      "q": "Peut-on le prendre en avion ?",
+      "a": "En général oui, comme aliment dans une boîte fermée. Demandez du baklava sec, kuru baklava, et vérifiez les règles de douane de votre pays."
+     }
+    ],
+    "name": "Baklava turc",
+    "title": "Baklava turc : reconnaître un bon, et la recette",
+    "description": "Ce qui distingue le baklava de Gaziantep, cinq signes d'un bon morceau, les sortes à commander par leur nom, comment le rapporter, et une recette."
+   },
+   "es": {
+    "intro": [
+     "La baklava son láminas de masa finas como el papel, con mantequilla y frutos secos entre ellas, horneadas hasta que se doran y bañadas en almíbar. La hacen muchos países. En Turquía, su capital es Gaziantep, conocida como Antep.",
+     "En 2013 la Antep baklavası fue el primer producto turco con nombre protegido en la Unión Europea."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Masa filo, mantequilla clarificada, pistacho o nuez, almíbar"
+     ],
+     [
+      "De dónde es",
+      "Gaziantep, en el sureste"
+     ],
+     [
+      "Cuándo",
+      "Fiestas, bodas, visitas y todo el año"
+     ],
+     [
+      "Conservación",
+      "Una semana, más o menos, a temperatura ambiente, nunca en la nevera"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qué dice la receta protegida",
+      "p": [
+       "Las reglas de Antep son cortas y estrictas."
+      ],
+      "ul": [
+       "Solo pistacho de Antep. El mejor se recoge pronto, en agosto, y es muy verde.",
+       "Mantequilla pura, sin agua ni sal.",
+       "El almíbar es de azúcar. No se permiten la miel ni la glucosa.",
+       "La fresca lleva además una capa fina de crema de sémola. La seca no, y por eso viaja mejor."
+      ]
+     },
+     {
+      "h": "Cinco señales de una buena pieza",
+      "p": [
+       "Usa los ojos y los oídos antes que los dientes."
+      ],
+      "ul": [
+       "Por encima es de un amarillo dorado y brilla.",
+       "Cruje cuando entra el tenedor.",
+       "Las capas están separadas. No forman una pasta.",
+       "La base está húmeda, sin charco de almíbar en el plato.",
+       "Después de una pieza sabes a mantequilla y pistacho, no solo a azúcar."
+      ]
+     },
+     {
+      "h": "Tipos por su nombre",
+      "p": [
+       "En la tienda se compra al peso. Di cuántos gramos o pide un surtido: Karışık."
+      ],
+      "ul": [
+       "Havuç dilimi: un triángulo largo, como un trozo de zanahoria, que se come con helado.",
+       "Şöbiyet: un paquetito con crema y pistacho.",
+       "Dolama: un rollo verde intenso, casi todo pistacho.",
+       "Cevizli: de nuez, habitual en el norte y más barata.",
+       "Soğuk baklava: fría, con leche y cacao. Es una moda reciente."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Baklava con filo comprada",
+      "serves": 12,
+      "prep_min": 45,
+      "cook_min": 50,
+      "intro": "Unas 24 piezas, en un molde de 20 x 30 cm.",
+      "ingredients": [
+       "400 g de láminas de masa filo, a temperatura ambiente",
+       "300 g de pistachos o nueces sin sal, molidos gruesos",
+       "220 g de mantequilla",
+       "400 g de azúcar",
+       "300 ml de agua",
+       "1 cucharada de zumo de limón"
+      ],
+      "steps": [
+       "Derrite la mantequilla despacio, quita la espuma y aprovecha la parte clara. Deja el poso blanco.",
+       "Corta las láminas al tamaño del molde. Tenlas bajo un paño húmedo.",
+       "Unta el molde. Pon la mitad de las láminas una a una, con mantequilla en cada una.",
+       "Reparte los frutos secos en una capa igual. Cubre con las otras láminas, también untadas.",
+       "Corta en cuadrados o rombos hasta el fondo, antes de hornear. Echa por encima el resto de la mantequilla.",
+       "Hornea a 170 °C de 45 a 50 minutos, hasta que se dore entera.",
+       "Mientras tanto, hierve el azúcar y el agua 8 minutos, añade el limón y deja 1 minuto más. Espera a que esté templado. Échalo sobre la baklava caliente y deja pasar 4 horas como mínimo."
+      ],
+      "tip": "Echa el almíbar despacio, también en los cortes. Tienes que oírlo chisporrotear."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿La baklava es turca o griega?",
+      "a": "La reclaman las dos, y otros países también. La protección europea es solo para la de Gaziantep."
+     },
+     {
+      "q": "¿Se puede llevar en el avión?",
+      "a": "Normalmente sí, como comida en una caja cerrada. Pide baklava seca, kuru baklava, y mira las normas de aduana de tu país."
+     }
+    ],
+    "name": "Baklava turca",
+    "title": "Baklava turca: cómo reconocer la buena, y receta",
+    "description": "Qué tiene de especial la baklava de Gaziantep, cinco señales de una buena pieza, los tipos por su nombre, cómo llevarla a casa y una receta."
+   },
+   "de": {
+    "intro": [
+     "Baklava besteht aus papierdünnen Teigblättern mit Butter und Nüssen dazwischen, goldgelb gebacken und mit Sirup getränkt. Viele Länder machen es. In der Türkei ist Gaziantep, kurz Antep, seine Hauptstadt.",
+     "2013 wurde Antep baklavası das erste türkische Erzeugnis mit geschütztem Namen in der Europäischen Union."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Filoteig, geklärte Butter, Pistazie oder Walnuss, Zuckersirup"
+     ],
+     [
+      "Wo",
+      "Gaziantep im Südosten"
+     ],
+     [
+      "Wann",
+      "Feste, Hochzeiten, Besuche, das ganze Jahr"
+     ],
+     [
+      "Haltbar",
+      "Etwa eine Woche bei Raumtemperatur, nie im Kühlschrank"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Was das geschützte Rezept sagt",
+      "p": [
+       "Die Regeln aus Antep sind kurz und streng."
+      ],
+      "ul": [
+       "Nur Pistazien aus Antep. Die besten werden früh im August gepflückt und sind sehr grün.",
+       "Reine Butter, ohne Wasser und Salz.",
+       "Der Sirup besteht aus Zucker. Honig und Glukose sind nicht erlaubt.",
+       "Die frische Art hat dazu eine dünne Schicht Grießcreme. Die trockene nicht, deshalb lässt sie sich besser mitnehmen."
+      ]
+     },
+     {
+      "h": "Fünf Zeichen für ein gutes Stück",
+      "p": [
+       "Nimm erst Augen und Ohren, dann die Zähne."
+      ],
+      "ul": [
+       "Die Oberseite ist goldgelb und glänzt.",
+       "Es knackt, wenn die Gabel hineingeht.",
+       "Die Schichten stehen für sich. Sie sind kein Brei.",
+       "Der Boden ist feucht, ohne Siruppfütze auf dem Teller.",
+       "Nach einem Stück schmeckst du Butter und Pistazie, nicht nur Zucker."
+      ]
+     },
+     {
+      "h": "Sorten beim Namen",
+      "p": [
+       "Im Laden kaufst du nach Gewicht. Sag, wie viel Gramm, oder bestell gemischt: Karışık."
+      ],
+      "ul": [
+       "Havuç dilimi: ein langes Dreieck wie ein Stück Karotte, mit Eis gegessen.",
+       "Şöbiyet: ein kleines Päckchen mit Creme und Pistazie.",
+       "Dolama: eine leuchtend grüne Rolle, fast nur Pistazie.",
+       "Cevizli: mit Walnuss, im Norden üblich und günstiger.",
+       "Soğuk baklava: kalt, mit Milch und Kakao. Eine neuere Mode."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Baklava mit gekauftem Filoteig",
+      "serves": 12,
+      "prep_min": 45,
+      "cook_min": 50,
+      "intro": "Etwa 24 Stück, in einer Form von 20 x 30 cm.",
+      "ingredients": [
+       "400 g Filoblätter, zimmerwarm",
+       "300 g ungesalzene Pistazien oder Walnüsse, grob gemahlen",
+       "220 g Butter",
+       "400 g Zucker",
+       "300 ml Wasser",
+       "1 EL Zitronensaft"
+      ],
+      "steps": [
+       "Die Butter langsam schmelzen, abschäumen und den klaren Teil abgießen. Den weißen Satz zurücklassen.",
+       "Die Blätter auf die Größe der Form schneiden. Unter einem feuchten Tuch aufbewahren.",
+       "Die Form buttern. Die Hälfte der Blätter einzeln einlegen und jedes mit Butter bestreichen.",
+       "Die Nüsse gleichmäßig verteilen. Mit den übrigen Blättern bedecken, jedes gebuttert.",
+       "Vor dem Backen bis zum Boden in Quadrate oder Rauten schneiden. Die restliche Butter darübergießen.",
+       "Bei 170 °C 45 bis 50 Minuten backen, bis alles goldgelb ist.",
+       "Inzwischen Zucker und Wasser 8 Minuten kochen, die Zitrone zugeben und noch 1 Minute kochen. Lauwarm abkühlen lassen. Über das heiße Baklava gießen und mindestens 4 Stunden ziehen lassen."
+      ],
+      "tip": "Gieß den Sirup langsam darüber, auch in die Schnitte. Es soll zischen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Baklava türkisch oder griechisch?",
+      "a": "Beide beanspruchen es, und andere auch. Den europäischen Schutz hat nur das aus Gaziantep."
+     },
+     {
+      "q": "Darf ich es im Flugzeug mitnehmen?",
+      "a": "Meistens ja, als Lebensmittel in geschlossener Schachtel. Frag nach trockenem Baklava, kuru baklava, und prüf die Zollregeln deines Landes."
+     }
+    ],
+    "name": "Türkisches Baklava",
+    "title": "Türkisches Baklava: gutes erkennen, mit Rezept",
+    "description": "Was Baklava aus Gaziantep besonders macht, fünf Zeichen für ein gutes Stück, die Sorten beim Namen, wie du es mitnimmst, und ein Rezept mit Filoteig."
+   }
+  }
+ },
+ "turkish-kunefe": {
+  "country": "turkey",
+  "checked": "2026-12-20",
+  "photo": {
+   "author": "Rain7105",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheese_Kanafeh.jpg",
+   "alt": {
+    "en": "Künefe on a metal plate, a fork pulling up strings of melted cheese",
+    "ar": "كنافة في طبق معدني وشوكة ترفع خيوط الجبن الذائب",
+    "fr": "Künefe dans une assiette en métal, une fourchette soulève des fils de fromage fondu",
+    "es": "Künefe en un plato de metal, un tenedor levanta hilos de queso fundido",
+    "de": "Künefe auf einem Metallteller, eine Gabel zieht Fäden aus geschmolzenem Käse"
+   }
+  },
+  "sources": [
+   {
+    "name": "Registration of Antakya künefesi",
+    "url": "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/6f9b78f0-2e94-44e1-b95c-bac2b611a3a3.pdf"
+   },
+   {
+    "name": "GZT: registered in the EU in 2023",
+    "url": "https://www.gzt.com/gundem/antakya-kunefesinin-sirri-ne-dunyanin-en-iyi-tatlisi-secilen-kunefenin-puf-noktasi-aciklandi-4251686"
+   },
+   {
+    "name": "Yemek.com: künefe in Hatay",
+    "url": "https://yemek.com/hatayda-en-iyi-kunefe-nerede-yenir/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Künefe is a dessert with cheese inside. Fine threads of dough are pressed around fresh unsalted cheese, fried in butter until crisp, and soaked in syrup. It is eaten very hot, while the cheese still pulls.",
+     "Its Turkish home is Antakya, in Hatay, close to Syria. The name Antakya künefesi has been protected in the European Union since 2023."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Kadayıf threads, fresh unsalted cheese, butter, syrup"
+     ],
+     [
+      "Where",
+      "Antakya, in Hatay province"
+     ],
+     [
+      "Serve",
+      "At once, for one or to share"
+     ],
+     [
+      "With",
+      "Pistachio, or kaymak, thick cream"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Why it works",
+      "p": [
+       "The registered recipe has four ingredients, and each has a job."
+      ],
+      "ul": [
+       "For 1 kg of threads: 750 g of cheese, 300 g of butter and 1 litre of syrup.",
+       "The cheese is fresh, has no salt, and melts into long strings.",
+       "It is made in a shallow metal tray and turned over once, so both sides brown.",
+       "The syrup goes on at the end. Too early, and the threads turn soft."
+      ]
+     },
+     {
+      "h": "Antakya and Nablus",
+      "p": [
+       "The dessert has relatives across the Levant, and they are not the same."
+      ],
+      "ul": [
+       "Künefe: thin threads, cheese in the middle, cooked to order in a small plate.",
+       "Knafeh from Nablus: brined Nabulsi cheese with the salt washed out, under an orange crust, in a big tray cut in squares.",
+       "In Egypt kunafa is often filled with cream or nuts, above all in Ramadan."
+      ]
+     },
+     {
+      "h": "How to order it",
+      "p": [
+       "It takes 10 to 15 minutes, because it is made for you. Order it before you finish the meal."
+      ],
+      "ul": [
+       "Bir künefe, iki çatal: one künefe, two forks. It is rich enough for two.",
+       "Fıstıklı: with pistachio. Kaymaklı: with cream. Dondurmalı: with ice cream.",
+       "Az şerbetli: with less syrup.",
+       "The earthquake of February 2023 destroyed much of old Antakya. Check the address before you go, because many shops have moved."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Künefe in a frying pan",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "For a pan of 22 to 24 cm.",
+      "ingredients": [
+       "250 g kadayıf threads, fresh or thawed",
+       "100 g butter, melted",
+       "200 g fresh unsalted cheese, or low-moisture mozzarella, grated",
+       "200 g sugar",
+       "180 ml water",
+       "1 tsp lemon juice",
+       "2 tbsp ground pistachio"
+      ],
+      "steps": [
+       "Boil the sugar and the water for 7 minutes, add the lemon and take it off the heat. Keep it warm.",
+       "Cut the threads into 2 cm pieces and rub them with the melted butter until all are coated.",
+       "Press half of them firmly into the pan. Spread the cheese, leaving 1 cm free at the edge. Cover with the rest and press again with a plate.",
+       "Cook over medium-low heat for 7 to 8 minutes, turning the pan so that it browns evenly. Lift the edge to check.",
+       "Put a plate on top, turn it over, slide it back and cook the other side for 6 to 7 minutes.",
+       "Pour the warm syrup over it slowly, sprinkle with pistachio and serve at once."
+      ],
+      "tip": "If your cheese is salty, slice it and soak it in cold water for 4 hours, changing the water three times."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I heat it again?",
+      "a": "Yes, in a dry pan over low heat for a few minutes. The microwave makes it soft."
+     },
+     {
+      "q": "Where do I find kadayıf?",
+      "a": "In Turkish and Arab shops, in the fridge or freezer. Ask for kadayıf or kataifi."
+     }
+    ],
+    "name": "Künefe",
+    "title": "Künefe: the hot cheese dessert of Antakya, with recipe",
+    "description": "What künefe is, why the cheese must be unsalted, how the one from Antakya differs from Nablus knafeh, how to eat it, and a recipe in a frying pan."
+   },
+   "ar": {
+    "intro": [
+     "«كونيفي» حلوى في داخلها جبن. تضغط خيوط عجين رفيعة حول جبن طازج بلا ملح، وتحمر بالزبدة حتى تقرمش، ثم تسقى بالقطر. تؤكل ساخنة جدا والجبن ما زال يمتد.",
+     "موطنها في تركيا أنطاكية في إقليم هاتاي قرب سوريا. واسم «أنطاكيا كونيفيسي» محمي في الاتحاد الأوروبي منذ 2023."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "خيوط الكنافة وجبن طازج بلا ملح وزبدة وقطر"
+     ],
+     [
+      "موطنها",
+      "أنطاكية في إقليم هاتاي"
+     ],
+     [
+      "التقديم",
+      "فورا، لشخص أو للمشاركة"
+     ],
+     [
+      "معها",
+      "فستق أو «كايماك»، وهي قشطة كثيفة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "لماذا تنجح",
+      "p": [
+       "في الوصفة المسجلة أربعة مكونات، ولكل منها دور."
+      ],
+      "ul": [
+       "لكل 1 كيلوغرام من الخيوط: 750 غراما من الجبن و300 غرام من الزبدة ولتر من القطر.",
+       "الجبن طازج بلا ملح، ويذوب خيوطا طويلة.",
+       "تصنع في صينية معدنية قليلة العمق وتقلب مرة واحدة ليتحمر الوجهان.",
+       "يضاف القطر في النهاية. إذا أضيف مبكرا لانت الخيوط."
+      ]
+     },
+     {
+      "h": "أنطاكية ونابلس",
+      "p": [
+       "لهذه الحلوى أقارب في بلاد الشام، وهي ليست واحدة."
+      ],
+      "ul": [
+       "الكونيفي: خيوط رفيعة والجبن في الوسط، تطهى عند الطلب في طبق صغير.",
+       "كنافة نابلس: جبن نابلسي مملح أزيل ملحه بالماء تحت وجه برتقالي، في صينية كبيرة تقطع مربعات.",
+       "في مصر تحشى الكنافة غالبا بالكريمة أو المكسرات، خصوصا في رمضان."
+      ]
+     },
+     {
+      "h": "كيف تطلبها",
+      "p": [
+       "تحتاج من 10 إلى 15 دقيقة لأنها تصنع لك. اطلبها قبل أن تنهي وجبتك."
+      ],
+      "ul": [
+       "«بير كونيفي، إيكي تشاتال»: كنافة واحدة وشوكتان. دسمة وتكفي اثنين.",
+       "«فستقلي» بالفستق. «كايماكلي» بالقشطة. «دوندورمالي» بالمثلجات.",
+       "«آز شربتلي»: بقطر أقل.",
+       "دمر زلزال فبراير 2023 جزءا كبيرا من أنطاكية القديمة. تحقق من العنوان قبل أن تذهب، فقد انتقلت محلات كثيرة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كنافة في المقلاة",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "لمقلاة قطرها من 22 إلى 24 سنتيمترا.",
+      "ingredients": [
+       "250 غراما من خيوط الكنافة، طازجة أو مذابة من التجميد",
+       "100 غرام من الزبدة المذابة",
+       "200 غرام من الجبن الطازج غير المملح، أو الموزاريلا القليلة الماء، مبشورة",
+       "200 غرام من السكر",
+       "180 مل من الماء",
+       "ملعقة صغيرة من عصير الليمون",
+       "ملعقتان كبيرتان من الفستق المطحون"
+      ],
+      "steps": [
+       "اغل السكر والماء 7 دقائق، وأضف الليمون وارفعه عن النار. أبقه دافئا.",
+       "قطع الخيوط قطعا من 2 سنتيمتر وافركها بالزبدة المذابة حتى تتغلف كلها.",
+       "اضغط نصفها جيدا في المقلاة. افرد الجبن واترك 1 سنتيمتر فارغا عند الحافة. غطه بالباقي واضغط من جديد بطبق.",
+       "اطهها على نار بين الهادئة والمتوسطة من 7 إلى 8 دقائق، وأدر المقلاة لتتحمر بالتساوي. ارفع الحافة لتتأكد.",
+       "ضع طبقا فوقها واقلبها وأعدها إلى المقلاة، واطه الوجه الآخر من 6 إلى 7 دقائق.",
+       "صب القطر الدافئ ببطء، ورش الفستق، وقدمها فورا."
+      ],
+      "tip": "إن كان الجبن مالحا فقطعه شرائح وانقعه في ماء بارد 4 ساعات مع تغيير الماء ثلاث مرات."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل أستطيع تسخينها؟",
+      "a": "نعم، في مقلاة جافة على نار هادئة بضع دقائق. الميكروويف يجعلها طرية."
+     },
+     {
+      "q": "أين أجد خيوط الكنافة؟",
+      "a": "في المحلات التركية والعربية، في الثلاجة أو المجمد. اسمها التركي «كاداييف»."
+     }
+    ],
+    "name": "الكنافة التركية",
+    "title": "الكنافة التركية من أنطاكية: سر الجبن ووصفة بالمقلاة",
+    "description": "ما هي «كونيفي»، ولماذا يجب أن يكون الجبن بلا ملح، والفرق بين كنافة أنطاكية وكنافة نابلس، وكيف تطلبها، ووصفة في المقلاة."
+   },
+   "fr": {
+    "intro": [
+     "Le künefe est un dessert avec du fromage dedans. De fins fils de pâte sont pressés autour d'un fromage frais sans sel, dorés au beurre jusqu'à croustiller, puis arrosés de sirop. On le mange brûlant, quand le fromage file encore.",
+     "Sa patrie en Turquie est Antakya, dans le Hatay, près de la Syrie. Le nom Antakya künefesi est protégé dans l'Union européenne depuis 2023."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Fils de kadayıf, fromage frais sans sel, beurre, sirop"
+     ],
+     [
+      "Où",
+      "Antakya, dans la province de Hatay"
+     ],
+     [
+      "Service",
+      "Aussitôt, pour un ou à partager"
+     ],
+     [
+      "Avec",
+      "Pistache, ou kaymak, une crème épaisse"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Pourquoi cela marche",
+      "p": [
+       "La recette enregistrée a quatre ingrédients, et chacun a son rôle."
+      ],
+      "ul": [
+       "Pour 1 kg de fils : 750 g de fromage, 300 g de beurre et 1 litre de sirop.",
+       "Le fromage est frais, sans sel, et fond en longs fils.",
+       "On le fait dans un plateau en métal peu profond et on le retourne une fois, pour dorer les deux faces.",
+       "Le sirop vient à la fin. Trop tôt, il ramollit les fils."
+      ]
+     },
+     {
+      "h": "Antakya et Naplouse",
+      "p": [
+       "Ce dessert a des cousins dans tout le Levant, et ils ne sont pas pareils."
+      ],
+      "ul": [
+       "Künefe : des fils fins, le fromage au milieu, cuit à la commande dans une petite assiette.",
+       "Knafeh de Naplouse : fromage nabulsi en saumure, dessalé, sous une croûte orange, dans un grand plateau coupé en carrés.",
+       "En Égypte, la kunafa est souvent fourrée de crème ou de fruits secs, surtout pendant le ramadan."
+      ]
+     },
+     {
+      "h": "Comment le commander",
+      "p": [
+       "Il faut 10 à 15 minutes, car on le fait pour vous. Demandez-le avant de finir le repas."
+      ],
+      "ul": [
+       "Bir künefe, iki çatal : un künefe, deux fourchettes. Il est assez riche pour deux.",
+       "Fıstıklı : à la pistache. Kaymaklı : à la crème. Dondurmalı : avec de la glace.",
+       "Az şerbetli : avec moins de sirop.",
+       "Le séisme de février 2023 a détruit une grande partie du vieil Antakya. Vérifiez l'adresse avant d'y aller, car beaucoup de boutiques ont déménagé."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Künefe à la poêle",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Pour une poêle de 22 à 24 cm.",
+      "ingredients": [
+       "250 g de fils de kadayıf, frais ou décongelés",
+       "100 g de beurre fondu",
+       "200 g de fromage frais sans sel, ou de mozzarella peu humide, râpé",
+       "200 g de sucre",
+       "180 ml d'eau",
+       "1 c. à café de jus de citron",
+       "2 c. à soupe de pistaches moulues"
+      ],
+      "steps": [
+       "Faites bouillir le sucre et l'eau 7 minutes, ajoutez le citron et retirez du feu. Gardez tiède.",
+       "Coupez les fils en morceaux de 2 cm et frottez-les avec le beurre fondu jusqu'à ce qu'ils soient tous enrobés.",
+       "Pressez-en la moitié dans la poêle. Étalez le fromage en laissant 1 cm au bord. Couvrez avec le reste et pressez encore avec une assiette.",
+       "Cuisez à feu moyen-doux 7 à 8 minutes, en tournant la poêle pour dorer partout. Soulevez le bord pour vérifier.",
+       "Posez une assiette dessus, retournez, faites glisser et cuisez l'autre face 6 à 7 minutes.",
+       "Versez le sirop tiède lentement, parsemez de pistaches et servez aussitôt."
+      ],
+      "tip": "Si votre fromage est salé, tranchez-le et faites-le tremper 4 heures dans de l'eau froide, changée trois fois."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on le réchauffer ?",
+      "a": "Oui, dans une poêle sèche à feu doux quelques minutes. Le micro-ondes le ramollit."
+     },
+     {
+      "q": "Où trouver du kadayıf ?",
+      "a": "Dans les épiceries turques et arabes, au frais ou congelé. Demandez kadayıf ou cheveux d'ange kataifi."
+     }
+    ],
+    "name": "Künefe",
+    "title": "Künefe : le dessert au fromage d'Antakya, et la recette",
+    "description": "Ce qu'est le künefe, pourquoi le fromage est sans sel, ce qui sépare celui d'Antakya de la knafeh de Naplouse, et une recette à la poêle."
+   },
+   "es": {
+    "intro": [
+     "El künefe es un postre con queso dentro. Unos hilos finos de masa se aprietan alrededor de queso fresco sin sal, se doran en mantequilla hasta que crujen y se bañan en almíbar. Se come muy caliente, cuando el queso aún hace hilos.",
+     "En Turquía es de Antakya, en Hatay, cerca de Siria. El nombre Antakya künefesi está protegido en la Unión Europea desde 2023."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Hilos de kadayıf, queso fresco sin sal, mantequilla y almíbar"
+     ],
+     [
+      "De dónde es",
+      "Antakya, en la provincia de Hatay"
+     ],
+     [
+      "Se sirve",
+      "Al momento, para uno o para compartir"
+     ],
+     [
+      "Con",
+      "Pistacho, o kaymak, una nata muy espesa"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Por qué funciona",
+      "p": [
+       "La receta registrada tiene cuatro ingredientes y cada uno cumple su papel."
+      ],
+      "ul": [
+       "Para 1 kg de hilos: 750 g de queso, 300 g de mantequilla y 1 litro de almíbar.",
+       "El queso es fresco, no tiene sal y se funde en hilos largos.",
+       "Se hace en una bandeja de metal poco honda y se le da una vuelta, para que se doren los dos lados.",
+       "El almíbar va al final. Si se echa antes, los hilos se ablandan."
+      ]
+     },
+     {
+      "h": "Antakya y Nablus",
+      "p": [
+       "Este postre tiene parientes por todo el Levante, y no son iguales."
+      ],
+      "ul": [
+       "Künefe: hilos finos, queso en medio, hecho al momento en un plato pequeño.",
+       "Knafeh de Nablus: queso nabulsi en salmuera, desalado, bajo una capa naranja, en una bandeja grande cortada en cuadrados.",
+       "En Egipto la kunafa se rellena a menudo de crema o frutos secos, sobre todo en Ramadán."
+      ]
+     },
+     {
+      "h": "Cómo pedirlo",
+      "p": [
+       "Tarda de 10 a 15 minutos, porque lo hacen para ti. Pídelo antes de acabar de comer."
+      ],
+      "ul": [
+       "Bir künefe, iki çatal: un künefe, dos tenedores. Es contundente y llega para dos.",
+       "Fıstıklı: con pistacho. Kaymaklı: con nata. Dondurmalı: con helado.",
+       "Az şerbetli: con menos almíbar.",
+       "El terremoto de febrero de 2023 destruyó buena parte de la Antakya antigua. Comprueba la dirección antes de ir, porque muchos locales se han mudado."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Künefe en sartén",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Para una sartén de 22 a 24 cm.",
+      "ingredients": [
+       "250 g de hilos de kadayıf, frescos o descongelados",
+       "100 g de mantequilla derretida",
+       "200 g de queso fresco sin sal, o mozzarella con poca agua, rallado",
+       "200 g de azúcar",
+       "180 ml de agua",
+       "1 cucharadita de zumo de limón",
+       "2 cucharadas de pistacho molido"
+      ],
+      "steps": [
+       "Hierve el azúcar y el agua 7 minutos, añade el limón y aparta. Mantenlo templado.",
+       "Corta los hilos en trozos de 2 cm y frótalos con la mantequilla hasta que todos queden cubiertos.",
+       "Aprieta la mitad en la sartén. Reparte el queso dejando 1 cm libre en el borde. Cubre con el resto y aprieta otra vez con un plato.",
+       "Cocina a fuego medio-bajo de 7 a 8 minutos, girando la sartén para que se dore igual. Levanta el borde para mirar.",
+       "Pon un plato encima, dale la vuelta, devuélvelo a la sartén y haz el otro lado de 6 a 7 minutos.",
+       "Echa el almíbar templado despacio, espolvorea el pistacho y sirve enseguida."
+      ],
+      "tip": "Si tu queso tiene sal, córtalo en lonchas y déjalo 4 horas en agua fría, cambiándola tres veces."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede recalentar?",
+      "a": "Sí, en una sartén seca a fuego suave unos minutos. El microondas lo ablanda."
+     },
+     {
+      "q": "¿Dónde encuentro kadayıf?",
+      "a": "En tiendas turcas y árabes, en la nevera o el congelador. Pide kadayıf o kataifi."
+     }
+    ],
+    "name": "Künefe",
+    "title": "Künefe: el postre de queso caliente de Antakya, y receta",
+    "description": "Qué es el künefe, por qué el queso va sin sal, en qué se diferencia el de Antakya de la knafeh de Nablus, cómo pedirlo y una receta en sartén."
+   },
+   "de": {
+    "intro": [
+     "Künefe ist ein Dessert mit Käse darin. Feine Teigfäden werden um frischen, ungesalzenen Käse gedrückt, in Butter knusprig gebraten und mit Sirup getränkt. Man isst sie sehr heiß, solange der Käse Fäden zieht.",
+     "Ihre Heimat in der Türkei ist Antakya in Hatay, nahe Syrien. Der Name Antakya künefesi ist seit 2023 in der Europäischen Union geschützt."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Kadayıf-Fäden, frischer Käse ohne Salz, Butter, Sirup"
+     ],
+     [
+      "Wo",
+      "Antakya in der Provinz Hatay"
+     ],
+     [
+      "Serviert",
+      "Sofort, für einen oder zum Teilen"
+     ],
+     [
+      "Dazu",
+      "Pistazie oder Kaymak, dicker Rahm"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Warum es funktioniert",
+      "p": [
+       "Das eingetragene Rezept hat vier Zutaten, und jede hat ihre Aufgabe."
+      ],
+      "ul": [
+       "Auf 1 kg Fäden kommen 750 g Käse, 300 g Butter und 1 Liter Sirup.",
+       "Der Käse ist frisch und ungesalzen und schmilzt zu langen Fäden.",
+       "Man macht sie in einem flachen Metallblech und wendet sie einmal, damit beide Seiten bräunen.",
+       "Der Sirup kommt zum Schluss. Zu früh macht er die Fäden weich."
+      ]
+     },
+     {
+      "h": "Antakya und Nablus",
+      "p": [
+       "Das Dessert hat Verwandte in der ganzen Levante, und sie sind nicht gleich."
+      ],
+      "ul": [
+       "Künefe: dünne Fäden, Käse in der Mitte, auf Bestellung in einem kleinen Teller gebacken.",
+       "Knafeh aus Nablus: gewässerter Nabulsi-Käse aus der Lake unter einer orangefarbenen Kruste, im großen Blech, in Quadrate geschnitten.",
+       "In Ägypten füllt man Kunafa oft mit Creme oder Nüssen, vor allem im Ramadan."
+      ]
+     },
+     {
+      "h": "So bestellst du sie",
+      "p": [
+       "Sie braucht 10 bis 15 Minuten, denn sie wird für dich gemacht. Bestell sie, bevor du mit dem Essen fertig bist."
+      ],
+      "ul": [
+       "Bir künefe, iki çatal: eine Künefe, zwei Gabeln. Sie reicht für zwei.",
+       "Fıstıklı: mit Pistazie. Kaymaklı: mit Rahm. Dondurmalı: mit Eis.",
+       "Az şerbetli: mit weniger Sirup.",
+       "Das Erdbeben vom Februar 2023 hat große Teile der Altstadt von Antakya zerstört. Prüf die Adresse, bevor du hingehst, denn viele Läden sind umgezogen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Künefe in der Pfanne",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Für eine Pfanne von 22 bis 24 cm.",
+      "ingredients": [
+       "250 g Kadayıf-Fäden, frisch oder aufgetaut",
+       "100 g zerlassene Butter",
+       "200 g frischer ungesalzener Käse oder trockener Mozzarella, gerieben",
+       "200 g Zucker",
+       "180 ml Wasser",
+       "1 TL Zitronensaft",
+       "2 EL gemahlene Pistazien"
+      ],
+      "steps": [
+       "Zucker und Wasser 7 Minuten kochen, die Zitrone zugeben und vom Herd nehmen. Warm halten.",
+       "Die Fäden in 2 cm lange Stücke schneiden und mit der Butter verreiben, bis alle überzogen sind.",
+       "Die Hälfte fest in die Pfanne drücken. Den Käse verteilen, am Rand 1 cm frei lassen. Mit dem Rest bedecken und mit einem Teller erneut andrücken.",
+       "Bei kleiner bis mittlerer Hitze 7 bis 8 Minuten braten und die Pfanne drehen, damit alles gleichmäßig bräunt. Den Rand anheben und nachsehen.",
+       "Einen Teller auflegen, wenden, zurückgleiten lassen und die andere Seite 6 bis 7 Minuten braten.",
+       "Den warmen Sirup langsam darübergießen, mit Pistazien bestreuen und sofort servieren."
+      ],
+      "tip": "Ist dein Käse salzig, schneid ihn in Scheiben und leg ihn 4 Stunden in kaltes Wasser, das du dreimal wechselst."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Kann ich sie aufwärmen?",
+      "a": "Ja, ein paar Minuten in einer trockenen Pfanne bei kleiner Hitze. Die Mikrowelle macht sie weich."
+     },
+     {
+      "q": "Wo bekomme ich Kadayıf?",
+      "a": "In türkischen und arabischen Läden, gekühlt oder gefroren. Frag nach Kadayıf oder Kataifi."
+     }
+    ],
+    "name": "Künefe",
+    "title": "Künefe: heißes Käsedessert aus Antakya, mit Rezept",
+    "description": "Was Künefe ist, warum der Käse kein Salz haben darf, was die aus Antakya von Knafeh aus Nablus trennt, richtig bestellen und ein Pfannenrezept."
+   }
+  }
  }
 }
