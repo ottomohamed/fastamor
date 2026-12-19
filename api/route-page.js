@@ -159,6 +159,7 @@ function shell(template, { lang, title, description, url, alternates, jsonLd, bo
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:image" content="${esc(image || DEFAULT_IMAGE)}" />`,
+    ...(/\/food\/[a-z-]+\.jpg$/.test(image || "") ? ["<meta property=\"og:image:width\" content=\"1200\" />", "<meta property=\"og:image:height\" content=\"674\" />"] : []),
     `<meta property="og:locale" content="${{ en: 'en_US', ar: 'ar_AR', fr: 'fr_FR', es: 'es_ES', de: 'de_DE' }[lang]}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     robots ? `<meta name="robots" content="${robots}" />` : '',
