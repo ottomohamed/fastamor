@@ -3,6 +3,52 @@
 // and every address is built here from patterns that were opened and checked.
 import { tiqetsPage, goCityPage, bagsPage, scooterPage } from './partner-pages.js';
 import { rightsCase } from './passenger-rights.js';
+// Titles of our pages on Moroccan dishes (api/_data/food.json).
+const DISHES = {
+  "moroccan-harira": {
+    "en": "Harira: the Moroccan soup, city by city, and 2 recipes",
+    "ar": "الحريرة المغربية: اختلافها بين المدن ووصفتان",
+    "fr": "Harira marocaine : variantes par ville et 2 recettes",
+    "es": "Harira marroquí: variantes por ciudad y 2 recetas",
+    "de": "Harira: marokkanische Suppe, Varianten und 2 Rezepte"
+  },
+  "moroccan-pastilla": {
+    "en": "Moroccan pastilla: Fes, the coast and 2 recipes",
+    "ar": "البسطيلة المغربية: فاس والساحل ووصفتان",
+    "fr": "Pastilla marocaine : Fès, la côte et 2 recettes",
+    "es": "Pastela marroquí: Fez, la costa y 2 recetas",
+    "de": "Marokkanische Pastilla: Fès, Küste, 2 Rezepte"
+  },
+  "moroccan-tangia": {
+    "en": "Tangia of Marrakech: the jar, the hammam, 2 recipes",
+    "ar": "الطنجية المراكشية: الجرة والحمام ووصفتان",
+    "fr": "Tangia de Marrakech : jarre, hammam et 2 recettes",
+    "es": "Tangia de Marrakech: la jarra, el hamam y 2 recetas",
+    "de": "Tangia aus Marrakesch: Krug, Hammam, 2 Rezepte"
+  },
+  "moroccan-rfissa": {
+    "en": "Rfissa: Moroccan chicken with lentils, and 2 recipes",
+    "ar": "الرفيسة المغربية بالدجاج والعدس: ووصفتان",
+    "fr": "Rfissa marocaine au poulet et lentilles : 2 recettes",
+    "es": "Rfissa marroquí de pollo y lentejas: 2 recetas",
+    "de": "Rfissa: marokkanisches Huhn mit Linsen, 2 Rezepte"
+  },
+  "moroccan-msemen-baghrir": {
+    "en": "Msemen and baghrir: Moroccan pancakes, 2 recipes",
+    "ar": "المسمن والبغرير: الفرق بينهما ووصفتان",
+    "fr": "Msemen et baghrir : crêpes marocaines, 2 recettes",
+    "es": "Msemen y baghrir: tortitas marroquíes, 2 recetas",
+    "de": "Msemen und Baghrir: Pfannkuchen aus Marokko, 2 Rezepte"
+  },
+  "moroccan-mint-tea-sweets": {
+    "en": "Moroccan mint tea and sweets: how to make them",
+    "ar": "أتاي بالنعناع والحلويات المغربية: ووصفتان",
+    "fr": "Thé à la menthe marocain et pâtisseries : 2 recettes",
+    "es": "Té marroquí con menta y dulces: cómo se hacen",
+    "de": "Marokkanischer Minztee und Gebäck: 2 Rezepte"
+  }
+};
+
 export const T = {
   en: { tiqets: 'Museum and attraction tickets on Tiqets', nTickets: 'Entry tickets', pass: 'One pass for several sights with Go City', nPass: 'City pass', esim2: 'Data plans with Airalo', nEsim2: 'Another eSIM', bags: 'Leave your bags near you with Radical Storage', nBags: 'Luggage storage', scooter: 'Scooters, motorbikes and bicycles on BikesBooking', nScooter: 'Scooter hire',
     claim: 'Claims for you and keeps a share. Claiming yourself is free', nClaim: 'Claim with', carDeal: 'Cars, prices and dates on EconomyBookings', carMap: 'Rental companies with phone numbers on Google Maps', carAll: 'Compare several sites on Fastamor Car', nCarMap: 'Car hire companies', hotel: 'Compare prices and book', tours: 'Tours and tickets on Klook', car: 'Compare rental companies on Fastamor Car', transfer: 'Pre-booked driver with Kiwitaxi', esim: 'Data plans with Yesim', map: 'Places, ratings and opening hours on Google Maps', directions: 'Route and public transport on Google Maps', web: 'Search results on Google', rights: 'Official European Union page', guide: 'Fastamor guide',
@@ -129,6 +175,7 @@ async function build(r, lang, site) {
       ...(r.luggage || rightsCase(r) === 'none' ? [] : [['airhelp', 'AirHelp'], ['compensair', 'Compensair']].map(([p, n]) => ({ name: `${t.nClaim} ${n}`, desc: t.claim, url: go(p, 'claim', lang), icon: 'rights' })))];
     case 'tagine': return [{ name: { en: 'Moroccan tagine: kinds and recipes', ar: 'الطاجين المغربي: أنواعه ووصفاته', fr: 'Tajine marocain : types et recettes', es: 'Tajín marroquí: tipos y recetas', de: 'Marokkanische Tajine: Arten und Rezepte' }[lang] || 'Tagine', desc: t.guide, url: L('/food/moroccan-tagine'), icon: 'guide' }];
     case 'couscous': return [{ name: { en: 'Moroccan couscous: kinds and recipes', ar: 'الكسكس المغربي: أنواعه ووصفاته', fr: 'Couscous marocain : types et recettes', es: 'Cuscús marroquí: tipos y recetas', de: 'Marokkanischer Couscous: Arten und Rezepte' }[lang] || 'Couscous', desc: t.guide, url: L('/food/moroccan-couscous'), icon: 'guide' }];
+    case 'dish': return DISHES[r.slug] ? [{ name: DISHES[r.slug][lang] || DISHES[r.slug].en, desc: t.guide, url: L(`/food/${r.slug}`), icon: 'guide' }] : [];
     case 'marhaba': return [{ name: { en: 'Marhaba 2027: our guide', ar: 'دليل مرحبا 2027', fr: 'Marhaba 2027 : notre guide', es: 'Marhaba 2027: nuestra guía', de: 'Marhaba 2027: alle Infos' }[lang] || 'Marhaba 2027', desc: t.guide, url: L('/travel/marhaba-2027'), icon: 'guide' }];
     case 'article': return site.articles[r.slug] ? [{ name: site.articles[r.slug], desc: t.guide, url: L(`/article/${r.slug}`), icon: 'guide' }] : [];
     case 'destination': return site.destinations[r.slug] ? [{ name: site.destinations[r.slug], desc: t.guide, url: L(`/destination/${r.slug}`), icon: 'guide' }] : [];

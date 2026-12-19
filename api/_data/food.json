@@ -2765,5 +2765,4271 @@
     ]
    }
   }
+ },
+ "moroccan-harira": {
+  "country": "morocco",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "إيان (Commons)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B1%D9%8A%D8%B1%D8%A9.jpg",
+   "alt": {
+    "en": "Bowl of Moroccan harira with chickpeas, meat and vermicelli",
+    "ar": "زلافة حريرة مغربية بالحمص واللحم والشعرية",
+    "fr": "Bol de harira marocaine avec pois chiches, viande et vermicelle",
+    "es": "Cuenco de harira marroquí con garbanzos, carne y fideos",
+    "de": "Schale marokkanische Harira mit Kichererbsen, Fleisch und Fadennudeln"
+   }
+  },
+  "sources": [
+   {
+    "name": "Taste of Maroc: harira",
+    "url": "https://tasteofmaroc.com/?p=207"
+   },
+   {
+    "name": "National Geographic, J. Koehler: harira in Ramadan, 2015",
+    "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+   },
+   {
+    "name": "Yabiladi: history of harira, after M. Diouri",
+    "url": "https://en.yabiladi.com/articles/details/188829/"
+   },
+   {
+    "name": "Hespress: Ramadan tables by region",
+    "url": "https://fr.hespress.com/198966-198966.html"
+   },
+   {
+    "name": "Gâteau et cuisine Rachida: harira, version from Oujda",
+    "url": "https://gateauetcuisinerachida.com/en/?p=26401"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Harira",
+    "title": "Harira: the Moroccan soup, city by city, and 2 recipes",
+    "description": "What goes into Moroccan harira, how it is thickened, what changes between Fes, Marrakech and Oujda, and two recipes: with meat and a quick vegetarian one.",
+    "intro": [
+     "Harira is a thick soup of tomatoes, lentils, chickpeas and herbs, often with a little meat. It opens the evening meal in Ramadan in most Moroccan homes, and people eat it all year, above all in cold weather.",
+     "The name is usually linked to the Arabic word for silk, because of its smooth texture. A Moroccan researcher links it to the word for heat instead."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Tomato, lentils, chickpeas, celery, parsley, coriander"
+     ],
+     [
+      "Thickener",
+      "Tedouira: flour mixed with water"
+     ],
+     [
+      "Time",
+      "About 2 hours 20 with meat, 45 minutes with tinned chickpeas"
+     ],
+     [
+      "Eaten with",
+      "Dates, chebakia, lemon, boiled eggs with cumin"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "How it gets its texture",
+      "p": [
+       "The thickener decides everything. In Morocco it is called tedouira: flour and water mixed smooth and poured in at the end."
+      ],
+      "ul": [
+       "Mix the flour with cold water some time before, and strain it if there are lumps.",
+       "Pour it in a thin stream and stir all the time. Stop when the soup is like thin cream.",
+       "Simmer for 5 to 10 minutes more, so that the taste of raw flour goes, and take off the foam.",
+       "Without gluten: use cornflour or rice flour, and rice instead of vermicelli."
+      ]
+     },
+     {
+      "h": "What changes from house to house and city to city",
+      "p": [
+       "A woman in Fes told National Geographic that there are as many recipes as cooks."
+      ],
+      "ul": [
+       "Colour: red with tomato, or yellower with turmeric or saffron.",
+       "Filling: a handful of rice in some homes, small vermicelli in others.",
+       "Fes: on the Ramadan table it comes with sesame rolls called krachel, msemen with preserved meat, chebakia and sellou. In old texts from Fes and Rabat the soup is called bufertuna.",
+       "Marrakech: dates, chebakia and briouates come with it, and sometimes pastilla.",
+       "Oujda: caraway gives it a stronger smell."
+      ]
+     },
+     {
+      "h": "How it is eaten",
+      "p": [
+       "At sunset people start with dates, then harira. It is served in bowls, traditionally with a spoon of lemon or orange wood, and with a piece of lemon to squeeze in.",
+       "In a restaurant, ask whether it was made with meat or meat stock: the pieces of meat can be very small. In French: sans viande et sans bouillon de viande."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Harira with meat",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 140,
+      "intro": "The full version, for a big pot.",
+      "ingredients": [
+       "250 g lamb or beef, in small cubes",
+       "3 tbsp olive oil",
+       "1 large onion, grated",
+       "900 g ripe tomatoes, puréed, or tinned",
+       "80 g dried chickpeas, soaked overnight",
+       "100 g brown or green lentils",
+       "2 celery sticks with leaves, chopped",
+       "1 small bunch of parsley and 1 of coriander, chopped",
+       "2 tsp ground ginger, 1 tsp black pepper, 1/2 tsp turmeric, 2 tsp salt",
+       "1/2 tsp cinnamon, optional",
+       "3 tbsp tomato paste",
+       "80 g flour mixed with 300 ml water",
+       "40 g broken vermicelli",
+       "Lemon, to serve"
+      ],
+      "steps": [
+       "Brown the meat in the oil with the onion and the spices for 10 minutes.",
+       "Add the drained chickpeas, the tomatoes and 750 ml of water. Cover and simmer for 60 minutes.",
+       "Add the lentils, celery, herbs, tomato paste and 1.75 litres of water. Cook for 60 minutes, until the chickpeas are soft.",
+       "Stir the flour mixture again and pour it in slowly, stirring, until the soup thickens. You may not need it all.",
+       "Add the vermicelli and simmer for 10 minutes. Stir often, because the bottom catches. Serve with lemon."
+      ],
+      "tip": "To freeze it, stop before the flour and the vermicelli, and add them when you reheat."
+     },
+     {
+      "name": "Quick vegetarian harira",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Without meat, with tinned chickpeas.",
+      "ingredients": [
+       "3 tbsp olive oil",
+       "1 onion, grated",
+       "800 g tinned tomatoes, puréed",
+       "100 g brown lentils, rinsed",
+       "1 tin of chickpeas, 400 g, drained",
+       "1 celery stick, chopped",
+       "1 small bunch of parsley and coriander, chopped",
+       "1 tsp ground ginger, 1/2 tsp turmeric, 1/2 tsp black pepper, 1 tsp salt",
+       "2 tbsp tomato paste",
+       "40 g flour mixed with 150 ml water",
+       "30 g broken vermicelli"
+      ],
+      "steps": [
+       "Soften the onion in the oil with the spices for 5 minutes.",
+       "Add the tomatoes, tomato paste, lentils, celery, half of the herbs and 1.3 litres of water. Simmer for 30 minutes, until the lentils are soft.",
+       "Add the chickpeas and the vermicelli.",
+       "Pour in the flour mixture slowly while you stir. Simmer for 10 minutes and finish with the other herbs."
+      ],
+      "tip": "Check the salt at the end: tinned tomatoes and chickpeas are often salted."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Aziz Begdouri",
+      "role": "owner of the Riad Maison Blanche in Tangier",
+      "date": "16 June 2015",
+      "text": "“Harira is a symbol of Ramadan.”",
+      "quote": "Harira is a symbol of Ramadan",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     },
+     {
+      "who": "Meyrem Cherkaoui",
+      "role": "chef in Casablanca",
+      "date": "16 June 2015",
+      "text": "“It's a hearty dish which allows you to keep fasting throughout the day.”",
+      "quote": "It's a hearty dish which allows you to keep fasting throughout the day",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Is harira spicy?",
+      "a": "No. Ginger and pepper warm it, but it is not hot."
+     },
+     {
+      "q": "Can I make it the day before?",
+      "a": "Yes. Put it in the fridge within 2 hours, reheat it over low heat and add water, because it thickens."
+     }
+    ]
+   },
+   "ar": {
+    "name": "الحريرة",
+    "title": "الحريرة المغربية: اختلافها بين المدن ووصفتان",
+    "description": "مكونات الحريرة المغربية وكيف تعقد بالتدويرة، وماذا يتغير بين فاس ومراكش ووجدة، ووصفتان: باللحم، ونباتية سريعة.",
+    "intro": [
+     "الحريرة حساء كثيف من الطماطم والعدس والحمص والأعشاب، ومعها غالبا قليل من اللحم. بها يبدأ الإفطار في رمضان في أغلب البيوت المغربية، وتؤكل طوال السنة، خصوصا في البرد.",
+     "يربط كثيرون اسمها بالحرير لنعومة قوامها، بينما يربطه باحث مغربي بجذر الحرارة."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "الطماطم والعدس والحمص والكرافس والمعدنوس والقزبر"
+     ],
+     [
+      "ما يعقدها",
+      "التدويرة: دقيق مخلوط بالماء"
+     ],
+     [
+      "المدة",
+      "نحو ساعتين وثلث باللحم، و45 دقيقة بالحمص المعلب"
+     ],
+     [
+      "تؤكل مع",
+      "التمر والشباكية والحامض والبيض المسلوق بالكمون"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "سر القوام",
+      "p": [
+       "التدويرة هي التي تحدد النتيجة: دقيق وماء مخلوطان جيدا يصبان في النهاية."
+      ],
+      "ul": [
+       "اخلط الدقيق بالماء البارد قبل الوقت بمدة، وصفه إن بقيت فيه كتل.",
+       "صبه خيطا رقيقا مع التحريك المستمر، وتوقف حين يصير الحساء مثل كريمة خفيفة.",
+       "اتركه على نار هادئة من 5 إلى 10 دقائق أخرى ليذهب طعم الدقيق، وأزل الرغوة.",
+       "من غير غلوتين: استعمل نشا الذرة أو دقيق الأرز، والأرز بدل الشعرية."
+      ]
+     },
+     {
+      "h": "ماذا يتغير من بيت إلى بيت ومن مدينة إلى أخرى",
+      "p": [
+       "قالت امرأة من فاس لناشيونال جيوغرافيك إن وصفات الحريرة بعدد الطباخين."
+      ],
+      "ul": [
+       "اللون: أحمر بالطماطم، أو مائل إلى الأصفر بالكركم أو الزعفران.",
+       "الإضافة: حفنة أرز في بعض البيوت، وشعرية رقيقة في أخرى.",
+       "فاس: ترافقها في رمضان القراشل والمسمن بالخليع والشباكية والسلو. وتسمى في نصوص قديمة من فاس والرباط «بوفرتونة».",
+       "مراكش: يقدم معها التمر والشباكية والبريوات، وأحيانا البسطيلة.",
+       "وجدة: تعطيها الكروية رائحة أقوى."
+      ]
+     },
+     {
+      "h": "كيف تؤكل",
+      "p": [
+       "عند المغرب يبدأ الصائم بالتمر ثم الحريرة. تقدم في الزلايف، وكانت ملعقتها التقليدية من خشب الليمون أو البرتقال، ومعها قطعة حامض تعصر فيها.",
+       "في المطعم، اسأل هل طبخت باللحم أو بمرقه إن كنت لا تأكله، فقطع اللحم قد تكون صغيرة جدا."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "الحريرة باللحم",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 140,
+      "intro": "الوصفة الكاملة لقدر كبيرة.",
+      "ingredients": [
+       "250 غراما من لحم الغنم أو البقر، مكعبات صغيرة",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "1 بصلة كبيرة مبشورة",
+       "900 غرام من الطماطم الناضجة المطحونة، أو المعلبة",
+       "80 غراما من الحمص اليابس منقوع ليلة كاملة",
+       "100 غرام من العدس البني أو الأخضر",
+       "2 من أعواد الكرافس بأوراقها، مفرومة",
+       "ربطة صغيرة من المعدنوس وأخرى من القزبر، مفرومتان",
+       "2 ملعقة صغيرة من الزنجبيل، و1 من الإبزار، و1/2 من الكركم، و2 من الملح",
+       "1/2 ملعقة صغيرة من القرفة، اختياري",
+       "3 ملاعق كبيرة من مركز الطماطم",
+       "80 غراما من الدقيق مخلوطة بـ 300 مل من الماء",
+       "40 غراما من الشعرية المكسرة",
+       "حامض للتقديم"
+      ],
+      "steps": [
+       "حمر اللحم في الزيت مع البصل والتوابل 10 دقائق.",
+       "أضف الحمص المصفى والطماطم و750 مل من الماء. غط القدر واتركها على نار هادئة 60 دقيقة.",
+       "أضف العدس والكرافس والأعشاب ومركز الطماطم و1.75 لتر من الماء. اطه 60 دقيقة حتى يلين الحمص.",
+       "حرك خليط الدقيق من جديد وصبه ببطء مع التحريك حتى يعقد الحساء. قد لا تحتاج إليه كله.",
+       "أضف الشعرية واتركها على نار هادئة 10 دقائق. حرك كثيرا لأنها تلصق في القاع. قدمها مع الحامض."
+      ],
+      "tip": "للتجميد، توقف قبل إضافة الدقيق والشعرية، وأضفهما عند التسخين."
+     },
+     {
+      "name": "حريرة نباتية سريعة",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "من غير لحم، بالحمص المعلب.",
+      "ingredients": [
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "1 بصلة مبشورة",
+       "800 غرام من الطماطم المعلبة المطحونة",
+       "100 غرام من العدس البني المغسول",
+       "علبة حمص من 400 غرام، مصفاة",
+       "1 عود كرافس مفروم",
+       "ربطة صغيرة من المعدنوس والقزبر، مفرومة",
+       "1 ملعقة صغيرة من الزنجبيل، و1/2 من الكركم، و1/2 من الإبزار، و1 من الملح",
+       "2 ملعقة كبيرة من مركز الطماطم",
+       "40 غراما من الدقيق مخلوطة بـ 150 مل من الماء",
+       "30 غراما من الشعرية المكسرة"
+      ],
+      "steps": [
+       "لين البصل في الزيت مع التوابل 5 دقائق.",
+       "أضف الطماطم ومركزها والعدس والكرافس ونصف الأعشاب و1.3 لتر من الماء. اتركها على نار هادئة 30 دقيقة حتى يلين العدس.",
+       "أضف الحمص والشعرية.",
+       "صب خليط الدقيق ببطء مع التحريك. اتركها 10 دقائق ثم أضف باقي الأعشاب."
+      ],
+      "tip": "ذق الملح في النهاية، فالطماطم والحمص المعلبان مملحان غالبا."
+     }
+    ],
+    "voices": [
+     {
+      "who": "عزيز البقدوري",
+      "role": "مالك رياض «ميزون بلانش» في طنجة",
+      "date": "16 يونيو 2015",
+      "text": "قال إن الحريرة رمز من رموز رمضان.",
+      "quote": "Harira is a symbol of Ramadan",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     },
+     {
+      "who": "مريم الشرقاوي",
+      "role": "طباخة محترفة في الدار البيضاء",
+      "date": "16 يونيو 2015",
+      "text": "قالت إنها طبق مشبع يساعدك على الصيام طوال النهار.",
+      "quote": "It's a hearty dish which allows you to keep fasting throughout the day",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل الحريرة حارة؟",
+      "a": "لا. يدفئها الزنجبيل والإبزار من غير حرارة لاذعة."
+     },
+     {
+      "q": "هل يمكن تحضيرها قبل يوم؟",
+      "a": "نعم. ضعها في الثلاجة قبل مرور ساعتين، وسخنها على نار هادئة مع قليل من الماء لأنها تزداد كثافة."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Harira",
+    "title": "Harira marocaine : variantes par ville et 2 recettes",
+    "description": "Ce que contient la harira marocaine, comment la lier, ce qui change entre Fès, Marrakech et Oujda, et deux recettes : à la viande et végétarienne rapide.",
+    "intro": [
+     "La harira est une soupe épaisse de tomates, lentilles, pois chiches et herbes, souvent avec un peu de viande. Elle ouvre le repas du soir pendant le ramadan dans la plupart des foyers marocains, et se mange toute l'année, surtout quand il fait froid.",
+     "On rattache souvent son nom au mot arabe qui désigne la soie, pour sa texture lisse. Un chercheur marocain le relie plutôt à la chaleur."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Tomate, lentilles, pois chiches, céleri, persil, coriandre"
+     ],
+     [
+      "Liant",
+      "La tedouira : farine délayée dans l'eau"
+     ],
+     [
+      "Temps",
+      "Environ 2 h 20 avec de la viande, 45 minutes avec des pois chiches en boîte"
+     ],
+     [
+      "Avec",
+      "Dattes, chebakia, citron, œufs durs au cumin"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Le secret de la texture",
+      "p": [
+       "Tout dépend de la tedouira : de la farine et de l'eau bien mélangées, versées à la fin."
+      ],
+      "ul": [
+       "Délayez la farine dans l'eau froide à l'avance et filtrez s'il reste des grumeaux.",
+       "Versez en filet sans cesser de remuer. Arrêtez quand la soupe a la consistance d'une crème légère.",
+       "Laissez frémir encore 5 à 10 minutes pour enlever le goût de farine crue, et écumez.",
+       "Sans gluten : prenez de la fécule de maïs ou de la farine de riz, et du riz à la place du vermicelle."
+      ]
+     },
+     {
+      "h": "Ce qui change d'une maison et d'une ville à l'autre",
+      "p": [
+       "Une femme de Fès a dit à National Geographic qu'il existe autant de recettes que de cuisinières."
+      ],
+      "ul": [
+       "Couleur : rouge avec la tomate, ou plus jaune avec le curcuma ou le safran.",
+       "Garniture : une poignée de riz chez les uns, du vermicelle fin chez les autres.",
+       "Fès : au ramadan, elle accompagne les krachels au sésame, le msemen au khlii, la chebakia et le sellou. Des textes anciens de Fès et de Rabat l'appellent bufertuna.",
+       "Marrakech : dattes, chebakia et briouates l'accompagnent, parfois aussi la pastilla.",
+       "Oujda : le carvi lui donne un parfum plus fort."
+      ]
+     },
+     {
+      "h": "Comment elle se mange",
+      "p": [
+       "Au coucher du soleil, on commence par des dattes, puis vient la harira. Elle se sert en bol, traditionnellement avec une cuillère en bois de citronnier ou d'oranger, et un quartier de citron à presser.",
+       "Au restaurant, demandez si elle contient de la viande ou du bouillon de viande : les morceaux peuvent être très petits."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Harira à la viande",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 140,
+      "intro": "La version complète, pour une grande marmite.",
+      "ingredients": [
+       "250 g d'agneau ou de bœuf, en petits dés",
+       "3 cuillères à soupe d'huile d'olive",
+       "1 gros oignon râpé",
+       "900 g de tomates mûres mixées, ou en boîte",
+       "80 g de pois chiches secs, trempés une nuit",
+       "100 g de lentilles brunes ou vertes",
+       "2 branches de céleri avec les feuilles, hachées",
+       "1 petit bouquet de persil et 1 de coriandre, hachés",
+       "2 cuillères à café de gingembre, 1 de poivre noir, 1/2 de curcuma, 2 de sel",
+       "1/2 cuillère à café de cannelle, facultatif",
+       "3 cuillères à soupe de concentré de tomate",
+       "80 g de farine délayée dans 300 ml d'eau",
+       "40 g de vermicelle cassé",
+       "Du citron, pour servir"
+      ],
+      "steps": [
+       "Faites dorer la viande dans l'huile avec l'oignon et les épices pendant 10 minutes.",
+       "Ajoutez les pois chiches égouttés, les tomates et 750 ml d'eau. Couvrez et laissez mijoter 60 minutes.",
+       "Ajoutez les lentilles, le céleri, les herbes, le concentré et 1,75 litre d'eau. Cuisez 60 minutes, jusqu'à ce que les pois chiches soient tendres.",
+       "Remuez de nouveau la farine délayée et versez-la lentement en mélangeant, jusqu'à épaississement. Vous n'aurez peut-être pas besoin de tout.",
+       "Ajoutez le vermicelle et laissez frémir 10 minutes. Remuez souvent, car le fond attache. Servez avec du citron."
+      ],
+      "tip": "Pour la congeler, arrêtez-vous avant la farine et le vermicelle, et ajoutez-les au moment de réchauffer."
+     },
+     {
+      "name": "Harira végétarienne rapide",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Sans viande, avec des pois chiches en boîte.",
+      "ingredients": [
+       "3 cuillères à soupe d'huile d'olive",
+       "1 oignon râpé",
+       "800 g de tomates en boîte, mixées",
+       "100 g de lentilles brunes rincées",
+       "1 boîte de pois chiches de 400 g, égouttés",
+       "1 branche de céleri hachée",
+       "1 petit bouquet de persil et de coriandre, haché",
+       "1 cuillère à café de gingembre, 1/2 de curcuma, 1/2 de poivre noir, 1 de sel",
+       "2 cuillères à soupe de concentré de tomate",
+       "40 g de farine délayée dans 150 ml d'eau",
+       "30 g de vermicelle cassé"
+      ],
+      "steps": [
+       "Faites fondre l'oignon dans l'huile avec les épices pendant 5 minutes.",
+       "Ajoutez les tomates, le concentré, les lentilles, le céleri, la moitié des herbes et 1,3 litre d'eau. Laissez mijoter 30 minutes, jusqu'à ce que les lentilles soient tendres.",
+       "Ajoutez les pois chiches et le vermicelle.",
+       "Versez lentement la farine délayée en remuant. Laissez frémir 10 minutes et finissez avec le reste des herbes."
+      ],
+      "tip": "Salez à la fin : tomates et pois chiches en boîte sont souvent déjà salés."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Aziz Begdouri",
+      "role": "propriétaire du Riad Maison Blanche à Tanger",
+      "date": "16 juin 2015",
+      "text": "Pour lui, la harira est un symbole du ramadan.",
+      "quote": "Harira is a symbol of Ramadan",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     },
+     {
+      "who": "Meyrem Cherkaoui",
+      "role": "cheffe à Casablanca",
+      "date": "16 juin 2015",
+      "text": "Elle la décrit comme un plat nourrissant, qui aide à jeûner toute la journée.",
+      "quote": "It's a hearty dish which allows you to keep fasting throughout the day",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     }
+    ],
+    "faq": [
+     {
+      "q": "La harira est-elle piquante ?",
+      "a": "Non. Le gingembre et le poivre la réchauffent, sans la rendre forte."
+     },
+     {
+      "q": "Peut-on la préparer la veille ?",
+      "a": "Oui. Mettez-la au réfrigérateur dans les 2 heures, réchauffez-la à feu doux et ajoutez de l'eau, car elle épaissit."
+     }
+    ]
+   },
+   "es": {
+    "name": "Harira",
+    "title": "Harira marroquí: variantes por ciudad y 2 recetas",
+    "description": "Qué lleva la harira marroquí, cómo se espesa, qué cambia entre Fez, Marrakech y Uchda, y dos recetas: con carne y vegetariana rápida.",
+    "intro": [
+     "La harira es una sopa espesa de tomate, lentejas, garbanzos y hierbas, a menudo con un poco de carne. Abre la cena del ramadán en la mayoría de las casas marroquíes y se come todo el año, sobre todo con frío.",
+     "Su nombre suele relacionarse con la palabra árabe para la seda, por su textura suave. Un investigador marroquí lo relaciona, en cambio, con el calor."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Tomate, lentejas, garbanzos, apio, perejil, cilantro"
+     ],
+     [
+      "Espesante",
+      "La tedouira: harina desleída en agua"
+     ],
+     [
+      "Tiempo",
+      "Unas 2 horas y 20 con carne, 45 minutos con garbanzos de bote"
+     ],
+     [
+      "Se come con",
+      "Dátiles, chebakia, limón, huevo duro con comino"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "El secreto de la textura",
+      "p": [
+       "Todo depende de la tedouira: harina y agua bien mezcladas que se echan al final."
+      ],
+      "ul": [
+       "Deslíe la harina en agua fría con antelación y cuélala si quedan grumos.",
+       "Échala en un hilo sin dejar de remover. Para cuando la sopa parezca una crema ligera.",
+       "Déjala a fuego suave de 5 a 10 minutos más, para que no sepa a harina cruda, y quita la espuma.",
+       "Sin gluten: usa harina de maíz fina o de arroz, y arroz en lugar de fideos."
+      ]
+     },
+     {
+      "h": "Qué cambia de una casa y de una ciudad a otra",
+      "p": [
+       "Una mujer de Fez contó a National Geographic que hay tantas recetas como cocineras."
+      ],
+      "ul": [
+       "Color: roja con tomate, o más amarilla con cúrcuma o azafrán.",
+       "Relleno: un puñado de arroz en unas casas, fideos finos en otras.",
+       "Fez: en ramadán acompaña a los krachel de sésamo, al msemen con khlii, a la chebakia y al sellou. Textos antiguos de Fez y Rabat la llaman bufertuna.",
+       "Marrakech: se sirve con dátiles, chebakia y briuats, y a veces con pastela.",
+       "Uchda: la alcaravea le da un aroma más fuerte."
+      ]
+     },
+     {
+      "h": "Cómo se come",
+      "p": [
+       "Al ponerse el sol se empieza con dátiles y luego llega la harira. Se sirve en cuenco, tradicionalmente con una cuchara de madera de limonero o naranjo, y con un trozo de limón para exprimir.",
+       "En un restaurante, pregunta si lleva carne o caldo de carne: los trozos pueden ser muy pequeños. En francés: sans viande et sans bouillon de viande."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Harira con carne",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 140,
+      "intro": "La versión completa, para una olla grande.",
+      "ingredients": [
+       "250 g de cordero o ternera, en dados pequeños",
+       "3 cucharadas de aceite de oliva",
+       "1 cebolla grande rallada",
+       "900 g de tomate maduro triturado, o de lata",
+       "80 g de garbanzos secos, en remojo desde la noche anterior",
+       "100 g de lentejas pardinas o verdes",
+       "2 ramas de apio con hojas, picadas",
+       "1 manojo pequeño de perejil y otro de cilantro, picados",
+       "2 cucharaditas de jengibre, 1 de pimienta negra, 1/2 de cúrcuma y 2 de sal",
+       "1/2 cucharadita de canela, opcional",
+       "3 cucharadas de tomate concentrado",
+       "80 g de harina desleída en 300 ml de agua",
+       "40 g de fideos partidos",
+       "Limón, para servir"
+      ],
+      "steps": [
+       "Dora la carne en el aceite con la cebolla y las especias 10 minutos.",
+       "Añade los garbanzos escurridos, el tomate y 750 ml de agua. Tapa y cuece a fuego suave 60 minutos.",
+       "Añade las lentejas, el apio, las hierbas, el concentrado y 1,75 litros de agua. Cuece 60 minutos, hasta que los garbanzos estén tiernos.",
+       "Remueve otra vez la harina desleída y échala despacio, sin dejar de remover, hasta que espese. Quizá no la necesites toda.",
+       "Añade los fideos y deja 10 minutos a fuego suave. Remueve a menudo, porque se pega. Sirve con limón."
+      ],
+      "tip": "Para congelarla, para antes de la harina y los fideos, y añádelos al recalentar."
+     },
+     {
+      "name": "Harira vegetariana rápida",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Sin carne, con garbanzos de bote.",
+      "ingredients": [
+       "3 cucharadas de aceite de oliva",
+       "1 cebolla rallada",
+       "800 g de tomate de lata triturado",
+       "100 g de lentejas pardinas lavadas",
+       "1 bote de garbanzos de 400 g, escurridos",
+       "1 rama de apio picada",
+       "1 manojo pequeño de perejil y cilantro, picado",
+       "1 cucharadita de jengibre, 1/2 de cúrcuma, 1/2 de pimienta negra y 1 de sal",
+       "2 cucharadas de tomate concentrado",
+       "40 g de harina desleída en 150 ml de agua",
+       "30 g de fideos partidos"
+      ],
+      "steps": [
+       "Pocha la cebolla en el aceite con las especias 5 minutos.",
+       "Añade el tomate, el concentrado, las lentejas, el apio, la mitad de las hierbas y 1,3 litros de agua. Cuece a fuego suave 30 minutos, hasta que las lentejas estén tiernas.",
+       "Añade los garbanzos y los fideos.",
+       "Echa despacio la harina desleída sin dejar de remover. Deja 10 minutos y termina con el resto de las hierbas."
+      ],
+      "tip": "Prueba de sal al final: el tomate y los garbanzos de bote suelen llevarla."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Aziz Begdouri",
+      "role": "dueño del Riad Maison Blanche de Tánger",
+      "date": "16 de junio de 2015",
+      "text": "Para él, la harira es un símbolo del ramadán.",
+      "quote": "Harira is a symbol of Ramadan",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     },
+     {
+      "who": "Meyrem Cherkaoui",
+      "role": "chef en Casablanca",
+      "date": "16 de junio de 2015",
+      "text": "La describe como un plato contundente que ayuda a ayunar todo el día.",
+      "quote": "It's a hearty dish which allows you to keep fasting throughout the day",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿La harira pica?",
+      "a": "No. El jengibre y la pimienta dan calor, pero no es picante."
+     },
+     {
+      "q": "¿Se puede hacer el día anterior?",
+      "a": "Sí. Métela en la nevera antes de 2 horas, caliéntala a fuego suave y añade agua, porque espesa."
+     }
+    ]
+   },
+   "de": {
+    "name": "Harira",
+    "title": "Harira: marokkanische Suppe, Varianten und 2 Rezepte",
+    "description": "Was in marokkanische Harira gehört, wie man sie bindet, was sich zwischen Fès, Marrakesch und Oujda ändert, und zwei Rezepte: mit Fleisch und vegetarisch.",
+    "intro": [
+     "Harira ist eine dicke Suppe aus Tomaten, Linsen, Kichererbsen und Kräutern, oft mit etwas Fleisch. In den meisten marokkanischen Familien beginnt damit im Ramadan das Abendessen, und es gibt sie das ganze Jahr, vor allem bei Kälte.",
+     "Den Namen führt man meist auf das arabische Wort für Seide zurück, wegen der glatten Konsistenz. Ein marokkanischer Forscher leitet ihn dagegen vom Wort für Hitze ab."
+    ],
+    "facts": [
+     [
+      "Grundlage",
+      "Tomate, Linsen, Kichererbsen, Sellerie, Petersilie, Koriander"
+     ],
+     [
+      "Bindung",
+      "Tedouira: Mehl, in Wasser angerührt"
+     ],
+     [
+      "Zeit",
+      "Etwa 2 Stunden 20 mit Fleisch, 45 Minuten mit Kichererbsen aus der Dose"
+     ],
+     [
+      "Dazu",
+      "Datteln, Chebakia, Zitrone, hart gekochte Eier mit Kreuzkümmel"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "So wird sie sämig",
+      "p": [
+       "Alles hängt an der Tedouira: Mehl und Wasser, glatt verrührt und am Ende eingegossen."
+      ],
+      "ul": [
+       "Rühr das Mehl rechtzeitig in kaltes Wasser und gieß es durch ein Sieb, falls Klümpchen bleiben.",
+       "Gieß es in dünnem Strahl ein und rühr dabei ständig. Hör auf, wenn die Suppe wie leichte Sahne fließt.",
+       "Lass sie noch 5 bis 10 Minuten leise köcheln, damit der Mehlgeschmack verschwindet, und schöpf den Schaum ab.",
+       "Glutenfrei: Nimm Maisstärke oder Reismehl, und Reis statt Fadennudeln."
+      ]
+     },
+     {
+      "h": "Was sich von Haus zu Haus und Stadt zu Stadt ändert",
+      "p": [
+       "Eine Frau aus Fès sagte National Geographic, es gebe so viele Rezepte wie Köchinnen."
+      ],
+      "ul": [
+       "Farbe: rot durch Tomaten oder eher gelb durch Kurkuma oder Safran.",
+       "Einlage: in manchen Familien eine Handvoll Reis, in anderen feine Fadennudeln.",
+       "Fès: Im Ramadan stehen Sesambrötchen (Krachel), Msemen mit Khlii, Chebakia und Sellou dabei. In alten Texten aus Fès und Rabat heißt die Suppe Bufertuna.",
+       "Marrakesch: Dazu gibt es Datteln, Chebakia und Briouates, manchmal auch Pastilla.",
+       "Oujda: Kümmel gibt ihr einen kräftigeren Duft."
+      ]
+     },
+     {
+      "h": "So wird sie gegessen",
+      "p": [
+       "Bei Sonnenuntergang isst man zuerst Datteln, dann Harira. Sie kommt in Schalen, traditionell mit einem Löffel aus Zitronen- oder Orangenholz, und mit einem Stück Zitrone zum Auspressen.",
+       "Frag im Restaurant, ob Fleisch oder Fleischbrühe darin ist: Die Stücke können sehr klein sein. Auf Französisch: sans viande et sans bouillon de viande."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Harira mit Fleisch",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 140,
+      "intro": "Die volle Version für einen großen Topf.",
+      "ingredients": [
+       "250 g Lamm oder Rind, in kleinen Würfeln",
+       "3 EL Olivenöl",
+       "1 große Zwiebel, gerieben",
+       "900 g reife Tomaten, püriert, oder aus der Dose",
+       "80 g getrocknete Kichererbsen, über Nacht eingeweicht",
+       "100 g braune oder grüne Linsen",
+       "2 Stangen Sellerie mit Blättern, gehackt",
+       "1 kleiner Bund Petersilie und 1 Bund Koriander, gehackt",
+       "2 TL Ingwerpulver, 1 TL schwarzer Pfeffer, 1/2 TL Kurkuma, 2 TL Salz",
+       "1/2 TL Zimt, nach Wunsch",
+       "3 EL Tomatenmark",
+       "80 g Mehl, in 300 ml Wasser angerührt",
+       "40 g Fadennudeln, zerbrochen",
+       "Zitrone, zum Servieren"
+      ],
+      "steps": [
+       "Brate das Fleisch mit Zwiebel und Gewürzen 10 Minuten im Öl an.",
+       "Gib die abgetropften Kichererbsen, die Tomaten und 750 ml Wasser dazu. Zugedeckt 60 Minuten köcheln.",
+       "Gib Linsen, Sellerie, Kräuter, Tomatenmark und 1,75 Liter Wasser dazu. 60 Minuten kochen, bis die Kichererbsen weich sind.",
+       "Rühr das angerührte Mehl noch einmal auf und gieß es langsam unter Rühren ein, bis die Suppe bindet. Vielleicht brauchst du nicht alles.",
+       "Gib die Nudeln dazu und lass alles 10 Minuten leise köcheln. Rühr oft um, der Boden setzt schnell an. Mit Zitrone servieren."
+      ],
+      "tip": "Zum Einfrieren hörst du vor Mehl und Nudeln auf und gibst beides erst beim Aufwärmen dazu."
+     },
+     {
+      "name": "Schnelle vegetarische Harira",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Ohne Fleisch, mit Kichererbsen aus der Dose.",
+      "ingredients": [
+       "3 EL Olivenöl",
+       "1 Zwiebel, gerieben",
+       "800 g Tomaten aus der Dose, püriert",
+       "100 g braune Linsen, gewaschen",
+       "1 Dose Kichererbsen, 400 g, abgetropft",
+       "1 Stange Sellerie, gehackt",
+       "1 kleiner Bund Petersilie und Koriander, gehackt",
+       "1 TL Ingwerpulver, 1/2 TL Kurkuma, 1/2 TL schwarzer Pfeffer, 1 TL Salz",
+       "2 EL Tomatenmark",
+       "40 g Mehl, in 150 ml Wasser angerührt",
+       "30 g Fadennudeln, zerbrochen"
+      ],
+      "steps": [
+       "Dünste die Zwiebel mit den Gewürzen 5 Minuten im Öl.",
+       "Gib Tomaten, Tomatenmark, Linsen, Sellerie, die Hälfte der Kräuter und 1,3 Liter Wasser dazu. 30 Minuten köcheln, bis die Linsen weich sind.",
+       "Gib Kichererbsen und Nudeln dazu.",
+       "Gieß das angerührte Mehl langsam unter Rühren ein. 10 Minuten leise köcheln und mit den übrigen Kräutern abschließen."
+      ],
+      "tip": "Salz erst am Ende: Dosentomaten und Kichererbsen sind oft schon gesalzen."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Aziz Begdouri",
+      "role": "Besitzer des Riad Maison Blanche in Tanger",
+      "date": "16. Juni 2015",
+      "text": "Für ihn ist Harira ein Symbol des Ramadan.",
+      "quote": "Harira is a symbol of Ramadan",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     },
+     {
+      "who": "Meyrem Cherkaoui",
+      "role": "Köchin in Casablanca",
+      "date": "16. Juni 2015",
+      "text": "Sie beschreibt sie als kräftiges Gericht, mit dem man den ganzen Tag fasten kann.",
+      "quote": "It's a hearty dish which allows you to keep fasting throughout the day",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/to-break-the-ramadan-fast-in-morocco-start-with-soup"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Ist Harira scharf?",
+      "a": "Nein. Ingwer und Pfeffer wärmen, aber scharf ist sie nicht."
+     },
+     {
+      "q": "Kann ich sie am Vortag kochen?",
+      "a": "Ja. Stell sie innerhalb von 2 Stunden in den Kühlschrank, wärm sie sanft auf und gib Wasser dazu, denn sie dickt nach."
+     }
+    ]
+   }
+  }
+ },
+ "moroccan-pastilla": {
+  "country": "morocco",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Weetjesman",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moroccan_Pastilla.jpg",
+   "alt": {
+    "en": "Large Moroccan pastilla cut into pieces on a tiled table",
+    "ar": "بسطيلة مغربية كبيرة مقطعة على مائدة من الزليج",
+    "fr": "Grande pastilla marocaine coupée en parts sur une table en zellige",
+    "es": "Pastela marroquí grande cortada en porciones sobre una mesa de azulejos",
+    "de": "Große marokkanische Pastilla, in Stücke geschnitten, auf einem gefliesten Tisch"
+   }
+  },
+  "sources": [
+   {
+    "name": "Taste of Maroc: seafood bastilla",
+    "url": "https://tasteofmaroc.com/?p=3730"
+   },
+   {
+    "name": "WTTW, Shokran: chicken bastilla",
+    "url": "https://www.wttw.com/node/31786"
+   },
+   {
+    "name": "Middle East Eye: how to make bastilla",
+    "url": "https://www.middleeasteye.net/discover/how-make-moroccan-bastilla-dine-discover"
+   },
+   {
+    "name": "Yabiladi, interview with Anny Gaul",
+    "url": "https://en.yabiladi.com/articles/details/87614"
+   },
+   {
+    "name": "Atlas Obscura: pigeon pastilla",
+    "url": "https://www.atlasobscura.com/foods/pigeon-pastilla"
+   },
+   {
+    "name": "National Geographic: pigeon pie in Fes",
+    "url": "https://www.nationalgeographic.com/travel/article/the-sweet-taste-of-pigeon-pie"
+   },
+   {
+    "name": "Wikipedia: pastilla, jawhara",
+    "url": "https://en.wikipedia.org/wiki/Pastilla"
+   },
+   {
+    "name": "Hespress: Ramadan tables by region",
+    "url": "https://fr.hespress.com/198966-198966.html"
+   },
+   {
+    "name": "FoodSafety.gov: safe minimum internal temperatures",
+    "url": "https://www.foodsafety.gov/print/pdf/node/10"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Pastilla",
+    "title": "Moroccan pastilla: Fes, the coast and 2 recipes",
+    "description": "What Moroccan pastilla is, where it comes from, pigeon in Fes and seafood on the coast, and two recipes with exact quantities: chicken and seafood.",
+    "intro": [
+     "Pastilla, also written bastilla or bstilla, is a round pie in very thin, crisp pastry. The classic one hides poultry cooked with onions and saffron, eggs set in the sauce, and almonds, under icing sugar and cinnamon.",
+     "It is a dish for weddings and guests. The seafood version is newer, has no sugar, and is often spicy."
+    ],
+    "facts": [
+     [
+      "Pastry",
+      "Warqa, sold outside Morocco as brick or replaced by filo"
+     ],
+     [
+      "Two families",
+      "Poultry: sweet and savoury. Seafood: savoury and spicy"
+     ],
+     [
+      "Time",
+      "About 2 hours 45 in all"
+     ],
+     [
+      "Contains",
+      "Gluten, egg and almonds, or fish and shellfish"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Where it comes from",
+      "p": [
+       "Cookbooks of al-Andalus already have dishes of pigeon, eggs, herbs and spices very close to the filling. The food historian Anny Gaul thinks the thin pastry came later: no record shows it in al-Andalus. Two researchers see an Ottoman influence in the cooking of Tetouan, and warqa does look like the pastry of baklava."
+      ],
+      "ul": []
+     },
+     {
+      "h": "What changes from city to city",
+      "p": [
+       "The filling tells you where you are."
+      ],
+      "ul": [
+       "Fes: the city is tied to the pigeon version, which is now hard to find. Some restaurants make it if you order a day ahead.",
+       "Fes again: jawhara, or pastilla with milk, is a dessert of fried warqa, cream, orange flower water and almonds.",
+       "Marrakech: chicken is the usual filling today, and pastilla also appears on the Ramadan table.",
+       "The coast, and weddings everywhere: seafood, with prawns, squid, fish and rice vermicelli in a spiced tomato sauce.",
+       "Individual pies: small ones are served as a starter."
+      ]
+     },
+     {
+      "h": "How to work with the pastry",
+      "p": [
+       "Warqa, brick and filo dry out in minutes."
+      ],
+      "ul": [
+       "Keep the sheets under a damp cloth and take one at a time.",
+       "Brush every sheet with melted butter, or the layers will not turn crisp.",
+       "The filling must be thick and cold. If it is wet, the bottom goes soft.",
+       "You can fill the pie a day ahead, keep it in the fridge, and bake it at the last minute."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Chicken pastilla with almonds",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 105,
+      "intro": "Sweet, savoury and crisp.",
+      "ingredients": [
+       "1.2 kg chicken pieces on the bone",
+       "3 onions, about 500 g, finely sliced",
+       "3 tbsp olive oil",
+       "2 tsp ground ginger, 1 tsp cinnamon, 1/2 tsp turmeric, 1/2 tsp black pepper, 1 tsp salt",
+       "1 pinch of saffron",
+       "1 small bunch of parsley and coriander, chopped",
+       "6 eggs, beaten",
+       "150 g blanched almonds",
+       "40 g icing sugar and 1 tbsp orange flower water",
+       "10 sheets of brick or filo, about 300 g",
+       "80 g butter, melted",
+       "Icing sugar and cinnamon, to finish"
+      ],
+      "steps": [
+       "Turn the chicken with the onions, oil and spices for 10 minutes. Add 250 ml of water, cover and cook gently for 45 minutes, until the thickest part reaches 74°C.",
+       "Take out the chicken, remove skin and bones and shred the meat. Boil the sauce down for 10 minutes, until thick.",
+       "Add the herbs and the eggs to the sauce and stir over low heat for 5 minutes, until fully set. Let everything cool.",
+       "Toast the almonds in a dry pan, chop them, and mix with the sugar and the orange flower water.",
+       "Line a 28 cm tin with 5 or 6 buttered sheets that hang over the edge. Add the chicken, the eggs, then the almonds. Fold the sheets over, cover with the rest, and tuck in the edges.",
+       "Brush with butter and bake at 180°C for 35 minutes, until golden. Dust with icing sugar and draw lines of cinnamon."
+      ],
+      "tip": "Put less sugar on top than in a restaurant, and leave more on the table."
+     },
+     {
+      "name": "Seafood pastilla",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 100,
+      "intro": "No sugar: spicy and full of vermicelli.",
+      "ingredients": [
+       "400 g peeled raw prawns",
+       "400 g squid, in rings",
+       "400 g firm white fish",
+       "150 g rice vermicelli",
+       "3 tomatoes, grated",
+       "3 garlic cloves, crushed",
+       "2 tbsp olive oil",
+       "1 or 2 tsp harissa, 1 tsp salt, 1/2 tsp black pepper",
+       "1 small bunch of parsley, chopped",
+       "10 sheets of brick or filo, about 300 g",
+       "80 g butter, melted",
+       "1 lemon, sliced"
+      ],
+      "steps": [
+       "Cook the tomatoes with the garlic, oil, harissa, salt and pepper for 15 minutes, until thick.",
+       "Cook the squid with a little butter in a covered pan over low heat for 30 minutes, until tender. Keep the juice.",
+       "Cook the fish until it flakes, about 8 minutes, and the prawns for 3 minutes, until opaque. Keep the juices too.",
+       "Soak the vermicelli in cold water for 15 minutes, cut it, and cook it in the tomato sauce with the juices until dry. Mix with the seafood and parsley, and let it cool.",
+       "Line a 28 cm tin with buttered sheets, fill, fold over, and cover with the remaining sheets.",
+       "Brush with butter and bake at 180°C for 40 minutes, until golden. Serve with the lemon."
+      ],
+      "tip": "Let the filling drain in a colander if it looks wet."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is pastilla a dessert?",
+      "a": "No. Even with sugar and cinnamon it is a first course or a main dish. Only jawhara is a dessert."
+     },
+     {
+      "q": "Can I freeze it?",
+      "a": "Yes, before baking, for 2 or 3 months. Bake it from frozen and allow extra time."
+     }
+    ]
+   },
+   "ar": {
+    "name": "البسطيلة",
+    "title": "البسطيلة المغربية: فاس والساحل ووصفتان",
+    "description": "ما هي البسطيلة المغربية ومن أين جاءت، وبسطيلة الحمام في فاس والحوت على الساحل، ووصفتان بمقادير دقيقة: بالدجاج وبفواكه البحر.",
+    "intro": [
+     "البسطيلة فطيرة مستديرة من ورقة رقيقة جدا ومقرمشة. تخفي الكلاسيكية منها دجاجا أو حماما مطهوا بالبصل والزعفران، وبيضا معقودا في المرق، ولوزا، وفوقها السكر الناعم والقرفة.",
+     "هي أكلة الأعراس والضيوف. أما بسطيلة الحوت فأحدث عهدا، من غير سكر، وغالبا حارة."
+    ],
+    "facts": [
+     [
+      "العجين",
+      "الورقة، وتباع خارج المغرب باسم «بريك» أو تعوض بعجينة الفيلو"
+     ],
+     [
+      "عائلتان",
+      "بالدجاج أو الحمام: حلو مع مالح. بالحوت: مالح وحار"
+     ],
+     [
+      "المدة",
+      "نحو ساعتين و45 دقيقة في المجموع"
+     ],
+     [
+      "تحتوي على",
+      "الغلوتين والبيض واللوز، أو السمك والقشريات"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "من أين جاءت",
+      "p": [
+       "في كتب الطبخ الأندلسية أطباق من الحمام والبيض والأعشاب والتوابل قريبة جدا من الحشوة. وترى مؤرخة الطعام آني غول أن الورقة الرقيقة جاءت لاحقا، إذ لا أثر لها في مصادر الأندلس. ويرى باحثان أثرا عثمانيا في مطبخ تطوان، والورقة تشبه فعلا عجينة البقلاوة."
+      ],
+      "ul": []
+     },
+     {
+      "h": "ماذا يتغير من مدينة إلى أخرى",
+      "p": [
+       "الحشوة تخبرك أين أنت."
+      ],
+      "ul": [
+       "فاس: ترتبط المدينة ببسطيلة الحمام التي صار العثور عليها صعبا. وتحضرها بعض المطاعم إذا طلبتها قبل يوم.",
+       "فاس أيضا: الجوهرة أو البسطيلة بالحليب، حلوى من الورقة المقلية والكريمة وماء الزهر واللوز.",
+       "مراكش: الدجاج هو الحشوة المعتادة اليوم، وتحضر البسطيلة أيضا على مائدة رمضان.",
+       "الساحل والأعراس في كل مكان: فواكه البحر، أي القمرون والكالامار والسمك مع شعرية الأرز في صلصة طماطم متبلة.",
+       "بسطيلات صغيرة فردية تقدم مقبلات."
+      ]
+     },
+     {
+      "h": "كيف تتعامل مع الورقة",
+      "p": [
+       "الورقة والبريك والفيلو تجف في دقائق."
+      ],
+      "ul": [
+       "أبق الأوراق تحت فوطة مبللة وخذها واحدة واحدة.",
+       "ادهن كل ورقة بالزبدة المذابة، وإلا فلن تقرمش الطبقات.",
+       "يجب أن تكون الحشوة كثيفة وباردة. إن كانت رطبة لان القاع.",
+       "يمكنك حشو البسطيلة قبل يوم وحفظها في الثلاجة ثم خبزها في آخر لحظة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "البسطيلة بالدجاج واللوز",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 105,
+      "intro": "حلوة ومالحة ومقرمشة.",
+      "ingredients": [
+       "1.2 كيلوغرام من قطع الدجاج بالعظم",
+       "3 بصلات، نحو 500 غرام، شرائح رقيقة",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "2 ملعقة صغيرة من الزنجبيل، و1 من القرفة، و1/2 من الكركم، و1/2 من الإبزار، و1 من الملح",
+       "قبصة من الزعفران الحر",
+       "ربطة صغيرة من المعدنوس والقزبر، مفرومة",
+       "6 بيضات مخفوقة",
+       "150 غراما من اللوز المقشر",
+       "40 غراما من السكر الناعم و1 ملعقة كبيرة من ماء الزهر",
+       "10 أوراق من الورقة أو الفيلو، نحو 300 غرام",
+       "80 غراما من الزبدة المذابة",
+       "سكر ناعم وقرفة للتزيين"
+      ],
+      "steps": [
+       "قلب الدجاج مع البصل والزيت والتوابل 10 دقائق. أضف 250 مل من الماء وغط القدر واطهه على نار هادئة 45 دقيقة حتى يصل أسمك جزء إلى 74 درجة مئوية.",
+       "أخرج الدجاج وانزع الجلد والعظم وفتت اللحم. اترك المرق يغلي 10 دقائق حتى يعقد.",
+       "أضف الأعشاب والبيض إلى المرق وحرك على نار هادئة 5 دقائق حتى ينضج البيض تماما. اترك كل شيء يبرد.",
+       "حمص اللوز في مقلاة من غير زيت، وافرمه واخلطه بالسكر وماء الزهر.",
+       "افرش قالبا قطره 28 سنتيمترا بـ 5 أو 6 أوراق مدهونة بالزبدة تتدلى من الحافة. ضع الدجاج ثم البيض ثم اللوز. اطو الأوراق فوق الحشوة وغطها بالباقي وأدخل الأطراف تحتها.",
+       "ادهنها بالزبدة واخبزها على 180 درجة مئوية 35 دقيقة حتى تذهب. رشها بالسكر الناعم وارسم خطوطا من القرفة."
+      ],
+      "tip": "ضع على الوجه سكرا أقل مما في المطاعم، واترك المزيد على المائدة."
+     },
+     {
+      "name": "بسطيلة الحوت وفواكه البحر",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 100,
+      "intro": "من غير سكر: متبلة ومليئة بالشعرية.",
+      "ingredients": [
+       "400 غرام من القمرون النيء المقشر",
+       "400 غرام من الكالامار، حلقات",
+       "400 غرام من السمك الأبيض المتماسك",
+       "150 غراما من شعرية الأرز",
+       "3 حبات طماطم مبشورة",
+       "3 فصوص ثوم مهروسة",
+       "2 ملعقة كبيرة من زيت الزيتون",
+       "1 أو 2 ملعقة صغيرة من الهريسة، و1 من الملح، و1/2 من الإبزار",
+       "ربطة صغيرة من المعدنوس مفرومة",
+       "10 أوراق من الورقة أو الفيلو، نحو 300 غرام",
+       "80 غراما من الزبدة المذابة",
+       "1 حامضة مقطعة شرائح"
+      ],
+      "steps": [
+       "اطه الطماطم مع الثوم والزيت والهريسة والملح والإبزار 15 دقيقة حتى تعقد.",
+       "اطه الكالامار مع قليل من الزبدة في مقلاة مغطاة على نار هادئة 30 دقيقة حتى يلين. احتفظ بمائه.",
+       "اطه السمك حتى يتفتت، نحو 8 دقائق، والقمرون 3 دقائق حتى يتغير لونه كله. احتفظ بمائهما أيضا.",
+       "انقع الشعرية في الماء البارد 15 دقيقة، وقطعها، واطهها في صلصة الطماطم مع ماء السمك حتى تجف. اخلطها بفواكه البحر والمعدنوس واتركها تبرد.",
+       "افرش قالبا قطره 28 سنتيمترا بأوراق مدهونة بالزبدة، واحشه، واطو الأوراق، وغطه بالباقي.",
+       "ادهنها بالزبدة واخبزها على 180 درجة مئوية 40 دقيقة حتى تذهب. قدمها مع الحامض."
+      ],
+      "tip": "إن بدت الحشوة رطبة فاتركها تقطر في مصفاة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل البسطيلة حلوى؟",
+      "a": "لا. حتى بالسكر والقرفة تقدم في أول الوجبة أو طبقا رئيسيا. الجوهرة وحدها هي الحلوى."
+     },
+     {
+      "q": "هل يمكن تجميدها؟",
+      "a": "نعم، قبل الخبز، لشهرين أو ثلاثة. اخبزها مجمدة وزد المدة."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Pastilla",
+    "title": "Pastilla marocaine : Fès, la côte et 2 recettes",
+    "description": "Ce qu'est la pastilla marocaine, d'où elle vient, le pigeon à Fès et les fruits de mer sur la côte, et deux recettes précises : poulet et fruits de mer.",
+    "intro": [
+     "La pastilla, ou bastilla, est une tourte ronde en feuilles très fines et croustillantes. La classique cache de la volaille cuite aux oignons et au safran, des œufs pris dans la sauce et des amandes, sous du sucre glace et de la cannelle.",
+     "C'est un plat de mariage et d'invités. La version aux fruits de mer est plus récente, sans sucre et souvent relevée."
+    ],
+    "facts": [
+     [
+      "Pâte",
+      "La warqa, vendue ailleurs comme feuille de brick ou remplacée par du filo"
+     ],
+     [
+      "Deux familles",
+      "Volaille : sucré-salé. Fruits de mer : salé et relevé"
+     ],
+     [
+      "Temps",
+      "Environ 2 h 45 en tout"
+     ],
+     [
+      "Contient",
+      "Gluten, œuf et amandes, ou poisson et crustacés"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "D'où elle vient",
+      "p": [
+       "Les livres de cuisine d'al-Andalus ont déjà des plats de pigeon, d'œufs, d'herbes et d'épices très proches de la farce. L'historienne Anny Gaul pense que la feuille fine est arrivée plus tard : aucune trace n'en existe en al-Andalus. Deux chercheurs voient une influence ottomane dans la cuisine de Tétouan, et la warqa ressemble en effet à la pâte du baklava."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Ce qui change d'une ville à l'autre",
+      "p": [
+       "La farce vous dit où vous êtes."
+      ],
+      "ul": [
+       "Fès : la ville est liée à la version au pigeon, devenue rare. Certains restaurants la préparent si vous commandez la veille.",
+       "Fès encore : la jawhara, ou pastilla au lait, est un dessert de warqa frite, de crème, d'eau de fleur d'oranger et d'amandes.",
+       "Marrakech : le poulet est la farce habituelle aujourd'hui, et la pastilla figure aussi sur la table du ramadan.",
+       "La côte, et les mariages partout : fruits de mer, avec crevettes, calamars, poisson et vermicelle de riz dans une sauce tomate relevée.",
+       "Les individuelles : de petites pastillas se servent en entrée."
+      ]
+     },
+     {
+      "h": "Travailler les feuilles",
+      "p": [
+       "Warqa, brick et filo sèchent en quelques minutes."
+      ],
+      "ul": [
+       "Gardez les feuilles sous un torchon humide et prenez-les une par une.",
+       "Beurrez chaque feuille, sinon les couches ne croustillent pas.",
+       "La farce doit être épaisse et froide. Trop humide, elle ramollit le fond.",
+       "Vous pouvez garnir la pastilla la veille, la garder au réfrigérateur et la cuire au dernier moment."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pastilla au poulet et aux amandes",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 105,
+      "intro": "Sucrée, salée et croustillante.",
+      "ingredients": [
+       "1,2 kg de morceaux de poulet avec os",
+       "3 oignons, environ 500 g, émincés",
+       "3 cuillères à soupe d'huile d'olive",
+       "2 cuillères à café de gingembre, 1 de cannelle, 1/2 de curcuma, 1/2 de poivre noir, 1 de sel",
+       "1 pincée de safran",
+       "1 petit bouquet de persil et de coriandre, haché",
+       "6 œufs battus",
+       "150 g d'amandes mondées",
+       "40 g de sucre glace et 1 cuillère à soupe d'eau de fleur d'oranger",
+       "10 feuilles de brick ou de filo, environ 300 g",
+       "80 g de beurre fondu",
+       "Sucre glace et cannelle, pour finir"
+      ],
+      "steps": [
+       "Faites revenir le poulet avec les oignons, l'huile et les épices pendant 10 minutes. Ajoutez 250 ml d'eau, couvrez et cuisez doucement 45 minutes, jusqu'à 74°C dans la partie la plus épaisse.",
+       "Retirez le poulet, ôtez la peau et les os, effilochez la chair. Faites réduire la sauce 10 minutes, jusqu'à ce qu'elle soit épaisse.",
+       "Ajoutez les herbes et les œufs à la sauce et remuez à feu doux 5 minutes, jusqu'à ce qu'ils soient bien pris. Laissez tout refroidir.",
+       "Faites griller les amandes à sec, hachez-les et mélangez-les au sucre et à l'eau de fleur d'oranger.",
+       "Tapissez un moule de 28 cm de 5 ou 6 feuilles beurrées qui dépassent. Mettez le poulet, les œufs, puis les amandes. Rabattez, couvrez avec le reste et glissez les bords dessous.",
+       "Beurrez et cuisez à 180°C pendant 35 minutes, jusqu'à ce qu'elle soit dorée. Poudrez de sucre glace et tracez des lignes de cannelle."
+      ],
+      "tip": "Mettez moins de sucre qu'au restaurant et laissez-en sur la table."
+     },
+     {
+      "name": "Pastilla aux fruits de mer",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 100,
+      "intro": "Sans sucre : relevée et pleine de vermicelle.",
+      "ingredients": [
+       "400 g de crevettes crues décortiquées",
+       "400 g de calamars, en anneaux",
+       "400 g de poisson blanc ferme",
+       "150 g de vermicelle de riz",
+       "3 tomates râpées",
+       "3 gousses d'ail écrasées",
+       "2 cuillères à soupe d'huile d'olive",
+       "1 ou 2 cuillères à café de harissa, 1 de sel, 1/2 de poivre noir",
+       "1 petit bouquet de persil haché",
+       "10 feuilles de brick ou de filo, environ 300 g",
+       "80 g de beurre fondu",
+       "1 citron en rondelles"
+      ],
+      "steps": [
+       "Cuisez les tomates avec l'ail, l'huile, la harissa, le sel et le poivre pendant 15 minutes, jusqu'à épaississement.",
+       "Cuisez les calamars avec un peu de beurre, à couvert et à feu doux, 30 minutes, jusqu'à ce qu'ils soient tendres. Gardez le jus.",
+       "Cuisez le poisson jusqu'à ce qu'il s'effeuille, environ 8 minutes, et les crevettes 3 minutes, jusqu'à ce qu'elles soient opaques. Gardez aussi les jus.",
+       "Trempez le vermicelle 15 minutes dans l'eau froide, coupez-le et cuisez-le dans la sauce tomate avec les jus jusqu'à ce qu'il soit sec. Mélangez aux fruits de mer et au persil, et laissez refroidir.",
+       "Tapissez un moule de 28 cm de feuilles beurrées, garnissez, rabattez et couvrez avec les feuilles restantes.",
+       "Beurrez et cuisez à 180°C pendant 40 minutes, jusqu'à ce qu'elle soit dorée. Servez avec le citron."
+      ],
+      "tip": "Si la farce paraît humide, laissez-la égoutter dans une passoire."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "La pastilla est-elle un dessert ?",
+      "a": "Non. Même avec sucre et cannelle, c'est une entrée ou un plat. Seule la jawhara est un dessert."
+     },
+     {
+      "q": "Peut-on la congeler ?",
+      "a": "Oui, avant cuisson, pendant 2 ou 3 mois. Cuisez-la sans décongeler et comptez plus de temps."
+     }
+    ]
+   },
+   "es": {
+    "name": "Pastela",
+    "title": "Pastela marroquí: Fez, la costa y 2 recetas",
+    "description": "Qué es la pastela marroquí, de dónde viene, el pichón en Fez y el marisco en la costa, y dos recetas con cantidades exactas: de pollo y de marisco.",
+    "intro": [
+     "La pastela, o bastilla, es una empanada redonda de hojas muy finas y crujientes. La clásica esconde ave guisada con cebolla y azafrán, huevo cuajado en la salsa y almendra, bajo azúcar glas y canela.",
+     "Es un plato de bodas y de invitados. La de marisco es más reciente, no lleva azúcar y suele picar."
+    ],
+    "facts": [
+     [
+      "Masa",
+      "La warqa, que fuera se vende como hoja de brick o se cambia por filo"
+     ],
+     [
+      "Dos familias",
+      "De ave: dulce y salada. De marisco: salada y picante"
+     ],
+     [
+      "Tiempo",
+      "Unas 2 horas y 45 en total"
+     ],
+     [
+      "Contiene",
+      "Gluten, huevo y almendra, o pescado y crustáceos"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "De dónde viene",
+      "p": [
+       "Los libros de cocina de al-Ándalus ya tienen platos de pichón, huevo, hierbas y especias muy parecidos al relleno. La historiadora Anny Gaul cree que la hoja fina llegó después: no hay rastro de ella en al-Ándalus. Dos investigadores ven influencia otomana en la cocina de Tetuán, y la warqa se parece de verdad a la masa del baklava."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Qué cambia de una ciudad a otra",
+      "p": [
+       "El relleno te dice dónde estás."
+      ],
+      "ul": [
+       "Fez: la ciudad se asocia a la de pichón, hoy difícil de encontrar. Algunos restaurantes la preparan si la encargas el día anterior.",
+       "Fez otra vez: la jawhara, o pastela de leche, es un postre de warqa frita, crema, agua de azahar y almendra.",
+       "Marrakech: hoy el relleno normal es el pollo, y la pastela también aparece en la mesa de ramadán.",
+       "La costa, y las bodas en todas partes: marisco, con gambas, calamar, pescado y fideos de arroz en salsa de tomate especiada.",
+       "Individuales: las pequeñas se sirven de entrante."
+      ]
+     },
+     {
+      "h": "Cómo trabajar las hojas",
+      "p": [
+       "La warqa, el brick y el filo se secan en minutos."
+      ],
+      "ul": [
+       "Guarda las hojas bajo un paño húmedo y cógelas de una en una.",
+       "Pinta cada hoja con mantequilla fundida, o las capas no quedarán crujientes.",
+       "El relleno tiene que estar espeso y frío. Si está húmedo, la base se ablanda.",
+       "Puedes rellenarla el día anterior, guardarla en la nevera y hornearla en el último momento."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pastela de pollo y almendras",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 105,
+      "intro": "Dulce, salada y crujiente.",
+      "ingredients": [
+       "1,2 kg de pollo troceado con hueso",
+       "3 cebollas, unos 500 g, en tiras finas",
+       "3 cucharadas de aceite de oliva",
+       "2 cucharaditas de jengibre, 1 de canela, 1/2 de cúrcuma, 1/2 de pimienta negra y 1 de sal",
+       "1 pizca de azafrán",
+       "1 manojo pequeño de perejil y cilantro, picado",
+       "6 huevos batidos",
+       "150 g de almendras peladas",
+       "40 g de azúcar glas y 1 cucharada de agua de azahar",
+       "10 hojas de brick o filo, unos 300 g",
+       "80 g de mantequilla fundida",
+       "Azúcar glas y canela, para terminar"
+      ],
+      "steps": [
+       "Rehoga el pollo con la cebolla, el aceite y las especias 10 minutos. Añade 250 ml de agua, tapa y cocina a fuego suave 45 minutos, hasta que la parte más gruesa llegue a 74°C.",
+       "Saca el pollo, quita piel y huesos y desmenuza la carne. Reduce la salsa 10 minutos, hasta que espese.",
+       "Añade las hierbas y el huevo a la salsa y remueve a fuego suave 5 minutos, hasta que cuaje del todo. Deja enfriar todo.",
+       "Tuesta las almendras sin aceite, pícalas y mézclalas con el azúcar y el agua de azahar.",
+       "Forra un molde de 28 cm con 5 o 6 hojas pintadas con mantequilla que sobresalgan. Pon el pollo, el huevo y la almendra. Dobla las hojas, cubre con el resto y mete los bordes por debajo.",
+       "Pinta con mantequilla y hornea a 180°C 35 minutos, hasta que se dore. Espolvorea azúcar glas y dibuja líneas de canela."
+      ],
+      "tip": "Pon menos azúcar por encima que en un restaurante y deja más en la mesa."
+     },
+     {
+      "name": "Pastela de marisco",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 100,
+      "intro": "Sin azúcar: picante y llena de fideos.",
+      "ingredients": [
+       "400 g de gambas crudas peladas",
+       "400 g de calamar, en anillas",
+       "400 g de pescado blanco firme",
+       "150 g de fideos de arroz",
+       "3 tomates rallados",
+       "3 dientes de ajo machacados",
+       "2 cucharadas de aceite de oliva",
+       "1 o 2 cucharaditas de harissa, 1 de sal y 1/2 de pimienta negra",
+       "1 manojo pequeño de perejil picado",
+       "10 hojas de brick o filo, unos 300 g",
+       "80 g de mantequilla fundida",
+       "1 limón en rodajas"
+      ],
+      "steps": [
+       "Cocina el tomate con el ajo, el aceite, la harissa, la sal y la pimienta 15 minutos, hasta que espese.",
+       "Cocina el calamar con un poco de mantequilla, tapado y a fuego suave, 30 minutos, hasta que esté tierno. Guarda el jugo.",
+       "Cocina el pescado hasta que se deshaga en lascas, unos 8 minutos, y las gambas 3 minutos, hasta que estén opacas. Guarda también los jugos.",
+       "Remoja los fideos 15 minutos en agua fría, córtalos y cocínalos en la salsa de tomate con los jugos hasta que se sequen. Mezcla con el marisco y el perejil, y deja enfriar.",
+       "Forra un molde de 28 cm con hojas pintadas con mantequilla, rellena, dobla y cubre con las hojas restantes.",
+       "Pinta con mantequilla y hornea a 180°C 40 minutos, hasta que se dore. Sirve con el limón."
+      ],
+      "tip": "Si el relleno parece húmedo, déjalo escurrir en un colador."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿La pastela es un postre?",
+      "a": "No. Aunque lleve azúcar y canela, es un entrante o un plato principal. Solo la jawhara es postre."
+     },
+     {
+      "q": "¿Se puede congelar?",
+      "a": "Sí, antes de hornear, 2 o 3 meses. Hornéala sin descongelar y dale más tiempo."
+     }
+    ]
+   },
+   "de": {
+    "name": "Pastilla",
+    "title": "Marokkanische Pastilla: Fès, Küste, 2 Rezepte",
+    "description": "Was marokkanische Pastilla ist, woher sie kommt, Taube in Fès und Meeresfrüchte an der Küste, und zwei Rezepte mit genauen Mengen.",
+    "intro": [
+     "Pastilla, auch Bastilla, ist eine runde Pastete aus hauchdünnen, knusprigen Teigblättern. In der klassischen stecken Geflügel mit Zwiebeln und Safran, in der Soße gestocktes Ei und Mandeln, darüber Puderzucker und Zimt.",
+     "Es gibt sie zu Hochzeiten und für Gäste. Die Version mit Meeresfrüchten ist jünger, ohne Zucker und oft scharf."
+    ],
+    "facts": [
+     [
+      "Teig",
+      "Warqa, außerhalb Marokkos als Brickblätter oder ersetzt durch Filo"
+     ],
+     [
+      "Zwei Familien",
+      "Geflügel: süß und herzhaft. Meeresfrüchte: herzhaft und scharf"
+     ],
+     [
+      "Zeit",
+      "Insgesamt rund 2 Stunden 45"
+     ],
+     [
+      "Enthält",
+      "Gluten, Ei und Mandeln, oder Fisch und Krebstiere"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Woher sie kommt",
+      "p": [
+       "Schon Kochbücher aus al-Andalus kennen Gerichte mit Taube, Ei, Kräutern und Gewürzen, die der Füllung sehr ähneln. Die Historikerin Anny Gaul glaubt, dass der dünne Teig später dazukam: In al-Andalus ist er nicht belegt. Zwei Forscher sehen in der Küche von Tétouan osmanischen Einfluss, und Warqa ähnelt tatsächlich dem Teig von Baklava."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Was sich von Stadt zu Stadt ändert",
+      "p": [
+       "Die Füllung verrät, wo du bist."
+      ],
+      "ul": [
+       "Fès: Mit der Stadt verbindet man die Version mit Taube, die heute schwer zu finden ist. Manche Restaurants machen sie auf Bestellung am Vortag.",
+       "Noch einmal Fès: Jawhara, die Milch-Pastilla, ist ein Dessert aus frittierter Warqa, Creme, Orangenblütenwasser und Mandeln.",
+       "Marrakesch: Heute ist Hähnchen üblich, und Pastilla steht auch im Ramadan auf dem Tisch.",
+       "Die Küste, und Hochzeiten überall: Meeresfrüchte, also Garnelen, Tintenfisch, Fisch und Reisnudeln in würziger Tomatensoße.",
+       "Kleine Portionen: Einzelne Pastillas gibt es als Vorspeise."
+      ]
+     },
+     {
+      "h": "So gelingt der Teig",
+      "p": [
+       "Warqa, Brick und Filo trocknen in Minuten aus."
+      ],
+      "ul": [
+       "Leg die Blätter unter ein feuchtes Tuch und nimm sie einzeln.",
+       "Bestreich jedes Blatt mit zerlassener Butter, sonst werden die Schichten nicht knusprig.",
+       "Die Füllung muss dick und kalt sein. Ist sie feucht, weicht der Boden auf.",
+       "Du kannst die Pastilla am Vortag füllen, kalt stellen und erst kurz vor dem Essen backen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pastilla mit Hähnchen und Mandeln",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 105,
+      "intro": "Süß, herzhaft und knusprig.",
+      "ingredients": [
+       "1,2 kg Hähnchenteile mit Knochen",
+       "3 Zwiebeln, etwa 500 g, in feinen Streifen",
+       "3 EL Olivenöl",
+       "2 TL Ingwerpulver, 1 TL Zimt, 1/2 TL Kurkuma, 1/2 TL schwarzer Pfeffer, 1 TL Salz",
+       "1 Prise Safran",
+       "1 kleiner Bund Petersilie und Koriander, gehackt",
+       "6 Eier, verquirlt",
+       "150 g geschälte Mandeln",
+       "40 g Puderzucker und 1 EL Orangenblütenwasser",
+       "10 Brick- oder Filoblätter, etwa 300 g",
+       "80 g Butter, zerlassen",
+       "Puderzucker und Zimt, zum Bestreuen"
+      ],
+      "steps": [
+       "Brate das Hähnchen mit Zwiebeln, Öl und Gewürzen 10 Minuten an. Gib 250 ml Wasser dazu und gare es zugedeckt 45 Minuten sanft, bis die dickste Stelle 74°C erreicht.",
+       "Nimm das Hähnchen heraus, entferne Haut und Knochen und zupf das Fleisch. Koch die Soße 10 Minuten ein, bis sie dick ist.",
+       "Gib Kräuter und Eier in die Soße und rühr 5 Minuten bei kleiner Hitze, bis alles ganz gestockt ist. Alles abkühlen lassen.",
+       "Röste die Mandeln ohne Fett, hack sie und misch sie mit Zucker und Orangenblütenwasser.",
+       "Leg eine Form von 28 cm mit 5 oder 6 gebutterten Blättern aus, die über den Rand hängen. Gib Hähnchen, Ei und Mandeln hinein. Schlag die Blätter ein, deck alles mit dem Rest ab und steck die Ränder darunter.",
+       "Mit Butter bestreichen und bei 180°C 35 Minuten goldbraun backen. Mit Puderzucker bestäuben und Linien aus Zimt ziehen."
+      ],
+      "tip": "Nimm weniger Zucker als im Restaurant und stell mehr auf den Tisch."
+     },
+     {
+      "name": "Pastilla mit Meeresfrüchten",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 100,
+      "intro": "Ohne Zucker: würzig und voller Nudeln.",
+      "ingredients": [
+       "400 g rohe geschälte Garnelen",
+       "400 g Tintenfisch, in Ringen",
+       "400 g fester weißer Fisch",
+       "150 g dünne Reisnudeln",
+       "3 Tomaten, gerieben",
+       "3 Knoblauchzehen, zerdrückt",
+       "2 EL Olivenöl",
+       "1 bis 2 TL Harissa, 1 TL Salz, 1/2 TL schwarzer Pfeffer",
+       "1 kleiner Bund Petersilie, gehackt",
+       "10 Brick- oder Filoblätter, etwa 300 g",
+       "80 g Butter, zerlassen",
+       "1 Zitrone, in Scheiben"
+      ],
+      "steps": [
+       "Koch die Tomaten mit Knoblauch, Öl, Harissa, Salz und Pfeffer 15 Minuten ein, bis sie dick sind.",
+       "Gare den Tintenfisch mit etwas Butter zugedeckt bei kleiner Hitze 30 Minuten, bis er zart ist. Heb den Saft auf.",
+       "Gare den Fisch etwa 8 Minuten, bis er zerfällt, und die Garnelen 3 Minuten, bis sie nicht mehr glasig sind. Heb auch diesen Saft auf.",
+       "Weich die Nudeln 15 Minuten in kaltem Wasser ein, schneide sie und koch sie in der Tomatensoße mit dem Saft, bis alles trocken ist. Misch Meeresfrüchte und Petersilie darunter und lass es abkühlen.",
+       "Leg eine Form von 28 cm mit gebutterten Blättern aus, füll sie, schlag die Ränder ein und deck alles mit den übrigen Blättern ab.",
+       "Mit Butter bestreichen und bei 180°C 40 Minuten goldbraun backen. Mit der Zitrone servieren."
+      ],
+      "tip": "Wirkt die Füllung feucht, lass sie in einem Sieb abtropfen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Pastilla ein Dessert?",
+      "a": "Nein. Auch mit Zucker und Zimt ist sie Vorspeise oder Hauptgericht. Nur Jawhara ist ein Dessert."
+     },
+     {
+      "q": "Kann ich sie einfrieren?",
+      "a": "Ja, ungebacken, für 2 bis 3 Monate. Back sie gefroren und plane mehr Zeit ein."
+     }
+    ]
+   }
+  }
+ },
+ "moroccan-tangia": {
+  "country": "morocco",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Adam Harangozó",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Tangia_in_Marrakech_03.jpg",
+   "alt": {
+    "en": "Clay tangia jars closed with paper in a market in Marrakech",
+    "ar": "جرار الطنجية الطينية مغلقة بالورق في سوق بمراكش",
+    "fr": "Jarres à tangia en terre fermées par du papier dans un souk de Marrakech",
+    "es": "Jarras de barro para tangia cerradas con papel en un mercado de Marrakech",
+    "de": "Tangia-Krüge aus Ton, mit Papier verschlossen, auf einem Markt in Marrakesch"
+   }
+  },
+  "sources": [
+   {
+    "name": "Smithsonian Magazine, R. Sankari: tanjia in Marrakech, 2026",
+    "url": "https://www.smithsonianmag.com/travel/how-tanjia-a-meat-stew-slow-cooked-in-bathhouses-shaped-marrekeshs-social-life-180988921/"
+   },
+   {
+    "name": "Saveur, A. Mouttaki: tangia in Marrakech",
+    "url": "https://www.saveur.com/culture/tangia-marrakech"
+   },
+   {
+    "name": "Morocco World News: a recipe for tangia",
+    "url": "https://www.moroccoworldnews.com/2012/11/148571/moroccan-cuisine-a-recipe-for-tangia-2/"
+   },
+   {
+    "name": "MWN Lifestyle: tangia in a pressure cooker",
+    "url": "https://mwnlifestyle.com/?p=24405"
+   },
+   {
+    "name": "Marrakeche: tanjia, oven times and variants",
+    "url": "https://www.marrakeche.com/moroccan-tanjia-marrakchia-2/"
+   },
+   {
+    "name": "Maroc Mama: tangia at home",
+    "url": "https://marocmama.com/making-marrakechi-tangia-home/"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Tangia",
+    "title": "Tangia of Marrakech: the jar, the hammam, 2 recipes",
+    "description": "How Marrakech cooks tangia in the embers of the hammam, how it differs from tagine, where to ask for it, and two recipes: oven and pressure cooker.",
+    "intro": [
+     "Tangia, or tanjia, is the dish of Marrakech. It is also the tall clay jar in which it cooks. Beef or lamb goes in with garlic, preserved lemon, cumin and saffron, the neck is closed with paper, and the jar spends hours in hot ashes.",
+     "There is almost no liquid and nothing to stir. The meat cooks in its own juice until a spoon is enough to cut it."
+    ],
+    "facts": [
+     [
+      "City",
+      "Marrakech"
+     ],
+     [
+      "Meat",
+      "Beef shank or lamb, in large pieces"
+     ],
+     [
+      "Traditional cooking",
+      "About 4 hours in the embers of a hammam furnace"
+     ],
+     [
+      "At home",
+      "5 hours in the oven at 140°C, or 50 minutes in a pressure cooker"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "A dish of the souk",
+      "p": [
+       "Tangia belongs to the men who worked in the workshops of the medina. They shared the price, one of them filled the jar at the butcher's and the spice seller's, and he left it with the man who feeds the furnace of the hammam. The jar was collected at the end of the day.",
+       "A scholar from Marrakech already mentions it in the 17th century."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Tangia or tagine?",
+      "p": [
+       "The names are close, but the dishes are not."
+      ],
+      "ul": [
+       "The pot: a deep jar with a narrow neck, and not a flat dish with a cone.",
+       "The content: meat and seasoning. Vegetables have no place in it.",
+       "The heat: embers all around the jar, and not a fire under it.",
+       "Variants: cooks also make it with chicken and olives, with calf's or lamb's feet, or in the style of Meknes with small onions."
+      ]
+     },
+     {
+      "h": "Where to ask for it",
+      "p": [
+       "In Marrakech, look for restaurants that show the jars at the door."
+      ],
+      "ul": [
+       "It takes half a day. Go early, or ask the day before.",
+       "It is sold by weight or by jar, for sharing. Ask the price before you sit down.",
+       "It is eaten with bread and the right hand, straight from the dish.",
+       "Restaurant versions can have more spices, or dried fruit."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tangia in the oven",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 300,
+      "intro": "The closest to the embers, with a jar or a heavy casserole.",
+      "ingredients": [
+       "1.5 kg beef shank or lamb shoulder on the bone, in large pieces",
+       "8 garlic cloves, crushed",
+       "1 preserved lemon, rinsed, peel only, in strips",
+       "2 tsp ground cumin",
+       "1 good pinch of saffron",
+       "1/2 tsp black pepper and 1 tsp salt",
+       "1 tsp smen, optional",
+       "5 tbsp olive oil",
+       "100 ml water"
+      ],
+      "steps": [
+       "Rub the meat with the garlic, cumin, saffron, pepper and salt.",
+       "Put it in the jar or casserole with the lemon, smen, oil and water.",
+       "Close the top with baking paper tied with string, or with paper and a lid. The steam must stay inside.",
+       "Put it in a cold oven, set it to 140°C, and leave it for 5 hours.",
+       "Open it with care, because the steam burns. The meat must fall off the bone. If not, give it 30 minutes more.",
+       "Pour it into a warm dish with its juice and serve with bread."
+      ],
+      "tip": "A clay jar must warm up slowly: never put it in a hot oven."
+     },
+     {
+      "name": "Quick tangia in a pressure cooker",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 50,
+      "intro": "For a weekday, with the same taste.",
+      "ingredients": [
+       "1 kg beef shank or lamb, in large pieces",
+       "5 garlic cloves, crushed",
+       "1/2 preserved lemon, rinsed, peel only",
+       "1 1/2 tsp ground cumin",
+       "1 pinch of saffron",
+       "1/2 tsp black pepper and 1/2 tsp salt",
+       "3 tbsp olive oil",
+       "200 ml water, or the minimum your cooker needs"
+      ],
+      "steps": [
+       "Rub the meat with the garlic and the spices.",
+       "Put everything in the pressure cooker and close it.",
+       "Count 45 minutes once it is at pressure. Let the pressure drop before you open it.",
+       "Reduce the juice without the lid for 5 minutes, until it coats the meat."
+      ],
+      "tip": "Do not add salt before you taste: the lemon brings plenty."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Nargisse Benkabbou",
+      "role": "Moroccan chef and cookbook author",
+      "date": "10 June 2026",
+      "text": "“Tanjia is a reflection of that urban intimacy.”",
+      "quote": "Tanjia is a reflection of that urban intimacy",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/how-tanjia-a-meat-stew-slow-cooked-in-bathhouses-shaped-marrekeshs-social-life-180988921/"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Can I put the jar on the hob?",
+      "a": "No. Direct heat can crack it. Use the oven or embers."
+     },
+     {
+      "q": "Is tangia spicy?",
+      "a": "No. Cumin, garlic and lemon lead, and there is no chilli in the classic version."
+     }
+    ]
+   },
+   "ar": {
+    "name": "الطنجية",
+    "title": "الطنجية المراكشية: الجرة والحمام ووصفتان",
+    "description": "كيف تطهو مراكش الطنجية في رماد الفرناتشي، وما الفرق بينها وبين الطاجين، وأين تطلبها، ووصفتان: في الفرن وفي طنجرة الضغط.",
+    "intro": [
+     "الطنجية أكلة مراكش، وهي أيضا اسم الجرة الطينية العالية التي تطهى فيها. يوضع فيها لحم البقر أو الغنم مع الثوم والحامض المصير والكمون والزعفران، ويغلق عنقها بالورق، وتبقى ساعات في الرماد الساخن.",
+     "لا سائل فيها تقريبا ولا تحريك. ينضج اللحم في مائه حتى تكفي ملعقة لقطعه."
+    ],
+    "facts": [
+     [
+      "المدينة",
+      "مراكش"
+     ],
+     [
+      "اللحم",
+      "ملج البقر أو لحم الغنم، قطعا كبيرة"
+     ],
+     [
+      "الطهي التقليدي",
+      "نحو 4 ساعات في رماد فرناتشي الحمام"
+     ],
+     [
+      "في البيت",
+      "5 ساعات في الفرن على 140 درجة مئوية، أو 50 دقيقة في طنجرة الضغط"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أكلة الأسواق",
+      "p": [
+       "الطنجية أكلة رجال الورشات في المدينة العتيقة. كانوا يتقاسمون الثمن، ويملأ أحدهم الجرة عند الجزار والعطار، ثم يتركها عند الفرناتشي الذي يوقد نار الحمام، وتستعاد في آخر النهار.",
+       "ويذكرها عالم مراكشي منذ القرن 17."
+      ],
+      "ul": []
+     },
+     {
+      "h": "طنجية أم طاجين؟",
+      "p": [
+       "الاسمان متقاربان لكن الأكلتين مختلفتان."
+      ],
+      "ul": [
+       "الإناء: جرة عميقة ضيقة العنق، وليست طبقا مسطحا بغطاء مخروطي.",
+       "المحتوى: لحم وتوابل، ولا مكان فيها للخضر.",
+       "النار: رماد يحيط بالجرة، وليست نارا تحتها.",
+       "أنواع أخرى: تطهى أيضا بالدجاج والزيتون، أو بالكرعين، أو على الطريقة المكناسية بالبصل الصغير."
+      ]
+     },
+     {
+      "h": "أين تطلبها",
+      "p": [
+       "في مراكش، ابحث عن المطاعم التي تعرض الجرار عند الباب."
+      ],
+      "ul": [
+       "تحتاج إلى نصف يوم، فاذهب باكرا أو اطلبها في اليوم السابق.",
+       "تباع بالوزن أو بالجرة وتؤكل جماعة. اسأل عن الثمن قبل أن تجلس.",
+       "تؤكل بالخبز وباليد اليمنى من الطبق مباشرة.",
+       "قد تزيد المطاعم من التوابل أو تضيف فواكه جافة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "الطنجية في الفرن",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 300,
+      "intro": "الأقرب إلى طعم الرماد، في جرة أو قدر ثقيلة.",
+      "ingredients": [
+       "1.5 كيلوغرام من ملج البقر أو كتف الغنم بالعظم، قطعا كبيرة",
+       "8 فصوص ثوم مهروسة",
+       "1 حامضة مصيرة مغسولة، القشرة فقط، شرائح",
+       "2 ملعقة صغيرة من الكمون",
+       "قبصة وافرة من الزعفران الحر",
+       "1/2 ملعقة صغيرة من الإبزار و1 من الملح",
+       "1 ملعقة صغيرة من السمن، اختياري",
+       "5 ملاعق كبيرة من زيت الزيتون",
+       "100 مل من الماء"
+      ],
+      "steps": [
+       "افرك اللحم بالثوم والكمون والزعفران والإبزار والملح.",
+       "ضعه في الجرة أو القدر مع الحامض والسمن والزيت والماء.",
+       "أغلق الفوهة بورق الخبز مربوطا بخيط، أو بالورق والغطاء. يجب أن يبقى البخار في الداخل.",
+       "ضعها في فرن بارد، واضبطه على 140 درجة مئوية، واتركها 5 ساعات.",
+       "افتحها بحذر لأن البخار يحرق. يجب أن ينفصل اللحم عن العظم، وإلا فزد 30 دقيقة.",
+       "أفرغها في طبق دافئ مع مرقها وقدمها بالخبز."
+      ],
+      "tip": "يجب أن تسخن الجرة الطينية ببطء، فلا تضعها أبدا في فرن ساخن."
+     },
+     {
+      "name": "طنجية سريعة في طنجرة الضغط",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 50,
+      "intro": "لأيام العمل، بالنكهة نفسها.",
+      "ingredients": [
+       "1 كيلوغرام من ملج البقر أو لحم الغنم، قطعا كبيرة",
+       "5 فصوص ثوم مهروسة",
+       "1/2 حامضة مصيرة مغسولة، القشرة فقط",
+       "1 ملعقة صغيرة ونصف من الكمون",
+       "قبصة من الزعفران الحر",
+       "1/2 ملعقة صغيرة من الإبزار و1/2 من الملح",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "200 مل من الماء، أو الحد الأدنى الذي تحتاجه طنجرتك"
+      ],
+      "steps": [
+       "افرك اللحم بالثوم والتوابل.",
+       "ضع كل شيء في طنجرة الضغط وأغلقها.",
+       "احسب 45 دقيقة من بداية الضغط. اترك الضغط ينزل قبل أن تفتحها.",
+       "اترك المرق يتبخر من غير غطاء 5 دقائق حتى يغلف اللحم."
+      ],
+      "tip": "لا تزد الملح قبل أن تذوق، فالحامض المصير مالح."
+     }
+    ],
+    "voices": [
+     {
+      "who": "نرجس بنكبو",
+      "role": "طباخة ومؤلفة كتب طبخ مغربية",
+      "date": "10 يونيو 2026",
+      "text": "وصفت الطنجية بأنها مرآة لحميمية الحياة في المدينة.",
+      "quote": "Tanjia is a reflection of that urban intimacy",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/how-tanjia-a-meat-stew-slow-cooked-in-bathhouses-shaped-marrekeshs-social-life-180988921/"
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل أضع الجرة على الموقد؟",
+      "a": "لا. قد تتشقق من الحرارة المباشرة. استعمل الفرن أو الرماد."
+     },
+     {
+      "q": "هل الطنجية حارة؟",
+      "a": "لا. يغلب عليها الكمون والثوم والحامض، ولا فلفل حارا في الوصفة الكلاسيكية."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Tangia",
+    "title": "Tangia de Marrakech : jarre, hammam et 2 recettes",
+    "description": "Comment Marrakech cuit la tangia dans les braises du hammam, en quoi elle diffère du tajine, où la demander, et deux recettes : four et cocotte-minute.",
+    "intro": [
+     "La tangia, ou tanjia, est le plat de Marrakech. C'est aussi le nom de la haute jarre en terre où elle cuit. On y met du bœuf ou de l'agneau, de l'ail, du citron confit, du cumin et du safran, on ferme le col avec du papier, et la jarre passe des heures dans la cendre chaude.",
+     "Presque pas de liquide, et rien à remuer. La viande cuit dans son jus jusqu'à ce qu'une cuillère suffise à la couper."
+    ],
+    "facts": [
+     [
+      "Ville",
+      "Marrakech"
+     ],
+     [
+      "Viande",
+      "Jarret de bœuf ou agneau, en gros morceaux"
+     ],
+     [
+      "Cuisson traditionnelle",
+      "Environ 4 heures dans les braises du four d'un hammam"
+     ],
+     [
+      "À la maison",
+      "5 heures au four à 140°C, ou 50 minutes en cocotte-minute"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Un plat du souk",
+      "p": [
+       "La tangia appartient aux hommes des ateliers de la médina. Ils partageaient le prix, l'un d'eux remplissait la jarre chez le boucher et le marchand d'épices, puis la laissait à celui qui alimente le four du hammam. On la récupérait en fin de journée.",
+       "Un savant de Marrakech en parle dès le XVIIe siècle."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Tangia ou tajine ?",
+      "p": [
+       "Les noms se ressemblent, pas les plats."
+      ],
+      "ul": [
+       "Le récipient : une jarre profonde au col étroit, et non un plat bas à couvercle conique.",
+       "Le contenu : de la viande et des aromates. Les légumes n'y ont pas leur place.",
+       "La chaleur : des braises tout autour, et non un feu dessous.",
+       "Variantes : au poulet et aux olives, aux pieds de veau ou d'agneau, ou à la manière de Meknès avec de petits oignons."
+      ]
+     },
+     {
+      "h": "Où la demander",
+      "p": [
+       "À Marrakech, cherchez les restaurants qui montrent leurs jarres à l'entrée."
+      ],
+      "ul": [
+       "Il faut une demi-journée. Venez tôt ou commandez la veille.",
+       "Elle se vend au poids ou à la jarre, pour partager. Demandez le prix avant de vous asseoir.",
+       "Elle se mange avec du pain et la main droite, directement dans le plat.",
+       "Au restaurant, elle peut être plus épicée ou contenir des fruits secs."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tangia au four",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 300,
+      "intro": "La plus proche des braises, en jarre ou en cocotte lourde.",
+      "ingredients": [
+       "1,5 kg de jarret de bœuf ou d'épaule d'agneau avec os, en gros morceaux",
+       "8 gousses d'ail écrasées",
+       "1 citron confit rincé, l'écorce seulement, en lanières",
+       "2 cuillères à café de cumin",
+       "1 bonne pincée de safran",
+       "1/2 cuillère à café de poivre noir et 1 de sel",
+       "1 cuillère à café de smen, facultatif",
+       "5 cuillères à soupe d'huile d'olive",
+       "100 ml d'eau"
+      ],
+      "steps": [
+       "Frottez la viande avec l'ail, le cumin, le safran, le poivre et le sel.",
+       "Mettez-la dans la jarre ou la cocotte avec le citron, le smen, l'huile et l'eau.",
+       "Fermez avec du papier cuisson ficelé, ou avec du papier et un couvercle. La vapeur doit rester dedans.",
+       "Placez dans un four froid, réglez sur 140°C et laissez 5 heures.",
+       "Ouvrez avec prudence, car la vapeur brûle. La viande doit se détacher de l'os. Sinon, prolongez de 30 minutes.",
+       "Versez dans un plat chaud avec le jus et servez avec du pain."
+      ],
+      "tip": "Une jarre en terre doit chauffer lentement : ne la mettez jamais dans un four chaud."
+     },
+     {
+      "name": "Tangia rapide en cocotte-minute",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 50,
+      "intro": "Pour un soir de semaine, avec le même goût.",
+      "ingredients": [
+       "1 kg de jarret de bœuf ou d'agneau, en gros morceaux",
+       "5 gousses d'ail écrasées",
+       "1/2 citron confit rincé, l'écorce seulement",
+       "1 1/2 cuillère à café de cumin",
+       "1 pincée de safran",
+       "1/2 cuillère à café de poivre noir et 1/2 de sel",
+       "3 cuillères à soupe d'huile d'olive",
+       "200 ml d'eau, ou le minimum exigé par votre cocotte"
+      ],
+      "steps": [
+       "Frottez la viande avec l'ail et les épices.",
+       "Mettez tout dans la cocotte et fermez.",
+       "Comptez 45 minutes à partir de la mise sous pression. Laissez la pression retomber avant d'ouvrir.",
+       "Faites réduire le jus sans couvercle 5 minutes, jusqu'à ce qu'il enrobe la viande."
+      ],
+      "tip": "Goûtez avant de saler : le citron en apporte beaucoup."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Nargisse Benkabbou",
+      "role": "cheffe et autrice marocaine de livres de cuisine",
+      "date": "10 juin 2026",
+      "text": "Pour elle, la tangia reflète l'intimité de la vie en ville.",
+      "quote": "Tanjia is a reflection of that urban intimacy",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/how-tanjia-a-meat-stew-slow-cooked-in-bathhouses-shaped-marrekeshs-social-life-180988921/"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Peut-on poser la jarre sur le feu ?",
+      "a": "Non. La chaleur directe peut la fendre. Prenez le four ou des braises."
+     },
+     {
+      "q": "La tangia est-elle piquante ?",
+      "a": "Non. Le cumin, l'ail et le citron dominent, sans piment dans la version classique."
+     }
+    ]
+   },
+   "es": {
+    "name": "Tangia",
+    "title": "Tangia de Marrakech: la jarra, el hamam y 2 recetas",
+    "description": "Cómo se hace la tangia de Marrakech en las brasas del hamam, en qué se diferencia del tajín, dónde pedirla, y dos recetas: horno y olla a presión.",
+    "intro": [
+     "La tangia, o tanjia, es el plato de Marrakech. También es la jarra alta de barro en la que se hace. Se mete ternera o cordero con ajo, limón en conserva, comino y azafrán, se cierra la boca con papel y la jarra pasa horas entre cenizas calientes.",
+     "Casi no lleva líquido y no hay nada que remover. La carne se hace en su jugo hasta que basta una cuchara para cortarla."
+    ],
+    "facts": [
+     [
+      "Ciudad",
+      "Marrakech"
+     ],
+     [
+      "Carne",
+      "Morcillo de ternera o cordero, en trozos grandes"
+     ],
+     [
+      "Cocción tradicional",
+      "Unas 4 horas en las brasas del horno de un hamam"
+     ],
+     [
+      "En casa",
+      "5 horas en el horno a 140°C, o 50 minutos en olla a presión"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Un plato del zoco",
+      "p": [
+       "La tangia es de los hombres que trabajaban en los talleres de la medina. Pagaban a medias, uno llenaba la jarra en la carnicería y en la tienda de especias y la dejaba al encargado del horno del hamam. La recogían al final del día.",
+       "Un sabio de Marrakech ya la menciona en el siglo XVII."
+      ],
+      "ul": []
+     },
+     {
+      "h": "¿Tangia o tajín?",
+      "p": [
+       "Los nombres se parecen, los platos no."
+      ],
+      "ul": [
+       "El recipiente: una jarra honda de boca estrecha, y no un plato bajo con tapa cónica.",
+       "El contenido: carne y condimento. Las verduras no tienen sitio.",
+       "El calor: brasas alrededor de la jarra, y no fuego debajo.",
+       "Variantes: con pollo y aceitunas, con manitas de ternera o cordero, o al estilo de Mequinez con cebollitas."
+      ]
+     },
+     {
+      "h": "Dónde pedirla",
+      "p": [
+       "En Marrakech, busca los restaurantes que enseñan las jarras en la puerta."
+      ],
+      "ul": [
+       "Tarda medio día. Ve pronto o encárgala el día anterior.",
+       "Se vende al peso o por jarra, para compartir. Pregunta el precio antes de sentarte.",
+       "Se come con pan y con la mano derecha, directamente de la fuente.",
+       "En los restaurantes puede llevar más especias o fruta seca."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tangia al horno",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 300,
+      "intro": "La más parecida a las brasas, en jarra o en una cazuela pesada.",
+      "ingredients": [
+       "1,5 kg de morcillo de ternera o paletilla de cordero con hueso, en trozos grandes",
+       "8 dientes de ajo machacados",
+       "1 limón en conserva lavado, solo la piel, en tiras",
+       "2 cucharaditas de comino molido",
+       "1 buena pizca de azafrán",
+       "1/2 cucharadita de pimienta negra y 1 de sal",
+       "1 cucharadita de smen, opcional",
+       "5 cucharadas de aceite de oliva",
+       "100 ml de agua"
+      ],
+      "steps": [
+       "Frota la carne con el ajo, el comino, el azafrán, la pimienta y la sal.",
+       "Ponla en la jarra o en la cazuela con el limón, el smen, el aceite y el agua.",
+       "Cierra con papel de horno atado con cuerda, o con papel y tapa. El vapor tiene que quedarse dentro.",
+       "Mete en el horno frío, ponlo a 140°C y deja 5 horas.",
+       "Ábrela con cuidado, porque el vapor quema. La carne debe soltarse del hueso. Si no, dale 30 minutos más.",
+       "Vuelca en una fuente caliente con su jugo y sirve con pan."
+      ],
+      "tip": "Una jarra de barro tiene que calentarse despacio: no la metas nunca en un horno caliente."
+     },
+     {
+      "name": "Tangia rápida en olla a presión",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 50,
+      "intro": "Para un día de diario, con el mismo sabor.",
+      "ingredients": [
+       "1 kg de morcillo de ternera o cordero, en trozos grandes",
+       "5 dientes de ajo machacados",
+       "1/2 limón en conserva lavado, solo la piel",
+       "1 cucharadita y media de comino molido",
+       "1 pizca de azafrán",
+       "1/2 cucharadita de pimienta negra y 1/2 de sal",
+       "3 cucharadas de aceite de oliva",
+       "200 ml de agua, o el mínimo que pida tu olla"
+      ],
+      "steps": [
+       "Frota la carne con el ajo y las especias.",
+       "Pon todo en la olla a presión y ciérrala.",
+       "Cuenta 45 minutos desde que coge presión. Deja que baje antes de abrir.",
+       "Reduce el jugo sin tapa 5 minutos, hasta que cubra la carne."
+      ],
+      "tip": "Prueba antes de añadir sal: el limón ya lleva mucha."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Nargisse Benkabbou",
+      "role": "chef marroquí y autora de libros de cocina",
+      "date": "10 de junio de 2026",
+      "text": "Para ella, la tangia refleja la intimidad de la vida en la ciudad.",
+      "quote": "Tanjia is a reflection of that urban intimacy",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/how-tanjia-a-meat-stew-slow-cooked-in-bathhouses-shaped-marrekeshs-social-life-180988921/"
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Puedo poner la jarra al fuego?",
+      "a": "No. El calor directo puede rajarla. Usa el horno o brasas."
+     },
+     {
+      "q": "¿La tangia pica?",
+      "a": "No. Mandan el comino, el ajo y el limón, y la versión clásica no lleva guindilla."
+     }
+    ]
+   },
+   "de": {
+    "name": "Tangia",
+    "title": "Tangia aus Marrakesch: Krug, Hammam, 2 Rezepte",
+    "description": "Wie Marrakesch Tangia in der Glut des Hammams gart, was sie von Tajine unterscheidet, wo du sie bestellst, und zwei Rezepte: Ofen und Schnellkochtopf.",
+    "intro": [
+     "Tangia, auch Tanjia, ist das Gericht von Marrakesch. So heißt auch der hohe Tonkrug, in dem sie gart. Hinein kommen Rind oder Lamm, Knoblauch, Salzzitrone, Kreuzkümmel und Safran, der Hals wird mit Papier verschlossen, und der Krug steht stundenlang in heißer Asche.",
+     "Es gibt kaum Flüssigkeit und nichts zu rühren. Das Fleisch gart im eigenen Saft, bis ein Löffel zum Schneiden reicht."
+    ],
+    "facts": [
+     [
+      "Stadt",
+      "Marrakesch"
+     ],
+     [
+      "Fleisch",
+      "Rinderbeinscheibe oder Lamm, in großen Stücken"
+     ],
+     [
+      "Traditionell",
+      "Etwa 4 Stunden in der Glut eines Hammam-Ofens"
+     ],
+     [
+      "Zu Hause",
+      "5 Stunden im Ofen bei 140°C oder 50 Minuten im Schnellkochtopf"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ein Gericht aus dem Souk",
+      "p": [
+       "Tangia gehört zu den Männern, die in den Werkstätten der Medina arbeiteten. Sie teilten sich die Kosten, einer füllte den Krug beim Metzger und beim Gewürzhändler und gab ihn dem Mann, der den Ofen des Hammams heizt. Abends wurde er abgeholt.",
+       "Schon im 17. Jahrhundert erwähnt sie ein Gelehrter aus Marrakesch."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Tangia oder Tajine?",
+      "p": [
+       "Die Namen ähneln sich, die Gerichte nicht."
+      ],
+      "ul": [
+       "Das Gefäß: ein tiefer Krug mit engem Hals und keine flache Schale mit spitzem Deckel.",
+       "Der Inhalt: Fleisch und Gewürze. Gemüse gehört nicht hinein.",
+       "Die Hitze: Glut rund um den Krug und kein Feuer darunter.",
+       "Varianten: mit Hähnchen und Oliven, mit Kalbs- oder Lammfüßen oder nach Art von Meknès mit kleinen Zwiebeln."
+      ]
+     },
+     {
+      "h": "Wo du sie bestellst",
+      "p": [
+       "In Marrakesch erkennst du passende Restaurants an den Krügen vor der Tür."
+      ],
+      "ul": [
+       "Sie braucht einen halben Tag. Komm früh oder bestell am Vortag.",
+       "Sie wird nach Gewicht oder pro Krug verkauft, zum Teilen. Frag nach dem Preis, bevor du dich setzt.",
+       "Man isst sie mit Brot und der rechten Hand direkt aus der Schale.",
+       "Im Restaurant ist sie manchmal stärker gewürzt oder enthält Trockenfrüchte."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tangia aus dem Ofen",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 300,
+      "intro": "Der Glut am nächsten, im Krug oder im schweren Schmortopf.",
+      "ingredients": [
+       "1,5 kg Rinderbeinscheibe oder Lammschulter mit Knochen, in großen Stücken",
+       "8 Knoblauchzehen, zerdrückt",
+       "1 Salzzitrone, abgespült, nur die Schale, in Streifen",
+       "2 TL gemahlener Kreuzkümmel",
+       "1 große Prise Safran",
+       "1/2 TL schwarzer Pfeffer und 1 TL Salz",
+       "1 TL Smen, nach Wunsch",
+       "5 EL Olivenöl",
+       "100 ml Wasser"
+      ],
+      "steps": [
+       "Reib das Fleisch mit Knoblauch, Kreuzkümmel, Safran, Pfeffer und Salz ein.",
+       "Gib es mit Zitrone, Smen, Öl und Wasser in den Krug oder Topf.",
+       "Verschließ die Öffnung mit Backpapier und Küchengarn oder mit Papier und Deckel. Der Dampf muss drinnen bleiben.",
+       "Stell alles in den kalten Ofen, schalte ihn auf 140°C und lass es 5 Stunden garen.",
+       "Vorsichtig öffnen, der Dampf ist heiß. Das Fleisch muss vom Knochen fallen. Wenn nicht, gib ihm 30 Minuten mehr.",
+       "Mit dem Saft in eine warme Schale geben und mit Brot servieren."
+      ],
+      "tip": "Ein Tonkrug muss langsam warm werden: Stell ihn nie in einen heißen Ofen."
+     },
+     {
+      "name": "Schnelle Tangia im Schnellkochtopf",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 50,
+      "intro": "Für den Alltag, mit demselben Geschmack.",
+      "ingredients": [
+       "1 kg Rinderbeinscheibe oder Lamm, in großen Stücken",
+       "5 Knoblauchzehen, zerdrückt",
+       "1/2 Salzzitrone, abgespült, nur die Schale",
+       "1 1/2 TL gemahlener Kreuzkümmel",
+       "1 Prise Safran",
+       "1/2 TL schwarzer Pfeffer und 1/2 TL Salz",
+       "3 EL Olivenöl",
+       "200 ml Wasser oder die Mindestmenge deines Topfs"
+      ],
+      "steps": [
+       "Reib das Fleisch mit Knoblauch und Gewürzen ein.",
+       "Gib alles in den Schnellkochtopf und verschließ ihn.",
+       "Rechne 45 Minuten ab dem Druckaufbau. Lass den Druck abfallen, bevor du öffnest.",
+       "Koch den Saft ohne Deckel 5 Minuten ein, bis er am Fleisch haftet."
+      ],
+      "tip": "Probier erst, bevor du salzt: Die Zitrone bringt viel Salz mit."
+     }
+    ],
+    "voices": [
+     {
+      "who": "Nargisse Benkabbou",
+      "role": "marokkanische Köchin und Kochbuchautorin",
+      "date": "10. Juni 2026",
+      "text": "Für sie spiegelt Tangia die Vertrautheit des Stadtlebens.",
+      "quote": "Tanjia is a reflection of that urban intimacy",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/how-tanjia-a-meat-stew-slow-cooked-in-bathhouses-shaped-marrekeshs-social-life-180988921/"
+     }
+    ],
+    "faq": [
+     {
+      "q": "Darf der Krug auf den Herd?",
+      "a": "Nein. Direkte Hitze kann ihn sprengen. Nimm den Ofen oder Glut."
+     },
+     {
+      "q": "Ist Tangia scharf?",
+      "a": "Nein. Kreuzkümmel, Knoblauch und Zitrone bestimmen den Geschmack, Chili gehört nicht in die klassische Version."
+     }
+    ]
+   }
+  }
+ },
+ "moroccan-rfissa": {
+  "country": "morocco",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Khadija Sadek Moudafi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Good_appetite,_Rfissa_Moroccan_,_health_and_wellness.jpg",
+   "alt": {
+    "en": "Large clay dish of Moroccan rfissa with chicken, lentils and shredded msemen",
+    "ar": "قصعة كبيرة من الرفيسة المغربية بالدجاج والعدس والمسمن المفتت",
+    "fr": "Grand plat en terre de rfissa marocaine au poulet, lentilles et msemen effiloché",
+    "es": "Fuente grande de barro con rfissa marroquí de pollo, lentejas y msemen desmenuzado",
+    "de": "Große Tonschale marokkanische Rfissa mit Huhn, Linsen und zerzupftem Msemen"
+   }
+  },
+  "sources": [
+   {
+    "name": "Taste of Maroc: rfissa",
+    "url": "https://tasteofmaroc.com/moroccan-chicken-rfissa"
+   },
+   {
+    "name": "Taste of Maroc: bormache from Meknes",
+    "url": "https://tasteofmaroc.com/moroccan-bormache-recipe-meknes-style-rfissa/"
+   },
+   {
+    "name": "Morocco World News: rfissa",
+    "url": "https://www.moroccoworldnews.com/2020/08/66905/moroccan-cuisine-recipe-for-rfissa-savory-chicken-with-lentils/"
+   },
+   {
+    "name": "NCCIH: fenugreek",
+    "url": "https://www.nccih.nih.gov/health/fenugreek"
+   },
+   {
+    "name": "FoodSafety.gov: safe minimum internal temperatures",
+    "url": "https://www.foodsafety.gov/print/pdf/node/10"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Rfissa",
+    "title": "Rfissa: Moroccan chicken with lentils, and 2 recipes",
+    "description": "What Moroccan rfissa is, why it is cooked for new mothers, what changes in Meknes, and two recipes: on shredded msemen and on leftover bread.",
+    "intro": [
+     "Rfissa is chicken with lentils, onions and fenugreek, served with its broth over shredded msemen. The broth is strong and yellow, with saffron and ras el hanout, and the bread drinks it.",
+     "It is the dish of the third day after a birth. It is also made for family gatherings, above all in autumn and winter."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Shredded msemen, trid pastry or old bread"
+     ],
+     [
+      "Taste",
+      "Fenugreek, ras el hanout, saffron, ginger"
+     ],
+     [
+      "Time",
+      "About 1 hour 30, plus a night of marinating"
+     ],
+     [
+      "Contains",
+      "Gluten"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Rfissa, trid and treda",
+      "p": [
+       "They belong to the same old family, which goes back to tharid, an Arab dish of bread soaked in broth. The name changes with what lies underneath."
+      ],
+      "ul": [
+       "Rfissa: shredded msemen or trid, a paper-thin pastry.",
+       "Rfissa medhoussa: crumbled harcha, a semolina bread.",
+       "Treda: cubes of bread, often from the day before.",
+       "Bormache, in the style of Meknes: with tomato, garlic and dried herbs. The lentils are optional.",
+       "Msakhen: in some regions this warmer mix with herbs takes the place of ras el hanout."
+      ]
+     },
+     {
+      "h": "The dish of new mothers",
+      "p": [
+       "Fenugreek has a reputation for helping mothers to breastfeed, and that is why the dish is cooked after a birth. Science is less sure: the US health institute NCCIH says the few studies give mixed results.",
+       "NCCIH also says that fenugreek is not safe in pregnancy in amounts larger than those found in food. If you are pregnant or breastfeeding, ask your doctor or midwife before you eat a dish with this much of it, or leave it out."
+      ],
+      "ul": []
+     },
+     {
+      "h": "How it is served",
+      "p": [
+       "The bread goes in first, then the chicken in the middle, the lentils and onions over it, and plenty of broth."
+      ],
+      "ul": [
+       "Everyone eats from the same dish, with the hand or a spoon.",
+       "A bowl of hot broth stays on the table, because the bread keeps drinking.",
+       "In a restaurant it is rarely on the daily menu: ask the day before.",
+       "Ready-shredded msemen is sold in Moroccan markets."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Chicken rfissa on msemen",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 85,
+      "intro": "The classic. Start the evening before.",
+      "ingredients": [
+       "1.6 kg chicken, in pieces, on the bone",
+       "3 large onions, finely sliced",
+       "5 tbsp olive oil",
+       "1 tbsp ground ginger, 1 tbsp ras el hanout, 1 tsp turmeric, 1 tsp black pepper, 2 tsp salt",
+       "1 good pinch of saffron",
+       "2 tbsp fenugreek seeds, soaked overnight and drained",
+       "100 g brown or green lentils",
+       "1 small bunch of parsley and coriander, chopped",
+       "1.2 litres water",
+       "1 tsp smen or butter",
+       "10 msemen, about 700 g, shredded"
+      ],
+      "steps": [
+       "The evening before, mix the chicken with the onions, oil, spices, salt and saffron. Cover and keep in the fridge.",
+       "Put everything in a heavy pot, cover, and cook over medium heat for 20 minutes, until there is a thick sauce. Turn it twice.",
+       "Add the lentils, fenugreek, herbs and water. Cover and simmer for 60 minutes, until the lentils are soft and the thickest part of the chicken reaches 74°C.",
+       "Stir in the smen and taste for salt.",
+       "Steam the shredded msemen for 5 to 10 minutes, or warm it in a covered pan with a little broth.",
+       "Spread it in a large dish. Add the chicken, the lentils and the onions, and pour over the broth."
+      ],
+      "tip": "Tie the fenugreek in a piece of muslin if you want to take it out before serving."
+     },
+     {
+      "name": "Treda with leftover bread",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 60,
+      "intro": "A weekday version, without msemen.",
+      "ingredients": [
+       "800 g chicken thighs on the bone",
+       "2 onions, finely sliced",
+       "3 tbsp olive oil",
+       "2 tsp ground ginger, 2 tsp ras el hanout, 1/2 tsp turmeric, 1/2 tsp black pepper, 1 tsp salt",
+       "1 tin of lentils, 400 g, drained",
+       "1/2 tsp ground fenugreek, optional",
+       "1 small bunch of coriander, chopped",
+       "900 ml water",
+       "400 g bread from the day before, in cubes"
+      ],
+      "steps": [
+       "Turn the chicken with the onions, oil, spices and salt over medium heat for 10 minutes.",
+       "Add the water and the coriander, cover and simmer for 40 minutes, until the thickest part reaches 74°C.",
+       "Add the lentils and the fenugreek, and simmer for 10 minutes more.",
+       "Toast the bread in the oven at 180°C for 8 minutes while the broth finishes.",
+       "Put the bread in a large dish, pour over the broth, wait 2 minutes, and add the chicken and lentils."
+      ],
+      "tip": "Use dense bread. Soft sandwich bread turns to paste."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I leave out the fenugreek?",
+      "a": "Yes. The dish loses its typical smell, but ginger and ras el hanout carry it."
+     },
+     {
+      "q": "Can I make it without meat?",
+      "a": "Yes. Use vegetable stock, 200 g of lentils and some mushrooms or pumpkin."
+     }
+    ]
+   },
+   "ar": {
+    "name": "الرفيسة",
+    "title": "الرفيسة المغربية بالدجاج والعدس: ووصفتان",
+    "description": "ما هي الرفيسة المغربية، ولماذا تطبخ للنفساء، وماذا يتغير في مكناس، ووصفتان: على المسمن المفتت وعلى الخبز البائت.",
+    "intro": [
+     "الرفيسة دجاج بالعدس والبصل والحلبة، يقدم مع مرقه فوق المسمن المفتت. المرق أصفر قوي النكهة بالزعفران ورأس الحانوت، والمسمن يتشربه.",
+     "هي أكلة اليوم الثالث بعد الولادة، وتحضر أيضا للمات العائلة، خصوصا في الخريف والشتاء."
+    ],
+    "facts": [
+     [
+      "القاعدة",
+      "مسمن مفتت أو تريد أو خبز بائت"
+     ],
+     [
+      "النكهة",
+      "الحلبة ورأس الحانوت والزعفران والزنجبيل"
+     ],
+     [
+      "المدة",
+      "نحو ساعة ونصف، إضافة إلى ليلة من التتبيل"
+     ],
+     [
+      "تحتوي على",
+      "الغلوتين"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "الرفيسة والتريد والثريدة",
+      "p": [
+       "كلها من عائلة قديمة واحدة تعود إلى الثريد، وهو خبز مشرب بالمرق عند العرب. ويتغير الاسم حسب ما يوضع تحت الدجاج."
+      ],
+      "ul": [
+       "الرفيسة: مسمن مفتت أو تريد، وهو عجين رقيق كالورق.",
+       "الرفيسة المدهوسة: حرشة مفتتة.",
+       "الثريدة: مكعبات من الخبز، غالبا خبز اليوم السابق.",
+       "بورماش على الطريقة المكناسية: بالطماطم والثوم والأعشاب اليابسة، والعدس فيها اختياري.",
+       "المساخن: خليط أدفأ فيه أعشاب، يحل في بعض الجهات محل رأس الحانوت."
+      ]
+     },
+     {
+      "h": "أكلة النفساء",
+      "p": [
+       "اشتهرت الحلبة بأنها تعين الأم على الرضاعة، ولذلك تطبخ الرفيسة بعد الولادة. أما العلم فأقل يقينا: يقول المعهد الأمريكي NCCIH إن الدراسات القليلة أعطت نتائج متباينة.",
+       "ويقول المعهد أيضا إن الحلبة غير آمنة في الحمل بكميات أكبر من الموجودة عادة في الطعام. إن كنت حاملا أو مرضعا فاسألي طبيبك أو القابلة قبل أكل طبق فيه هذا القدر من الحلبة، أو حضريه من دونها."
+      ],
+      "ul": []
+     },
+     {
+      "h": "كيف تقدم",
+      "p": [
+       "يوضع المسمن أولا، ثم الدجاج في الوسط، وفوقه العدس والبصل وكثير من المرق."
+      ],
+      "ul": [
+       "يأكل الجميع من القصعة نفسها، باليد أو بالملعقة.",
+       "تبقى زلافة من المرق الساخن على المائدة لأن المسمن يواصل التشرب.",
+       "نادرا ما تكون في قائمة المطعم اليومية، فاطلبها في اليوم السابق.",
+       "يباع المسمن المفتت جاهزا في الأسواق المغربية."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "الرفيسة بالدجاج والمسمن",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 85,
+      "intro": "الوصفة الكلاسيكية. ابدأ في الليلة السابقة.",
+      "ingredients": [
+       "1.6 كيلوغرام من الدجاج مقطعا بالعظم",
+       "3 بصلات كبيرة، شرائح رقيقة",
+       "5 ملاعق كبيرة من زيت الزيتون",
+       "1 ملعقة كبيرة من الزنجبيل، و1 كبيرة من رأس الحانوت، و1 صغيرة من الكركم، و1 صغيرة من الإبزار، و2 صغيرة من الملح",
+       "قبصة وافرة من الزعفران الحر",
+       "2 ملعقة كبيرة من حبوب الحلبة، منقوعة ليلة كاملة ومصفاة",
+       "100 غرام من العدس البني أو الأخضر",
+       "ربطة صغيرة من المعدنوس والقزبر، مفرومة",
+       "1.2 لتر من الماء",
+       "1 ملعقة صغيرة من السمن أو الزبدة",
+       "10 حبات مسمن، نحو 700 غرام، مفتتة"
+      ],
+      "steps": [
+       "في الليلة السابقة، اخلط الدجاج مع البصل والزيت والتوابل والملح والزعفران. غطه وضعه في الثلاجة.",
+       "ضع كل شيء في قدر ثقيلة، وغطها، واطه على نار متوسطة 20 دقيقة حتى يتكون مرق كثيف. قلب الدجاج مرتين.",
+       "أضف العدس والحلبة والأعشاب والماء. غط القدر واتركها على نار هادئة 60 دقيقة حتى يلين العدس ويصل أسمك جزء من الدجاج إلى 74 درجة مئوية.",
+       "أضف السمن وذق الملح.",
+       "فور المسمن المفتت من 5 إلى 10 دقائق، أو سخنه في مقلاة مغطاة مع قليل من المرق.",
+       "ابسطه في قصعة كبيرة، وضع فوقه الدجاج والعدس والبصل، واسقه بالمرق."
+      ],
+      "tip": "اربط الحلبة في قطعة من الشاش إن أردت إخراجها قبل التقديم."
+     },
+     {
+      "name": "الثريدة بالخبز البائت",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 60,
+      "intro": "لأيام العمل، من غير مسمن.",
+      "ingredients": [
+       "800 غرام من أفخاذ الدجاج بالعظم",
+       "2 من البصل، شرائح رقيقة",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "2 ملعقة صغيرة من الزنجبيل، و2 من رأس الحانوت، و1/2 من الكركم، و1/2 من الإبزار، و1 من الملح",
+       "علبة عدس مطهو من 400 غرام، مصفاة",
+       "1/2 ملعقة صغيرة من الحلبة المطحونة، اختياري",
+       "ربطة صغيرة من القزبر مفرومة",
+       "900 مل من الماء",
+       "400 غرام من خبز اليوم السابق، مكعبات"
+      ],
+      "steps": [
+       "قلب الدجاج مع البصل والزيت والتوابل والملح على نار متوسطة 10 دقائق.",
+       "أضف الماء والقزبر، وغط القدر واتركها على نار هادئة 40 دقيقة حتى يصل أسمك جزء إلى 74 درجة مئوية.",
+       "أضف العدس والحلبة واتركها 10 دقائق أخرى.",
+       "حمص الخبز في الفرن على 180 درجة مئوية 8 دقائق بينما ينضج المرق.",
+       "ضع الخبز في طبق كبير واسقه بالمرق، وانتظر دقيقتين، ثم أضف الدجاج والعدس."
+      ],
+      "tip": "استعمل خبزا متماسكا، فخبز الشطائر الطري يصير عجينا."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يمكن الاستغناء عن الحلبة؟",
+      "a": "نعم. يفقد الطبق رائحته المميزة، لكن الزنجبيل ورأس الحانوت يكفيان."
+     },
+     {
+      "q": "هل يمكن تحضيرها من غير لحم؟",
+      "a": "نعم. استعمل مرق الخضر و200 غرام من العدس مع الفطر أو القرعة الحمراء."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Rfissa",
+    "title": "Rfissa marocaine au poulet et lentilles : 2 recettes",
+    "description": "Ce qu'est la rfissa marocaine, pourquoi on la cuisine pour les jeunes mères, ce qui change à Meknès, et deux recettes : sur msemen et sur pain rassis.",
+    "intro": [
+     "La rfissa, c'est du poulet aux lentilles, aux oignons et au fenugrec, servi avec son bouillon sur du msemen effiloché. Le bouillon est jaune et corsé, au safran et au ras el hanout, et le msemen l'absorbe.",
+     "C'est le plat du troisième jour après une naissance. On le prépare aussi pour les réunions de famille, surtout en automne et en hiver."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Msemen effiloché, trid ou pain rassis"
+     ],
+     [
+      "Goût",
+      "Fenugrec, ras el hanout, safran, gingembre"
+     ],
+     [
+      "Temps",
+      "Environ 1 h 30, plus une nuit de marinade"
+     ],
+     [
+      "Contient",
+      "Gluten"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Rfissa, trid et treda",
+      "p": [
+       "Ils sont de la même vieille famille, qui remonte au tharid, un plat arabe de pain trempé dans le bouillon. Le nom change selon ce qu'il y a dessous."
+      ],
+      "ul": [
+       "Rfissa : msemen effiloché ou trid, une feuille très fine.",
+       "Rfissa medhoussa : harcha émiettée, un pain de semoule.",
+       "Treda : des cubes de pain, souvent de la veille.",
+       "Bormache, à la manière de Meknès : avec tomate, ail et herbes sèches. Les lentilles y sont facultatives.",
+       "Msakhen : dans certaines régions, ce mélange plus chaud, avec des herbes, remplace le ras el hanout."
+      ]
+     },
+     {
+      "h": "Le plat des jeunes mères",
+      "p": [
+       "Le fenugrec a la réputation d'aider à allaiter, et c'est pourquoi on cuisine ce plat après une naissance. La science est moins affirmative : l'institut américain NCCIH indique que les rares études donnent des résultats contradictoires.",
+       "Le NCCIH précise aussi que le fenugrec n'est pas sûr pendant la grossesse dans des quantités supérieures à celles des aliments. Enceinte ou allaitante, demandez l'avis de votre médecin ou de votre sage-femme avant un plat qui en contient autant, ou préparez-le sans."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Comment elle se sert",
+      "p": [
+       "Le msemen d'abord, puis le poulet au milieu, les lentilles et les oignons dessus, et beaucoup de bouillon."
+      ],
+      "ul": [
+       "Tout le monde mange dans le même plat, à la main ou à la cuillère.",
+       "Un bol de bouillon chaud reste sur la table, car le msemen continue d'absorber.",
+       "Au restaurant, elle est rarement à la carte du jour : commandez la veille.",
+       "Sur les marchés marocains, on trouve du msemen déjà effiloché."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Rfissa au poulet sur msemen",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 85,
+      "intro": "La classique. Commencez la veille au soir.",
+      "ingredients": [
+       "1,6 kg de poulet en morceaux, avec os",
+       "3 gros oignons émincés",
+       "5 cuillères à soupe d'huile d'olive",
+       "1 cuillère à soupe de gingembre, 1 à soupe de ras el hanout, 1 à café de curcuma, 1 à café de poivre noir, 2 à café de sel",
+       "1 bonne pincée de safran",
+       "2 cuillères à soupe de graines de fenugrec, trempées une nuit et égouttées",
+       "100 g de lentilles brunes ou vertes",
+       "1 petit bouquet de persil et de coriandre, haché",
+       "1,2 litre d'eau",
+       "1 cuillère à café de smen ou de beurre",
+       "10 msemen, environ 700 g, effilochés"
+      ],
+      "steps": [
+       "La veille, mélangez le poulet avec les oignons, l'huile, les épices, le sel et le safran. Couvrez et gardez au réfrigérateur.",
+       "Mettez tout dans une cocotte, couvrez et cuisez à feu moyen 20 minutes, jusqu'à obtenir une sauce épaisse. Retournez deux fois.",
+       "Ajoutez les lentilles, le fenugrec, les herbes et l'eau. Couvrez et laissez mijoter 60 minutes, jusqu'à ce que les lentilles soient tendres et que le poulet atteigne 74°C dans sa partie la plus épaisse.",
+       "Ajoutez le smen et goûtez le sel.",
+       "Passez le msemen effiloché 5 à 10 minutes à la vapeur, ou réchauffez-le à couvert avec un peu de bouillon.",
+       "Étalez-le dans un grand plat. Ajoutez le poulet, les lentilles et les oignons, et arrosez de bouillon."
+      ],
+      "tip": "Nouez le fenugrec dans une mousseline si vous voulez le retirer avant de servir."
+     },
+     {
+      "name": "Treda au pain rassis",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 60,
+      "intro": "Une version de semaine, sans msemen.",
+      "ingredients": [
+       "800 g de hauts de cuisse de poulet avec os",
+       "2 oignons émincés",
+       "3 cuillères à soupe d'huile d'olive",
+       "2 cuillères à café de gingembre, 2 de ras el hanout, 1/2 de curcuma, 1/2 de poivre noir, 1 de sel",
+       "1 boîte de lentilles de 400 g, égouttées",
+       "1/2 cuillère à café de fenugrec moulu, facultatif",
+       "1 petit bouquet de coriandre haché",
+       "900 ml d'eau",
+       "400 g de pain de la veille, en cubes"
+      ],
+      "steps": [
+       "Faites revenir le poulet avec les oignons, l'huile, les épices et le sel à feu moyen pendant 10 minutes.",
+       "Ajoutez l'eau et la coriandre, couvrez et laissez mijoter 40 minutes, jusqu'à 74°C dans la partie la plus épaisse.",
+       "Ajoutez les lentilles et le fenugrec, et laissez mijoter encore 10 minutes.",
+       "Faites griller le pain au four à 180°C pendant 8 minutes, le temps que le bouillon finisse.",
+       "Mettez le pain dans un grand plat, arrosez de bouillon, attendez 2 minutes, puis ajoutez le poulet et les lentilles."
+      ],
+      "tip": "Prenez un pain dense. Le pain de mie tourne en pâte."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on se passer du fenugrec ?",
+      "a": "Oui. Le plat perd son parfum typique, mais le gingembre et le ras el hanout suffisent."
+     },
+     {
+      "q": "Peut-on la faire sans viande ?",
+      "a": "Oui. Prenez un bouillon de légumes, 200 g de lentilles et des champignons ou de la citrouille."
+     }
+    ]
+   },
+   "es": {
+    "name": "Rfissa",
+    "title": "Rfissa marroquí de pollo y lentejas: 2 recetas",
+    "description": "Qué es la rfissa marroquí, por qué se cocina para las madres recientes, qué cambia en Mequinez, y dos recetas: sobre msemen y sobre pan del día anterior.",
+    "intro": [
+     "La rfissa es pollo con lentejas, cebolla y fenogreco, servido con su caldo sobre msemen desmenuzado. El caldo es amarillo y fuerte, con azafrán y ras el hanout, y el msemen se lo bebe.",
+     "Es el plato del tercer día después de un parto. También se hace para reuniones de familia, sobre todo en otoño e invierno."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Msemen desmenuzado, trid o pan del día anterior"
+     ],
+     [
+      "Sabor",
+      "Fenogreco, ras el hanout, azafrán, jengibre"
+     ],
+     [
+      "Tiempo",
+      "Cerca de hora y media, más una noche de adobo"
+     ],
+     [
+      "Contiene",
+      "Gluten"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Rfissa, trid y treda",
+      "p": [
+       "Son de la misma familia antigua, que viene del tharid, un plato árabe de pan empapado en caldo. El nombre cambia según lo que haya debajo."
+      ],
+      "ul": [
+       "Rfissa: msemen desmenuzado o trid, una hoja finísima.",
+       "Rfissa medhoussa: harcha desmigada, un pan de sémola.",
+       "Treda: dados de pan, a menudo del día anterior.",
+       "Bormache, al estilo de Mequinez: con tomate, ajo y hierbas secas. Las lentejas son opcionales.",
+       "Msakhen: en algunas regiones esta mezcla más cálida, con hierbas, sustituye al ras el hanout."
+      ]
+     },
+     {
+      "h": "El plato de las madres recientes",
+      "p": [
+       "El fenogreco tiene fama de ayudar a dar el pecho, y por eso se cocina después de un parto. La ciencia está menos segura: el instituto estadounidense NCCIH dice que los pocos estudios dan resultados contradictorios.",
+       "El NCCIH también dice que el fenogreco no es seguro en el embarazo en cantidades mayores que las de los alimentos. Si estás embarazada o das el pecho, consulta a tu médico o matrona antes de comer un plato con tanto fenogreco, o hazlo sin él."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Cómo se sirve",
+      "p": [
+       "Primero el msemen, luego el pollo en el centro, las lentejas y la cebolla por encima, y mucho caldo."
+      ],
+      "ul": [
+       "Todos comen de la misma fuente, con la mano o con cuchara.",
+       "Un cuenco de caldo caliente se queda en la mesa, porque el msemen sigue absorbiendo.",
+       "En los restaurantes rara vez está en el menú del día: encárgala el día anterior.",
+       "En los mercados marroquíes se vende msemen ya desmenuzado."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Rfissa de pollo sobre msemen",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 85,
+      "intro": "La clásica. Empieza la noche anterior.",
+      "ingredients": [
+       "1,6 kg de pollo troceado con hueso",
+       "3 cebollas grandes en tiras finas",
+       "5 cucharadas de aceite de oliva",
+       "1 cucharada de jengibre, 1 cucharada de ras el hanout, 1 cucharadita de cúrcuma, 1 de pimienta negra y 2 de sal",
+       "1 buena pizca de azafrán",
+       "2 cucharadas de semillas de fenogreco, en remojo toda la noche y escurridas",
+       "100 g de lentejas pardinas o verdes",
+       "1 manojo pequeño de perejil y cilantro, picado",
+       "1,2 litros de agua",
+       "1 cucharadita de smen o mantequilla",
+       "10 msemen, unos 700 g, desmenuzados"
+      ],
+      "steps": [
+       "La noche anterior, mezcla el pollo con la cebolla, el aceite, las especias, la sal y el azafrán. Tapa y guarda en la nevera.",
+       "Pon todo en una olla pesada, tapa y cocina a fuego medio 20 minutos, hasta que haya una salsa espesa. Dale la vuelta dos veces.",
+       "Añade las lentejas, el fenogreco, las hierbas y el agua. Tapa y cuece a fuego suave 60 minutos, hasta que las lentejas estén tiernas y la parte más gruesa del pollo llegue a 74°C.",
+       "Añade el smen y prueba de sal.",
+       "Pon el msemen desmenuzado al vapor de 5 a 10 minutos, o caliéntalo tapado con un poco de caldo.",
+       "Extiéndelo en una fuente grande. Pon el pollo, las lentejas y la cebolla, y riega con el caldo."
+      ],
+      "tip": "Ata el fenogreco en una gasa si quieres retirarlo antes de servir."
+     },
+     {
+      "name": "Treda con pan del día anterior",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 60,
+      "intro": "Una versión de diario, sin msemen.",
+      "ingredients": [
+       "800 g de contramuslos de pollo con hueso",
+       "2 cebollas en tiras finas",
+       "3 cucharadas de aceite de oliva",
+       "2 cucharaditas de jengibre, 2 de ras el hanout, 1/2 de cúrcuma, 1/2 de pimienta negra y 1 de sal",
+       "1 bote de lentejas de 400 g, escurridas",
+       "1/2 cucharadita de fenogreco molido, opcional",
+       "1 manojo pequeño de cilantro picado",
+       "900 ml de agua",
+       "400 g de pan del día anterior, en dados"
+      ],
+      "steps": [
+       "Rehoga el pollo con la cebolla, el aceite, las especias y la sal a fuego medio 10 minutos.",
+       "Añade el agua y el cilantro, tapa y cuece a fuego suave 40 minutos, hasta que la parte más gruesa llegue a 74°C.",
+       "Añade las lentejas y el fenogreco, y deja 10 minutos más.",
+       "Tuesta el pan en el horno a 180°C 8 minutos mientras se termina el caldo.",
+       "Pon el pan en una fuente grande, riega con el caldo, espera 2 minutos y añade el pollo y las lentejas."
+      ],
+      "tip": "Usa pan de miga densa. El pan de molde se hace pasta."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Puedo hacerla sin fenogreco?",
+      "a": "Sí. Pierde su aroma típico, pero el jengibre y el ras el hanout la sostienen."
+     },
+     {
+      "q": "¿Puedo hacerla sin carne?",
+      "a": "Sí. Usa caldo de verduras, 200 g de lentejas y setas o calabaza."
+     }
+    ]
+   },
+   "de": {
+    "name": "Rfissa",
+    "title": "Rfissa: marokkanisches Huhn mit Linsen, 2 Rezepte",
+    "description": "Was marokkanische Rfissa ist, warum man sie für junge Mütter kocht, was in Meknès anders ist, und zwei Rezepte: auf Msemen und auf altem Brot.",
+    "intro": [
+     "Rfissa ist Huhn mit Linsen, Zwiebeln und Bockshornklee, serviert mit seiner Brühe auf zerzupftem Msemen. Die Brühe ist gelb und kräftig, mit Safran und Ras el-Hanout, und das Fladenbrot saugt sie auf.",
+     "Es ist das Gericht für den dritten Tag nach einer Geburt. Man kocht es auch für Familientreffen, vor allem in Herbst und Winter."
+    ],
+    "facts": [
+     [
+      "Unterlage",
+      "Zerzupftes Msemen, Trid oder altes Brot"
+     ],
+     [
+      "Geschmack",
+      "Bockshornklee, Ras el-Hanout, Safran, Ingwer"
+     ],
+     [
+      "Zeit",
+      "Rund 1 Stunde 30, dazu eine Nacht Marinieren"
+     ],
+     [
+      "Enthält",
+      "Gluten"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Rfissa, Trid und Treda",
+      "p": [
+       "Sie gehören zur selben alten Familie, die auf Tharid zurückgeht, ein arabisches Gericht aus Brot in Brühe. Der Name hängt davon ab, was darunter liegt."
+      ],
+      "ul": [
+       "Rfissa: zerzupftes Msemen oder Trid, ein hauchdünner Teig.",
+       "Rfissa medhoussa: zerbröselte Harcha, ein Grießbrot.",
+       "Treda: Brotwürfel, oft vom Vortag.",
+       "Bormache, nach Art von Meknès: mit Tomate, Knoblauch und getrockneten Kräutern. Linsen sind kein Muss.",
+       "Msakhen: In manchen Regionen ersetzt diese wärmere Mischung mit Kräutern das Ras el-Hanout."
+      ]
+     },
+     {
+      "h": "Das Gericht für junge Mütter",
+      "p": [
+       "Bockshornklee soll beim Stillen helfen, deshalb kocht man das Gericht nach einer Geburt. Die Wissenschaft ist weniger sicher: Laut dem US-Institut NCCIH kommen die wenigen Studien zu gemischten Ergebnissen.",
+       "Das NCCIH schreibt auch, dass Bockshornklee in der Schwangerschaft in größeren Mengen als in Lebensmitteln üblich nicht sicher ist. Wenn du schwanger bist oder stillst, frag vor einem Gericht mit so viel davon Arzt oder Hebamme, oder lass ihn weg."
+      ],
+      "ul": []
+     },
+     {
+      "h": "So wird sie serviert",
+      "p": [
+       "Zuerst kommt das Msemen, dann das Huhn in die Mitte, darüber Linsen und Zwiebeln und viel Brühe."
+      ],
+      "ul": [
+       "Alle essen aus derselben Schale, mit der Hand oder dem Löffel.",
+       "Eine Schüssel heiße Brühe bleibt auf dem Tisch, denn das Msemen saugt weiter.",
+       "Im Restaurant steht sie selten auf der Tageskarte: Bestell am Vortag.",
+       "Auf marokkanischen Märkten gibt es fertig zerzupftes Msemen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Rfissa mit Huhn auf Msemen",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 85,
+      "intro": "Der Klassiker. Fang am Vorabend an.",
+      "ingredients": [
+       "1,6 kg Hähnchen, in Teilen, mit Knochen",
+       "3 große Zwiebeln, in feinen Streifen",
+       "5 EL Olivenöl",
+       "1 EL Ingwerpulver, 1 EL Ras el-Hanout, 1 TL Kurkuma, 1 TL schwarzer Pfeffer, 2 TL Salz",
+       "1 große Prise Safran",
+       "2 EL Bockshornkleesamen, über Nacht eingeweicht und abgetropft",
+       "100 g braune oder grüne Linsen",
+       "1 kleiner Bund Petersilie und Koriander, gehackt",
+       "1,2 Liter Wasser",
+       "1 TL Smen oder Butter",
+       "10 Msemen, etwa 700 g, zerzupft"
+      ],
+      "steps": [
+       "Misch das Hähnchen am Vorabend mit Zwiebeln, Öl, Gewürzen, Salz und Safran. Zugedeckt in den Kühlschrank stellen.",
+       "Gib alles in einen schweren Topf und gare es zugedeckt bei mittlerer Hitze 20 Minuten, bis eine dicke Soße entsteht. Zweimal wenden.",
+       "Gib Linsen, Bockshornklee, Kräuter und Wasser dazu. Zugedeckt 60 Minuten köcheln, bis die Linsen weich sind und die dickste Stelle des Hähnchens 74°C erreicht.",
+       "Rühr den Smen ein und probier, ob Salz fehlt.",
+       "Dämpfe das zerzupfte Msemen 5 bis 10 Minuten oder wärm es zugedeckt mit etwas Brühe auf.",
+       "Verteil es in einer großen Schale. Gib Hähnchen, Linsen und Zwiebeln darauf und gieß die Brühe darüber."
+      ],
+      "tip": "Binde den Bockshornklee in ein Mulltuch, wenn du ihn vor dem Servieren herausnehmen willst."
+     },
+     {
+      "name": "Treda mit altem Brot",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 60,
+      "intro": "Für den Alltag, ohne Msemen.",
+      "ingredients": [
+       "800 g Hähnchenschenkel mit Knochen",
+       "2 Zwiebeln, in feinen Streifen",
+       "3 EL Olivenöl",
+       "2 TL Ingwerpulver, 2 TL Ras el-Hanout, 1/2 TL Kurkuma, 1/2 TL schwarzer Pfeffer, 1 TL Salz",
+       "1 Dose Linsen, 400 g, abgetropft",
+       "1/2 TL gemahlener Bockshornklee, nach Wunsch",
+       "1 kleiner Bund Koriander, gehackt",
+       "900 ml Wasser",
+       "400 g Brot vom Vortag, in Würfeln"
+      ],
+      "steps": [
+       "Brate das Hähnchen mit Zwiebeln, Öl, Gewürzen und Salz bei mittlerer Hitze 10 Minuten an.",
+       "Gib Wasser und Koriander dazu und lass es zugedeckt 40 Minuten köcheln, bis die dickste Stelle 74°C erreicht.",
+       "Gib Linsen und Bockshornklee dazu und lass alles 10 Minuten weiterköcheln.",
+       "Röste das Brot bei 180°C 8 Minuten im Ofen, während die Brühe fertig wird.",
+       "Gib das Brot in eine große Schale, gieß die Brühe darüber, warte 2 Minuten und leg Hähnchen und Linsen darauf."
+      ],
+      "tip": "Nimm festes Brot. Weiches Toastbrot wird zu Brei."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Kann ich den Bockshornklee weglassen?",
+      "a": "Ja. Der typische Duft fehlt dann, aber Ingwer und Ras el-Hanout tragen das Gericht."
+     },
+     {
+      "q": "Geht es ohne Fleisch?",
+      "a": "Ja. Nimm Gemüsebrühe, 200 g Linsen und Pilze oder Kürbis."
+     }
+    ]
+   }
+  }
+ },
+ "moroccan-msemen-baghrir": {
+  "country": "morocco",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Tamorlan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Rghaif_(detalle).jpg",
+   "alt": {
+    "en": "Moroccan msemen, layered square pancakes, on a wooden board",
+    "ar": "مسمن مغربي، فطائر مربعة مورقة، على لوح من الخشب",
+    "fr": "Msemen marocain, crêpes carrées feuilletées, sur une planche en bois",
+    "es": "Msemen marroquí, tortitas cuadradas hojaldradas, sobre una tabla de madera",
+    "de": "Marokkanisches Msemen, geschichtete quadratische Pfannkuchen, auf einem Holzbrett"
+   }
+  },
+  "sources": [
+   {
+    "name": "Taste of Maroc: msemen",
+    "url": "https://tasteofmaroc.com/msemen-recipe/"
+   },
+   {
+    "name": "Taste of Maroc: beghrir",
+    "url": "https://tasteofmaroc.com/beghrir-moroccan-semolina-pancakes/"
+   },
+   {
+    "name": "The Mediterranean Dish, O. Atassi: baghrir",
+    "url": "https://www.themediterraneandish.com/baghrir-moroccan-semolina-pancakes/"
+   },
+   {
+    "name": "Morocco World News: msemen",
+    "url": "https://www.moroccoworldnews.com/?p=151488"
+   },
+   {
+    "name": "Hespress: Ramadan tables by region",
+    "url": "https://fr.hespress.com/198966-198966.html"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Msemen and baghrir",
+    "title": "Msemen and baghrir: Moroccan pancakes, 2 recipes",
+    "description": "The two pancakes of the Moroccan breakfast: msemen, folded in layers, and baghrir, with a thousand holes. Differences, fillings and exact recipes.",
+    "intro": [
+     "Msemen and baghrir are the pancakes of the Moroccan breakfast and of teatime. Msemen, also called rghaif, is a square of dough folded in thin layers and cooked on a griddle. Baghrir is a soft semolina pancake, cooked on one side only and full of small holes.",
+     "Both are eaten with butter and honey. Bakers and women in the street sell them hot."
+    ],
+    "facts": [
+     [
+      "Msemen",
+      "Square, layered, a little crisp"
+     ],
+     [
+      "Baghrir",
+      "Round, spongy, full of holes"
+     ],
+     [
+      "Time",
+      "Msemen about 1 hour 30, baghrir 45 minutes"
+     ],
+     [
+      "Contains",
+      "Gluten, and butter to serve"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Which one is which",
+      "p": [
+       "Ask by name and you will always get the right one."
+      ],
+      "ul": [
+       "Msemen or rghaif: a ball of dough stretched until you can see through it, then folded into a square.",
+       "Meloui: the same dough, rolled up and flattened into a disc.",
+       "Stuffed msemen: with onion, spices and herbs, or with khlii, the preserved meat, which is a habit in Fes.",
+       "Baghrir: a liquid batter with yeast. The bubbles burst on top and leave the holes that drink the honey. In some regions it is turned for a moment.",
+       "Harcha, often on the same stall, is a thick semolina bread and not a pancake."
+      ]
+     },
+     {
+      "h": "How to get them right",
+      "p": [
+       "Two small secrets make the difference."
+      ],
+      "ul": [
+       "Msemen: use plenty of oil on your hands and on the table. With flour the dough tears.",
+       "Let the balls of dough rest. If one springs back, wait 5 minutes.",
+       "Baghrir: the batter must be as thin as cream. If no holes appear, add 1 or 2 tbsp of water and wait a little.",
+       "Cook baghrir in a dry non-stick pan over medium heat, and never turn it."
+      ]
+     },
+     {
+      "h": "How they are eaten",
+      "p": [
+       "Melt the same amount of butter and honey together and dip the hot pancakes in it. Jam and fresh cheese are common too, and mint tea is always there.",
+       "Both freeze well. Put baking paper between them and warm them in a pan."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Msemen, layered square pancakes",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 35,
+      "intro": "About 20 small ones.",
+      "ingredients": [
+       "440 g plain flour",
+       "90 g fine semolina",
+       "2 tsp sugar and 2 tsp salt",
+       "1/4 tsp dry yeast",
+       "About 350 ml warm water",
+       "120 ml vegetable oil, for hands and table",
+       "60 g very soft butter",
+       "80 g fine semolina, to sprinkle"
+      ],
+      "steps": [
+       "Mix the flour, semolina, sugar, salt and yeast. Add the water little by little and knead for 10 minutes, until the dough is soft and elastic.",
+       "Divide it into balls the size of a small plum. Oil them, cover, and let them rest for 15 minutes.",
+       "On an oiled table, press one ball out with oiled fingers into a circle so thin that you can see through it.",
+       "Dot it with butter and sprinkle with semolina. Fold into thirds, dot and sprinkle again, and fold into thirds the other way to get a square.",
+       "Let the squares rest for 5 minutes, then flatten each one to about double its size.",
+       "Cook on a hot griddle over medium heat, turning several times, until golden on both sides, about 4 minutes."
+      ],
+      "tip": "Start with the first square you folded: it has rested longest and stretches best."
+     },
+     {
+      "name": "Baghrir, pancakes with a thousand holes",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 30,
+      "intro": "About 16, and no turning.",
+      "ingredients": [
+       "250 g fine semolina",
+       "95 g plain flour",
+       "1 sachet of dry yeast, 7 g",
+       "2 tsp baking powder",
+       "1 tsp sugar and 1 tsp salt",
+       "740 ml lukewarm water",
+       "60 g butter and 60 g honey, to serve"
+      ],
+      "steps": [
+       "Put the semolina, flour, yeast, baking powder, sugar, salt and water in a blender. Blend for 1 minute, until smooth.",
+       "Cover and leave for 15 minutes, until the batter is light and foamy.",
+       "Heat a dry non-stick pan over medium heat. Pour a small ladle of batter in the centre and do not swirl the pan.",
+       "Cook for 1 to 2 minutes, until the top is dry and full of holes. Do not turn it.",
+       "Lay them side by side on a cloth, and stack them only when they have cooled.",
+       "Melt the butter with the honey and pour it over the holes."
+      ],
+      "tip": "Cool the pan on a wet cloth between pancakes if the bottom browns before the top is dry."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Do they contain eggs?",
+      "a": "No. Neither of these recipes has eggs. With oil or syrup instead of butter, baghrir is vegan."
+     },
+     {
+      "q": "Where can I eat them in Morocco?",
+      "a": "At breakfast in riads and cafés, and in the afternoon at street stalls and bakeries."
+     }
+    ]
+   },
+   "ar": {
+    "name": "المسمن والبغرير",
+    "title": "المسمن والبغرير: الفرق بينهما ووصفتان",
+    "description": "فطيرتا الفطور المغربي: المسمن المورق، والبغرير ذو الألف ثقب. الفرق بينهما والحشوات ووصفتان بمقادير دقيقة.",
+    "intro": [
+     "المسمن والبغرير رفيقا الفطور المغربي ووقت الشاي. المسمن، ويسمى أيضا الرغايف، مربع من العجين مطوي طبقات رقيقة ويطهى على مقلاة. أما البغرير ففطيرة طرية من السميد، تطهى من وجه واحد وتمتلئ بثقوب صغيرة.",
+     "يؤكلان بالزبدة والعسل، وتبيعهما المخابز والبائعات في الشارع ساخنين."
+    ],
+    "facts": [
+     [
+      "المسمن",
+      "مربع، مورق، مقرمش قليلا"
+     ],
+     [
+      "البغرير",
+      "مستدير، إسفنجي، مليء بالثقوب"
+     ],
+     [
+      "المدة",
+      "المسمن نحو ساعة ونصف، والبغرير 45 دقيقة"
+     ],
+     [
+      "يحتويان على",
+      "الغلوتين، والزبدة عند التقديم"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أيهما أيهما",
+      "p": [
+       "اطلبه باسمه تحصل على ما تريد."
+      ],
+      "ul": [
+       "المسمن أو الرغايف: كرة عجين تبسط حتى تكاد ترى من خلالها، ثم تطوى مربعا.",
+       "الملوي: العجين نفسه، ملفوف ثم مبسوط قرصا.",
+       "المسمن المعمر: بالبصل والتوابل والأعشاب، أو بالخليع كما هي العادة في فاس.",
+       "البغرير: خليط سائل بالخميرة. تنفجر الفقاعات على وجهه وتترك ثقوبا تتشرب العسل. وفي بعض الجهات يقلب لحظة.",
+       "الحرشة، وتباع غالبا في المكان نفسه، خبز سميك من السميد وليست فطيرة."
+      ]
+     },
+     {
+      "h": "كيف تنجح فيهما",
+      "p": [
+       "سران صغيران يصنعان الفرق."
+      ],
+      "ul": [
+       "المسمن: ادهن يديك والطاولة بكثير من الزيت، فالدقيق يمزق العجين.",
+       "اترك كرات العجين ترتاح. إن انكمشت واحدة فانتظر 5 دقائق.",
+       "البغرير: يجب أن يكون الخليط خفيفا كالكريمة السائلة. إن لم تظهر الثقوب فأضف ملعقة كبيرة أو اثنتين من الماء وانتظر قليلا.",
+       "اطه البغرير في مقلاة غير لاصقة من غير زيت وعلى نار متوسطة، ولا تقلبه."
+      ]
+     },
+     {
+      "h": "كيف يؤكلان",
+      "p": [
+       "ذوب كميتين متساويتين من الزبدة والعسل معا واغمس فيهما الفطائر الساخنة. ويؤكلان أيضا بالمربى أو الجبن الطري، ومعهما دائما أتاي بالنعناع.",
+       "كلاهما يجمد جيدا. ضع ورق الخبز بينها وسخنها في المقلاة."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "المسمن المورق",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 35,
+      "intro": "نحو 20 حبة صغيرة.",
+      "ingredients": [
+       "440 غراما من الدقيق الأبيض",
+       "90 غراما من السميد الرقيق",
+       "2 ملعقة صغيرة من السكر و2 من الملح",
+       "1/4 ملعقة صغيرة من الخميرة الجافة",
+       "نحو 350 مل من الماء الدافئ",
+       "120 مل من الزيت النباتي لليدين والطاولة",
+       "60 غراما من الزبدة اللينة جدا",
+       "80 غراما من السميد الرقيق للرش"
+      ],
+      "steps": [
+       "اخلط الدقيق والسميد والسكر والملح والخميرة. أضف الماء شيئا فشيئا واعجن 10 دقائق حتى يصير العجين لينا ومطاطا.",
+       "قسمه كرات بحجم برقوقة صغيرة. ادهنها بالزيت وغطها واتركها ترتاح 15 دقيقة.",
+       "على طاولة مدهونة بالزيت، ابسط كرة بأصابع مدهونة حتى تصير دائرة تكاد ترى من خلالها.",
+       "وزع عليها نقط الزبدة ورشها بالسميد. اطوها أثلاثا، ثم كرر الزبدة والسميد واطوها أثلاثا في الاتجاه الآخر لتحصل على مربع.",
+       "اترك المربعات ترتاح 5 دقائق، ثم ابسط كل واحد إلى نحو ضعف حجمه.",
+       "اطهها على مقلاة ساخنة على نار متوسطة مع التقليب عدة مرات حتى تذهب من الوجهين، نحو 4 دقائق."
+      ],
+      "tip": "ابدأ بأول مربع طويته، فهو الأكثر راحة والأسهل بسطا."
+     },
+     {
+      "name": "البغرير ذو الألف ثقب",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 30,
+      "intro": "نحو 16 حبة، من غير تقليب.",
+      "ingredients": [
+       "250 غراما من السميد الرقيق",
+       "95 غراما من الدقيق الأبيض",
+       "كيس من الخميرة الجافة، 7 غرامات",
+       "2 ملعقة صغيرة من خميرة الحلويات",
+       "1 ملعقة صغيرة من السكر و1 من الملح",
+       "740 مل من الماء الفاتر",
+       "60 غراما من الزبدة و60 غراما من العسل للتقديم"
+      ],
+      "steps": [
+       "ضع السميد والدقيق والخميرتين والسكر والملح والماء في الخلاط. اخلطها دقيقة حتى تنعم.",
+       "غط الخليط واتركه 15 دقيقة حتى يصير خفيفا ومليئا بالرغوة.",
+       "سخن مقلاة غير لاصقة من غير زيت على نار متوسطة. صب مغرفة صغيرة في الوسط ولا تحرك المقلاة.",
+       "اطهها دقيقة أو دقيقتين حتى يجف الوجه ويمتلئ بالثقوب. لا تقلبها.",
+       "ضعها متجاورة على فوطة، ولا تكدسها إلا بعد أن تبرد.",
+       "ذوب الزبدة مع العسل وصبهما فوق الثقوب."
+      ],
+      "tip": "إن احمر الوجه السفلي قبل أن يجف العلوي، فبرد المقلاة على فوطة مبللة بين حبة وأخرى."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل فيهما بيض؟",
+      "a": "لا. لا بيض في هاتين الوصفتين. وإذا استبدلت الزبدة بالزيت أو الشراب صار البغرير نباتيا تماما."
+     },
+     {
+      "q": "أين آكلهما في المغرب؟",
+      "a": "في فطور الرياضات والمقاهي، وبعد الظهر عند باعة الشارع والمخابز."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Msemen et baghrir",
+    "title": "Msemen et baghrir : crêpes marocaines, 2 recettes",
+    "description": "Les deux crêpes du petit-déjeuner marocain : le msemen feuilleté et le baghrir aux mille trous. Différences, farces et recettes aux quantités précises.",
+    "intro": [
+     "Msemen et baghrir sont les crêpes du petit-déjeuner et du goûter au Maroc. Le msemen, ou rghaif, est un carré de pâte plié en fines couches et cuit sur une plaque. Le baghrir est une crêpe de semoule moelleuse, cuite d'un seul côté et pleine de petits trous.",
+     "Les deux se mangent avec du beurre et du miel. Boulangeries et vendeuses de rue les proposent chauds."
+    ],
+    "facts": [
+     [
+      "Msemen",
+      "Carré, feuilleté, un peu croustillant"
+     ],
+     [
+      "Baghrir",
+      "Rond, spongieux, plein de trous"
+     ],
+     [
+      "Temps",
+      "Msemen environ 1 h 30, baghrir 45 minutes"
+     ],
+     [
+      "Contient",
+      "Gluten, et du beurre au service"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qui est qui",
+      "p": [
+       "Demandez par le nom et vous aurez le bon."
+      ],
+      "ul": [
+       "Msemen ou rghaif : une boule de pâte étirée jusqu'à la transparence, puis pliée en carré.",
+       "Meloui : la même pâte, roulée puis aplatie en disque.",
+       "Msemen farci : à l'oignon, aux épices et aux herbes, ou au khlii, la viande confite, comme on l'aime à Fès.",
+       "Baghrir : une pâte liquide à la levure. Les bulles éclatent en surface et laissent les trous qui boivent le miel. Dans certaines régions, on le retourne un instant.",
+       "La harcha, souvent sur le même étal, est un pain épais de semoule et non une crêpe."
+      ]
+     },
+     {
+      "h": "Bien les réussir",
+      "p": [
+       "Deux petits secrets font la différence."
+      ],
+      "ul": [
+       "Msemen : huilez généreusement vos mains et la table. Avec de la farine, la pâte se déchire.",
+       "Laissez reposer les boules. Si l'une se rétracte, attendez 5 minutes.",
+       "Baghrir : la pâte doit être fluide comme de la crème. Si aucun trou n'apparaît, ajoutez 1 ou 2 cuillères à soupe d'eau et patientez.",
+       "Cuisez le baghrir dans une poêle antiadhésive sèche, à feu moyen, sans jamais le retourner."
+      ]
+     },
+     {
+      "h": "Comment ils se mangent",
+      "p": [
+       "Faites fondre autant de beurre que de miel et trempez-y les crêpes chaudes. La confiture et le fromage frais sont courants aussi, et le thé à la menthe n'est jamais loin.",
+       "Les deux se congèlent bien. Glissez du papier cuisson entre elles et réchauffez-les à la poêle."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Msemen, crêpes carrées feuilletées",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 35,
+      "intro": "Environ 20 petites pièces.",
+      "ingredients": [
+       "440 g de farine",
+       "90 g de semoule fine",
+       "2 cuillères à café de sucre et 2 de sel",
+       "1/4 de cuillère à café de levure sèche",
+       "Environ 350 ml d'eau tiède",
+       "120 ml d'huile végétale, pour les mains et la table",
+       "60 g de beurre très mou",
+       "80 g de semoule fine, pour saupoudrer"
+      ],
+      "steps": [
+       "Mélangez la farine, la semoule, le sucre, le sel et la levure. Ajoutez l'eau peu à peu et pétrissez 10 minutes, jusqu'à ce que la pâte soit souple et élastique.",
+       "Divisez-la en boules de la taille d'une petite prune. Huilez-les, couvrez et laissez reposer 15 minutes.",
+       "Sur une table huilée, étalez une boule avec les doigts huilés en un cercle si fin qu'on voit au travers.",
+       "Parsemez de beurre et de semoule. Pliez en trois, recommencez, puis pliez en trois dans l'autre sens pour obtenir un carré.",
+       "Laissez reposer les carrés 5 minutes, puis aplatissez-les à environ deux fois leur taille.",
+       "Cuisez sur une plaque chaude à feu moyen, en retournant plusieurs fois, jusqu'à ce qu'ils soient dorés des deux côtés, environ 4 minutes."
+      ],
+      "tip": "Commencez par le premier carré plié : il a reposé le plus longtemps et s'étire le mieux."
+     },
+     {
+      "name": "Baghrir, crêpes aux mille trous",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 30,
+      "intro": "Environ 16, sans retourner.",
+      "ingredients": [
+       "250 g de semoule fine",
+       "95 g de farine",
+       "1 sachet de levure sèche, 7 g",
+       "2 cuillères à café de levure chimique",
+       "1 cuillère à café de sucre et 1 de sel",
+       "740 ml d'eau tiède",
+       "60 g de beurre et 60 g de miel, pour servir"
+      ],
+      "steps": [
+       "Mettez la semoule, la farine, les deux levures, le sucre, le sel et l'eau dans un blender. Mixez 1 minute, jusqu'à ce que ce soit lisse.",
+       "Couvrez et laissez 15 minutes, jusqu'à ce que la pâte soit légère et mousseuse.",
+       "Chauffez une poêle antiadhésive sèche à feu moyen. Versez une petite louche au centre sans faire tourner la poêle.",
+       "Cuisez 1 à 2 minutes, jusqu'à ce que le dessus soit sec et plein de trous. Ne retournez pas.",
+       "Posez-les côte à côte sur un torchon et n'empilez qu'une fois refroidies.",
+       "Faites fondre le beurre avec le miel et versez sur les trous."
+      ],
+      "tip": "Si le dessous brunit avant que le dessus sèche, refroidissez la poêle sur un linge humide entre deux crêpes."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Contiennent-ils des œufs ?",
+      "a": "Non. Aucune de ces deux recettes n'en contient. Avec de l'huile ou du sirop au lieu du beurre, le baghrir est végétalien."
+     },
+     {
+      "q": "Où en manger au Maroc ?",
+      "a": "Au petit-déjeuner dans les riads et les cafés, et l'après-midi chez les vendeurs de rue et les boulangers."
+     }
+    ]
+   },
+   "es": {
+    "name": "Msemen y baghrir",
+    "title": "Msemen y baghrir: tortitas marroquíes, 2 recetas",
+    "description": "Las dos tortitas del desayuno marroquí: el msemen hojaldrado y el baghrir de mil agujeros. Diferencias, rellenos y recetas con cantidades exactas.",
+    "intro": [
+     "El msemen y el baghrir son las tortitas del desayuno y de la merienda en Marruecos. El msemen, o rghaif, es un cuadrado de masa doblado en capas finas y hecho a la plancha. El baghrir es una tortita blanda de sémola, hecha por un solo lado y llena de agujeritos.",
+     "Los dos se comen con mantequilla y miel. Panaderías y vendedoras callejeras los ofrecen calientes."
+    ],
+    "facts": [
+     [
+      "Msemen",
+      "Cuadrado, hojaldrado, algo crujiente"
+     ],
+     [
+      "Baghrir",
+      "Redondo, esponjoso, lleno de agujeros"
+     ],
+     [
+      "Tiempo",
+      "Msemen cerca de hora y media, baghrir 45 minutos"
+     ],
+     [
+      "Contienen",
+      "Gluten, y mantequilla al servir"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Cuál es cuál",
+      "p": [
+       "Pídelos por su nombre y acertarás."
+      ],
+      "ul": [
+       "Msemen o rghaif: una bola de masa estirada hasta que se transparenta y doblada en cuadrado.",
+       "Meluí: la misma masa, enrollada y aplastada en forma de disco.",
+       "Msemen relleno: con cebolla, especias y hierbas, o con khlii, la carne en conserva, como gusta en Fez.",
+       "Baghrir: una masa líquida con levadura. Las burbujas estallan arriba y dejan los agujeros que se beben la miel. En algunas regiones se le da la vuelta un momento.",
+       "La harcha, a menudo en el mismo puesto, es un pan grueso de sémola y no una tortita."
+      ]
+     },
+     {
+      "h": "Cómo acertar",
+      "p": [
+       "Dos pequeños secretos marcan la diferencia."
+      ],
+      "ul": [
+       "Msemen: unta bien de aceite las manos y la mesa. Con harina la masa se rompe.",
+       "Deja reposar las bolas. Si una se encoge, espera 5 minutos.",
+       "Baghrir: la masa tiene que ser líquida como la nata. Si no salen agujeros, añade 1 o 2 cucharadas de agua y espera un poco.",
+       "Haz el baghrir en una sartén antiadherente sin grasa, a fuego medio, y no le des la vuelta."
+      ]
+     },
+     {
+      "h": "Cómo se comen",
+      "p": [
+       "Derrite la misma cantidad de mantequilla y de miel y moja en ella las tortitas calientes. También son habituales la mermelada y el queso fresco, y nunca falta el té con menta.",
+       "Los dos se congelan bien. Pon papel de horno entre ellos y caliéntalos en la sartén."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Msemen, tortitas cuadradas hojaldradas",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 35,
+      "intro": "Unas 20 pequeñas.",
+      "ingredients": [
+       "440 g de harina",
+       "90 g de sémola fina",
+       "2 cucharaditas de azúcar y 2 de sal",
+       "1/4 de cucharadita de levadura seca",
+       "Unos 350 ml de agua templada",
+       "120 ml de aceite vegetal, para las manos y la mesa",
+       "60 g de mantequilla muy blanda",
+       "80 g de sémola fina, para espolvorear"
+      ],
+      "steps": [
+       "Mezcla la harina, la sémola, el azúcar, la sal y la levadura. Añade el agua poco a poco y amasa 10 minutos, hasta que la masa esté blanda y elástica.",
+       "Divídela en bolas del tamaño de una ciruela pequeña. Úntalas de aceite, tápalas y deja reposar 15 minutos.",
+       "En una mesa con aceite, extiende una bola con los dedos aceitados hasta formar un círculo tan fino que se transparente.",
+       "Reparte puntos de mantequilla y espolvorea sémola. Dobla en tres, repite y dobla en tres en el otro sentido para obtener un cuadrado.",
+       "Deja reposar los cuadrados 5 minutos y aplástalos hasta el doble de su tamaño.",
+       "Hazlos en una plancha caliente a fuego medio, dándoles la vuelta varias veces, hasta que se doren por los dos lados, unos 4 minutos."
+      ],
+      "tip": "Empieza por el primer cuadrado que doblaste: es el que más ha reposado y mejor se estira."
+     },
+     {
+      "name": "Baghrir, tortitas de mil agujeros",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 30,
+      "intro": "Unas 16, sin darles la vuelta.",
+      "ingredients": [
+       "250 g de sémola fina",
+       "95 g de harina",
+       "1 sobre de levadura seca de panadería, 7 g",
+       "2 cucharaditas de levadura química",
+       "1 cucharadita de azúcar y 1 de sal",
+       "740 ml de agua tibia",
+       "60 g de mantequilla y 60 g de miel, para servir"
+      ],
+      "steps": [
+       "Pon la sémola, la harina, las dos levaduras, el azúcar, la sal y el agua en la batidora. Bate 1 minuto, hasta que quede liso.",
+       "Tapa y deja 15 minutos, hasta que la masa esté ligera y espumosa.",
+       "Calienta una sartén antiadherente sin grasa a fuego medio. Vierte un cazo pequeño en el centro y no muevas la sartén.",
+       "Hazla de 1 a 2 minutos, hasta que la parte de arriba esté seca y llena de agujeros. No le des la vuelta.",
+       "Ponlas una al lado de otra sobre un paño y apílalas solo cuando se enfríen.",
+       "Derrite la mantequilla con la miel y viértela sobre los agujeros."
+      ],
+      "tip": "Si la base se dora antes de que se seque la parte de arriba, enfría la sartén sobre un paño húmedo entre una y otra."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Llevan huevo?",
+      "a": "No. Ninguna de estas dos recetas lo lleva. Con aceite o sirope en lugar de mantequilla, el baghrir es vegano."
+     },
+     {
+      "q": "¿Dónde los como en Marruecos?",
+      "a": "En el desayuno de riads y cafés, y por la tarde en puestos callejeros y panaderías."
+     }
+    ]
+   },
+   "de": {
+    "name": "Msemen und Baghrir",
+    "title": "Msemen und Baghrir: Pfannkuchen aus Marokko, 2 Rezepte",
+    "description": "Die zwei Pfannkuchen des marokkanischen Frühstücks: Msemen in Schichten und Baghrir mit tausend Löchern. Unterschiede, Füllungen und genaue Rezepte.",
+    "intro": [
+     "Msemen und Baghrir sind die Pfannkuchen zum marokkanischen Frühstück und zum Tee. Msemen, auch Rghaif, ist ein Quadrat aus dünn gefaltetem Teig, auf der Platte gebacken. Baghrir ist ein weicher Grießpfannkuchen, nur auf einer Seite gebacken und voller kleiner Löcher.",
+     "Beide isst man mit Butter und Honig. Bäckereien und Straßenverkäuferinnen bieten sie warm an."
+    ],
+    "facts": [
+     [
+      "Msemen",
+      "Quadratisch, geschichtet, leicht knusprig"
+     ],
+     [
+      "Baghrir",
+      "Rund, schwammig, voller Löcher"
+     ],
+     [
+      "Zeit",
+      "Msemen rund 1 Stunde 30, Baghrir 45 Minuten"
+     ],
+     [
+      "Enthalten",
+      "Gluten, und Butter beim Servieren"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Was ist was",
+      "p": [
+       "Bestell mit dem Namen, dann bekommst du das Richtige."
+      ],
+      "ul": [
+       "Msemen oder Rghaif: eine Teigkugel, gezogen, bis sie durchscheint, und dann zum Quadrat gefaltet.",
+       "Meloui: derselbe Teig, aufgerollt und zur Scheibe gedrückt.",
+       "Gefülltes Msemen: mit Zwiebeln, Gewürzen und Kräutern oder mit Khlii, dem eingelegten Fleisch, wie man es in Fès mag.",
+       "Baghrir: ein flüssiger Hefeteig. Die Bläschen platzen oben und hinterlassen die Löcher, die den Honig aufsaugen. In manchen Regionen wendet man ihn kurz.",
+       "Harcha, oft am selben Stand, ist ein dickes Grießbrot und kein Pfannkuchen."
+      ]
+     },
+     {
+      "h": "So gelingen sie",
+      "p": [
+       "Zwei kleine Geheimnisse machen den Unterschied."
+      ],
+      "ul": [
+       "Msemen: Öl Hände und Tisch großzügig ein. Mit Mehl reißt der Teig.",
+       "Lass die Kugeln ruhen. Zieht sich eine zusammen, warte 5 Minuten.",
+       "Baghrir: Der Teig muss so flüssig wie Sahne sein. Kommen keine Löcher, gib 1 bis 2 EL Wasser dazu und warte kurz.",
+       "Back Baghrir in einer trockenen beschichteten Pfanne bei mittlerer Hitze und wende ihn nicht."
+      ]
+     },
+     {
+      "h": "So isst man sie",
+      "p": [
+       "Schmilz gleich viel Butter und Honig zusammen und tauch die warmen Pfannkuchen hinein. Auch Marmelade und Frischkäse sind üblich, und Minztee gehört immer dazu.",
+       "Beide lassen sich gut einfrieren. Leg Backpapier dazwischen und wärm sie in der Pfanne auf."
+      ],
+      "ul": []
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Msemen, geschichtete Quadrate",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 35,
+      "intro": "Etwa 20 kleine Stücke.",
+      "ingredients": [
+       "440 g Mehl",
+       "90 g feiner Hartweizengrieß",
+       "2 TL Zucker und 2 TL Salz",
+       "1/4 TL Trockenhefe",
+       "Etwa 350 ml warmes Wasser",
+       "120 ml Pflanzenöl, für Hände und Tisch",
+       "60 g sehr weiche Butter",
+       "80 g feiner Grieß, zum Bestreuen"
+      ],
+      "steps": [
+       "Misch Mehl, Grieß, Zucker, Salz und Hefe. Gib das Wasser nach und nach dazu und knete 10 Minuten, bis der Teig weich und elastisch ist.",
+       "Teil ihn in Kugeln von der Größe einer kleinen Pflaume. Einölen, abdecken und 15 Minuten ruhen lassen.",
+       "Drück eine Kugel auf dem geölten Tisch mit geölten Fingern zu einem Kreis, so dünn, dass er durchscheint.",
+       "Setz Butterflöckchen darauf und streu Grieß darüber. Falte den Teig in Dritteln, wiederhole das und falte ihn in die andere Richtung in Dritteln zum Quadrat.",
+       "Lass die Quadrate 5 Minuten ruhen und drück jedes auf etwa die doppelte Größe flach.",
+       "Back sie auf einer heißen Platte bei mittlerer Hitze und wende sie mehrmals, bis beide Seiten goldbraun sind, etwa 4 Minuten."
+      ],
+      "tip": "Fang mit dem zuerst gefalteten Quadrat an: Es hat am längsten geruht und lässt sich am besten dehnen."
+     },
+     {
+      "name": "Baghrir, Pfannkuchen mit tausend Löchern",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 30,
+      "intro": "Etwa 16 Stück, ohne Wenden.",
+      "ingredients": [
+       "250 g feiner Hartweizengrieß",
+       "95 g Mehl",
+       "1 Päckchen Trockenhefe, 7 g",
+       "2 TL Backpulver",
+       "1 TL Zucker und 1 TL Salz",
+       "740 ml lauwarmes Wasser",
+       "60 g Butter und 60 g Honig, zum Servieren"
+      ],
+      "steps": [
+       "Gib Grieß, Mehl, Hefe, Backpulver, Zucker, Salz und Wasser in den Mixer. 1 Minute mixen, bis der Teig glatt ist.",
+       "Abdecken und 15 Minuten stehen lassen, bis er locker und schaumig ist.",
+       "Erhitz eine trockene beschichtete Pfanne bei mittlerer Hitze. Gieß eine kleine Kelle Teig in die Mitte und schwenk die Pfanne nicht.",
+       "1 bis 2 Minuten backen, bis die Oberseite trocken und voller Löcher ist. Nicht wenden.",
+       "Leg sie nebeneinander auf ein Tuch und stapel sie erst, wenn sie abgekühlt sind.",
+       "Schmilz die Butter mit dem Honig und gieß sie über die Löcher."
+      ],
+      "tip": "Wird die Unterseite braun, bevor die Oberseite trocken ist, kühl die Pfanne zwischendurch auf einem nassen Tuch."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Sind Eier darin?",
+      "a": "Nein. In beiden Rezepten sind keine Eier. Mit Öl oder Sirup statt Butter ist Baghrir vegan."
+     },
+     {
+      "q": "Wo esse ich sie in Marokko?",
+      "a": "Zum Frühstück in Riads und Cafés, nachmittags an Straßenständen und in Bäckereien."
+     }
+    ]
+   }
+  }
+ },
+ "moroccan-mint-tea-sweets": {
+  "country": "morocco",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Emna Mizouni",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Moroccan_dessert_-_mint_tea.jpg",
+   "alt": {
+    "en": "Glass of mint tea beside a small bowl of coconut and chocolate sweets",
+    "ar": "كأس أتاي بالنعناع بجانب زلافة صغيرة من الحلويات بجوز الهند والشوكولاتة",
+    "fr": "Verre de thé à la menthe à côté d'un petit bol de douceurs à la noix de coco et au chocolat",
+    "es": "Vaso de té con menta junto a un cuenco pequeño de dulces de coco y chocolate",
+    "de": "Glas Minztee neben einer kleinen Schale mit Kokos- und Schokoladengebäck"
+   }
+  },
+  "sources": [
+   {
+    "name": "Alimentarium: tea in Northwest Africa",
+    "url": "https://www.alimentarium.org/en/fact-sheet/tea-northwest-africa"
+   },
+   {
+    "name": "Peace Corps: how to make Moroccan mint tea",
+    "url": "https://www.peacecorps.gov/stories/how-make-moroccan-mint-tea"
+   },
+   {
+    "name": "Morocco World News: kaab el ghazal",
+    "url": "https://www.moroccoworldnews.com/?p=145757"
+   },
+   {
+    "name": "Chef's Pencil: Moroccan desserts",
+    "url": "https://www.chefspencil.com/moroccan-desserts/"
+   },
+   {
+    "name": "Culture Trip: Moroccan pastries",
+    "url": "https://theculturetrip.com/africa/morocco/articles/9-moroccan-pastries-you-have-to-try"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Mint tea and sweets",
+    "title": "Moroccan mint tea and sweets: how to make them",
+    "description": "How Moroccans make mint tea, why it is poured from high up, the three glasses of the Sahara, the main sweets, and recipes for tea and gazelle horns.",
+    "intro": [
+     "Atay, mint tea, is Chinese green tea with fresh mint and a good deal of sugar. It is offered to guests at any hour, in small glasses, and usually with something sweet.",
+     "Tea is not an old drink here. It reached Morocco and its neighbours in the 19th century, and people took to it at once."
+    ],
+    "facts": [
+     [
+      "Tea",
+      "Gunpowder, a green tea rolled into small balls"
+     ],
+     [
+      "Mint",
+      "Fresh spearmint, called naanaa"
+     ],
+     [
+      "Glasses",
+      "Two or three rounds from the same pot"
+     ],
+     [
+      "Sweets contain",
+      "Almonds, gluten, often sesame and honey"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The small rules of tea",
+      "p": [
+       "The person who makes the tea tastes it first and decides when it is ready."
+      ],
+      "ul": [
+       "The leaves are rinsed with a little boiling water, which is thrown away. This takes off dust and bitterness.",
+       "One glass is poured and returned to the pot, two or three times. This mixes the sugar without a spoon.",
+       "It is poured from high up to make foam, which is the sign of a good glass.",
+       "Less sugar: say so before it is made, because the sugar goes into the pot. In Arabic: chwiya d sokkar, a little sugar."
+      ]
+     },
+     {
+      "h": "The three glasses of the Sahara",
+      "p": [
+       "In the tents of the desert, green tea is the sign of welcome, and it is customary to drink three glasses. The same leaves are used again, so the taste changes from one glass to the next.",
+       "Accept at least the first one. A refusal can seem cold, so if you do not drink tea, say so with a smile and thank your host."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Which sweets go with it",
+      "p": [
+       "Buy them by weight in a pastry shop and ask for a mixed plate."
+      ],
+      "ul": [
+       "Kaab el ghazal: a thin crescent filled with almond paste and orange flower water. The name means gazelle's ankle. In French it became gazelle horn.",
+       "Chebakia: a flower of fried dough with honey and sesame, the sweet of Ramadan.",
+       "Sellou or sfouf: toasted flour, almonds and sesame. It is not baked.",
+       "Ghriba: round, cracked biscuits with almond, coconut or semolina.",
+       "Fekkas: thin, crunchy slices, baked twice."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Mint tea for a pot",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "For a pot of 800 ml.",
+      "ingredients": [
+       "1 tbsp gunpowder green tea, about 10 g",
+       "800 ml boiling water, and a little more to rinse",
+       "1 large bunch of fresh spearmint, washed",
+       "40 g sugar, or to taste"
+      ],
+      "steps": [
+       "Put the tea in the pot with a small glass of boiling water. Swirl for a few seconds and throw that water away.",
+       "Add the 800 ml of boiling water and leave for 3 to 5 minutes. If the pot can go on the hob, bring it just to a simmer.",
+       "Add the sugar and the mint, push the leaves under the water, and wait 3 minutes.",
+       "Pour a glass and return it to the pot. Do this two or three times, then taste.",
+       "Pour from high up into small glasses. Keep children away from the hot stream."
+      ],
+      "tip": "Take the mint out if the pot waits, or the tea turns bitter."
+     },
+     {
+      "name": "Kaab el ghazal, gazelle horns",
+      "serves": 8,
+      "prep_min": 90,
+      "cook_min": 12,
+      "intro": "About 30 pieces. The dough also needs rest.",
+      "ingredients": [
+       "250 g blanched almonds",
+       "125 g sugar",
+       "30 g butter, melted, for the filling",
+       "2 tbsp orange flower water, for the filling",
+       "1/4 tsp cinnamon",
+       "250 g plain flour",
+       "40 g butter, melted, for the dough",
+       "4 tbsp orange flower water, for the dough",
+       "About 4 tbsp warm water and 1 pinch of salt"
+      ],
+      "steps": [
+       "Grind the almonds with the sugar and cinnamon. Add the butter and orange flower water and work into a smooth paste. Roll it into sticks as thick as a finger and 6 cm long.",
+       "Knead the flour, salt, butter, orange flower water and water for 10 minutes, until smooth. Cover and rest for 30 minutes.",
+       "Roll the dough out very thin, in strips 12 cm wide. Lay the almond sticks along them, 4 cm apart.",
+       "Fold the dough over, press around each stick, bend it into a crescent, and cut with a pastry wheel.",
+       "Put them on a tray with baking paper, cover, and let them dry for 60 minutes. Prick each one 3 times.",
+       "Bake at 180°C for 10 to 12 minutes. They must stay pale, with hardly any gold."
+      ],
+      "tip": "Cut the dough close to the almond paste. Too much edge makes them hard."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Does it contain caffeine?",
+      "a": "Yes. It is green tea. In the evening, ask for an infusion of mint or verbena without tea."
+     },
+     {
+      "q": "Can I make it with tea bags?",
+      "a": "It works, but the taste is weaker. Use 4 bags of green tea and plenty of fresh mint."
+     }
+    ]
+   },
+   "ar": {
+    "name": "أتاي والحلويات",
+    "title": "أتاي بالنعناع والحلويات المغربية: ووصفتان",
+    "description": "كيف يحضر المغاربة أتاي بالنعناع ولماذا يصب من علو، وكؤوس الصحراء الثلاث، وأشهر الحلويات، ووصفتا أتاي وكعب الغزال.",
+    "intro": [
+     "أتاي شاي أخضر صيني مع النعناع الطري وكثير من السكر. يقدم للضيف في أي وقت، في كؤوس صغيرة، ومعه شيء حلو في العادة.",
+     "ليس الشاي مشروبا قديما هنا. وصل إلى المغرب وجيرانه في القرن 19، وتبناه الناس بسرعة."
+    ],
+    "facts": [
+     [
+      "الشاي",
+      "شاي البارود الأخضر الملفوف حبيبات صغيرة"
+     ],
+     [
+      "النعناع",
+      "النعناع الطري"
+     ],
+     [
+      "الكؤوس",
+      "جولتان أو ثلاث من البراد نفسه"
+     ],
+     [
+      "في الحلويات",
+      "اللوز والغلوتين، وغالبا السمسم والعسل"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "قواعد أتاي الصغيرة",
+      "p": [
+       "من يحضر أتاي يذوقه أولا ويقرر متى يصير جاهزا."
+      ],
+      "ul": [
+       "تشلل الأوراق بقليل من الماء المغلي ثم يرمى، فيزول الغبار والمرارة.",
+       "يصب كأس ويعاد إلى البراد مرتين أو ثلاثا، فيختلط السكر من غير ملعقة.",
+       "يصب من علو لتتكون الرغوة، وهي علامة الكأس الجيدة.",
+       "سكر أقل: اطلبه قبل التحضير، لأن السكر يوضع في البراد."
+      ]
+     },
+     {
+      "h": "كؤوس الصحراء الثلاث",
+      "p": [
+       "في خيام الصحراء، الشاي الأخضر علامة الترحيب، والعادة أن تشرب ثلاث كؤوس. تستعمل الأوراق نفسها من جديد، فيتغير الطعم من كأس إلى أخرى.",
+       "اقبل الكأس الأولى على الأقل، فالرفض قد يبدو جفاء. وإن كنت لا تشرب الشاي فقلها بابتسامة واشكر مضيفك."
+      ],
+      "ul": []
+     },
+     {
+      "h": "أي حلويات ترافقه",
+      "p": [
+       "اشترها بالوزن من محل الحلويات واطلب طبقا مشكلا."
+      ],
+      "ul": [
+       "كعب الغزال: هلال رقيق محشو بعجينة اللوز وماء الزهر. وسماه الفرنسيون قرن الغزال.",
+       "الشباكية: وردة من العجين المقلي بالعسل والسمسم، وهي حلوى رمضان.",
+       "السلو أو السفوف: دقيق محمص ولوز وسمسم، من غير خبز في الفرن.",
+       "الغريبة: حلوى مستديرة متشققة باللوز أو جوز الهند أو السميد.",
+       "الفقاص: شرائح رقيقة مقرمشة تخبز مرتين."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "براد أتاي بالنعناع",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "لبراد من 800 مل.",
+      "ingredients": [
+       "1 ملعقة كبيرة من الشاي الأخضر، نحو 10 غرامات",
+       "800 مل من الماء المغلي، وقليل للتشليل",
+       "ربطة كبيرة من النعناع الطري المغسول",
+       "40 غراما من السكر، أو حسب الذوق"
+      ],
+      "steps": [
+       "ضع الشاي في البراد مع كأس صغيرة من الماء المغلي. حركه ثواني وارم الماء.",
+       "أضف 800 مل من الماء المغلي واتركه من 3 إلى 5 دقائق. إن كان البراد يوضع على النار فاتركه حتى يبدأ بالغليان.",
+       "أضف السكر والنعناع، واغمر الأوراق في الماء، وانتظر 3 دقائق.",
+       "صب كأسا وأعدها إلى البراد. كرر ذلك مرتين أو ثلاثا ثم ذق.",
+       "صبه من علو في كؤوس صغيرة. أبعد الأطفال عن الشاي الساخن."
+      ],
+      "tip": "أخرج النعناع إن كان البراد سينتظر، وإلا صار أتاي مرا."
+     },
+     {
+      "name": "كعب الغزال",
+      "serves": 8,
+      "prep_min": 90,
+      "cook_min": 12,
+      "intro": "نحو 30 حبة. ويحتاج العجين أيضا إلى الراحة.",
+      "ingredients": [
+       "250 غراما من اللوز المقشر",
+       "125 غراما من السكر",
+       "30 غراما من الزبدة المذابة للحشوة",
+       "2 ملعقة كبيرة من ماء الزهر للحشوة",
+       "1/4 ملعقة صغيرة من القرفة",
+       "250 غراما من الدقيق الأبيض",
+       "40 غراما من الزبدة المذابة للعجين",
+       "4 ملاعق كبيرة من ماء الزهر للعجين",
+       "نحو 4 ملاعق كبيرة من الماء الدافئ وقبصة ملح"
+      ],
+      "steps": [
+       "اطحن اللوز مع السكر والقرفة. أضف الزبدة وماء الزهر واعجنها حتى تنعم. شكلها أصابع بطول 6 سنتيمترات.",
+       "اعجن الدقيق والملح والزبدة وماء الزهر والماء 10 دقائق حتى ينعم العجين. غطه واتركه يرتاح 30 دقيقة.",
+       "ابسط العجين رقيقا جدا في شرائط عرضها 12 سنتيمترا. ضع عليها أصابع اللوز وبينها 4 سنتيمترات.",
+       "اطو العجين فوقها واضغط حول كل إصبع، واثنه على شكل هلال، وقطعه بالجرارة.",
+       "ضعها على صفيحة بورق الخبز وغطها واتركها تجف 60 دقيقة. اثقب كل واحدة 3 مرات.",
+       "اخبزها على 180 درجة مئوية من 10 إلى 12 دقيقة. يجب أن تبقى فاتحة اللون."
+      ],
+      "tip": "قطع العجين قريبا من اللوز، فالحواف العريضة تصير قاسية."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل فيه كافيين؟",
+      "a": "نعم، فهو شاي أخضر. في المساء اطلب منقوع النعناع أو اللويزة من غير شاي."
+     },
+     {
+      "q": "هل يمكن تحضيره بأكياس الشاي؟",
+      "a": "يمكن، لكن الطعم أضعف. استعمل 4 أكياس من الشاي الأخضر وكثيرا من النعناع الطري."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Thé à la menthe et douceurs",
+    "title": "Thé à la menthe marocain et pâtisseries : 2 recettes",
+    "description": "Comment se prépare le thé à la menthe marocain, pourquoi on le verse de haut, les trois verres du Sahara, les pâtisseries, et deux recettes.",
+    "intro": [
+     "L'atay, le thé à la menthe, est un thé vert de Chine avec de la menthe fraîche et beaucoup de sucre. On l'offre à toute heure, dans de petits verres, d'ordinaire avec une douceur.",
+     "Ce n'est pas une boisson ancienne ici. Le thé est arrivé au Maroc et chez ses voisins au XIXe siècle, et il a été adopté aussitôt."
+    ],
+    "facts": [
+     [
+      "Thé",
+      "Gunpowder, un thé vert roulé en petites billes"
+     ],
+     [
+      "Menthe",
+      "Menthe verte fraîche, la naanaa"
+     ],
+     [
+      "Verres",
+      "Deux ou trois tournées de la même théière"
+     ],
+     [
+      "Dans les douceurs",
+      "Amandes, gluten, souvent sésame et miel"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les petites règles du thé",
+      "p": [
+       "Celui qui prépare le thé le goûte d'abord et décide quand il est prêt."
+      ],
+      "ul": [
+       "On rince les feuilles avec un peu d'eau bouillante, que l'on jette. Cela enlève la poussière et l'amertume.",
+       "On verse un verre et on le remet dans la théière, deux ou trois fois. Le sucre se mélange sans cuillère.",
+       "On verse de haut pour former la mousse, signe d'un bon verre.",
+       "Moins de sucre : dites-le avant la préparation, car il se met dans la théière. En arabe : chwiya d sokkar, un peu de sucre."
+      ]
+     },
+     {
+      "h": "Les trois verres du Sahara",
+      "p": [
+       "Sous les tentes du désert, le thé vert est un signe d'accueil, et la coutume veut qu'on en boive trois verres. Les mêmes feuilles resservent, et le goût change d'un verre à l'autre.",
+       "Acceptez au moins le premier. Un refus peut paraître froid : si vous ne buvez pas de thé, dites-le avec le sourire et remerciez."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Quelles douceurs l'accompagnent",
+      "p": [
+       "Achetez-les au poids en pâtisserie et demandez un assortiment."
+      ],
+      "ul": [
+       "Kaab el ghazal : un fin croissant fourré de pâte d'amande à la fleur d'oranger. Le nom veut dire cheville de gazelle. En français, il est devenu corne de gazelle.",
+       "Chebakia : une fleur de pâte frite au miel et au sésame, la douceur du ramadan.",
+       "Sellou ou sfouf : farine grillée, amandes et sésame, sans cuisson au four.",
+       "Ghriba : des biscuits ronds et craquelés, à l'amande, à la noix de coco ou à la semoule.",
+       "Fekkas : de fines tranches croquantes, cuites deux fois."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Thé à la menthe pour une théière",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "Pour une théière de 800 ml.",
+      "ingredients": [
+       "1 cuillère à soupe de thé vert gunpowder, environ 10 g",
+       "800 ml d'eau bouillante, et un peu plus pour rincer",
+       "1 gros bouquet de menthe verte fraîche, lavé",
+       "40 g de sucre, ou selon le goût"
+      ],
+      "steps": [
+       "Mettez le thé dans la théière avec un petit verre d'eau bouillante. Remuez quelques secondes et jetez cette eau.",
+       "Ajoutez les 800 ml d'eau bouillante et laissez 3 à 5 minutes. Si la théière va sur le feu, portez juste à frémissement.",
+       "Ajoutez le sucre et la menthe, enfoncez les feuilles sous l'eau et attendez 3 minutes.",
+       "Versez un verre et remettez-le dans la théière. Faites-le deux ou trois fois, puis goûtez.",
+       "Versez de haut dans de petits verres. Éloignez les enfants du jet brûlant."
+      ],
+      "tip": "Retirez la menthe si la théière attend, sinon le thé devient amer."
+     },
+     {
+      "name": "Kaab el ghazal, cornes de gazelle",
+      "serves": 8,
+      "prep_min": 90,
+      "cook_min": 12,
+      "intro": "Environ 30 pièces. La pâte a aussi besoin de repos.",
+      "ingredients": [
+       "250 g d'amandes mondées",
+       "125 g de sucre",
+       "30 g de beurre fondu, pour la farce",
+       "2 cuillères à soupe d'eau de fleur d'oranger, pour la farce",
+       "1/4 de cuillère à café de cannelle",
+       "250 g de farine",
+       "40 g de beurre fondu, pour la pâte",
+       "4 cuillères à soupe d'eau de fleur d'oranger, pour la pâte",
+       "Environ 4 cuillères à soupe d'eau tiède et 1 pincée de sel"
+      ],
+      "steps": [
+       "Mixez les amandes avec le sucre et la cannelle. Ajoutez le beurre et l'eau de fleur d'oranger et travaillez en pâte lisse. Roulez des bâtonnets épais d'un doigt, longs de 6 cm.",
+       "Pétrissez la farine, le sel, le beurre, l'eau de fleur d'oranger et l'eau 10 minutes, jusqu'à ce que la pâte soit lisse. Couvrez et laissez reposer 30 minutes.",
+       "Étalez la pâte très finement, en bandes de 12 cm de large. Posez les bâtonnets en les espaçant de 4 cm.",
+       "Rabattez la pâte, pressez autour de chaque bâtonnet, courbez en croissant et coupez à la roulette.",
+       "Posez-les sur une plaque avec du papier cuisson, couvrez et laissez sécher 60 minutes. Piquez chacun 3 fois.",
+       "Cuisez à 180°C pendant 10 à 12 minutes. Ils doivent rester pâles, à peine dorés."
+      ],
+      "tip": "Coupez la pâte au ras de la farce. Un bord trop large durcit."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Contient-il de la caféine ?",
+      "a": "Oui, c'est du thé vert. Le soir, demandez une infusion de menthe ou de verveine, sans thé."
+     },
+     {
+      "q": "Peut-on le faire avec des sachets ?",
+      "a": "Oui, mais le goût est plus faible. Prenez 4 sachets de thé vert et beaucoup de menthe fraîche."
+     }
+    ]
+   },
+   "es": {
+    "name": "Té con menta y dulces",
+    "title": "Té marroquí con menta y dulces: cómo se hacen",
+    "description": "Cómo se prepara el té marroquí con menta, por qué se sirve desde lo alto, los tres vasos del Sáhara, los dulces, y recetas de té y cuernos de gacela.",
+    "intro": [
+     "El atay, el té con menta, es té verde chino con hierbabuena fresca y bastante azúcar. Se ofrece a los invitados a cualquier hora, en vasos pequeños y normalmente con algo dulce.",
+     "Aquí no es una bebida antigua. El té llegó a Marruecos y a sus vecinos en el siglo XIX y la gente lo adoptó enseguida."
+    ],
+    "facts": [
+     [
+      "Té",
+      "Gunpowder, un té verde enrollado en bolitas"
+     ],
+     [
+      "Menta",
+      "Hierbabuena fresca, la naanaa"
+     ],
+     [
+      "Vasos",
+      "Dos o tres rondas de la misma tetera"
+     ],
+     [
+      "Los dulces llevan",
+      "Almendra, gluten, a menudo sésamo y miel"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Las pequeñas reglas del té",
+      "p": [
+       "Quien prepara el té lo prueba primero y decide cuándo está listo."
+      ],
+      "ul": [
+       "Las hojas se enjuagan con un poco de agua hirviendo, que se tira. Así se van el polvo y el amargor.",
+       "Se sirve un vaso y se devuelve a la tetera, dos o tres veces. El azúcar se mezcla sin cuchara.",
+       "Se sirve desde lo alto para que haga espuma, la señal de un buen vaso.",
+       "Menos azúcar: dilo antes, porque va dentro de la tetera. En árabe: chwiya d sokkar, un poco de azúcar."
+      ]
+     },
+     {
+      "h": "Los tres vasos del Sáhara",
+      "p": [
+       "En las jaimas del desierto el té verde es señal de bienvenida, y la costumbre es beber tres vasos. Se usan otra vez las mismas hojas, así que el sabor cambia de un vaso a otro.",
+       "Acepta al menos el primero. Un no puede parecer frío: si no bebes té, dilo con una sonrisa y da las gracias."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Qué dulces lo acompañan",
+      "p": [
+       "Cómpralos al peso en una pastelería y pide un surtido."
+      ],
+      "ul": [
+       "Kaab el ghazal: una media luna fina rellena de almendra y agua de azahar. El nombre significa tobillo de gacela. En español se llaman cuernos de gacela.",
+       "Chebakia: una flor de masa frita con miel y sésamo, el dulce del ramadán.",
+       "Sellou o sfuf: harina tostada, almendra y sésamo, sin horno.",
+       "Ghriba: galletas redondas y agrietadas, de almendra, coco o sémola.",
+       "Fekkas: láminas finas y crujientes, horneadas dos veces."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Té con menta para una tetera",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "Para una tetera de 800 ml.",
+      "ingredients": [
+       "1 cucharada de té verde gunpowder, unos 10 g",
+       "800 ml de agua hirviendo, y un poco más para enjuagar",
+       "1 manojo grande de hierbabuena fresca, lavada",
+       "40 g de azúcar, o al gusto"
+      ],
+      "steps": [
+       "Pon el té en la tetera con un vaso pequeño de agua hirviendo. Mueve unos segundos y tira esa agua.",
+       "Añade los 800 ml de agua hirviendo y deja de 3 a 5 minutos. Si la tetera va al fuego, llévala justo a que empiece a hervir.",
+       "Añade el azúcar y la hierbabuena, hunde las hojas en el agua y espera 3 minutos.",
+       "Sirve un vaso y devuélvelo a la tetera. Hazlo dos o tres veces y prueba.",
+       "Sirve desde lo alto en vasos pequeños. Aparta a los niños del chorro caliente."
+      ],
+      "tip": "Saca la hierbabuena si la tetera va a esperar, o el té se vuelve amargo."
+     },
+     {
+      "name": "Kaab el ghazal, cuernos de gacela",
+      "serves": 8,
+      "prep_min": 90,
+      "cook_min": 12,
+      "intro": "Unas 30 piezas. La masa también necesita reposo.",
+      "ingredients": [
+       "250 g de almendras peladas",
+       "125 g de azúcar",
+       "30 g de mantequilla fundida, para el relleno",
+       "2 cucharadas de agua de azahar, para el relleno",
+       "1/4 de cucharadita de canela",
+       "250 g de harina",
+       "40 g de mantequilla fundida, para la masa",
+       "4 cucharadas de agua de azahar, para la masa",
+       "Unas 4 cucharadas de agua templada y 1 pizca de sal"
+      ],
+      "steps": [
+       "Tritura las almendras con el azúcar y la canela. Añade la mantequilla y el agua de azahar y trabaja hasta tener una pasta lisa. Haz barritas del grosor de un dedo y 6 cm de largo.",
+       "Amasa la harina, la sal, la mantequilla, el agua de azahar y el agua 10 minutos, hasta que la masa esté lisa. Tapa y deja reposar 30 minutos.",
+       "Estira la masa muy fina, en tiras de 12 cm de ancho. Coloca las barritas separadas 4 cm.",
+       "Dobla la masa por encima, aprieta alrededor de cada barrita, cúrvala en media luna y corta con una rueda.",
+       "Ponlos en una bandeja con papel de horno, tapa y deja secar 60 minutos. Pincha cada uno 3 veces.",
+       "Hornea a 180°C de 10 a 12 minutos. Tienen que quedar pálidos, apenas dorados."
+      ],
+      "tip": "Corta la masa cerca del relleno. Si sobra borde, se endurece."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Lleva cafeína?",
+      "a": "Sí, es té verde. Por la noche pide una infusión de hierbabuena o de hierbaluisa, sin té."
+     },
+     {
+      "q": "¿Se puede hacer con bolsitas?",
+      "a": "Sí, pero sabe menos. Usa 4 bolsitas de té verde y mucha hierbabuena fresca."
+     }
+    ]
+   },
+   "de": {
+    "name": "Minztee und Gebäck",
+    "title": "Marokkanischer Minztee und Gebäck: 2 Rezepte",
+    "description": "So macht man marokkanischen Minztee, warum man ihn von hoch oben eingießt, die drei Gläser der Sahara, das Gebäck, und zwei genaue Rezepte.",
+    "intro": [
+     "Atay, der Minztee, ist chinesischer grüner Tee mit frischer Minze und viel Zucker. Gäste bekommen ihn zu jeder Uhrzeit, in kleinen Gläsern und meist mit etwas Süßem.",
+     "Ein altes Getränk ist er hier nicht. Tee kam erst im 19. Jahrhundert nach Marokko und in die Nachbarländer, und die Menschen nahmen ihn sofort an."
+    ],
+    "facts": [
+     [
+      "Tee",
+      "Gunpowder, zu kleinen Kugeln gerollter Grüntee"
+     ],
+     [
+      "Minze",
+      "Frische Krauseminze, Naanaa genannt"
+     ],
+     [
+      "Gläser",
+      "Zwei oder drei Runden aus derselben Kanne"
+     ],
+     [
+      "Im Gebäck",
+      "Mandeln, Gluten, oft Sesam und Honig"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die kleinen Regeln",
+      "p": [
+       "Wer den Tee macht, probiert zuerst und entscheidet, wann er fertig ist."
+      ],
+      "ul": [
+       "Die Blätter werden mit etwas kochendem Wasser gespült, das man weggießt. Das nimmt Staub und Bitterkeit.",
+       "Ein Glas wird eingegossen und zurück in die Kanne geschüttet, zwei- oder dreimal. So mischt sich der Zucker ohne Löffel.",
+       "Man gießt von hoch oben, damit Schaum entsteht, das Zeichen für ein gutes Glas.",
+       "Weniger Zucker: Sag es vorher, denn er kommt in die Kanne. Auf Arabisch: chwiya d sokkar, ein wenig Zucker."
+      ]
+     },
+     {
+      "h": "Die drei Gläser der Sahara",
+      "p": [
+       "In den Zelten der Wüste ist grüner Tee ein Willkommen, und üblich sind drei Gläser. Dieselben Blätter werden noch einmal aufgegossen, deshalb schmeckt jedes Glas anders.",
+       "Nimm wenigstens das erste an. Eine Absage kann kühl wirken: Wenn du keinen Tee trinkst, sag es mit einem Lächeln und bedank dich."
+      ],
+      "ul": []
+     },
+     {
+      "h": "Welches Gebäck dazu passt",
+      "p": [
+       "Kauf es in der Konditorei nach Gewicht und bitte um eine Mischung."
+      ],
+      "ul": [
+       "Kaab el ghazal: ein dünnes Hörnchen mit Mandelpaste und Orangenblütenwasser. Der Name bedeutet Gazellenknöchel. Auf Deutsch heißt es Gazellenhörnchen.",
+       "Chebakia: eine frittierte Teigblume mit Honig und Sesam, das Gebäck des Ramadan.",
+       "Sellou oder Sfouf: geröstetes Mehl, Mandeln und Sesam, ohne Backen.",
+       "Ghriba: runde, rissige Kekse mit Mandel, Kokos oder Grieß.",
+       "Fekkas: dünne, knusprige Scheiben, zweimal gebacken."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Minztee für eine Kanne",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "Für eine Kanne mit 800 ml.",
+      "ingredients": [
+       "1 EL Gunpowder-Grüntee, etwa 10 g",
+       "800 ml kochendes Wasser, und etwas mehr zum Spülen",
+       "1 großer Bund frische Krauseminze, gewaschen",
+       "40 g Zucker oder nach Geschmack"
+      ],
+      "steps": [
+       "Gib den Tee mit einem kleinen Glas kochendem Wasser in die Kanne. Ein paar Sekunden schwenken und das Wasser wegschütten.",
+       "Gieß die 800 ml kochendes Wasser dazu und lass alles 3 bis 5 Minuten ziehen. Darf die Kanne auf den Herd, lass den Tee gerade aufwallen.",
+       "Gib Zucker und Minze dazu, drück die Blätter unter Wasser und warte 3 Minuten.",
+       "Gieß ein Glas ein und schütte es zurück in die Kanne. Zwei- oder dreimal wiederholen, dann probieren.",
+       "Von hoch oben in kleine Gläser gießen. Halte Kinder vom heißen Strahl fern."
+      ],
+      "tip": "Nimm die Minze heraus, wenn die Kanne steht, sonst wird der Tee bitter."
+     },
+     {
+      "name": "Kaab el ghazal, Gazellenhörnchen",
+      "serves": 8,
+      "prep_min": 90,
+      "cook_min": 12,
+      "intro": "Etwa 30 Stück. Der Teig braucht zusätzlich Ruhe.",
+      "ingredients": [
+       "250 g geschälte Mandeln",
+       "125 g Zucker",
+       "30 g zerlassene Butter, für die Füllung",
+       "2 EL Orangenblütenwasser, für die Füllung",
+       "1/4 TL Zimt",
+       "250 g Mehl",
+       "40 g zerlassene Butter, für den Teig",
+       "4 EL Orangenblütenwasser, für den Teig",
+       "Etwa 4 EL warmes Wasser und 1 Prise Salz"
+      ],
+      "steps": [
+       "Mahl die Mandeln mit Zucker und Zimt. Gib Butter und Orangenblütenwasser dazu und verarbeite alles zu einer glatten Paste. Form fingerdicke Stangen von 6 cm Länge.",
+       "Knete Mehl, Salz, Butter, Orangenblütenwasser und Wasser 10 Minuten, bis der Teig glatt ist. Abdecken und 30 Minuten ruhen lassen.",
+       "Roll den Teig sehr dünn zu 12 cm breiten Streifen aus. Leg die Stangen mit 4 cm Abstand darauf.",
+       "Schlag den Teig darüber, drück ihn rund um jede Stange an, bieg sie zum Hörnchen und schneide sie mit dem Teigrad aus.",
+       "Leg sie auf ein Blech mit Backpapier, deck sie ab und lass sie 60 Minuten trocknen. Stich jedes 3-mal ein.",
+       "Bei 180°C 10 bis 12 Minuten backen. Sie müssen hell bleiben, kaum goldgelb."
+      ],
+      "tip": "Schneide den Teig dicht an der Füllung ab. Ein breiter Rand wird hart."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Enthält er Koffein?",
+      "a": "Ja, es ist Grüntee. Bestell abends einen Aufguss aus Minze oder Verbene ohne Tee."
+     },
+     {
+      "q": "Geht es mit Teebeuteln?",
+      "a": "Ja, aber der Geschmack ist schwächer. Nimm 4 Beutel Grüntee und viel frische Minze."
+     }
+    ]
+   }
+  }
  }
 }

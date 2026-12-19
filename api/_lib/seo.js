@@ -42,23 +42,15 @@ const ARTICLES = {
 
 // Dishes of the Moroccan cuisine article that have a page of their own (api/_data/food.json).
 // The link goes at the end of the dish's section, before the next heading.
-const DISHES = [{
-  path: '/food/moroccan-tagine',
-  heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:le |el |die )?(?:tagine|tajine|tajín|الطاجين)\s*</i,
-  label: {
-    en: 'Moroccan tagine: kinds, cities and 4 recipes', ar: 'الطاجين المغربي: أنواعه واختلافه بين المدن و4 وصفات',
-    fr: 'Tajine marocain : types, villes et 4 recettes', es: 'Tajín marroquí: tipos, ciudades y 4 recetas',
-    de: 'Marokkanische Tajine: Arten, Städte, 4 Rezepte',
-  },
-}, {
-  path: '/food/moroccan-couscous',
-  heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:le |el |der )?(?:couscous|cuscús|الكسكس)\s*</i,
-  label: {
-    en: 'Moroccan couscous: kinds, cities and 4 recipes', ar: 'الكسكس المغربي: أنواعه واختلافه بين المدن و4 وصفات',
-    fr: 'Couscous marocain : types, villes et 4 recettes', es: 'Cuscús marroquí: tipos, ciudades y 4 recetas',
-    de: 'Marokkanischer Couscous: Arten, Städte, 4 Rezepte',
-  },
-}];
+const DISHES = [
+  { path: '/food/moroccan-tagine', heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:le |el |die )?(?:tagine|tajine|tajín|الطاجين)\s*</i, label: {"en": "Moroccan tagine: kinds, cities and 4 recipes", "ar": "الطاجين المغربي: أنواعه واختلافه بين المدن و4 وصفات", "fr": "Tajine marocain : types, villes et 4 recettes", "es": "Tajín marroquí: tipos, ciudades y 4 recetas", "de": "Marokkanische Tajine: Arten, Städte, 4 Rezepte"} },
+  { path: '/food/moroccan-couscous', heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:le |el |der )?(?:couscous|cuscús|الكسكس)\s*</i, label: {"en": "Moroccan couscous: kinds, cities and 4 recipes", "ar": "الكسكس المغربي: أنواعه واختلافه بين المدن و4 وصفات", "fr": "Couscous marocain : types, villes et 4 recettes", "es": "Cuscús marroquí: tipos, ciudades y 4 recetas", "de": "Marokkanischer Couscous: Arten, Städte, 4 Rezepte"} },
+  { path: '/food/moroccan-pastilla', heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:la |die )?(?:pastilla|pastela|bastilla|البسطيلة)[^<]*</i, label: {"en": "Moroccan pastilla: Fes, the coast and 2 recipes", "ar": "البسطيلة المغربية: فاس والساحل ووصفتان", "fr": "Pastilla marocaine : Fès, la côte et 2 recettes", "es": "Pastela marroquí: Fez, la costa y 2 recetas", "de": "Marokkanische Pastilla: Fès, Küste, 2 Rezepte"} },
+  { path: '/food/moroccan-harira', heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:la |die )?(?:harira|الحريرة)\s*</i, label: {"en": "Harira: the Moroccan soup, city by city, and 2 recipes", "ar": "الحريرة المغربية: اختلافها بين المدن ووصفتان", "fr": "Harira marocaine : variantes par ville et 2 recettes", "es": "Harira marroquí: variantes por ciudad y 2 recetas", "de": "Harira: marokkanische Suppe, Varianten und 2 Rezepte"} },
+  { path: '/food/moroccan-tangia', heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*[^<]*(?:tangia|tanjia|الطنجية)\s*</i, label: {"en": "Tangia of Marrakech: the jar, the hammam, 2 recipes", "ar": "الطنجية المراكشية: الجرة والحمام ووصفتان", "fr": "Tangia de Marrakech : jarre, hammam et 2 recettes", "es": "Tangia de Marrakech: la jarra, el hamam y 2 recetas", "de": "Tangia aus Marrakesch: Krug, Hammam, 2 Rezepte"} },
+  { path: '/food/moroccan-msemen-baghrir', heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:street food|أكلات الشارع|comida callejera|cuisine de rue|street-?food|straßen|streetfood|stands)[^<]*</i, label: {"en": "Msemen and baghrir: Moroccan pancakes, 2 recipes", "ar": "المسمن والبغرير: الفرق بينهما ووصفتان", "fr": "Msemen et baghrir : crêpes marocaines, 2 recettes", "es": "Msemen y baghrir: tortitas marroquíes, 2 recetas", "de": "Msemen und Baghrir: Pfannkuchen aus Marokko, 2 Rezepte"} },
+  { path: '/food/moroccan-mint-tea-sweets', heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:mint tea|أتاي|thé à la menthe|le thé|té a la menta|té con menta|minztee)[^<]*</i, label: {"en": "Moroccan mint tea and sweets: how to make them", "ar": "أتاي بالنعناع والحلويات المغربية: ووصفتان", "fr": "Thé à la menthe marocain et pâtisseries : 2 recettes", "es": "Té marroquí con menta y dulces: cómo se hacen", "de": "Marokkanischer Minztee und Gebäck: 2 Rezepte"} },
+];
 function linkDishes(body, lang) {
   for (const d of DISHES) {
     const at = body.search(d.heading);
