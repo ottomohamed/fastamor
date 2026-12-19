@@ -104,12 +104,13 @@ async function tripKitHtml(slug, lang) {
   const links = d
     ? a(`https://www.stay22.com/allez/roam?aid=fastamor&campaign=${encodeURIComponent(sub('hotel'))}&address=${encodeURIComponent(d.city)}`, k.hotel) +
       a(go('yesim', 'esim'), k.esim) + a(go('kiwitaxi', 'transfer'), k.transfer) + a(go('klook', 'tours'), k.tours)
-    : a(go('yesim', 'esim'), k.esim) + a(go('kiwitaxi', 'transfer'), k.transfer) + `<li><a href="${urlFor('/car', lang)}">${esc(k.car)}</a></li>`;
+    : a(go('yesim', 'esim'), k.esim) + a(go('kiwitaxi', 'transfer'), k.transfer) + `<li><a href="${urlFor('/food', lang)}">${FOOD[lang]}</a> · <a href="${urlFor('/car', lang)}">${esc(k.car)}</a></li>`;
   const name = d ? (d.name[lang] || d.name.en) : '';
   return `<aside><h2>${esc(k.t(name))}</h2><ul>${links}</ul><p>${esc(k.note)}</p></aside>`;
 }
 
 
+const FOOD = { en: 'Moroccan food', ar: 'المطبخ المغربي', fr: 'Cuisine marocaine', es: 'Cocina marroquí', de: 'Marokkanische Küche' };
 const TRAVEL = { en: 'Ferries, trains and buses', ar: 'بواخر وقطارات وحافلات', fr: 'Ferries, trains et bus', es: 'Ferris, trenes y autobuses', de: 'Fähren, Züge und Busse' };
 const UI = {
   en: { flights: 'Flights to Morocco', blog: 'Blog', home: 'Home', guides: 'Travel guides', dests: 'Popular destinations', latest: 'Latest travel guides', attractions: 'Top attractions',

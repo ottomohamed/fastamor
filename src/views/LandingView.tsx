@@ -146,6 +146,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
                 { href: L('/blog'), label: ui('magazine', lang), spa: true },
                 { href: L('/flights'), label: ui('flightRoutes', lang) },
                 { href: L('/travel'), label: ui('travelRoutes', lang) },
+                { href: L('/food'), label: ui('foodPages', lang) },
                 { href: L('/car'), label: 'Fastamor Car' },
               ].map(item => (
                 <li key={item.href}>
@@ -421,6 +422,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
               <h3 className="text-white font-bold mb-5 text-sm">{ui('information', lang)}</h3>
               <ul className="space-y-3">
                 <li><a href={L('/travel')} className="text-sm hover:text-[#F2A93B] transition-colors">{ui('travelRoutes', lang)}</a></li>
+                <li><a href={L('/food')} className="text-sm hover:text-[#F2A93B] transition-colors">{ui('foodPages', lang)}</a></li>
                 <li><Link href={L('/voice')} className="text-sm hover:text-[#F2A93B] transition-colors">{ui('voicePage', lang)}</Link></li>
                 <li><Link href={L('/privacy')} className="text-sm hover:text-[#F2A93B] transition-colors">{t.privacy || 'Privacy Policy'}</Link></li>
                 <li><a href="mailto:contact@fastamor.com" className="text-sm hover:text-[#F2A93B] transition-colors">{t.contact_us || 'Contact Us'}</a></li>

@@ -127,6 +127,7 @@ async function build(r, lang, site) {
     case 'rights': return [{ name: label || t.nRights, desc: t.rights, url: `https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_${['fr', 'es', 'de'].includes(lang) ? lang : 'en'}.htm`, icon: 'rights' },
       // Paid claim services come after the official page, and only when EU or UK rules may apply.
       ...(r.luggage || rightsCase(r) === 'none' ? [] : [['airhelp', 'AirHelp'], ['compensair', 'Compensair']].map(([p, n]) => ({ name: `${t.nClaim} ${n}`, desc: t.claim, url: go(p, 'claim', lang), icon: 'rights' })))];
+    case 'tagine': return [{ name: { en: 'Moroccan tagine: kinds and recipes', ar: 'الطاجين المغربي: أنواعه ووصفاته', fr: 'Tajine marocain : types et recettes', es: 'Tajín marroquí: tipos y recetas', de: 'Marokkanische Tajine: Arten und Rezepte' }[lang] || 'Tagine', desc: t.guide, url: L('/food/moroccan-tagine'), icon: 'guide' }];
     case 'marhaba': return [{ name: { en: 'Marhaba 2027: our guide', ar: 'دليل مرحبا 2027', fr: 'Marhaba 2027 : notre guide', es: 'Marhaba 2027: nuestra guía', de: 'Marhaba 2027: alle Infos' }[lang] || 'Marhaba 2027', desc: t.guide, url: L('/travel/marhaba-2027'), icon: 'guide' }];
     case 'article': return site.articles[r.slug] ? [{ name: site.articles[r.slug], desc: t.guide, url: L(`/article/${r.slug}`), icon: 'guide' }] : [];
     case 'destination': return site.destinations[r.slug] ? [{ name: site.destinations[r.slug], desc: t.guide, url: L(`/destination/${r.slug}`), icon: 'guide' }] : [];
