@@ -2,12 +2,14 @@
 //   /flights/:route           (English)   e.g. /flights/paris-casablanca
 //   /:lang/flights/:route     (ar|fr|es)
 //   /flights, /:lang/flights  (route hub)
+//   /travel, /travel/:trip    (ferry, train and bus guides, see _lib/trip-page.js)
 // Editorial text comes from api/_data/routes.json; fares come live from the
 // Travelpayouts (Aviasales) data API and are cached at the edge.
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { LANGS, isLang, urlFor } from './_lib/i18n.js';
 import { staticShell } from './_lib/static-shell.js';
+import { tripPage, tripHub } from './_lib/trip-page.js';
 
 const SITE = 'https://www.fastamor.com';
 const DEFAULT_IMAGE = 'https://www.fastamor.com/media/6172d55e66bb86428408.png';
@@ -140,6 +142,7 @@ body{margin:0;background:#F7F8FC}.rp{max-width:1040px;margin:0 auto;padding:24px
 .rp .btn{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:12px;background:#EAEEFD;color:#2A3FA6;font-weight:700;text-decoration:none;white-space:nowrap;transition:background-color .18s,color .18s}.rp .btn:hover{background:#3550C8;color:#fff}.rp .note{font-size:13px;color:#6b7280}
 .rp ul{padding-inline-start:20px}.rp details{background:#fff;border:1px solid #eee;border-radius:10px;padding:10px 14px;margin:8px 0}
 .rp summary{font-weight:700;cursor:pointer}
+.rp .links{list-style:none;padding:0}.rp .links li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 10px}.rp .note a{color:#3550C8}
 @media(max-width:520px){.rp th,.rp td{padding:9px 7px;font-size:13.5px}.rp .btn{padding:0 9px;font-size:13px}}
 .rp .grid{display:flex;flex-wrap:wrap;gap:8px}.rp .grid a{display:inline-flex;align-items:center;min-height:44px;background:#fff;border:1.5px solid #E1E4F0;border-radius:13px;padding:0 16px;text-decoration:none;color:#14204A;font-size:14px;font-weight:700;transition:border-color .18s,color .18s}.rp .grid a:hover{border-color:#3550C8;color:#3550C8}
 </style>`;
@@ -264,7 +267,10 @@ export default async function handler(req, res) {
   let template;
   try { template = await getTemplate(req); } catch { return res.status(500).send('Template unavailable'); }
 
-  const page = slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
+  // ?trip= (empty for the hub): ferry, train and bus guides.
+  const travel = req.query.trip !== undefined;
+  const trip = travel && (String(req.query.trip) ? await tripPage(String(req.query.trip).toLowerCase().slice(0, 80), lang) : await tripHub(lang));
+  const page = travel ? trip && { html: shell(template, trip) } : slug ? await routePage(slug, lang, template) : await hubPage(lang, template);
   if (page?.redirect) {
     res.setHeader('Location', page.redirect);
     res.setHeader('Cache-Control', 's-maxage=3600');

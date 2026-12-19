@@ -48,11 +48,11 @@ const ROUTES: Record<string, Route> = {
   'ALG-TNG': { h: 1.5, by: ['Baleària', 'DFDS', 'AML'] },
   'ALG-CEU': { h: 1, by: ['Baleària', 'DFDS'] },
   'GIB-TNG': { h: 1.5, by: ['DFDS'], rare: true, alt: 'ALG-TNG' },
-  'LEI-NDR': { h: 5, by: ['Baleària', 'GNV'] },
+  'LEI-NDR': { h: 7, by: ['Baleària', 'GNV'] },
   'MOT-NDR': { h: 5, months: [7, 9], alt: 'LEI-NDR' }, 'MOT-AHU': { h: 5, months: [6, 9], alt: 'LEI-NDR' }, 'MOT-MLN': { h: 5 }, 'LEI-MLN': { h: 6 },
   'MAL-MLN': { h: 6, by: ['Baleària'] },
-  'BRC-TNG': { h: 25, by: ['GNV'] }, 'BRC-NDR': { h: 24, by: ['GNV'] },
-  'SET-TNG': { h: 31, by: ['GNV'] }, 'SET-NDR': { h: 31, by: ['GNV'] },
+  'BRC-TNG': { h: 31, by: ['GNV'] }, 'BRC-NDR': { h: 24, by: ['GNV'] },
+  'SET-TNG': { h: 31, by: ['GNV'] }, 'SET-NDR': { h: 38, by: ['GNV'] },
   'GOA-TNG': { h: 40, by: ['GNV'] }, 'CIV-TNG': { h: 56, by: ['GNV'], months: [6, 8], alt: 'GOA-TNG' },
   'MRS-TNG': { h: 41, by: ['La Méridionale'], pause: ['2026-09-15', '2027-06-15'], alt: 'SET-TNG' },
   'MRS-TUN': { h: 21, by: ['CTN', 'Corsica Linea'] }, 'MRS-DZALG': { h: 21, by: ['Corsica Linea'] }, 'MRS-BJA': { h: 23, by: ['Corsica Linea'] },
@@ -114,7 +114,7 @@ const NOTE: Record<string, { season: (r: string, a: string, b: string) => string
 const monthName = (m: number, l: string) => new Date(Date.UTC(2026, m - 1, 15)).toLocaleDateString(l === 'ar' ? 'ar-MA' : l, { month: 'long', timeZone: 'UTC' });
 const dayName = (d: string, l: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(l === 'ar' ? 'ar-MA-u-nu-latn' : l === 'en' ? 'en-GB' : l, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
-export type FerryAnswer = { alt?: { url: string; route: string }; known: boolean; url: string; route: string; message: string; dest?: { name: string; city: string; checkin?: string } };
+export type FerryAnswer = { codes?: [string, string]; alt?: { url: string; route: string }; known: boolean; url: string; route: string; message: string; dest?: { name: string; city: string; checkin?: string } };
 
 export function ferrySearch(from: string, to: string, date: string, lang: string): FerryAnswer {
   const l = SAY[lang] ? lang : 'en';
@@ -151,12 +151,13 @@ export function ferrySearch(from: string, to: string, date: string, lang: string
   if ((stopped || closed) && alt) {
     const why = stopped ? note.pause(route, dayName(info.pause![0], l), dayName(info.pause![1], l)) : note.season(route, monthName(info.months![0], l), monthName(info.months![1], l));
     const facts = factsOf(ROUTES[info.alt!]);
-    return { known: true, url: alt.url, route: alt.route, dest, message: `${why} ${note.alt(alt.route)}${facts ? `: ${facts}` : ''}. ${opening}` };
+    return { known: true, codes: [other![0].code, other![1].code], url: alt.url, route: alt.route, dest, message: `${why} ${note.alt(alt.route)}${facts ? `: ${facts}` : ''}. ${opening}` };
   }
   const facts = factsOf(info);
   const extra = info.months ? ` ${note.summer(monthName(info.months[0], l), monthName(info.months[1], l))}` : info.rare ? ` ${note.rare}${alt ? ` ${note.alt(alt.route)}.` : ''}` : '';
   return {
     known: true,
+    codes: [pa.code, pb.code],
     url: link(pa, pb),
     route,
     alt: info.rare ? alt : undefined,

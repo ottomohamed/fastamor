@@ -1,0 +1,4301 @@
+{
+ "ferry-tarifa-tangier": {
+  "mode": "ferry",
+  "from": {
+   "en": "Tarifa",
+   "ar": "طريفة",
+   "fr": "Tarifa",
+   "es": "Tarifa",
+   "de": "Tarifa"
+  },
+  "to": {
+   "en": "Tangier (Tanger Ville)",
+   "ar": "طنجة (ميناء المدينة)",
+   "fr": "Tanger (Tanger Ville)",
+   "es": "Tánger (Tánger Ville)",
+   "de": "Tanger (Tanger Ville)"
+  },
+  "links": [
+   {
+    "name": "Baleària",
+    "url": "https://www.balearia.com/en/rutas-horarios/ferry-tarifa-tanger-ville",
+    "note": {
+     "en": "Baleària timetable and booking",
+     "ar": "جدول رحلات Baleària والحجز",
+     "fr": "Horaires et réservation Baleària",
+     "es": "Horarios y reserva de Baleària",
+     "de": "Fahrplan und Buchung bei Baleària"
+    }
+   },
+   {
+    "name": "Ferryhopper",
+    "url": "https://www.ferryhopper.com/es/ferry-routes/direct/ferry-tarifa-tanger",
+    "note": {
+     "en": "Compare companies, dates and fares",
+     "ar": "قارن الشركات والتواريخ والأثمنة",
+     "fr": "Comparez compagnies, dates et tarifs",
+     "es": "Compara compañías, fechas y precios",
+     "de": "Reedereien, Termine und Preise vergleichen"
+    }
+   },
+   {
+    "name": "Baleària: Morocco documents",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360008110558",
+    "note": {
+     "en": "Passport and documents for Morocco",
+     "ar": "الجواز ووثائق السفر إلى المغرب",
+     "fr": "Passeport et documents pour le Maroc",
+     "es": "Pasaporte y documentos para Marruecos",
+     "de": "Reisepass und Dokumente für Marokko"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Ferryhopper Tarifa Tánger",
+    "url": "https://www.ferryhopper.com/es/ferry-routes/direct/ferry-tarifa-tanger"
+   },
+   {
+    "name": "AML check-in Tarifa",
+    "url": "https://aml.ma/spain-check-in-ports-tarifa"
+   },
+   {
+    "name": "Baleària help: arrival with vehicle",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360007791637-Antelacion-necesaria-para-embarcar-con-vehiculo"
+   },
+   {
+    "name": "Baleària help: arrival without vehicle",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360008091717-Antelacion-para-embarcar-sin-vehiculo"
+   },
+   {
+    "name": "Baleària help: cancelled trips",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360007860958-What-happens-if-my-trip-is-cancelled-for-reasons-beyond-my-control"
+   },
+   {
+    "name": "Baleària shuttle Algeciras Tarifa",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/27180079408157-Tarifa-Tangier-Free-Shuttle-Bus-Algeciras-Tarifa"
+   },
+   {
+    "name": "M-150 timetable, Campo de Gibraltar transport consortium",
+    "url": "https://siu.ctmcg.es/en/horarios_lineas_tabla.php?linea=7"
+   },
+   {
+    "name": "Última Hora, 27 Jan 2026",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2026/01/27/2557585/cancelan-todas-salidas-desde-algeciras-tarifa-cadiz-prohiben-los-camiones-circulen-puerto.html"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Tarifa to Tangier ferry: times, companies and tips",
+    "description": "Tarifa to Tanger Ville takes about 1 hour with Baleària or AML. Arrival times, bus from Algeciras, passport check and what to do in strong wind.",
+    "intro": [
+     "The ferry from Tarifa to Tangier takes about one hour and is run by Baleària and AML (Africa Morocco Link). It docks at Tanger Ville, the city port, 10 to 15 minutes on foot from the medina.",
+     "In high season there are up to 18 sailings a day between the two companies. In autumn and winter there are fewer boats and gaps can reach two hours or more. Check the timetable for your date, and the weather: this is the Strait crossing that wind cancels most easily."
+    ],
+    "facts": [
+     [
+      "Companies",
+      "Baleària (since 8 May 2025) and AML. FRS/DFDS no longer sails here"
+     ],
+     [
+      "Crossing",
+      "About 1 hour, 31 km"
+     ],
+     [
+      "Arrival port",
+      "Tanger Ville, beside the old town, not Tanger Med"
+     ],
+     [
+      "Baleària: be there",
+      "60 min before on foot, 90 min with a vehicle"
+     ],
+     [
+      "AML: be there",
+      "2 hours before, on foot or with a vehicle"
+     ],
+     [
+      "Foot passenger fare",
+      "From about €27 one way on Ferryhopper, seen in December 2026"
+     ],
+     [
+      "Bus from Algeciras",
+      "M-150, about 45 min, 10 a day Monday to Friday"
+     ],
+     [
+      "Cabins",
+      "Not needed: seats only for a one-hour trip"
+     ]
+    ],
+    "tips": [
+     "Coming from Algeciras? Both companies run a bus to Tarifa port for their own passengers. Add it to your Baleària booking, or reserve it at the AML ticket office.",
+     "Collect your Baleària boarding pass at the desk in Tarifa port. Ferryhopper says Baleària has no online check-in on this route.",
+     "Print and fill in the Moroccan police form that Baleària provides. You hand it to the Moroccan police on board, so queue during the crossing and do not wait until you dock.",
+     "If wind closes Tarifa, ask to move to Algeciras to Tanger Med. That port often keeps working, but on 27 January 2026 a storm stopped both.",
+     "From 10 June to 15 September 2026 (Marhaba) Baleària asked passengers to come 2 hours early, and the port only admitted people with a ticket for a fixed date and time. Dates for 2027 are not announced yet."
+    ],
+    "faq": [
+     {
+      "q": "How far is Tanger Ville port from the medina?",
+      "a": "About 10 to 15 minutes on foot. Tanger Ville railway station is about 10 minutes away by taxi."
+     },
+     {
+      "q": "What happens if my Tarifa ferry is cancelled because of wind?",
+      "a": "Baleària offers another time or a nearby port. If there is no alternative, you can change the ticket free of charge or get a full refund. Give your mobile number when you book, because notices come by WhatsApp or SMS."
+     },
+     {
+      "q": "Can I take a car from Tarifa to Tangier?",
+      "a": "Yes, on both companies, but space is limited, so book ahead. If you are driving on to Tetouan or the motorway, Algeciras to Tanger Med is usually more practical."
+     },
+     {
+      "q": "Do I need a passport?",
+      "a": "Yes. Baleària says a national identity card such as the Spanish DNI is not enough, and advises more than six months of validity. Check its Morocco documents page before you travel."
+     }
+    ]
+   },
+   "ar": {
+    "title": "باخرة طريفة طنجة: المدة والشركات ونصائح",
+    "description": "من طريفة إلى ميناء طنجة المدينة في حوالي ساعة مع Baleària أو AML. وقت الحضور، الحافلة من الجزيرة الخضراء، ختم الجواز، وما العمل عند إلغاء الرحلة.",
+    "intro": [
+     "تستغرق الباخرة من طريفة إلى طنجة حوالي ساعة واحدة، وتؤمنها شركتا Baleària وAML (Africa Morocco Link). ترسو في ميناء طنجة المدينة (Tanger Ville)، على بعد 10 إلى 15 دقيقة مشيا من المدينة القديمة.",
+     "في موسم الذروة يصل مجموع رحلات الشركتين إلى 18 رحلة في اليوم. أما في الخريف والشتاء فالرحلات أقل، وقد يصل الفاصل بين باخرة وأخرى إلى ساعتين أو أكثر. راجع جدول يوم سفرك، وراقب أحوال الطقس قبل السفر، لأن هذا الخط هو الأكثر عرضة للإلغاء بسبب الرياح في المضيق."
+    ],
+    "facts": [
+     [
+      "الشركات",
+      "Baleària (منذ 8 ماي 2025) وAML. لم تعد FRS/DFDS تعمل على هذا الخط"
+     ],
+     [
+      "مدة العبور",
+      "حوالي ساعة، 31 كلم"
+     ],
+     [
+      "ميناء الوصول",
+      "طنجة المدينة قرب المدينة القديمة، وليس طنجة المتوسط"
+     ],
+     [
+      "الحضور مع Baleària",
+      "قبل 60 دقيقة للراجلين، و90 دقيقة مع عربة"
+     ],
+     [
+      "الحضور مع AML",
+      "قبل ساعتين، للراجلين وأصحاب العربات"
+     ],
+     [
+      "ثمن تذكرة الراجل",
+      "ابتداء من حوالي 27 يورو للذهاب على Ferryhopper، حسب ما رأيناه في دجنبر 2026"
+     ],
+     [
+      "الحافلة من الجزيرة الخضراء",
+      "الخط M-150، حوالي 45 دقيقة، 10 رحلات يوميا من الإثنين إلى الجمعة"
+     ],
+     [
+      "المقصورات",
+      "لا حاجة إليها، فالرحلة ساعة واحدة على المقاعد"
+     ]
+    ],
+    "tips": [
+     "هل تصل عبر الجزيرة الخضراء؟ توفر الشركتان حافلة إلى ميناء طريفة لركابهما. أضفها إلى حجزك مع Baleària، أو احجزها في شباك AML.",
+     "تسلم بطاقة الصعود الخاصة بشركة Baleària من شباكها في ميناء طريفة. فحسب Ferryhopper لا توفر Baleària التسجيل عبر الإنترنت على هذا الخط.",
+     "اطبع استمارة الشرطة المغربية التي توفرها Baleària واملأها. تسلم الاستمارة للشرطة المغربية على متن الباخرة، فقف في الصف أثناء العبور ولا تنتظر الوصول.",
+     "إذا أغلقت الرياح ميناء طريفة، فاطلب تحويل رحلتك إلى خط الجزيرة الخضراء طنجة المتوسط. غالبا ما يستمر العمل هناك، لكن عاصفة يوم 27 يناير 2026 أوقفت الميناءين معا.",
+     "خلال عملية مرحبا، من 10 يونيو إلى 15 شتنبر 2026، طلبت Baleària الحضور قبل ساعتين، وكان دخول الميناء مشروطا بتذكرة محددة التاريخ والساعة. ولم تعلن بعد تواريخ 2027."
+    ],
+    "faq": [
+     {
+      "q": "كم يبعد ميناء طنجة المدينة عن المدينة القديمة؟",
+      "a": "حوالي 10 إلى 15 دقيقة مشيا. وتبعد محطة القطار طنجة المدينة حوالي 10 دقائق بسيارة الأجرة."
+     },
+     {
+      "q": "ماذا أفعل إذا ألغيت الباخرة بسبب الرياح؟",
+      "a": "تقترح عليك Baleària موعدا آخر أو ميناء قريبا. وإذا لم يوجد بديل، يمكنك تغيير التذكرة مجانا أو استرجاع ثمنها كاملا. أعط رقم هاتفك المحمول عند الحجز، لأن الإشعارات تصل عبر واتساب أو رسالة قصيرة."
+     },
+     {
+      "q": "هل يمكنني نقل سيارتي من طريفة إلى طنجة؟",
+      "a": "نعم، مع الشركتين، لكن الأماكن محدودة، فاحجز مسبقا. وإذا كنت متجها إلى تطوان أو الطريق السيار، فخط الجزيرة الخضراء طنجة المتوسط أنسب في الغالب."
+     },
+     {
+      "q": "هل أحتاج إلى جواز سفر؟",
+      "a": "نعم. توضح Baleària أن بطاقة الهوية الوطنية الأوروبية لا تكفي، وتنصح بأن تتجاوز صلاحية الجواز ستة أشهر. راجع صفحتها الخاصة بوثائق السفر إلى المغرب قبل الانطلاق."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Ferry Tarifa Tanger : durée, compagnies et conseils",
+    "description": "Tarifa Tanger Ville : environ 1 h avec Baleària ou AML. Heure de présentation, bus depuis Algésiras, contrôle des passeports et que faire par grand vent.",
+    "intro": [
+     "Le ferry de Tarifa à Tanger met environ une heure, avec Baleària ou AML (Africa Morocco Link). Il accoste à Tanger Ville, le port de la ville, à 10 ou 15 minutes à pied de la médina.",
+     "En haute saison, les deux compagnies proposent ensemble jusqu'à 18 départs par jour. En automne et en hiver, les bateaux sont moins nombreux et les écarts peuvent atteindre deux heures ou plus. Vérifiez les horaires de votre jour et surveillez la météo : c'est la traversée du détroit que le vent annule le plus facilement."
+    ],
+    "facts": [
+     [
+      "Compagnies",
+      "Baleària (depuis le 8 mai 2025) et AML. FRS/DFDS n'assure plus cette ligne"
+     ],
+     [
+      "Traversée",
+      "Environ 1 heure, 31 km"
+     ],
+     [
+      "Port d'arrivée",
+      "Tanger Ville, à côté de la vieille ville, et non Tanger Med"
+     ],
+     [
+      "Présentation Baleària",
+      "60 min avant à pied, 90 min avec un véhicule"
+     ],
+     [
+      "Présentation AML",
+      "2 heures avant, à pied ou avec un véhicule"
+     ],
+     [
+      "Tarif piéton",
+      "À partir d'environ 27 € l'aller sur Ferryhopper, vu en décembre 2026"
+     ],
+     [
+      "Bus depuis Algésiras",
+      "M-150, environ 45 min, 10 par jour du lundi au vendredi"
+     ],
+     [
+      "Cabines",
+      "Inutiles : places assises pour une heure de mer"
+     ]
+    ],
+    "tips": [
+     "Vous arrivez par Algésiras ? Les deux compagnies ont un bus vers le port de Tarifa pour leurs passagers. Ajoutez-le à votre réservation Baleària, ou réservez-le au guichet AML.",
+     "Retirez votre carte d'embarquement Baleària au comptoir du port de Tarifa. Selon Ferryhopper, il n'y a pas d'enregistrement en ligne chez Baleària sur cette ligne.",
+     "Imprimez et remplissez la fiche de police marocaine fournie par Baleària. Elle se remet à la police marocaine à bord : faites la queue pendant la traversée, sans attendre l'accostage.",
+     "Si le vent ferme Tarifa, demandez un report sur Algésiras Tanger Med. Ce port continue souvent de fonctionner, mais le 27 janvier 2026 une tempête a arrêté les deux.",
+     "Du 10 juin au 15 septembre 2026 (Marhaba), Baleària demandait d'arriver 2 heures avant, et il fallait un billet à date et heure fixes pour entrer au port. Les dates 2027 ne sont pas encore annoncées."
+    ],
+    "faq": [
+     {
+      "q": "À quelle distance de la médina se trouve le port de Tanger Ville ?",
+      "a": "À 10 ou 15 minutes à pied. La gare de Tanger Ville est à environ 10 minutes en taxi."
+     },
+     {
+      "q": "Que se passe-t-il si mon ferry est annulé à cause du vent ?",
+      "a": "Baleària propose un autre horaire ou un port proche. Sans solution de remplacement, vous pouvez modifier le billet sans frais ou être remboursé en totalité. Donnez votre numéro de portable à la réservation : les avis arrivent par WhatsApp ou SMS."
+     },
+     {
+      "q": "Peut-on embarquer une voiture à Tarifa ?",
+      "a": "Oui, avec les deux compagnies, mais les places sont limitées : réservez à l'avance. Si vous continuez vers Tétouan ou l'autoroute, Algésiras Tanger Med est souvent plus pratique."
+     },
+     {
+      "q": "Faut-il un passeport ?",
+      "a": "Oui. Baleària précise qu'une carte d'identité nationale ne suffit pas et conseille plus de six mois de validité. Consultez sa page sur les documents pour le Maroc avant de partir."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ferry Tarifa Tánger: duración, compañías y consejos",
+    "description": "De Tarifa a Tánger Ville en 1 hora con Baleària o AML. Antelación, autobús desde Algeciras, control de pasaporte y qué hacer si el viento cancela.",
+    "intro": [
+     "El ferry de Tarifa a Tánger tarda alrededor de una hora y lo operan Baleària y AML (Africa Morocco Link). Llega a Tánger Ville, el puerto de la ciudad, a 10 o 15 minutos a pie de la medina.",
+     "En temporada alta hay hasta 18 salidas al día entre las dos compañías. En otoño e invierno hay menos barcos y pueden pasar dos horas o más entre uno y otro. Consulta el horario de tu día y mira el tiempo: es el cruce del Estrecho que el viento cancela con más facilidad."
+    ],
+    "facts": [
+     [
+      "Compañías",
+      "Baleària (desde el 8 de mayo de 2025) y AML. FRS/DFDS ya no hace esta ruta"
+     ],
+     [
+      "Travesía",
+      "Alrededor de 1 hora, 31 km"
+     ],
+     [
+      "Puerto de llegada",
+      "Tánger Ville, junto al casco antiguo, no Tánger Med"
+     ],
+     [
+      "Antelación con Baleària",
+      "60 min a pie, 90 min con vehículo"
+     ],
+     [
+      "Antelación con AML",
+      "2 horas, a pie o con vehículo"
+     ],
+     [
+      "Precio a pie",
+      "Desde unos 27 € por trayecto en Ferryhopper, visto en diciembre de 2026"
+     ],
+     [
+      "Autobús desde Algeciras",
+      "M-150, unos 45 min, 10 al día de lunes a viernes"
+     ],
+     [
+      "Camarotes",
+      "No hacen falta: solo butacas para una hora de viaje"
+     ]
+    ],
+    "tips": [
+     "¿Vienes por Algeciras? Las dos compañías tienen autobús al puerto de Tarifa para sus pasajeros. Añádelo a tu reserva de Baleària o resérvalo en la taquilla de AML.",
+     "Recoge la tarjeta de embarque de Baleària en el mostrador del puerto de Tarifa. Según Ferryhopper, Baleària no ofrece facturación online en esta ruta.",
+     "Imprime y rellena el formulario de la policía marroquí que facilita Baleària. Se entrega a la policía marroquí a bordo, así que haz la cola durante la travesía y no esperes a atracar.",
+     "Si el viento cierra Tarifa, pide el cambio a Algeciras Tánger Med. Ese puerto suele seguir abierto, aunque el 27 de enero de 2026 un temporal paró los dos.",
+     "Del 10 de junio al 15 de septiembre de 2026 (Marhaba) Baleària pedía llegar 2 horas antes, y para entrar al puerto hacía falta un billete con fecha y hora cerradas. Las fechas de 2027 aún no se han anunciado."
+    ],
+    "faq": [
+     {
+      "q": "¿A qué distancia está el puerto de Tánger Ville de la medina?",
+      "a": "A unos 10 o 15 minutos a pie. La estación de tren de Tánger Ville queda a unos 10 minutos en taxi."
+     },
+     {
+      "q": "¿Qué pasa si cancelan mi ferry por el viento?",
+      "a": "Baleària te ofrece otro horario o un puerto cercano. Si no hay alternativa, puedes cambiar el billete sin coste o recibir el reembolso completo. Deja tu móvil al reservar, porque avisan por WhatsApp o SMS."
+     },
+     {
+      "q": "¿Puedo llevar el coche de Tarifa a Tánger?",
+      "a": "Sí, con las dos compañías, pero hay pocas plazas, así que reserva antes. Si sigues hacia Tetuán o la autopista, suele convenir más Algeciras Tánger Med."
+     },
+     {
+      "q": "¿Necesito pasaporte?",
+      "a": "Sí. Baleària avisa de que el DNI no sirve y recomienda más de seis meses de validez. Consulta su página de documentación para Marruecos antes de viajar."
+     }
+    ]
+   },
+   "de": {
+    "title": "Fähre Tarifa Tanger: Dauer, Reedereien und Tipps",
+    "description": "Von Tarifa nach Tanger Ville in rund 1 Stunde mit Baleària oder AML. Check-in, Bus ab Algeciras, Passkontrolle und was du bei Wind tun kannst.",
+    "intro": [
+     "Die Fähre von Tarifa nach Tanger braucht etwa eine Stunde. Auf der Strecke fahren Baleària und AML (Africa Morocco Link). Du kommst in Tanger Ville an, dem Stadthafen, 10 bis 15 Minuten zu Fuß von der Medina.",
+     "In der Hochsaison gibt es zusammen bis zu 18 Abfahrten am Tag. Im Herbst und Winter fahren weniger Schiffe, die Abstände können zwei Stunden oder mehr betragen. Prüfe den Fahrplan für deinen Tag. Achte auf das Wetter: Diese Überfahrt fällt bei Wind am ehesten aus."
+    ],
+    "facts": [
+     [
+      "Reedereien",
+      "Baleària (seit 8. Mai 2025) und AML. FRS/DFDS fährt hier nicht mehr"
+     ],
+     [
+      "Überfahrt",
+      "Etwa 1 Stunde, 31 km"
+     ],
+     [
+      "Ankunftshafen",
+      "Tanger Ville direkt an der Altstadt, nicht Tanger Med"
+     ],
+     [
+      "Baleària: am Hafen sein",
+      "60 Min. vorher zu Fuß, 90 Min. mit Fahrzeug"
+     ],
+     [
+      "AML: am Hafen sein",
+      "2 Stunden vorher, zu Fuß oder mit Fahrzeug"
+     ],
+     [
+      "Preis zu Fuß",
+      "Ab etwa 27 € einfach bei Ferryhopper, gesehen im Dezember 2026"
+     ],
+     [
+      "Bus ab Algeciras",
+      "M-150, etwa 45 Min., montags bis freitags 10-mal am Tag"
+     ],
+     [
+      "Kabinen",
+      "Nicht nötig: Sitzplätze für eine Stunde Fahrt"
+     ]
+    ],
+    "tips": [
+     "Du kommst über Algeciras? Beide Reedereien haben für ihre Fahrgäste einen Bus zum Hafen Tarifa. Buche ihn bei Baleària gleich mit oder reserviere ihn am AML-Schalter.",
+     "Hol deine Bordkarte für Baleària am Schalter im Hafen Tarifa ab. Laut Ferryhopper bietet Baleària auf dieser Strecke keinen Online-Check-in an.",
+     "Drucke das marokkanische Polizeiformular von Baleària aus und fülle es aus. Du gibst es der marokkanischen Polizei an Bord. Stell dich also während der Fahrt an und warte nicht bis zur Ankunft.",
+     "Schließt der Wind Tarifa, frag nach einer Umbuchung auf Algeciras Tanger Med. Dort wird oft weiter gefahren, doch am 27. Januar 2026 legte ein Sturm beide Häfen lahm.",
+     "Vom 10. Juni bis 15. September 2026 (Marhaba) bat Baleària darum, 2 Stunden vorher da zu sein. In den Hafen kam nur, wer ein Ticket mit festem Datum und fester Uhrzeit hatte. Die Termine für 2027 stehen noch nicht fest."
+    ],
+    "faq": [
+     {
+      "q": "Wie weit ist der Hafen Tanger Ville von der Medina entfernt?",
+      "a": "Etwa 10 bis 15 Minuten zu Fuß. Zum Bahnhof Tanger Ville sind es rund 10 Minuten mit dem Taxi."
+     },
+     {
+      "q": "Was passiert, wenn meine Fähre wegen Wind ausfällt?",
+      "a": "Baleària bietet dir eine andere Abfahrt oder einen nahen Hafen an. Gibt es keinen Ersatz, kannst du kostenlos umbuchen oder bekommst den vollen Preis zurück. Gib bei der Buchung deine Handynummer an, denn Hinweise kommen per WhatsApp oder SMS."
+     },
+     {
+      "q": "Kann ich das Auto von Tarifa nach Tanger mitnehmen?",
+      "a": "Ja, bei beiden Reedereien. Die Plätze sind aber knapp, also buche früh. Wenn du nach Tétouan oder auf die Autobahn willst, ist Algeciras Tanger Med meist praktischer."
+     },
+     {
+      "q": "Brauche ich einen Reisepass?",
+      "a": "Ja. Laut Baleària reicht ein nationaler Personalausweis nicht, und der Pass sollte länger als sechs Monate gültig sein. Prüfe vor der Reise die Dokumentenseite für Marokko."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "ferry-algeciras-tangier": {
+  "mode": "ferry",
+  "from": {
+   "en": "Algeciras",
+   "ar": "الجزيرة الخضراء",
+   "fr": "Algésiras",
+   "es": "Algeciras",
+   "de": "Algeciras"
+  },
+  "to": {
+   "en": "Tangier (Tanger Med)",
+   "ar": "طنجة (المتوسط)",
+   "fr": "Tanger (Tanger Med)",
+   "es": "Tánger (Tánger Med)",
+   "de": "Tanger (Tanger Med)"
+  },
+  "links": [
+   {
+    "name": "Ferryhopper",
+    "url": "https://www.ferryhopper.com/en/ferry-routes/direct/algeciras-tangier",
+    "note": {
+     "en": "Compare companies, dates and fares",
+     "ar": "قارن الشركات والتواريخ والأثمنة",
+     "fr": "Comparez compagnies, dates et tarifs",
+     "es": "Compara compañías, fechas y precios",
+     "de": "Reedereien, Termine und Preise vergleichen"
+    }
+   },
+   {
+    "name": "Baleària",
+    "url": "https://www.balearia.com/es/rutas-horarios/ferry-algeciras-tangermed",
+    "note": {
+     "en": "Baleària timetable and booking",
+     "ar": "جدول رحلات Baleària والحجز",
+     "fr": "Horaires et réservation Baleària",
+     "es": "Horarios y reserva de Baleària",
+     "de": "Fahrplan und Buchung bei Baleària"
+    }
+   },
+   {
+    "name": "Baleària: Morocco documents",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360008110558",
+    "note": {
+     "en": "Passport and documents for Morocco",
+     "ar": "الجواز ووثائق السفر إلى المغرب",
+     "fr": "Passeport et documents pour le Maroc",
+     "es": "Pasaporte y documentos para Marruecos",
+     "de": "Reisepass und Dokumente für Marokko"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Ferryhopper Algeciras Tanger Med",
+    "url": "https://www.ferryhopper.com/en/ferry-routes/direct/algeciras-tangier"
+   },
+   {
+    "name": "DFDS route page",
+    "url": "https://dfds.com/en/passenger-ferries/ferry-crossings/spain-morocco/algeciras-tanger-med"
+   },
+   {
+    "name": "DFDS FAQ (passport on board)",
+    "url": "https://www.dfds.com/en/passenger-ferries/customer-service/faqs"
+   },
+   {
+    "name": "AML check-in Algeciras",
+    "url": "https://aml.ma/spain-check-in-ports-algeciras"
+   },
+   {
+    "name": "Baleària help: arrival with vehicle",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360007791637-Antelacion-necesaria-para-embarcar-con-vehiculo"
+   },
+   {
+    "name": "Baleària help: arrival without vehicle",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360008091717-Antelacion-para-embarcar-sin-vehiculo"
+   },
+   {
+    "name": "Demócrata: Renfe Andalusia, Dec 2026",
+    "url": "https://www.democrata.es/en/economy/renfe-ouigo-and-iryo-recover-high-speed-madrid-andalusia-from-december-17/"
+   },
+   {
+    "name": "TelQuel: confirmed ticket at Tanger Med",
+    "url": "https://telquel.ma/instant-t/2026/08/12/operation-marhaba-2026-pour-fluidifier-le-trafic-tanger-med-instaure-le-billet-ferme_2003075/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Algeciras to Tangier ferry: Tanger Med times and tips",
+    "description": "Algeciras to Tanger Med takes 1 h 30 to 2 h with Baleària, DFDS or AML. When to arrive, how to reach Tangier city and how to get to Algeciras port.",
+    "intro": [
+     "The ferry from Algeciras to Tangier takes between 1 hour 30 minutes and 2 hours, with Baleària, DFDS or AML. Together they run more than 20 crossings a day, by day and by night.",
+     "The boats arrive at Tanger Med, a port 40 to 45 km east of the city. That suits you if you have a car. If you are on foot and want the medina, allow about an hour more by road, or sail from Tarifa to Tanger Ville."
+    ],
+    "facts": [
+     [
+      "Companies",
+      "Baleària, DFDS and AML"
+     ],
+     [
+      "Crossing",
+      "About 1 h 30 with Baleària and DFDS, up to 2 h with AML"
+     ],
+     [
+      "Arrival port",
+      "Tanger Med, 40 to 45 km from Tangier city"
+     ],
+     [
+      "Baleària: be there",
+      "60 min before on foot, 2 hours with a vehicle"
+     ],
+     [
+      "DFDS: be there",
+      "At least 90 min before departure"
+     ],
+     [
+      "AML: be there",
+      "At least 2 hours before, on foot or with a vehicle"
+     ],
+     [
+      "Foot passenger fare",
+      "From about €20 one way on Ferryhopper, seen in December 2026"
+     ],
+     [
+      "Tanger Med to the city",
+      "ALSA bus LI3, about 1 hour, or taxi, 45 min to 1 hour"
+     ]
+    ],
+    "tips": [
+     "Get your passport stamped during the crossing. DFDS sends passengers to the Moroccan police desk on board with the completed white entry form.",
+     "The bus and train stations in Algeciras are about 800 m from the port, a 10-minute walk.",
+     "Coming by rail? Because of track works, Renfe carries Madrid passengers by road between Málaga and Algeciras. We checked this in December 2026, so look again before you buy.",
+     "Coming back in summer, fix the date and time of an open ticket before you drive to Tanger Med. In August 2026 the port only admitted passengers with a confirmed ticket, and Algeciras applied the same rule. Baleària asks you to be at Tanger Med 5 hours early during Marhaba.",
+     "Avoid weekends and the last week of August if you can."
+    ],
+    "faq": [
+     {
+      "q": "Does the Algeciras ferry arrive in Tangier city?",
+      "a": "No. Boats from these three companies go to Tanger Med. For the port beside the medina, take the ferry from Tarifa to Tanger Ville."
+     },
+     {
+      "q": "How do I get from Tanger Med to Tangier without a car?",
+      "a": "ALSA line LI3 links the port with Tanger Ville railway station in about an hour. Travellers reported a fare of about 8 dirhams in July 2026. Ask about the last bus if you land at night, and agree a taxi fare before you leave."
+     },
+     {
+      "q": "Is Algeciras affected by wind?",
+      "a": "Less often than Tarifa, but yes. On 27 January 2026 a storm cancelled every sailing from both ports. Baleària then offers another departure, a free change or a refund."
+     },
+     {
+      "q": "When is the busiest period?",
+      "a": "Marhaba ran from 10 June to 15 September 2026 in Morocco, and from 15 June on the Spanish side. The 2027 dates are not announced."
+     }
+    ]
+   },
+   "ar": {
+    "title": "باخرة الجزيرة الخضراء طنجة المتوسط: المدة ونصائح",
+    "description": "من الجزيرة الخضراء إلى طنجة المتوسط في ساعة ونصف إلى ساعتين مع Baleària وDFDS وAML. وقت الحضور، والطريق إلى مدينة طنجة، والوصول إلى الميناء.",
+    "intro": [
+     "تستغرق الباخرة من الجزيرة الخضراء إلى طنجة ما بين ساعة ونصف وساعتين، مع Baleària أو DFDS أو AML. وتؤمن الشركات الثلاث معا أكثر من 20 رحلة في اليوم، نهارا وليلا.",
+     "تصل البواخر إلى ميناء طنجة المتوسط، على بعد 40 إلى 45 كلم شرق المدينة. هذا مناسب لمن يسافر بالسيارة. أما إذا كنت راجلا وتقصد المدينة القديمة، فأضف حوالي ساعة على الطريق، أو سافر من طريفة إلى ميناء طنجة المدينة."
+    ],
+    "facts": [
+     [
+      "الشركات",
+      "Baleària وDFDS وAML"
+     ],
+     [
+      "مدة العبور",
+      "حوالي ساعة ونصف مع Baleària وDFDS، وحتى ساعتين مع AML"
+     ],
+     [
+      "ميناء الوصول",
+      "طنجة المتوسط، على بعد 40 إلى 45 كلم من مدينة طنجة"
+     ],
+     [
+      "الحضور مع Baleària",
+      "قبل 60 دقيقة للراجلين، وساعتين مع عربة"
+     ],
+     [
+      "الحضور مع DFDS",
+      "قبل 90 دقيقة على الأقل"
+     ],
+     [
+      "الحضور مع AML",
+      "قبل ساعتين على الأقل، للراجلين وأصحاب العربات"
+     ],
+     [
+      "ثمن تذكرة الراجل",
+      "ابتداء من حوالي 20 يورو للذهاب على Ferryhopper، حسب ما رأيناه في دجنبر 2026"
+     ],
+     [
+      "من طنجة المتوسط إلى المدينة",
+      "حافلة ALSA خط LI3، حوالي ساعة، أو سيارة أجرة، من 45 دقيقة إلى ساعة"
+     ]
+    ],
+    "tips": [
+     "احرص على ختم جوازك أثناء العبور. توجه DFDS الركاب إلى مكتب الشرطة المغربية على متن الباخرة ومعهم استمارة الدخول البيضاء بعد ملئها.",
+     "تبعد محطة الحافلات ومحطة القطار في الجزيرة الخضراء حوالي 800 متر عن الميناء، أي 10 دقائق مشيا.",
+     "هل تأتي بالقطار؟ بسبب أشغال على السكة، تنقل Renfe المسافرين من مدريد برا بين مالقة والجزيرة الخضراء. تحققنا من ذلك في دجنبر 2026، فراجع الأمر قبل الشراء.",
+     "عند العودة صيفا، ثبت تاريخ وساعة التذكرة المفتوحة قبل التوجه إلى طنجة المتوسط. ففي غشت 2026 لم يكن الميناء يستقبل إلا من يحمل تذكرة مؤكدة، وطبق ميناء الجزيرة الخضراء القاعدة نفسها. وتطلب Baleària الحضور إلى طنجة المتوسط قبل 5 ساعات خلال عملية مرحبا.",
+     "تجنب إن أمكن عطلات نهاية الأسبوع والأسبوع الأخير من غشت."
+    ],
+    "faq": [
+     {
+      "q": "هل تصل باخرة الجزيرة الخضراء إلى مدينة طنجة؟",
+      "a": "لا. بواخر هذه الشركات الثلاث تصل إلى طنجة المتوسط. وللوصول إلى الميناء القريب من المدينة القديمة، خذ الباخرة من طريفة إلى طنجة المدينة."
+     },
+     {
+      "q": "كيف أذهب من طنجة المتوسط إلى طنجة بدون سيارة؟",
+      "a": "يربط خط ALSA رقم LI3 الميناء بمحطة القطار طنجة المدينة في حوالي ساعة. وذكر مسافرون في يوليوز 2026 أن التذكرة بحوالي 8 دراهم. اسأل عن آخر حافلة إذا كنت ستصل ليلا، واتفق على ثمن سيارة الأجرة قبل الركوب."
+     },
+     {
+      "q": "هل تؤثر الرياح على ميناء الجزيرة الخضراء؟",
+      "a": "أقل من طريفة، لكن ذلك يحدث. ففي 27 يناير 2026 ألغت عاصفة كل الرحلات من الميناءين. وفي هذه الحالة تقترح Baleària رحلة أخرى أو تغييرا مجانيا أو استرجاع الثمن."
+     },
+     {
+      "q": "ما هي الفترة الأكثر ازدحاما؟",
+      "a": "امتدت عملية مرحبا 2026 من 10 يونيو إلى 15 شتنبر في المغرب، وبدأت يوم 15 يونيو في الجانب الإسباني. ولم تعلن بعد تواريخ 2027."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Ferry Algésiras Tanger Med : durée et conseils",
+    "description": "Algésiras Tanger Med : 1 h 30 à 2 h avec Baleària, DFDS ou AML. Heure de présentation, trajet jusqu'à Tanger et accès au port d'Algésiras.",
+    "intro": [
+     "Le ferry d'Algésiras à Tanger met entre 1 h 30 et 2 heures, avec Baleària, DFDS ou AML. Ensemble, elles assurent plus de 20 traversées par jour, de jour comme de nuit.",
+     "Les bateaux arrivent à Tanger Med, un port situé à 40 ou 45 km à l'est de la ville. C'est pratique en voiture. Si vous êtes à pied et que vous allez à la médina, ajoutez environ une heure de route, ou partez de Tarifa vers Tanger Ville."
+    ],
+    "facts": [
+     [
+      "Compagnies",
+      "Baleària, DFDS et AML"
+     ],
+     [
+      "Traversée",
+      "Environ 1 h 30 avec Baleària et DFDS, jusqu'à 2 h avec AML"
+     ],
+     [
+      "Port d'arrivée",
+      "Tanger Med, à 40 ou 45 km de Tanger"
+     ],
+     [
+      "Présentation Baleària",
+      "60 min avant à pied, 2 heures avec un véhicule"
+     ],
+     [
+      "Présentation DFDS",
+      "Au moins 90 min avant le départ"
+     ],
+     [
+      "Présentation AML",
+      "Au moins 2 heures avant, à pied ou avec un véhicule"
+     ],
+     [
+      "Tarif piéton",
+      "À partir d'environ 20 € l'aller sur Ferryhopper, vu en décembre 2026"
+     ],
+     [
+      "De Tanger Med à la ville",
+      "Bus ALSA LI3, environ 1 heure, ou taxi, 45 min à 1 heure"
+     ]
+    ],
+    "tips": [
+     "Faites tamponner votre passeport pendant la traversée. DFDS dirige les passagers vers le poste de police marocain à bord, avec la fiche blanche d'entrée remplie.",
+     "La gare routière et la gare ferroviaire d'Algésiras sont à environ 800 m du port, soit 10 minutes à pied.",
+     "Vous venez en train ? À cause de travaux, Renfe transporte par la route les voyageurs de Madrid entre Malaga et Algésiras. Nous l'avons vérifié en décembre 2026 : regardez de nouveau avant d'acheter.",
+     "Au retour en été, fixez la date et l'heure d'un billet ouvert avant de rouler vers Tanger Med. En août 2026, le port n'acceptait que les passagers munis d'un billet confirmé, et Algésiras appliquait la même règle. Pendant Marhaba, Baleària demande d'être à Tanger Med 5 heures avant.",
+     "Évitez si possible les week-ends et la dernière semaine d'août."
+    ],
+    "faq": [
+     {
+      "q": "Le ferry d'Algésiras arrive-t-il dans la ville de Tanger ?",
+      "a": "Non. Les bateaux de ces trois compagnies vont à Tanger Med. Pour le port voisin de la médina, prenez le ferry de Tarifa à Tanger Ville."
+     },
+     {
+      "q": "Comment aller de Tanger Med à Tanger sans voiture ?",
+      "a": "La ligne ALSA LI3 relie le port à la gare de Tanger Ville en une heure environ. Des voyageurs indiquaient un billet à environ 8 dirhams en juillet 2026. Renseignez-vous sur le dernier bus si vous arrivez la nuit, et convenez du prix du taxi avant de partir."
+     },
+     {
+      "q": "Le vent bloque-t-il aussi Algésiras ?",
+      "a": "Moins souvent que Tarifa, mais oui. Le 27 janvier 2026, une tempête a annulé tous les départs des deux ports. Baleària propose alors un autre départ, une modification gratuite ou un remboursement."
+     },
+     {
+      "q": "Quelle est la période la plus chargée ?",
+      "a": "Marhaba s'est déroulée du 10 juin au 15 septembre 2026 au Maroc, et à partir du 15 juin côté espagnol. Les dates 2027 ne sont pas annoncées."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ferry Algeciras Tánger Med: duración y consejos",
+    "description": "De Algeciras a Tánger Med en 1 h 30 o 2 h con Baleària, DFDS o AML. Con cuánta antelación ir, cómo llegar a Tánger ciudad y al puerto de Algeciras.",
+    "intro": [
+     "El ferry de Algeciras a Tánger tarda entre 1 hora y 30 minutos y 2 horas, con Baleària, DFDS o AML. Entre las tres suman más de 20 travesías al día, de día y de noche.",
+     "Los barcos llegan a Tánger Med, un puerto a 40 o 45 km al este de la ciudad. Te viene bien si llevas coche. Si vas a pie y quieres ir a la medina, suma cerca de una hora por carretera o sal desde Tarifa hacia Tánger Ville."
+    ],
+    "facts": [
+     [
+      "Compañías",
+      "Baleària, DFDS y AML"
+     ],
+     [
+      "Travesía",
+      "1 h 30 aproximadamente con Baleària y DFDS, hasta 2 h con AML"
+     ],
+     [
+      "Puerto de llegada",
+      "Tánger Med, a 40 o 45 km de Tánger"
+     ],
+     [
+      "Antelación con Baleària",
+      "60 min a pie, 2 horas con vehículo"
+     ],
+     [
+      "Antelación con DFDS",
+      "Al menos 90 min antes de la salida"
+     ],
+     [
+      "Antelación con AML",
+      "Al menos 2 horas, a pie o con vehículo"
+     ],
+     [
+      "Precio a pie",
+      "Desde unos 20 € por trayecto en Ferryhopper, visto en diciembre de 2026"
+     ],
+     [
+      "De Tánger Med a la ciudad",
+      "Autobús ALSA LI3, cerca de 1 hora, o taxi, de 45 min a 1 hora"
+     ]
+    ],
+    "tips": [
+     "Sella el pasaporte durante la travesía. DFDS manda a los pasajeros al puesto de la policía marroquí a bordo con el formulario blanco de entrada ya rellenado.",
+     "Las estaciones de autobús y de tren de Algeciras están a unos 800 m del puerto, 10 minutos a pie.",
+     "¿Vienes en tren? Por obras, Renfe lleva por carretera a quienes vienen de Madrid entre Málaga y Algeciras. Es la situación de diciembre de 2026: compruébalo antes de comprar.",
+     "A la vuelta en verano, fija la fecha y la hora del billete abierto antes de ir a Tánger Med. En agosto de 2026 el puerto solo dejaba entrar con billete confirmado, y Algeciras aplicaba la misma norma. Durante Marhaba, Baleària pide estar en Tánger Med 5 horas antes.",
+     "Evita, si puedes, los fines de semana y la última semana de agosto."
+    ],
+    "faq": [
+     {
+      "q": "¿El ferry de Algeciras llega a la ciudad de Tánger?",
+      "a": "No. Los barcos de estas tres compañías van a Tánger Med. Para llegar al puerto que está junto a la medina, coge el ferry de Tarifa a Tánger Ville."
+     },
+     {
+      "q": "¿Cómo voy de Tánger Med a Tánger sin coche?",
+      "a": "La línea LI3 de ALSA une el puerto con la estación de tren de Tánger Ville en cerca de una hora. En julio de 2026 costaba unos 8 dirhams según viajeros. Si llegas de noche, pregunta por el último autobús y acuerda antes el precio del taxi."
+     },
+     {
+      "q": "¿El viento también afecta a Algeciras?",
+      "a": "Menos que a Tarifa, pero sí. El 27 de enero de 2026 un temporal canceló todas las salidas de los dos puertos. Baleària ofrece entonces otra salida, cambio gratuito o reembolso."
+     },
+     {
+      "q": "¿Cuál es la época con más gente?",
+      "a": "Marhaba fue del 10 de junio al 15 de septiembre de 2026 en Marruecos, y desde el 15 de junio en España. Las fechas de 2027 no se han anunciado."
+     }
+    ]
+   },
+   "de": {
+    "title": "Fähre Algeciras Tanger Med: Dauer und Tipps",
+    "description": "Algeciras nach Tanger Med in 1,5 bis 2 Stunden mit Baleària, DFDS oder AML. Wann du da sein musst und wie du in die Stadt Tanger kommst.",
+    "intro": [
+     "Die Fähre von Algeciras nach Tanger braucht zwischen 1,5 und 2 Stunden. Es fahren Baleària, DFDS und AML, zusammen mehr als 20-mal am Tag, auch nachts.",
+     "Die Schiffe legen in Tanger Med an, 40 bis 45 km östlich der Stadt. Mit dem Auto passt das gut. Bist du zu Fuß unterwegs und willst in die Medina, rechne eine weitere Stunde Straße ein oder fahr von Tarifa nach Tanger Ville."
+    ],
+    "facts": [
+     [
+      "Reedereien",
+      "Baleària, DFDS und AML"
+     ],
+     [
+      "Überfahrt",
+      "Etwa 1,5 Stunden mit Baleària und DFDS, bis 2 Stunden mit AML"
+     ],
+     [
+      "Ankunftshafen",
+      "Tanger Med, 40 bis 45 km von der Stadt Tanger"
+     ],
+     [
+      "Baleària: am Hafen sein",
+      "60 Min. vorher zu Fuß, 2 Stunden mit Fahrzeug"
+     ],
+     [
+      "DFDS: am Hafen sein",
+      "Mindestens 90 Min. vor Abfahrt"
+     ],
+     [
+      "AML: am Hafen sein",
+      "Mindestens 2 Stunden vorher, zu Fuß oder mit Fahrzeug"
+     ],
+     [
+      "Preis zu Fuß",
+      "Ab etwa 20 € einfach bei Ferryhopper, gesehen im Dezember 2026"
+     ],
+     [
+      "Von Tanger Med in die Stadt",
+      "ALSA-Bus LI3, etwa 1 Stunde, oder Taxi, 45 Min. bis 1 Stunde"
+     ]
+    ],
+    "tips": [
+     "Lass deinen Pass während der Überfahrt stempeln. DFDS schickt die Fahrgäste mit dem ausgefüllten weißen Einreiseformular zum Schalter der marokkanischen Polizei an Bord.",
+     "Busbahnhof und Bahnhof von Algeciras liegen etwa 800 m vom Hafen entfernt, 10 Minuten zu Fuß.",
+     "Du kommst mit der Bahn? Wegen Bauarbeiten befördert Renfe Reisende aus Madrid zwischen Málaga und Algeciras auf der Straße. Stand Dezember 2026, also schau vor dem Kauf noch einmal nach.",
+     "Für die Rückfahrt im Sommer: Leg bei einem offenen Ticket Tag und Uhrzeit fest, bevor du nach Tanger Med fährst. Im August 2026 kam nur in den Hafen, wer ein bestätigtes Ticket hatte, und in Algeciras galt dieselbe Regel. Während Marhaba sollst du laut Baleària 5 Stunden vorher in Tanger Med sein.",
+     "Meide möglichst Wochenenden und die letzte Augustwoche."
+    ],
+    "faq": [
+     {
+      "q": "Kommt die Fähre aus Algeciras in der Stadt Tanger an?",
+      "a": "Nein. Die Schiffe dieser drei Reedereien fahren nach Tanger Med. Zum Hafen an der Medina kommst du mit der Fähre von Tarifa nach Tanger Ville."
+     },
+     {
+      "q": "Wie komme ich ohne Auto von Tanger Med nach Tanger?",
+      "a": "Die ALSA-Linie LI3 verbindet den Hafen in etwa einer Stunde mit dem Bahnhof Tanger Ville. Reisende nannten im Juli 2026 rund 8 Dirham. Frag bei einer Ankunft in der Nacht nach dem letzten Bus und mach den Taxipreis vorher aus."
+     },
+     {
+      "q": "Fallen Fähren ab Algeciras bei Wind aus?",
+      "a": "Seltener als in Tarifa, aber ja. Am 27. Januar 2026 fielen wegen eines Sturms alle Abfahrten in beiden Häfen aus. Baleària bietet dann eine andere Abfahrt, eine kostenlose Umbuchung oder die Erstattung an."
+     },
+     {
+      "q": "Wann ist am meisten los?",
+      "a": "Marhaba lief 2026 in Marokko vom 10. Juni bis 15. September, auf spanischer Seite ab 15. Juni. Die Termine für 2027 stehen noch nicht fest."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "ferry-almeria-nador": {
+  "mode": "ferry",
+  "from": {
+   "en": "Almeria",
+   "ar": "ألميريا",
+   "fr": "Almeria",
+   "es": "Almería",
+   "de": "Almeria"
+  },
+  "to": {
+   "en": "Nador",
+   "ar": "الناظور",
+   "fr": "Nador",
+   "es": "Nador",
+   "de": "Nador"
+  },
+  "links": [
+   {
+    "name": "Baleària",
+    "url": "https://www.balearia.com/en/rutas-horarios/ferry-almeria-nador",
+    "note": {
+     "en": "Baleària timetable and booking",
+     "ar": "جدول رحلات Baleària والحجز",
+     "fr": "Horaires et réservation Baleària",
+     "es": "Horarios y reserva de Baleària",
+     "de": "Fahrplan und Buchung bei Baleària"
+    }
+   },
+   {
+    "name": "GNV",
+    "url": "https://www.gnv.it/en/ferries-destinations/morocco/almeria-nador",
+    "note": {
+     "en": "GNV sailings and booking",
+     "ar": "رحلات GNV والحجز",
+     "fr": "Départs et réservation GNV",
+     "es": "Salidas y reserva de GNV",
+     "de": "Abfahrten und Buchung bei GNV"
+    }
+   },
+   {
+    "name": "Ferryhopper",
+    "url": "https://ferryhopper.com/en/ferry-routes/direct/ferry-almeria-nador",
+    "note": {
+     "en": "Compare companies, dates and fares",
+     "ar": "قارن الشركات والتواريخ والأثمنة",
+     "fr": "Comparez compagnies, dates et tarifs",
+     "es": "Compara compañías, fechas y precios",
+     "de": "Reedereien, Termine und Preise vergleichen"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Baleària Almería Nador",
+    "url": "https://www.balearia.com/en/rutas-horarios/ferry-almeria-nador"
+   },
+   {
+    "name": "GNV port of Almería",
+    "url": "https://www.gnv.it/en/ports/spain/almeria"
+   },
+   {
+    "name": "GNV port of Nador",
+    "url": "https://www.gnv.it/en/ports/morocco/nador"
+   },
+   {
+    "name": "Ferryhopper Almería Nador",
+    "url": "https://ferryhopper.com/en/ferry-routes/direct/ferry-almeria-nador"
+   },
+   {
+    "name": "Baleària help: arrival with vehicle",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/360007791637-Antelacion-necesaria-para-embarcar-con-vehiculo"
+   },
+   {
+    "name": "Baleària help: Marhaba advice",
+    "url": "https://helpcenter.balearia.com/hc/en-gb/articles/12371403842973-Recommendations-for-Your-best-Marhaba"
+   },
+   {
+    "name": "AFerry: AML summer 2026",
+    "url": "https://www.aferry.com/en-gb/ferry-deals/ndnztr/aml-almerianador-bookings-now-open/"
+   },
+   {
+    "name": "Euro Weekly News: Almería train, Dec 2026",
+    "url": "https://euroweeklynews.com/2026/12/16/almerias-train-connection-to-madrid-finally-returns-this-thursday-just-in-time-for-christmas/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Almeria to Nador ferry: times, companies and tips",
+    "description": "Almeria to Nador by ferry: about 7 h 25 with Baleària or 9 h with GNV, AML in summer. Check-in times, cabins, reaching the port and arriving in Beni Ansar.",
+    "intro": [
+     "The ferry from Almeria to Nador takes about 7 hours 25 minutes with Baleària and about 9 hours with GNV. Baleària is the company to check first in winter; AML sold sailings from 10 June to 15 September 2026.",
+     "Ferryhopper lists the route almost daily through the year, but Baleària's own page speaks of up to two departures a week. Check your exact date before you drive to Almeria. Boats dock at Beni Ansar, about 13 km from central Nador and next to Melilla."
+    ],
+    "facts": [
+     [
+      "Companies",
+      "Baleària, GNV, and AML in summer"
+     ],
+     [
+      "Crossing",
+      "About 7 h 25 (Baleària) or 9 h (GNV)"
+     ],
+     [
+      "Baleària: be there",
+      "1 hour before on foot, 4 hours with a vehicle"
+     ],
+     [
+      "GNV: be there",
+      "3 hours before on foot, 4 with a vehicle; check-in closes 60 min before"
+     ],
+     [
+      "Lowest fares",
+      "From about €85 Baleària, €47 GNV on their own sites, seen in December 2026, no vehicle"
+     ],
+     [
+      "On board",
+      "Cabins and reclining seats, restaurant with halal food"
+     ],
+     [
+      "Arrival port",
+      "Beni Ansar, about 13 km from Nador, 40 km from the airport"
+     ],
+     [
+      "Older names",
+      "Baleària completed its takeover of Armas Trasmediterránea here on 1 July 2026"
+     ]
+    ],
+    "tips": [
+     "Many crossings are overnight. If you will drive on to the Rif or Oujda after landing, book a cabin with the ticket, because cabins sell out in high season.",
+     "Almeria's bus and train station is about 10 minutes on foot from the port according to Ferryhopper. City bus lines 1 and 6 also pass the port.",
+     "Renfe restarted one Madrid to Almeria train a day each way on 17 December 2026. The short stretch next to Almeria can be by bus, so check your ticket.",
+     "With GNV, go to the check-in desk for your boarding pass, even with an e-ticket. Have passports and the car registration ready.",
+     "During Marhaba, Baleària asks you to be in Almeria, and in Nador on the way back, 5 hours early, with a ticket for that exact date and time."
+    ],
+    "faq": [
+     {
+      "q": "Is there a ferry from Almeria to Nador in winter?",
+      "a": "Yes, with Baleària. Sailings are fewer than in summer and change with the week, so use the live timetable for your date. We could not confirm GNV sailings for January to March 2027."
+     },
+     {
+      "q": "Where is the passport check?",
+      "a": "You pass Spanish control before boarding. Baleària asks passengers to hand a completed Moroccan police form to officers on board. Ask the crew where the desk is. Other guides describe the check on arrival, so allow time there too."
+     },
+     {
+      "q": "How do I get from the port to Nador?",
+      "a": "By taxi or local bus. The centre is about 13 km away. Agree the taxi fare first, especially at night."
+     },
+     {
+      "q": "How early should I be in Nador for the return with GNV?",
+      "a": "GNV opens check-in 9 hours before departure and closes it 2 hours before on the Nador to Almeria line."
+     }
+    ]
+   },
+   "ar": {
+    "title": "باخرة ألميريا الناظور: المدة والشركات ونصائح",
+    "description": "من ألميريا إلى الناظور بالباخرة: حوالي 7 ساعات و25 دقيقة مع Baleària أو 9 ساعات مع GNV، وAML صيفا. التسجيل والمقصورات والوصول إلى بني أنصار.",
+    "intro": [
+     "تستغرق الباخرة من ألميريا إلى الناظور حوالي 7 ساعات و25 دقيقة مع Baleària، وحوالي 9 ساعات مع GNV. في الشتاء ابدأ بالبحث لدى Baleària، أما AML فقد باعت رحلات من 10 يونيو إلى 15 شتنبر 2026.",
+     "يعرض موقع Ferryhopper رحلات شبه يومية طوال السنة، بينما تتحدث صفحة Baleària عن رحلتين في الأسبوع كحد أقصى. لذلك تحقق من تاريخك بالضبط قبل التوجه إلى ألميريا. ترسو البواخر في بني أنصار، على بعد حوالي 13 كلم من وسط الناظور وبجوار مليلية."
+    ],
+    "facts": [
+     [
+      "الشركات",
+      "Baleària وGNV، وAML في الصيف"
+     ],
+     [
+      "مدة العبور",
+      "حوالي 7 ساعات و25 دقيقة (Baleària) أو 9 ساعات (GNV)"
+     ],
+     [
+      "الحضور مع Baleària",
+      "قبل ساعة للراجلين، و4 ساعات مع عربة"
+     ],
+     [
+      "الحضور مع GNV",
+      "قبل 3 ساعات للراجلين، و4 مع عربة، ويغلق التسجيل قبل 60 دقيقة"
+     ],
+     [
+      "أقل الأثمنة",
+      "ابتداء من حوالي 85 يورو مع Baleària و47 يورو مع GNV على موقعي الشركتين، بدون سيارة، في دجنبر 2026"
+     ],
+     [
+      "على متن الباخرة",
+      "مقصورات ومقاعد قابلة للإمالة، ومطعم يقدم وجبات حلال"
+     ],
+     [
+      "ميناء الوصول",
+      "بني أنصار، حوالي 13 كلم من الناظور و40 كلم من المطار"
+     ],
+     [
+      "الأسماء القديمة",
+      "أتمت Baleària في فاتح يوليوز 2026 شراء Armas Trasmediterránea في هذه المنطقة"
+     ]
+    ],
+    "tips": [
+     "كثير من الرحلات ليلية. إذا كنت ستسوق بعد الوصول نحو الريف أو وجدة، فاحجز مقصورة مع التذكرة، لأنها تنفد في موسم الذروة.",
+     "تبعد محطة الحافلات والقطار في ألميريا حوالي 10 دقائق مشيا عن الميناء حسب Ferryhopper. كما يمر الخطان 1 و6 من حافلات المدينة قرب الميناء.",
+     "استأنفت Renfe يوم 17 دجنبر 2026 تشغيل قطار واحد في اليوم في كل اتجاه بين مدريد وألميريا. وقد يكون الجزء القصير القريب من ألميريا بالحافلة، فتحقق من تذكرتك.",
+     "مع GNV، توجه إلى شباك التسجيل لتسلم بطاقة الصعود، حتى لو كانت تذكرتك إلكترونية. جهز جوازات السفر والبطاقة الرمادية.",
+     "خلال عملية مرحبا، تطلب Baleària الحضور قبل 5 ساعات في ألميريا، وكذلك في الناظور عند العودة، ومعك تذكرة لذلك اليوم وتلك الساعة."
+    ],
+    "faq": [
+     {
+      "q": "هل توجد باخرة من ألميريا إلى الناظور في الشتاء؟",
+      "a": "نعم، مع Baleària. الرحلات أقل من الصيف وتتغير حسب الأسبوع، فراجع الجدول المباشر لتاريخك. ولم نتمكن من تأكيد رحلات GNV بين يناير ومارس 2027."
+     },
+     {
+      "q": "أين تتم مراقبة جوازات السفر؟",
+      "a": "تمر بالمراقبة الإسبانية قبل الصعود. وتطلب Baleària تسليم استمارة الشرطة المغربية مملوءة لرجال الأمن على متن الباخرة. اسأل الطاقم عن مكان المكتب. وتذكر أدلة أخرى أن المراقبة تتم عند الوصول، فاترك وقتا كافيا هناك أيضا."
+     },
+     {
+      "q": "كيف أصل من الميناء إلى الناظور؟",
+      "a": "بسيارة أجرة أو بالحافلة المحلية. يبعد وسط المدينة حوالي 13 كلم. اتفق على ثمن سيارة الأجرة قبل الركوب، خصوصا في الليل."
+     },
+     {
+      "q": "متى أحضر إلى ميناء الناظور للعودة مع GNV؟",
+      "a": "تفتح GNV التسجيل قبل 9 ساعات من الانطلاق، وتغلقه قبل ساعتين على خط الناظور ألميريا."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Ferry Almeria Nador : durée, compagnies et conseils",
+    "description": "Almeria Nador en ferry : environ 7 h 25 avec Baleària, 9 h avec GNV, AML en été. Enregistrement, cabines, accès au port et arrivée à Beni Ansar.",
+    "intro": [
+     "Le ferry d'Almeria à Nador met environ 7 h 25 avec Baleària et environ 9 heures avec GNV. En hiver, regardez d'abord Baleària ; AML vendait des départs du 10 juin au 15 septembre 2026.",
+     "Ferryhopper affiche des départs presque quotidiens toute l'année, mais la page de Baleària parle de deux départs par semaine au maximum. Vérifiez votre date exacte avant de prendre la route. Les bateaux accostent à Beni Ansar, à environ 13 km du centre de Nador et à côté de Melilla."
+    ],
+    "facts": [
+     [
+      "Compagnies",
+      "Baleària, GNV, et AML en été"
+     ],
+     [
+      "Traversée",
+      "Environ 7 h 25 (Baleària) ou 9 h (GNV)"
+     ],
+     [
+      "Présentation Baleària",
+      "1 heure avant à pied, 4 heures avec un véhicule"
+     ],
+     [
+      "Présentation GNV",
+      "3 heures avant à pied, 4 avec un véhicule ; clôture 60 min avant"
+     ],
+     [
+      "Premiers prix",
+      "À partir d'environ 85 € Baleària, 47 € GNV sur leurs propres sites, vus en décembre 2026, sans véhicule"
+     ],
+     [
+      "À bord",
+      "Cabines et fauteuils inclinables, restaurant avec plats halal"
+     ],
+     [
+      "Port d'arrivée",
+      "Beni Ansar, à environ 13 km de Nador et 40 km de l'aéroport"
+     ],
+     [
+      "Anciens noms",
+      "Baleària a finalisé ici le rachat d'Armas Trasmediterránea le 1er juillet 2026"
+     ]
+    ],
+    "tips": [
+     "Beaucoup de traversées se font de nuit. Si vous roulez ensuite vers le Rif ou Oujda, réservez une cabine avec le billet : elles partent vite en haute saison.",
+     "La gare routière et ferroviaire d'Almeria est à environ 10 minutes à pied du port, selon Ferryhopper. Les bus urbains 1 et 6 y passent aussi.",
+     "Renfe a rétabli un train par jour et par sens entre Madrid et Almeria le 17 décembre 2026. Le court tronçon proche de la gare d'Almeria peut se faire en bus : vérifiez votre billet.",
+     "Les billets GNV s'échangent au port contre des cartes d'embarquement, même si le billet est électronique. Préparez les passeports et la carte grise.",
+     "Pendant Marhaba, Baleària demande d'être à Almeria, et à Nador au retour, 5 heures avant, avec un billet pour ce jour et cette heure précis."
+    ],
+    "faq": [
+     {
+      "q": "Y a-t-il un ferry Almeria Nador en hiver ?",
+      "a": "Oui, avec Baleària. Les départs sont moins nombreux qu'en été et varient selon la semaine : consultez l'horaire en direct pour votre date. Nous n'avons pas pu confirmer de départs GNV de janvier à mars 2027."
+     },
+     {
+      "q": "Où se fait le contrôle des passeports ?",
+      "a": "Vous passez le contrôle espagnol avant l'embarquement. Baleària demande de remettre une fiche de police marocaine remplie aux agents à bord. Demandez à l'équipage où se trouve le guichet. D'autres guides décrivent un contrôle à l'arrivée : gardez aussi du temps à ce moment-là."
+     },
+     {
+      "q": "Comment aller du port à Nador ?",
+      "a": "En taxi ou en bus local. Le centre est à environ 13 km. Convenez du prix du taxi avant de monter, surtout la nuit."
+     },
+     {
+      "q": "À quelle heure se présenter à Nador pour le retour avec GNV ?",
+      "a": "GNV ouvre l'enregistrement 9 heures avant le départ et le ferme 2 heures avant sur la ligne Nador Almeria."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ferry Almería Nador: duración, compañías y consejos",
+    "description": "De Almería a Nador en ferry: unas 7 h 25 con Baleària o 9 h con GNV, y AML en verano. Facturación, camarotes, cómo llegar al puerto y a Nador.",
+    "intro": [
+     "El ferry de Almería a Nador tarda unas 7 horas y 25 minutos con Baleària y unas 9 horas con GNV. En invierno mira primero Baleària; AML vendió salidas del 10 de junio al 15 de septiembre de 2026.",
+     "Ferryhopper muestra salidas casi diarias todo el año, pero la página de Baleària habla de hasta dos por semana. Comprueba tu fecha exacta antes de conducir hasta Almería. Los barcos atracan en Beni Ansar, a unos 13 km del centro de Nador y junto a Melilla."
+    ],
+    "facts": [
+     [
+      "Compañías",
+      "Baleària, GNV y, en verano, AML"
+     ],
+     [
+      "Travesía",
+      "Unas 7 h 25 (Baleària) o 9 h (GNV)"
+     ],
+     [
+      "Antelación con Baleària",
+      "1 hora a pie, 4 horas con vehículo"
+     ],
+     [
+      "Antelación con GNV",
+      "3 horas a pie, 4 con vehículo; la facturación cierra 60 min antes"
+     ],
+     [
+      "Precios más bajos",
+      "Desde unos 85 € con Baleària y 47 € con GNV en sus propias webs, vistos en diciembre de 2026, sin vehículo"
+     ],
+     [
+      "A bordo",
+      "Camarotes y butacas reclinables, restaurante con comida halal"
+     ],
+     [
+      "Puerto de llegada",
+      "Beni Ansar, a unos 13 km de Nador y 40 km del aeropuerto"
+     ],
+     [
+      "Nombres antiguos",
+      "Baleària completó aquí la compra de Armas Trasmediterránea el 1 de julio de 2026"
+     ]
+    ],
+    "tips": [
+     "Muchas travesías son nocturnas. Si al llegar vas a conducir hacia el Rif o Uchda, reserva camarote junto con el billete, porque se agotan en temporada alta.",
+     "La estación de autobuses y trenes de Almería está a unos 10 minutos a pie del puerto, según Ferryhopper. Las líneas urbanas 1 y 6 también pasan por allí.",
+     "Renfe recuperó el 17 de diciembre de 2026 un tren al día por sentido entre Madrid y Almería. El tramo corto junto a Almería puede ser en autobús, así que mira bien el billete.",
+     "Con GNV, pasa por el mostrador de facturación para recoger la tarjeta de embarque, aunque lleves billete electrónico. Ten a mano los pasaportes y el permiso de circulación.",
+     "Durante Marhaba, Baleària pide estar en Almería, y en Nador a la vuelta, con 5 horas de antelación y con un billete para ese día y esa hora."
+    ],
+    "faq": [
+     {
+      "q": "¿Hay ferry de Almería a Nador en invierno?",
+      "a": "Sí, con Baleària. Hay menos salidas que en verano y cambian según la semana, así que mira el horario actualizado para tu fecha. No hemos podido confirmar salidas de GNV de enero a marzo de 2027."
+     },
+     {
+      "q": "¿Dónde se pasa el control de pasaportes?",
+      "a": "Pasas el control español antes de embarcar. Baleària pide entregar a los agentes a bordo un formulario de la policía marroquí ya rellenado. Pregunta a la tripulación dónde está el mostrador. Otras guías sitúan el control a la llegada, así que deja margen también allí."
+     },
+     {
+      "q": "¿Cómo voy del puerto a Nador?",
+      "a": "En taxi o en autobús local. El centro está a unos 13 km. Acuerda antes el precio del taxi, sobre todo de noche."
+     },
+     {
+      "q": "¿Con cuánta antelación debo ir a Nador para volver con GNV?",
+      "a": "GNV abre la facturación 9 horas antes de la salida y la cierra 2 horas antes en la línea Nador Almería."
+     }
+    ]
+   },
+   "de": {
+    "title": "Fähre Almeria Nador: Dauer, Reedereien und Tipps",
+    "description": "Almeria nach Nador: rund 7 Std. 25 mit Baleària oder 9 Std. mit GNV, im Sommer auch AML. Check-in, Kabinen, Weg zum Hafen und Ankunft in Beni Ansar.",
+    "intro": [
+     "Die Fähre von Almeria nach Nador braucht mit Baleària etwa 7 Stunden 25 Minuten und mit GNV etwa 9 Stunden. Schau im Winter zuerst bei Baleària; AML verkaufte Abfahrten vom 10. Juni bis 15. September 2026.",
+     "Ferryhopper zeigt das ganze Jahr über fast tägliche Abfahrten, die Seite von Baleària nennt dagegen höchstens zwei pro Woche. Prüfe also dein genaues Datum, bevor du nach Almeria fährst. Die Schiffe legen in Beni Ansar an, etwa 13 km vom Zentrum von Nador und direkt neben Melilla."
+    ],
+    "facts": [
+     [
+      "Reedereien",
+      "Baleària, GNV und im Sommer AML"
+     ],
+     [
+      "Überfahrt",
+      "Etwa 7 Std. 25 (Baleària) oder 9 Std. (GNV)"
+     ],
+     [
+      "Baleària: am Hafen sein",
+      "1 Stunde vorher zu Fuß, 4 Stunden mit Fahrzeug"
+     ],
+     [
+      "GNV: am Hafen sein",
+      "3 Stunden vorher zu Fuß, 4 mit Fahrzeug; Check-in schließt 60 Min. vorher"
+     ],
+     [
+      "Günstigste Preise",
+      "Ab etwa 85 € Baleària, 47 € GNV auf den eigenen Websites, gesehen im Dezember 2026, ohne Fahrzeug"
+     ],
+     [
+      "An Bord",
+      "Kabinen und Liegesitze, Restaurant mit Halal-Gerichten"
+     ],
+     [
+      "Ankunftshafen",
+      "Beni Ansar, etwa 13 km von Nador, 40 km vom Flughafen"
+     ],
+     [
+      "Alte Namen",
+      "Baleària schloss hier am 1. Juli 2026 die Übernahme von Armas Trasmediterránea ab"
+     ]
+    ],
+    "tips": [
+     "Viele Überfahrten finden nachts statt. Willst du danach weiter ins Rif oder nach Oujda fahren, buche die Kabine gleich mit dem Ticket. In der Hochsaison sind sie schnell weg.",
+     "Bus- und Bahnhof von Almeria liegen laut Ferryhopper etwa 10 Minuten zu Fuß vom Hafen. Auch die Stadtbusse 1 und 6 fahren dort vorbei.",
+     "Seit 17. Dezember 2026 fährt wieder ein Renfe-Zug pro Tag und Richtung zwischen Madrid und Almeria. Das kurze Stück bei Almeria kann ein Bus sein, also sieh auf deinem Ticket nach.",
+     "Bei GNV holst du deine Bordkarte am Check-in-Schalter, auch mit E-Ticket. Halte Pässe und Fahrzeugschein bereit.",
+     "Während Marhaba sollst du laut Baleària 5 Stunden vorher in Almeria sein, auf der Rückreise auch in Nador, mit einem Ticket für genau diesen Tag und diese Uhrzeit."
+    ],
+    "faq": [
+     {
+      "q": "Gibt es im Winter eine Fähre von Almeria nach Nador?",
+      "a": "Ja, mit Baleària. Es gibt weniger Abfahrten als im Sommer und sie wechseln je nach Woche. Sieh dir deshalb den aktuellen Fahrplan für deinen Tag an. GNV-Abfahrten von Januar bis März 2027 konnten wir nicht bestätigen."
+     },
+     {
+      "q": "Wo ist die Passkontrolle?",
+      "a": "Die spanische Kontrolle kommt vor dem Einsteigen. Baleària bittet darum, den Beamten an Bord ein ausgefülltes marokkanisches Polizeiformular zu geben. Frag die Crew nach dem Schalter. Andere Ratgeber beschreiben die Kontrolle nach der Ankunft, plane also auch dort Zeit ein."
+     },
+     {
+      "q": "Wie komme ich vom Hafen nach Nador?",
+      "a": "Mit dem Taxi oder dem Stadtbus. Das Zentrum ist etwa 13 km entfernt. Mach den Taxipreis vorher aus, besonders nachts."
+     },
+     {
+      "q": "Wie früh muss ich für die Rückfahrt mit GNV in Nador sein?",
+      "a": "GNV öffnet den Check-in 9 Stunden vor Abfahrt und schließt ihn auf der Linie Nador Almeria 2 Stunden vorher."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "ferry-barcelona-tangier": {
+  "mode": "ferry",
+  "from": {
+   "en": "Barcelona",
+   "ar": "برشلونة",
+   "fr": "Barcelone",
+   "es": "Barcelona",
+   "de": "Barcelona"
+  },
+  "to": {
+   "en": "Tangier (Tanger Med)",
+   "ar": "طنجة (المتوسط)",
+   "fr": "Tanger (Tanger Med)",
+   "es": "Tánger (Tánger Med)",
+   "de": "Tanger (Tanger Med)"
+  },
+  "links": [
+   {
+    "name": "GNV",
+    "url": "https://www.gnv.it/en/ferries-destinations/morocco/barcelona-tangier",
+    "note": {
+     "en": "GNV sailings and booking",
+     "ar": "رحلات GNV والحجز",
+     "fr": "Départs et réservation GNV",
+     "es": "Salidas y reserva de GNV",
+     "de": "Abfahrten und Buchung bei GNV"
+    }
+   },
+   {
+    "name": "Ferryhopper",
+    "url": "https://ferryhopper.com/en/ferry-routes/direct/barcelona-tangier",
+    "note": {
+     "en": "Compare companies, dates and fares",
+     "ar": "قارن الشركات والتواريخ والأثمنة",
+     "fr": "Comparez compagnies, dates et tarifs",
+     "es": "Compara compañías, fechas y precios",
+     "de": "Reedereien, Termine und Preise vergleichen"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "GNV Barcelona Tangier",
+    "url": "https://www.gnv.it/en/ferries-destinations/morocco/barcelona-tangier"
+   },
+   {
+    "name": "GNV port of Barcelona",
+    "url": "https://www.gnv.it/en/ports/spain/barcelona"
+   },
+   {
+    "name": "GNV port of Tangier",
+    "url": "https://www.gnv.it/en/ports/morocco/tangier"
+   },
+   {
+    "name": "Ferryhopper Barcelona Tangier",
+    "url": "https://ferryhopper.com/en/ferry-routes/direct/barcelona-tangier"
+   },
+   {
+    "name": "marokkofaehre.de Barcelona Tanger Med",
+    "url": "https://www.marokkofaehre.de/routen/barcelona-tanger-med.php"
+   },
+   {
+    "name": "GNV: changes and cancellations",
+    "url": "https://www.gnv.it/en/assistence/faq/time-changes-and-cancellations"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Barcelona to Tangier ferry: GNV times, cabins, tips",
+    "description": "The Barcelona to Tangier ferry takes about 31 hours with GNV, 2 or 3 times a week, to Tanger Med. Check-in deadlines, cabins, terminal and the way back.",
+    "intro": [
+     "The ferry from Barcelona to Tangier takes about 31 hours with GNV, the only company on this line. It arrives at Tanger Med, 40 to 45 km from the city, and you spend at least one night on board.",
+     "There are usually 2 or 3 sailings a week through the year, with more in summer and no fixed weekday. GNV gives 37 hours for the return, so plan almost two days. The trip makes most sense with a full car, when it replaces the long drive down to Algeciras."
+    ],
+    "facts": [
+     [
+      "Company",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Crossing",
+      "About 31 h out, about 37 h back"
+     ],
+     [
+      "Terminal",
+      "Moll de Sant Bertran 3; vehicles use gates 3 and 4"
+     ],
+     [
+      "Check-in in Barcelona",
+      "Come 4 hours before, with or without a vehicle; it closes 60 min before"
+     ],
+     [
+      "Check-in in Tanger Med",
+      "Opens 9 hours before and closes 4 hours before"
+     ],
+     [
+      "Lowest fare",
+      "From about €87 for one person on GNV, seen in December 2026"
+     ],
+     [
+      "Sleeping",
+      "Reclining seat, inside or outside cabin, suite, pet cabin"
+     ]
+    ],
+    "tips": [
+     "Book a cabin as early as you can for summer. Ferryhopper suggests 2 to 3 months ahead when you travel with a car, a pet or children.",
+     "Take metro L3 to Drassanes, or bus 59 or D20. From the terminal, a shuttle takes foot passengers to the ship.",
+     "An e-ticket is not enough to board. Collect your boarding pass at the GNV counter, even if you checked in online.",
+     "Pack a small bag for the night with medicine, chargers and warm clothes. Ships have a restaurant, a self-service with halal dishes and a prayer room.",
+     "On the way back, do not copy the Barcelona timing: in Tanger Med the desk closes 4 hours before the ship leaves."
+    ],
+    "faq": [
+     {
+      "q": "Does the Barcelona ferry stop in Tangier city?",
+      "a": "No, it docks at Tanger Med. ALSA bus LI3 reaches Tanger Ville railway station in about an hour, and a taxi takes 45 minutes to an hour."
+     },
+     {
+      "q": "Is it better than driving to Algeciras?",
+      "a": "It saves about a thousand kilometres on the road, fuel and a hotel night. The Algeciras crossing is much shorter and runs many times a day."
+     },
+     {
+      "q": "Is the passport stamped on board?",
+      "a": "GNV does not say so on its route page. Ask at reception soon after departure if Moroccan police are on board, and allow time for passport and vehicle checks in Tanger Med."
+     },
+     {
+      "q": "What if GNV cancels or leaves late?",
+      "a": "If the ship is cancelled or leaves more than 90 minutes late, GNV offers another departure or a full refund. Leave a mobile number in the booking so that it can reach you."
+     },
+     {
+      "q": "When is it busiest?",
+      "a": "Marhaba ran from 10 June to 15 September 2026. The 2027 dates have not been announced."
+     }
+    ]
+   },
+   "ar": {
+    "title": "باخرة برشلونة طنجة: المدة والمقصورات ونصائح",
+    "description": "تستغرق الباخرة من برشلونة إلى طنجة حوالي 31 ساعة مع GNV، مرتين أو ثلاثا في الأسبوع، نحو طنجة المتوسط. مواعيد التسجيل والمقصورات والمحطة والعودة.",
+    "intro": [
+     "تستغرق الباخرة من برشلونة إلى طنجة حوالي 31 ساعة مع GNV، وهي الشركة الوحيدة على هذا الخط. تصل إلى ميناء طنجة المتوسط، على بعد 40 إلى 45 كلم من المدينة، وتقضي ليلة واحدة على الأقل في البحر.",
+     "توجد عادة رحلتان أو ثلاث في الأسبوع طوال السنة، وأكثر في الصيف، بدون يوم ثابت. وتذكر GNV أن العودة تستغرق 37 ساعة، فاحسب يومين تقريبا. تناسب هذه الرحلة خصوصا من يسافر بسيارة ممتلئة، لأنها تغنيه عن الطريق الطويلة إلى الجزيرة الخضراء."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "مدة العبور",
+      "حوالي 31 ساعة ذهابا و37 ساعة إيابا"
+     ],
+     [
+      "المحطة",
+      "Moll de Sant Bertran 3، وتدخل العربات من البابين 3 و4"
+     ],
+     [
+      "التسجيل في برشلونة",
+      "احضر قبل 4 ساعات، بعربة أو بدونها، ويغلق قبل 60 دقيقة"
+     ],
+     [
+      "التسجيل في طنجة المتوسط",
+      "يفتح قبل 9 ساعات ويغلق قبل 4 ساعات"
+     ],
+     [
+      "أقل ثمن",
+      "ابتداء من حوالي 87 يورو للشخص لدى GNV، حسب ما رأيناه في دجنبر 2026"
+     ],
+     [
+      "النوم",
+      "مقعد قابل للإمالة، أو مقصورة داخلية أو خارجية، أو جناح، أو مقصورة مع حيوان أليف"
+     ]
+    ],
+    "tips": [
+     "احجز مقصورة الصيف في أقرب وقت. ينصح Ferryhopper بالحجز قبل شهرين أو ثلاثة إذا كنت تسافر بسيارة أو مع حيوان أليف أو أطفال.",
+     "خذ خط المترو L3 إلى محطة Drassanes، أو الحافلة 59 أو D20. ومن المحطة البحرية تنقل حافلة الركاب الراجلين إلى الباخرة.",
+     "التذكرة الإلكترونية لا تكفي للصعود. تسلم بطاقة الصعود من شباك GNV، حتى لو سجلت عبر الإنترنت.",
+     "حضر حقيبة صغيرة لليل فيها الأدوية والشواحن وملابس دافئة. توجد على متن الباخرة وجبات حلال ومطعم وقاعة للصلاة.",
+     "عند العودة لا تعتمد على مواعيد برشلونة، ففي طنجة المتوسط يغلق الشباك قبل 4 ساعات من الانطلاق."
+    ],
+    "faq": [
+     {
+      "q": "هل تصل باخرة برشلونة إلى مدينة طنجة؟",
+      "a": "لا، ترسو في طنجة المتوسط. تصل حافلة ALSA رقم LI3 إلى محطة القطار طنجة المدينة في حوالي ساعة، وتستغرق سيارة الأجرة من 45 دقيقة إلى ساعة."
+     },
+     {
+      "q": "هل هي أفضل من السياقة إلى الجزيرة الخضراء؟",
+      "a": "توفر عليك حوالي ألف كيلومتر من الطريق والوقود وليلة في فندق. أما العبور من الجزيرة الخضراء فأقصر بكثير، ورحلاته متعددة كل يوم."
+     },
+     {
+      "q": "هل يختم الجواز على متن الباخرة؟",
+      "a": "لا توضح GNV ذلك في صفحة الخط. اسأل الاستقبال بعد الانطلاق بقليل هل توجد الشرطة المغربية على متن الباخرة، واترك وقتا لمراقبة الجوازات والعربات في طنجة المتوسط."
+     },
+     {
+      "q": "ماذا لو ألغت GNV الرحلة أو تأخرت؟",
+      "a": "إذا ألغيت الرحلة أو تأخر انطلاقها أكثر من 90 دقيقة، تقترح GNV رحلة أخرى أو استرجاع الثمن كاملا. ضع رقم هاتفك المحمول في الحجز."
+     },
+     {
+      "q": "متى يكون الازدحام أكبر؟",
+      "a": "امتدت عملية مرحبا من 10 يونيو إلى 15 شتنبر 2026، ولم تعلن بعد تواريخ 2027."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Ferry Barcelone Tanger : durée GNV, cabines, conseils",
+    "description": "Le ferry Barcelone Tanger met environ 31 heures avec GNV, 2 ou 3 fois par semaine, jusqu'à Tanger Med. Enregistrement, cabines, terminal et retour.",
+    "intro": [
+     "Le ferry de Barcelone à Tanger met environ 31 heures avec GNV, seule compagnie sur cette ligne. Il arrive à Tanger Med, à 40 ou 45 km de la ville, et vous passez au moins une nuit à bord.",
+     "Il y a en général 2 ou 3 départs par semaine toute l'année, davantage en été, sans jour fixe. GNV indique 37 heures pour le retour : prévoyez presque deux jours. Le trajet est surtout intéressant avec une voiture pleine, car il remplace la longue route jusqu'à Algésiras."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Traversée",
+      "Environ 31 h à l'aller, 37 h au retour"
+     ],
+     [
+      "Terminal",
+      "Moll de Sant Bertran 3 ; véhicules par les portes 3 et 4"
+     ],
+     [
+      "Enregistrement à Barcelone",
+      "Arrivez 4 heures avant, avec ou sans véhicule ; clôture 60 min avant"
+     ],
+     [
+      "Enregistrement à Tanger Med",
+      "Ouverture 9 heures avant, clôture 4 heures avant"
+     ],
+     [
+      "Premier prix",
+      "À partir d'environ 87 € par personne chez GNV, vu en décembre 2026"
+     ],
+     [
+      "Pour dormir",
+      "Fauteuil inclinable, cabine intérieure ou extérieure, suite, cabine avec animal"
+     ]
+    ],
+    "tips": [
+     "Pour l'été, réservez la cabine le plus tôt possible. Ferryhopper conseille 2 à 3 mois d'avance avec une voiture, un animal ou des enfants.",
+     "Prenez le métro L3 jusqu'à Drassanes, ou le bus 59 ou D20. Du terminal, une navette conduit les piétons au navire.",
+     "Le billet électronique ne suffit pas pour embarquer. Retirez la carte d'embarquement au comptoir GNV, même après un enregistrement en ligne.",
+     "Préparez un petit sac pour la nuit : médicaments, chargeurs, vêtements chauds. À bord, il y a un restaurant, un self avec des plats halal et une salle de prière.",
+     "Au retour, ne reprenez pas les délais de Barcelone : à Tanger Med, le comptoir ferme 4 heures avant le départ."
+    ],
+    "faq": [
+     {
+      "q": "Le ferry de Barcelone arrive-t-il à Tanger Ville ?",
+      "a": "Non, il accoste à Tanger Med. Le bus ALSA LI3 rejoint la gare de Tanger Ville en une heure environ, et le taxi met entre 45 minutes et une heure."
+     },
+     {
+      "q": "Est-ce mieux que de rouler jusqu'à Algésiras ?",
+      "a": "Vous évitez un millier de kilomètres de route, le carburant et une nuit d'hôtel. La traversée d'Algésiras est bien plus courte et part plusieurs fois par jour."
+     },
+     {
+      "q": "Le passeport est-il tamponné à bord ?",
+      "a": "GNV ne le précise pas sur la page de la ligne. Demandez à la réception, peu après le départ, si la police marocaine est à bord, et gardez du temps pour le contrôle des passeports et des véhicules à Tanger Med."
+     },
+     {
+      "q": "Que faire si GNV annule ou part en retard ?",
+      "a": "En cas d'annulation ou de départ retardé de plus de 90 minutes, GNV propose un autre départ ou le remboursement complet. Laissez un portable dans la réservation."
+     },
+     {
+      "q": "Quelle est la période la plus chargée ?",
+      "a": "Marhaba s'est déroulée du 10 juin au 15 septembre 2026. Les dates 2027 ne sont pas annoncées."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ferry Barcelona Tánger: duración, camarotes, consejos",
+    "description": "El ferry de Barcelona a Tánger tarda unas 31 horas con GNV, 2 o 3 veces por semana, hasta Tánger Med. Facturación, camarotes, terminal y vuelta.",
+    "intro": [
+     "El ferry de Barcelona a Tánger tarda unas 31 horas con GNV, la única compañía en esta línea. Llega a Tánger Med, a 40 o 45 km de la ciudad, y pasas al menos una noche a bordo.",
+     "Suele haber 2 o 3 salidas por semana todo el año, más en verano y sin día fijo. GNV indica 37 horas para la vuelta, así que cuenta con casi dos días. Compensa sobre todo con el coche lleno, porque sustituye al largo viaje por carretera hasta Algeciras."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Travesía",
+      "Unas 31 h a la ida y 37 h a la vuelta"
+     ],
+     [
+      "Terminal",
+      "Moll de Sant Bertran 3; los vehículos entran por las puertas 3 y 4"
+     ],
+     [
+      "Facturación en Barcelona",
+      "Llega 4 horas antes, con o sin vehículo; cierra 60 min antes"
+     ],
+     [
+      "Facturación en Tánger Med",
+      "Abre 9 horas antes y cierra 4 horas antes"
+     ],
+     [
+      "Precio más bajo",
+      "Desde unos 87 € por persona en GNV, visto en diciembre de 2026"
+     ],
+     [
+      "Para dormir",
+      "Butaca reclinable, camarote interior o exterior, suite, camarote con mascota"
+     ]
+    ],
+    "tips": [
+     "Para el verano, reserva el camarote cuanto antes. Ferryhopper recomienda 2 o 3 meses de antelación si vas con coche, mascota o niños.",
+     "Coge el metro L3 hasta Drassanes, o el autobús 59 o D20. Desde la terminal, un autobús lleva al barco a quienes van a pie.",
+     "El billete electrónico no basta para embarcar. Recoge la tarjeta de embarque en el mostrador de GNV, aunque hayas facturado por internet.",
+     "Prepara una bolsa pequeña para la noche con medicinas, cargadores y ropa de abrigo. A bordo hay restaurante, autoservicio con platos halal y sala de oración.",
+     "A la vuelta no te guíes por los plazos de Barcelona: en Tánger Med el mostrador cierra 4 horas antes de la salida."
+    ],
+    "faq": [
+     {
+      "q": "¿El ferry de Barcelona llega a Tánger ciudad?",
+      "a": "No, atraca en Tánger Med. El autobús LI3 de ALSA llega a la estación de tren de Tánger Ville en cerca de una hora, y el taxi tarda entre 45 minutos y una hora."
+     },
+     {
+      "q": "¿Es mejor que conducir hasta Algeciras?",
+      "a": "Te ahorras unos mil kilómetros de carretera, la gasolina y una noche de hotel. La travesía desde Algeciras es mucho más corta y sale muchas veces al día."
+     },
+     {
+      "q": "¿Sellan el pasaporte a bordo?",
+      "a": "GNV no lo indica en la página de la ruta. Pregunta en recepción, poco después de zarpar, si viaja la policía marroquí, y deja margen para el control de pasaportes y vehículos en Tánger Med."
+     },
+     {
+      "q": "¿Qué pasa si GNV cancela o sale tarde?",
+      "a": "Si el barco se cancela o sale con más de 90 minutos de retraso, GNV ofrece otra salida o el reembolso completo. Deja un móvil en la reserva."
+     },
+     {
+      "q": "¿Cuándo hay más gente?",
+      "a": "Marhaba fue del 10 de junio al 15 de septiembre de 2026. Las fechas de 2027 no se han anunciado."
+     }
+    ]
+   },
+   "de": {
+    "title": "Fähre Barcelona Tanger: Dauer, Kabinen und Tipps",
+    "description": "Die Fähre Barcelona Tanger braucht mit GNV rund 31 Stunden und fährt 2- bis 3-mal pro Woche nach Tanger Med. Check-in, Kabinen, Terminal, Rückfahrt.",
+    "intro": [
+     "Die Fähre von Barcelona nach Tanger braucht etwa 31 Stunden. GNV ist die einzige Reederei auf dieser Linie. Du kommst in Tanger Med an, 40 bis 45 km von der Stadt, und verbringst mindestens eine Nacht an Bord.",
+     "Meist gibt es das ganze Jahr über 2 oder 3 Abfahrten pro Woche, im Sommer mehr, ohne festen Wochentag. Für die Rückfahrt nennt GNV 37 Stunden, plane also fast zwei Tage ein. Am meisten lohnt sich die Fahrt mit vollem Auto, weil du dir die lange Strecke bis Algeciras sparst."
+    ],
+    "facts": [
+     [
+      "Reederei",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Überfahrt",
+      "Hin etwa 31 Std., zurück etwa 37 Std."
+     ],
+     [
+      "Terminal",
+      "Moll de Sant Bertran 3; Fahrzeuge nehmen Tor 3 und 4"
+     ],
+     [
+      "Check-in in Barcelona",
+      "4 Stunden vorher da sein, mit oder ohne Fahrzeug; Schluss 60 Min. vorher"
+     ],
+     [
+      "Check-in in Tanger Med",
+      "Öffnet 9 Stunden und schließt 4 Stunden vor Abfahrt"
+     ],
+     [
+      "Günstigster Preis",
+      "Ab etwa 87 € pro Person bei GNV, gesehen im Dezember 2026"
+     ],
+     [
+      "Schlafen",
+      "Liegesitz, Innen- oder Außenkabine, Suite, Kabine mit Haustier"
+     ]
+    ],
+    "tips": [
+     "Buche die Kabine für den Sommer so früh wie möglich. Ferryhopper rät zu 2 bis 3 Monaten Vorlauf, wenn du mit Auto, Haustier oder Kindern reist.",
+     "Nimm die Metro L3 bis Drassanes oder Bus 59 oder D20. Vom Terminal bringt ein Shuttle die Fußpassagiere zum Schiff.",
+     "Das E-Ticket allein reicht nicht. Hol deine Bordkarte am GNV-Schalter, auch wenn du online eingecheckt hast.",
+     "Pack eine kleine Tasche für die Nacht mit Medikamenten, Ladegerät und warmer Kleidung. An Bord gibt es ein Restaurant, Selbstbedienung mit Halal-Gerichten und einen Gebetsraum.",
+     "Auf der Rückfahrt gelten andere Zeiten als in Barcelona: In Tanger Med schließt der Schalter 4 Stunden vor Abfahrt."
+    ],
+    "faq": [
+     {
+      "q": "Kommt die Fähre aus Barcelona in der Stadt Tanger an?",
+      "a": "Nein, sie legt in Tanger Med an. Der ALSA-Bus LI3 fährt in etwa einer Stunde zum Bahnhof Tanger Ville, ein Taxi braucht 45 Minuten bis eine Stunde."
+     },
+     {
+      "q": "Ist das besser als die Fahrt nach Algeciras?",
+      "a": "Du sparst rund tausend Kilometer Straße, Sprit und eine Hotelnacht. Die Überfahrt ab Algeciras ist viel kürzer, und es gibt viele Abfahrten am Tag."
+     },
+     {
+      "q": "Wird der Pass an Bord gestempelt?",
+      "a": "GNV sagt dazu auf der Streckenseite nichts. Frag bald nach der Abfahrt an der Rezeption, ob marokkanische Polizei an Bord ist. Plane in Tanger Med Zeit für die Pass- und Fahrzeugkontrolle ein."
+     },
+     {
+      "q": "Was passiert bei Ausfall oder Verspätung?",
+      "a": "Fällt das Schiff aus oder fährt es mehr als 90 Minuten später ab, bietet GNV eine andere Abfahrt oder die volle Erstattung an. Hinterlege bei der Buchung eine Handynummer."
+     },
+     {
+      "q": "Wann ist am meisten los?",
+      "a": "Marhaba lief vom 10. Juni bis 15. September 2026. Die Termine für 2027 stehen noch nicht fest."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "ferry-sete-nador": {
+  "mode": "ferry",
+  "from": {
+   "en": "Sète",
+   "ar": "سيت",
+   "fr": "Sète",
+   "es": "Sète",
+   "de": "Sète"
+  },
+  "to": {
+   "en": "Nador",
+   "ar": "الناظور",
+   "fr": "Nador",
+   "es": "Nador",
+   "de": "Nador"
+  },
+  "links": [
+   {
+    "name": "GNV",
+    "url": "https://www.gnv.it/en/ferries-destinations/morocco/s%C3%A8te-nador",
+    "note": {
+     "en": "GNV sailings and booking",
+     "ar": "رحلات GNV والحجز",
+     "fr": "Départs et réservation GNV",
+     "es": "Salidas y reserva de GNV",
+     "de": "Abfahrten und Buchung bei GNV"
+    }
+   },
+   {
+    "name": "Port of Sète",
+    "url": "https://www.sete.port.fr/en/passengers/ferry/",
+    "note": {
+     "en": "Terminal, access and steps before boarding",
+     "ar": "المحطة البحرية والوصول وخطوات الصعود",
+     "fr": "Terminal, accès et étapes avant l'embarquement",
+     "es": "Terminal, accesos y pasos antes de embarcar",
+     "de": "Terminal, Anfahrt und Ablauf vor dem Boarding"
+    }
+   },
+   {
+    "name": "Ferryhopper",
+    "url": "https://www.ferryhopper.com/fr/ferry-routes/direct/sete-nador",
+    "note": {
+     "en": "Compare companies, dates and fares",
+     "ar": "قارن الشركات والتواريخ والأثمنة",
+     "fr": "Comparez compagnies, dates et tarifs",
+     "es": "Compara compañías, fechas y precios",
+     "de": "Reedereien, Termine und Preise vergleichen"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "GNV Sète Nador",
+    "url": "https://www.gnv.it/en/ferries-destinations/morocco/s%C3%A8te-nador"
+   },
+   {
+    "name": "GNV port of Sète",
+    "url": "https://www.gnv.it/en/ports/france/sete"
+   },
+   {
+    "name": "GNV port of Nador",
+    "url": "https://www.gnv.it/en/ports/morocco/nador"
+   },
+   {
+    "name": "Port of Sète, ferry page",
+    "url": "https://www.sete.port.fr/en/passengers/ferry/"
+   },
+   {
+    "name": "Bladi: new vehicle address in Sète",
+    "url": "https://www.bladi.net/prenez-ferry-maroc-sete-changez-adresse-gps-decembre,125575.html"
+   },
+   {
+    "name": "Ferryhopper Sète Nador",
+    "url": "https://www.ferryhopper.com/fr/ferry-routes/direct/sete-nador"
+   },
+   {
+    "name": "GNV: changes and cancellations",
+    "url": "https://www.gnv.it/en/assistence/faq/time-changes-and-cancellations"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Sète to Nador ferry: GNV crossing time and tips",
+    "description": "The Sète to Nador ferry takes about 38 to 44 hours with GNV, all year, 1 or 2 times a week. New vehicle entrance, check-in deadlines, cabins and arrival.",
+    "intro": [
+     "The ferry from Sète to Nador takes about 39 hours 45 minutes direct with GNV, and 41 hours 30 minutes when it calls at Barcelona. GNV gives a general range of 38 to 44 hours, so expect two nights on board on many sailings.",
+     "It runs all year. Outside summer there is about one boat a week, sometimes with a longer gap; GNV adds departures from June to September. You avoid the whole drive through Spain and land at Beni Ansar, about 13 km from Nador."
+    ],
+    "facts": [
+     [
+      "Company",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Crossing",
+      "About 39 h 45 direct, 41 h 30 via Barcelona"
+     ],
+     [
+      "Frequency",
+      "About 1 or 2 a week, up to 4 in high season according to the port"
+     ],
+     [
+      "Vehicle entrance",
+      "566 avenue Gilbert Martelli, 34200 Sète, since 15 December 2026"
+     ],
+     [
+      "Foot passengers",
+      "Gare Maritime Orsetti, Place Mangeot"
+     ],
+     [
+      "Check-in in Sète",
+      "4 hours before, with or without a vehicle; closes 60 min before"
+     ],
+     [
+      "Check-in in Nador",
+      "Opens 9 hours before, closes 4 hours before"
+     ],
+     [
+      "Lowest fare",
+      "From about €82 per person on GNV, seen in December 2026"
+     ]
+    ],
+    "tips": [
+     "Change your sat nav. Older tickets and guides still send cars to Place Mangeot, which is now only for people on foot and the ticket office.",
+     "Choose a cabin for this crossing if you can, especially with children or before a long drive. Each has its own bathroom. Seats and deck places are cheaper.",
+     "By train, get off at Sète station and walk about 17 minutes to the Orsetti terminal. Montpellier Saint-Roch is about 20 minutes away by regional train.",
+     "Only one person per vehicle needs to go to the counter, with all passports and the registration document."
+    ],
+    "faq": [
+     {
+      "q": "Does the Sète to Nador ferry run in winter?",
+      "a": "Yes. GNV says the line is open all year. The port of Sète describes one departure about every 8 days in low season, so look at the calendar before you fix your leave."
+     },
+     {
+      "q": "How early must I be at the port in Nador to return?",
+      "a": "Check-in for Sète closes 4 hours before departure, much earlier than in France. It opens 9 hours before."
+     },
+     {
+      "q": "Where are passports checked?",
+      "a": "You pass checks in Sète before boarding. We found no GNV page confirming Moroccan stamps on board, so ask at reception and allow time for passport and car checks in Beni Ansar."
+     },
+     {
+      "q": "What if the weather delays the ship?",
+      "a": "If it leaves more than 90 minutes late or is cancelled, GNV offers another sailing or a full refund. Write your mobile number in the booking."
+     },
+     {
+      "q": "When should I book for summer?",
+      "a": "As soon as your dates are known. Marhaba ran from 10 June to 15 September 2026; 2027 dates are not announced."
+     }
+    ]
+   },
+   "ar": {
+    "title": "باخرة سيت الناظور: مدة العبور مع GNV ونصائح",
+    "description": "تستغرق الباخرة من سيت إلى الناظور بين 38 و44 ساعة مع GNV، طوال السنة، مرة أو مرتين في الأسبوع. المدخل الجديد للسيارات ومواعيد التسجيل والمقصورات.",
+    "intro": [
+     "تستغرق الباخرة من سيت إلى الناظور حوالي 39 ساعة و45 دقيقة في الرحلة المباشرة مع GNV، و41 ساعة و30 دقيقة إذا توقفت في برشلونة. وتذكر GNV عموما ما بين 38 و44 ساعة، أي ليلتين في البحر في كثير من الرحلات.",
+     "يعمل الخط طوال السنة. خارج الصيف توجد باخرة واحدة في الأسبوع تقريبا، وقد تطول المدة بين رحلتين، وتضيف GNV رحلات من يونيو إلى شتنبر. توفر عليك هذه الرحلة عبور إسبانيا كلها بالسيارة، وتصل بك إلى بني أنصار، على بعد حوالي 13 كلم من الناظور."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "مدة العبور",
+      "حوالي 39 ساعة و45 دقيقة مباشرة، و41 ساعة و30 دقيقة عبر برشلونة"
+     ],
+     [
+      "عدد الرحلات",
+      "مرة أو مرتان في الأسبوع، وحتى 4 في موسم الذروة حسب الميناء"
+     ],
+     [
+      "مدخل العربات",
+      "566 avenue Gilbert Martelli, 34200 Sète، منذ 15 دجنبر 2026"
+     ],
+     [
+      "الراجلون",
+      "المحطة البحرية Orsetti، ساحة Place Mangeot"
+     ],
+     [
+      "التسجيل في سيت",
+      "قبل 4 ساعات، بعربة أو بدونها، ويغلق قبل 60 دقيقة"
+     ],
+     [
+      "التسجيل في الناظور",
+      "يفتح قبل 9 ساعات ويغلق قبل 4 ساعات"
+     ],
+     [
+      "أقل ثمن",
+      "ابتداء من حوالي 82 يورو للشخص لدى GNV، حسب ما رأيناه في دجنبر 2026"
+     ]
+    ],
+    "tips": [
+     "غير العنوان في جهاز GPS. ما زالت تذاكر وأدلة قديمة توجه السيارات إلى Place Mangeot، وقد أصبحت الآن للراجلين وشباك التذاكر فقط.",
+     "اختر مقصورة إن أمكن، خصوصا مع الأطفال أو قبل سياقة طويلة. لكل مقصورة حمام خاص. أما المقاعد وأماكن السطح فهي أرخص.",
+     "إذا جئت بالقطار، فانزل في محطة سيت وامش حوالي 17 دقيقة إلى محطة Orsetti. وتبعد مونبلييه سان روك حوالي 20 دقيقة بالقطار الجهوي.",
+     "يكفي أن يتوجه شخص واحد عن كل سيارة إلى الشباك، ومعه جميع الجوازات والبطاقة الرمادية."
+    ],
+    "faq": [
+     {
+      "q": "هل تعمل باخرة سيت الناظور في الشتاء؟",
+      "a": "نعم. تؤكد GNV أن الخط مفتوح طوال السنة. ويتحدث ميناء سيت عن رحلة كل 8 أيام تقريبا في الموسم المنخفض، فراجع الجدول قبل تحديد عطلتك."
+     },
+     {
+      "q": "متى أحضر إلى ميناء الناظور للعودة؟",
+      "a": "يغلق التسجيل نحو سيت قبل 4 ساعات من الانطلاق، أي قبل الموعد المعمول به في فرنسا بكثير. ويفتح قبل 9 ساعات."
+     },
+     {
+      "q": "أين تتم مراقبة الجوازات؟",
+      "a": "تمر بالمراقبة في سيت قبل الصعود. ولم نجد صفحة لشركة GNV تؤكد وجود الختم المغربي على متن الباخرة، فاسأل الاستقبال واترك وقتا لمراقبة الجوازات والسيارات في بني أنصار."
+     },
+     {
+      "q": "ماذا لو تأخرت الباخرة بسبب الطقس؟",
+      "a": "إذا ألغيت الرحلة أو تأخرت أكثر من 90 دقيقة، تقترح GNV رحلة أخرى أو استرجاع الثمن كاملا. اكتب رقم هاتفك المحمول في الحجز."
+     },
+     {
+      "q": "متى أحجز للصيف؟",
+      "a": "بمجرد أن تعرف تواريخك. امتدت عملية مرحبا من 10 يونيو إلى 15 شتنبر 2026، ولم تعلن بعد تواريخ 2027."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Ferry Sète Nador : durée avec GNV et conseils",
+    "description": "Le ferry Sète Nador met environ 38 à 44 heures avec GNV, toute l'année, 1 ou 2 fois par semaine. Nouvelle entrée véhicules, enregistrement et cabines.",
+    "intro": [
+     "Le ferry de Sète à Nador met environ 39 h 45 en direct avec GNV, et 41 h 30 avec escale à Barcelone. GNV donne une fourchette de 38 à 44 heures : comptez souvent deux nuits à bord.",
+     "La ligne fonctionne toute l'année. Hors été, il y a environ un bateau par semaine, parfois avec un écart plus long ; GNV ajoute des départs de juin à septembre. Vous évitez toute la traversée de l'Espagne en voiture et arrivez à Beni Ansar, à environ 13 km de Nador."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Traversée",
+      "Environ 39 h 45 en direct, 41 h 30 via Barcelone"
+     ],
+     [
+      "Fréquence",
+      "Environ 1 ou 2 par semaine, jusqu'à 4 en haute saison selon le port"
+     ],
+     [
+      "Entrée des véhicules",
+      "566 avenue Gilbert Martelli, 34200 Sète, depuis le 15 décembre 2026"
+     ],
+     [
+      "Piétons",
+      "Gare maritime Orsetti, place Mangeot"
+     ],
+     [
+      "Enregistrement à Sète",
+      "4 heures avant, avec ou sans véhicule ; clôture 60 min avant"
+     ],
+     [
+      "Enregistrement à Nador",
+      "Ouverture 9 heures avant, clôture 4 heures avant"
+     ],
+     [
+      "Premier prix",
+      "À partir d'environ 82 € par personne chez GNV, vu en décembre 2026"
+     ]
+    ],
+    "tips": [
+     "Changez l'adresse de votre GPS. Des billets et guides plus anciens envoient encore les voitures place Mangeot, désormais réservée aux piétons et à la billetterie.",
+     "Prenez une cabine si vous le pouvez, surtout avec des enfants ou avant une longue route. Chacune a sa salle de bains. Les fauteuils et les places sur le pont coûtent moins cher.",
+     "En train, descendez à la gare de Sète, à environ 17 minutes à pied du terminal Orsetti. Montpellier Saint-Roch est à une vingtaine de minutes en train régional.",
+     "Une seule personne par véhicule suffit au comptoir, avec tous les passeports et la carte grise."
+    ],
+    "faq": [
+     {
+      "q": "Le ferry Sète Nador circule-t-il en hiver ?",
+      "a": "Oui. GNV indique que la ligne est ouverte toute l'année. Le port de Sète parle d'un départ tous les 8 jours environ en basse saison : regardez le calendrier avant de poser vos congés."
+     },
+     {
+      "q": "À quelle heure arriver au port de Nador pour le retour ?",
+      "a": "L'enregistrement pour Sète ferme 4 heures avant le départ, bien plus tôt qu'en France. Il ouvre 9 heures avant."
+     },
+     {
+      "q": "Où les passeports sont-ils contrôlés ?",
+      "a": "Vous passez les contrôles à Sète avant d'embarquer. Nous n'avons trouvé aucune page GNV confirmant le tampon marocain à bord : demandez à la réception et gardez du temps pour les contrôles à Beni Ansar."
+     },
+     {
+      "q": "Et si la météo retarde le navire ?",
+      "a": "En cas d'annulation ou de départ retardé de plus de 90 minutes, GNV propose un autre départ ou le remboursement complet. Indiquez votre portable dans la réservation."
+     },
+     {
+      "q": "Quand réserver pour l'été ?",
+      "a": "Dès que vos dates sont connues. Marhaba s'est déroulée du 10 juin au 15 septembre 2026 ; les dates 2027 ne sont pas annoncées."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ferry Sète Nador: duración con GNV y consejos",
+    "description": "El ferry de Sète a Nador tarda entre 38 y 44 horas con GNV, todo el año, 1 o 2 veces por semana. Nueva entrada de coches, facturación y camarotes.",
+    "intro": [
+     "El ferry de Sète a Nador tarda unas 39 horas y 45 minutos directo con GNV, y 41 horas y 30 minutos si hace escala en Barcelona. GNV habla en general de 38 a 44 horas, así que muchas veces pasarás dos noches a bordo.",
+     "Funciona todo el año. Fuera del verano hay cerca de un barco por semana, a veces con más días entre medias; GNV añade salidas de junio a septiembre. Te ahorras cruzar toda España en coche y llegas a Beni Ansar, a unos 13 km de Nador."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Travesía",
+      "Unas 39 h 45 directo, 41 h 30 vía Barcelona"
+     ],
+     [
+      "Frecuencia",
+      "1 o 2 por semana, hasta 4 en temporada alta según el puerto"
+     ],
+     [
+      "Entrada de vehículos",
+      "566 avenue Gilbert Martelli, 34200 Sète, desde el 15 de diciembre de 2026"
+     ],
+     [
+      "Pasajeros a pie",
+      "Gare Maritime Orsetti, Place Mangeot"
+     ],
+     [
+      "Facturación en Sète",
+      "4 horas antes, con o sin vehículo; cierra 60 min antes"
+     ],
+     [
+      "Facturación en Nador",
+      "Abre 9 horas antes y cierra 4 horas antes"
+     ],
+     [
+      "Precio más bajo",
+      "Desde unos 82 € por persona en GNV, visto en diciembre de 2026"
+     ]
+    ],
+    "tips": [
+     "Cambia la dirección del GPS. Billetes y guías antiguos todavía mandan los coches a Place Mangeot, que ahora es solo para quienes van a pie y para la taquilla.",
+     "Elige camarote si puedes, sobre todo con niños o antes de conducir muchas horas. Todos tienen baño propio. Las butacas y las plazas de cubierta son más baratas.",
+     "En tren, baja en la estación de Sète y camina unos 17 minutos hasta la terminal Orsetti. Montpellier Saint-Roch está a unos 20 minutos en tren regional.",
+     "Basta con que vaya al mostrador una persona por vehículo, con todos los pasaportes y el permiso de circulación."
+    ],
+    "faq": [
+     {
+      "q": "¿Hay ferry de Sète a Nador en invierno?",
+      "a": "Sí. GNV dice que la línea funciona todo el año. El puerto de Sète habla de una salida cada 8 días, más o menos, en temporada baja: mira el calendario antes de pedir vacaciones."
+     },
+     {
+      "q": "¿Cuándo hay que estar en el puerto de Nador para volver?",
+      "a": "La facturación hacia Sète cierra 4 horas antes de la salida, mucho antes que en Francia. Abre 9 horas antes."
+     },
+     {
+      "q": "¿Dónde se controlan los pasaportes?",
+      "a": "Pasas los controles en Sète antes de embarcar. No hemos encontrado ninguna página de GNV que confirme el sello marroquí a bordo. Pregunta en recepción y deja tiempo para los controles en Beni Ansar."
+     },
+     {
+      "q": "¿Y si el mal tiempo retrasa el barco?",
+      "a": "Si se cancela o sale con más de 90 minutos de retraso, GNV ofrece otra salida o el reembolso completo. Pon tu móvil en la reserva."
+     },
+     {
+      "q": "¿Cuándo reservo para el verano?",
+      "a": "En cuanto sepas las fechas. Marhaba fue del 10 de junio al 15 de septiembre de 2026; las de 2027 no se han anunciado."
+     }
+    ]
+   },
+   "de": {
+    "title": "Fähre Sète Nador: Dauer mit GNV und Tipps",
+    "description": "Die Fähre Sète Nador braucht mit GNV etwa 38 bis 44 Stunden, ganzjährig, 1- bis 2-mal pro Woche. Neue Autozufahrt, Check-in, Kabinen und Ankunft.",
+    "intro": [
+     "Die Fähre von Sète nach Nador braucht mit GNV direkt etwa 39 Stunden 45 Minuten, mit Halt in Barcelona 41 Stunden 30 Minuten. GNV nennt allgemein 38 bis 44 Stunden. Rechne also oft mit zwei Nächten an Bord.",
+     "Die Linie fährt das ganze Jahr. Außerhalb des Sommers gibt es etwa ein Schiff pro Woche, manchmal mit größerem Abstand. Von Juni bis September kommen Abfahrten dazu. Du sparst dir die Fahrt durch ganz Spanien und kommst in Beni Ansar an, etwa 13 km von Nador."
+    ],
+    "facts": [
+     [
+      "Reederei",
+      "GNV (Grandi Navi Veloci)"
+     ],
+     [
+      "Überfahrt",
+      "Etwa 39 Std. 45 direkt, 41 Std. 30 über Barcelona"
+     ],
+     [
+      "Häufigkeit",
+      "Etwa 1- bis 2-mal pro Woche, laut Hafen bis 4-mal in der Hochsaison"
+     ],
+     [
+      "Zufahrt für Fahrzeuge",
+      "566 avenue Gilbert Martelli, 34200 Sète, seit 15. Dezember 2026"
+     ],
+     [
+      "Zu Fuß",
+      "Gare Maritime Orsetti, Place Mangeot"
+     ],
+     [
+      "Check-in in Sète",
+      "4 Stunden vorher, mit oder ohne Fahrzeug; Schluss 60 Min. vorher"
+     ],
+     [
+      "Check-in in Nador",
+      "Öffnet 9 Stunden und schließt 4 Stunden vorher"
+     ],
+     [
+      "Günstigster Preis",
+      "Ab etwa 82 € pro Person bei GNV, gesehen im Dezember 2026"
+     ]
+    ],
+    "tips": [
+     "Ändere das Ziel im Navi. Ältere Tickets und Ratgeber schicken Autos noch zur Place Mangeot. Dort sind jetzt nur noch der Zugang zu Fuß und der Ticketschalter.",
+     "Nimm für diese Fahrt möglichst eine Kabine, vor allem mit Kindern oder vor einer langen Autofahrt. Jede hat ein eigenes Bad. Sitze und Deckplätze sind billiger.",
+     "Mit der Bahn steigst du in Sète aus und gehst etwa 17 Minuten bis zum Terminal Orsetti. Montpellier Saint-Roch ist mit dem Regionalzug etwa 20 Minuten entfernt.",
+     "Pro Fahrzeug muss nur eine Person zum Schalter, mit allen Pässen und dem Fahrzeugschein."
+    ],
+    "faq": [
+     {
+      "q": "Fährt die Fähre Sète Nador auch im Winter?",
+      "a": "Ja. GNV gibt an, dass die Linie das ganze Jahr läuft. Der Hafen Sète nennt für die Nebensaison etwa alle 8 Tage eine Abfahrt. Sieh also in den Kalender, bevor du Urlaub einreichst."
+     },
+     {
+      "q": "Wann muss ich für die Rückfahrt im Hafen Nador sein?",
+      "a": "Der Check-in nach Sète schließt 4 Stunden vor Abfahrt, viel früher als in Frankreich. Er öffnet 9 Stunden vorher."
+     },
+     {
+      "q": "Wo werden die Pässe kontrolliert?",
+      "a": "In Sète gehst du vor dem Einsteigen durch die Kontrolle. Wir haben keine GNV-Seite gefunden, die den marokkanischen Stempel an Bord bestätigt. Frag an der Rezeption und plane in Beni Ansar Zeit für die Kontrollen ein."
+     },
+     {
+      "q": "Was ist, wenn das Wetter das Schiff aufhält?",
+      "a": "Bei Ausfall oder mehr als 90 Minuten Verspätung bietet GNV eine andere Abfahrt oder die volle Erstattung an. Trag deine Handynummer in die Buchung ein."
+     },
+     {
+      "q": "Wann soll ich für den Sommer buchen?",
+      "a": "Sobald du deine Termine kennst. Marhaba lief vom 10. Juni bis 15. September 2026, die Termine für 2027 stehen noch nicht fest."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "train-tangier-casablanca": {
+  "mode": "train",
+  "from": {
+   "en": "Tangier",
+   "ar": "طنجة",
+   "fr": "Tanger",
+   "es": "Tánger",
+   "de": "Tanger"
+  },
+  "to": {
+   "en": "Casablanca",
+   "ar": "الدار البيضاء",
+   "fr": "Casablanca",
+   "es": "Casablanca",
+   "de": "Casablanca"
+  },
+  "links": [
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official train tickets and timetables",
+     "ar": "التذاكر والمواقيت الرسمية للقطارات",
+     "fr": "Billets et horaires officiels des trains",
+     "es": "Billetes y horarios oficiales de tren",
+     "de": "Offizielle Zugtickets und Fahrpläne"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "ONCF times, Tangier to Casa-Voyageurs, 21 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-tanger-a-casa-voyageurs-d150-a32-21-12-2026"
+   },
+   {
+    "name": "CTM times, Tangier to Casablanca",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/tanger/casablanca"
+   },
+   {
+    "name": "Seat61: train travel in Morocco",
+    "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+   },
+   {
+    "name": "Infopratique: ONCF fares and tickets 2026",
+    "url": "https://infopratique.ma/transport/transports-en-commun/train-oncf/"
+   },
+   {
+    "name": "Medias24: ONCF changes after 14 September 2026",
+    "url": "https://medias24.com/2026/09/14/oncf-ce-qui-change-apres-le-14-septembre-1755271/"
+   },
+   {
+    "name": "Le Matin: train times",
+    "url": "https://lematin.ma/horaires-train"
+   },
+   {
+    "name": "Smart Morocco Travel: Tangier Med to Tangier",
+    "url": "https://smartmoroccotravel.com/tangier-med-to-tangier/"
+   },
+   {
+    "name": "CTM agencies",
+    "url": "https://www.ctm.ma/nos-agences-ctm/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Tangier to Casablanca train: Al Boraq times and tickets",
+    "description": "The Al Boraq high-speed train links Tangier and Casablanca in about 2 h 17. Stations, frequency, booking, fares and what to do from Tanger Med.",
+    "intro": [
+     "The train from Tangier to Casablanca takes about 2 hours 15 minutes with Al Boraq, the high-speed train run by ONCF. The timetable for 21 December 2026 shows 14 direct trains, roughly one an hour from early morning to evening.",
+     "You leave from Tanger Ville station and arrive at Casa-Voyageurs. There is no change. Other results that take six or seven hours use the slow line through Kenitra or Sidi Kacem, so check the train name before you pay."
+    ],
+    "facts": [
+     [
+      "Operator",
+      "ONCF, Al Boraq high-speed train"
+     ],
+     [
+      "Duration",
+      "About 2 h 17 direct"
+     ],
+     [
+      "Frequency",
+      "About 14 direct trains a day"
+     ],
+     [
+      "Departure station",
+      "Tanger Ville"
+     ],
+     [
+      "Arrival station",
+      "Casa-Voyageurs, on tram line T1"
+     ],
+     [
+      "Bookings open",
+      "Up to 3 months ahead"
+     ],
+     [
+      "Second class fare",
+      "From about 90 to 100 DH on early offers, up to about 224 DH (seen December 2026)"
+     ],
+     [
+      "By bus",
+      "CTM, about 5 h 35 to 5 h 45 to the centre, from about 170 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "Arriving by ferry at Tanger Med? No passenger trains leave the port. An Alsa bus goes to Tanger Ville station in about an hour, usually for 7 to 10 DH in cash. Evening buses are fewer.",
+     "From the Tangier city port or the medina, the station is a 30 to 35 minute walk. A petit taxi costs about 20 DH.",
+     "Do not look for your train at Casa-Port. Al Boraq ends at Casa-Voyageurs, where the T1 tram stops outside.",
+     "The cheapest Yalla fares must be bought at least 7 days ahead and cannot be changed or refunded.",
+     "For Rabat, get off at Rabat-Agdal. Al Boraq does not call at Rabat-Ville."
+    ],
+    "faq": [
+     {
+      "q": "Do I need to print my ticket?",
+      "a": "No. ONCF emails the ticket, and the code on your phone is enough for the inspector."
+     },
+     {
+      "q": "Is my seat reserved in second class?",
+      "a": "Yes. Every Al Boraq ticket includes a seat in first and second class. You can choose a window or aisle seat online."
+     },
+     {
+      "q": "Can I pay with a foreign card?",
+      "a": "Most foreign cards should work on the ONCF site, but some are refused. Try another card, or pay at Tanger Ville, which takes cards and cash."
+     },
+     {
+      "q": "Do the high-speed line works affect this train?",
+      "a": "The works are between Kenitra and Marrakech. Al Boraq still runs, but timetables changed on 14 September 2026 and can change again. Check the ONCF Voyages app the day before, or call 2255 in Morocco."
+     },
+     {
+      "q": "Is the bus worth it?",
+      "a": "Only for a special reason. CTM lists two buses a day and takes more than twice as long. Its Tangier station is on the Tetouan road, not beside the railway."
+     }
+    ]
+   },
+   "ar": {
+    "title": "قطار طنجة الدار البيضاء: مدة البراق والتذاكر",
+    "description": "قطار البراق يربط طنجة بالدار البيضاء في حوالي ساعتين و17 دقيقة. المحطات وعدد الرحلات والحجز والأثمان وكيف تصل من ميناء طنجة المتوسط إلى المحطة.",
+    "intro": [
+     "تستغرق الرحلة بالقطار من طنجة إلى الدار البيضاء حوالي ساعتين وربع على متن البراق، القطار فائق السرعة التابع للمكتب الوطني للسكك الحديدية ONCF. يعرض جدول 21 دجنبر 2026 ما مجموعه 14 قطارا مباشرا، أي قطار كل ساعة تقريبا من الصباح الباكر إلى المساء.",
+     "الانطلاق من محطة طنجة المدينة والوصول إلى محطة الدار البيضاء المسافرين، دون تغيير القطار. إذا ظهرت لك رحلة مدتها ست أو سبع ساعات فهي تمر عبر الخط العادي وتتطلب التغيير في القنيطرة أو سيدي قاسم، لذلك تأكد من اسم القطار قبل الأداء."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "ONCF، قطار البراق"
+     ],
+     [
+      "المدة",
+      "حوالي ساعتين و17 دقيقة مباشرة"
+     ],
+     [
+      "عدد الرحلات",
+      "حوالي 14 قطارا مباشرا في اليوم"
+     ],
+     [
+      "محطة الانطلاق",
+      "طنجة المدينة (Tanger Ville)"
+     ],
+     [
+      "محطة الوصول",
+      "الدار البيضاء المسافرين (Casa-Voyageurs)، على خط الترام T1"
+     ],
+     [
+      "فتح الحجز",
+      "قبل السفر بمدة تصل إلى 3 أشهر"
+     ],
+     [
+      "ثمن الدرجة الثانية",
+      "من حوالي 90 إلى 100 درهم في العروض المبكرة، ويصل إلى حوالي 224 درهما (دجنبر 2026)"
+     ],
+     [
+      "بالحافلة",
+      "CTM، حوالي 5 ساعات و35 إلى 45 دقيقة إلى وسط المدينة، من حوالي 170 درهما (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "إذا وصلت بالباخرة إلى طنجة المتوسط فلا توجد قطارات للمسافرين تنطلق من الميناء. حافلة ألزا توصلك إلى محطة طنجة المدينة في حوالي ساعة، وثمنها عادة بين 7 و10 دراهم نقدا. الحافلات أقل في المساء.",
+     "من ميناء طنجة المدينة أو المدينة القديمة تبعد المحطة 30 إلى 35 دقيقة مشيا. ثمن الطاكسي الصغير حوالي 20 درهما.",
+     "لا تبحث عن البراق في محطة الدار البيضاء الميناء. آخر محطة له هي الدار البيضاء المسافرين، وأمامها يقف الترام T1.",
+     "أرخص التذاكر من نوع Yalla تشترى قبل السفر بسبعة أيام على الأقل، ولا تقبل التغيير ولا الاسترجاع.",
+     "إذا كانت وجهتك الرباط فانزل في محطة الرباط أكدال، لأن البراق لا يتوقف في الرباط المدينة."
+    ],
+    "faq": [
+     {
+      "q": "هل يجب طبع التذكرة؟",
+      "a": "لا. تصلك التذكرة عبر البريد الإلكتروني، ويكفي إظهار الرمز على الهاتف للمراقب."
+     },
+     {
+      "q": "هل المقعد محجوز في الدرجة الثانية؟",
+      "a": "نعم. كل تذكرة في البراق تشمل مقعدا محجوزا في الدرجتين الأولى والثانية، ويمكنك اختيار مقعد قرب النافذة أو الممر عبر الموقع."
+     },
+     {
+      "q": "هل يمكن الأداء ببطاقة بنكية أجنبية؟",
+      "a": "يفترض أن يقبل موقع ONCF معظم البطاقات الأجنبية، لكن بعضها يرفض. جرب بطاقة أخرى أو اشتر التذكرة من محطة طنجة المدينة التي تقبل البطاقة والنقد."
+     },
+     {
+      "q": "هل تؤثر أشغال الخط فائق السرعة على هذا القطار؟",
+      "a": "الأشغال تهم المقطع بين القنيطرة ومراكش. البراق ما زال يشتغل، لكن المواقيت تغيرت يوم 14 شتنبر 2026 وقد تتغير من جديد. راجع تطبيق ONCF Voyages في اليوم السابق للسفر أو اتصل بالرقم 2255 من المغرب."
+     },
+     {
+      "q": "هل الحافلة خيار جيد؟",
+      "a": "القطار أفضل في أغلب الحالات. تعرض CTM رحلتين في اليوم، ومدتها أكثر من ضعف مدة القطار. كما أن محطتها في طنجة توجد على طريق تطوان وليست بجوار محطة القطار."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Train Tanger Casablanca : durée Al Boraq, prix et gares",
+    "description": "Al Boraq relie Tanger à Casablanca en 2 h 17 environ. Gares, fréquence, réservation, prix et trajet depuis le port de Tanger Med jusqu'à la gare.",
+    "intro": [
+     "Le train de Tanger à Casablanca met environ 2 h 15 avec Al Boraq, le train à grande vitesse de l'ONCF. Les horaires du 21 décembre 2026 affichent 14 trains directs, soit à peu près un par heure du petit matin au soir.",
+     "Vous partez de Tanger Ville et arrivez à Casa-Voyageurs, sans changement. Si le site vous propose un trajet de six ou sept heures, il s'agit de la ligne classique avec correspondance à Kénitra ou Sidi Kacem. Regardez donc le nom du train avant de payer."
+    ],
+    "facts": [
+     [
+      "Opérateur",
+      "ONCF, train Al Boraq"
+     ],
+     [
+      "Durée",
+      "Environ 2 h 17 en direct"
+     ],
+     [
+      "Fréquence",
+      "Environ 14 trains directs par jour"
+     ],
+     [
+      "Gare de départ",
+      "Tanger Ville"
+     ],
+     [
+      "Gare d'arrivée",
+      "Casa-Voyageurs, sur la ligne de tram T1"
+     ],
+     [
+      "Ouverture des ventes",
+      "Jusqu'à 3 mois à l'avance"
+     ],
+     [
+      "Prix en 2e classe",
+      "À partir de 90 à 100 DH environ en offre anticipée, jusqu'à 224 DH environ (vu en décembre 2026)"
+     ],
+     [
+      "En autocar",
+      "CTM, environ 5 h 35 à 5 h 45 jusqu'au centre, dès 170 DH environ (vu en décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "Vous débarquez à Tanger Med ? Aucun train de voyageurs ne part du port. Un bus Alsa rejoint la gare de Tanger Ville en une heure environ, pour 7 à 10 DH en espèces en général. Il y en a moins le soir.",
+     "Depuis le port de Tanger Ville ou la médina, comptez 30 à 35 minutes à pied jusqu'à la gare, ou environ 20 DH en petit taxi.",
+     "N'allez pas à Casa-Port : Al Boraq a son terminus à Casa-Voyageurs. Le tram T1 s'arrête devant la gare.",
+     "Les billets Yalla, les moins chers, s'achètent au moins 7 jours avant et ne sont ni échangeables ni remboursables.",
+     "Pour Rabat, descendez à Rabat-Agdal. Al Boraq ne dessert pas Rabat-Ville."
+    ],
+    "faq": [
+     {
+      "q": "Faut-il imprimer le billet ?",
+      "a": "Non. L'ONCF l'envoie par e-mail et le code affiché sur votre téléphone suffit au contrôle."
+     },
+     {
+      "q": "La place est-elle réservée en 2e classe ?",
+      "a": "Oui. Chaque billet Al Boraq comprend une place attribuée, en 1re comme en 2e classe. Vous pouvez choisir fenêtre ou couloir en ligne."
+     },
+     {
+      "q": "Peut-on payer avec une carte étrangère ?",
+      "a": "La plupart devraient passer sur le site de l'ONCF, mais certaines sont refusées. Essayez une autre carte ou achetez à la gare de Tanger Ville, qui accepte cartes et espèces."
+     },
+     {
+      "q": "Les travaux de la LGV touchent-ils ce train ?",
+      "a": "Le chantier se situe entre Kénitra et Marrakech. Al Boraq circule toujours, mais les horaires ont changé le 14 septembre 2026 et peuvent encore bouger. Vérifiez la veille sur l'application ONCF Voyages ou au 2255 depuis le Maroc."
+     },
+     {
+      "q": "L'autocar est-il intéressant ?",
+      "a": "Rarement. CTM affiche deux départs par jour et met plus du double du temps. Sa gare de Tanger est sur la route de Tétouan, pas à côté du train."
+     }
+    ]
+   },
+   "es": {
+    "title": "Tren Tánger Casablanca: duración, precios y estaciones",
+    "description": "El tren Al Boraq une Tánger y Casablanca en unas 2 h 17. Estaciones, frecuencia, reserva, precios y cómo llegar desde el puerto de Tánger Med.",
+    "intro": [
+     "El tren de Tánger a Casablanca tarda unas 2 horas y cuarto con Al Boraq, el tren de alta velocidad de ONCF. El horario del 21 de diciembre de 2026 muestra 14 trenes directos, más o menos uno por hora desde primera hora hasta la noche.",
+     "Sales de Tanger Ville y llegas a Casa-Voyageurs, sin transbordo. Si la web te ofrece un viaje de seis o siete horas, es la línea convencional con cambio en Kenitra o Sidi Kacem. Mira el nombre del tren antes de pagar."
+    ],
+    "facts": [
+     [
+      "Operador",
+      "ONCF, tren Al Boraq"
+     ],
+     [
+      "Duración",
+      "Unas 2 h 17, directo"
+     ],
+     [
+      "Frecuencia",
+      "Unos 14 trenes directos al día"
+     ],
+     [
+      "Estación de salida",
+      "Tanger Ville"
+     ],
+     [
+      "Estación de llegada",
+      "Casa-Voyageurs, en la línea T1 del tranvía"
+     ],
+     [
+      "Venta de billetes",
+      "Hasta 3 meses antes"
+     ],
+     [
+      "Precio en segunda",
+      "Desde unos 90 a 100 DH en oferta anticipada, hasta unos 224 DH (visto en diciembre de 2026)"
+     ],
+     [
+      "En autobús",
+      "CTM, unas 5 h 35 a 5 h 45 hasta el centro, desde unos 170 DH (visto en diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "¿Llegas en ferry a Tánger Med? Del puerto no salen trenes de pasajeros. Un autobús de Alsa va a la estación Tanger Ville en una hora aproximadamente, normalmente por 7 a 10 DH en efectivo. Por la noche hay menos.",
+     "Desde el puerto de Tánger ciudad o la medina hay 30 o 35 minutos a pie hasta la estación. Un petit taxi cuesta unos 20 DH.",
+     "No busques este tren en Casa-Port. Al Boraq termina en Casa-Voyageurs y el tranvía T1 para delante.",
+     "Las tarifas Yalla, las más baratas, se compran al menos 7 días antes y no admiten cambios ni devolución.",
+     "Si vas a Rabat, baja en Rabat-Agdal. Al Boraq no para en Rabat-Ville."
+    ],
+    "faq": [
+     {
+      "q": "¿Tengo que imprimir el billete?",
+      "a": "No. ONCF lo envía por correo electrónico y basta con enseñar el código en el móvil."
+     },
+     {
+      "q": "¿El asiento está reservado en segunda?",
+      "a": "Sí. Todos los billetes de Al Boraq incluyen asiento asignado, en primera y en segunda. En la web puedes elegir ventana o pasillo."
+     },
+     {
+      "q": "¿Puedo pagar con una tarjeta extranjera?",
+      "a": "La web de ONCF debería aceptar la mayoría, pero rechaza algunas. Prueba con otra o compra en Tanger Ville, donde aceptan tarjeta y efectivo."
+     },
+     {
+      "q": "¿Afectan las obras de alta velocidad a este tren?",
+      "a": "Las obras están entre Kenitra y Marrakech. Al Boraq sigue circulando, pero los horarios cambiaron el 14 de septiembre de 2026 y pueden volver a cambiar. Compruébalo el día antes en la aplicación ONCF Voyages o en el 2255 desde Marruecos."
+     },
+     {
+      "q": "¿Merece la pena el autobús?",
+      "a": "Casi nunca. CTM anuncia dos salidas al día y tarda más del doble. Su estación en Tánger está en la carretera de Tetuán, no junto al tren."
+     }
+    ]
+   },
+   "de": {
+    "title": "Zug Tanger Casablanca: Fahrzeit, Preise und Bahnhöfe",
+    "description": "Der Al Boraq fährt in rund 2 Std. 17 Min. von Tanger nach Casablanca. Bahnhöfe, Takt, Buchung, Preise und der Weg vom Hafen Tanger Med zum Zug.",
+    "intro": [
+     "Der Zug von Tanger nach Casablanca braucht mit dem Al Boraq rund 2 Stunden 15 Minuten. Der Hochgeschwindigkeitszug gehört zur Bahn ONCF. Im Fahrplan für den 21. Dezember 2026 stehen 14 direkte Züge, also etwa einer pro Stunde vom frühen Morgen bis zum Abend.",
+     "Du fährst in Tanger Ville ab und kommst ohne Umstieg in Casa-Voyageurs an. Verbindungen mit sechs oder sieben Stunden laufen über die alte Strecke mit Umstieg in Kenitra oder Sidi Kacem. Schau deshalb vor dem Bezahlen auf den Zugnamen."
+    ],
+    "facts": [
+     [
+      "Betreiber",
+      "ONCF, Zug Al Boraq"
+     ],
+     [
+      "Fahrzeit",
+      "Rund 2 Std. 17 Min., direkt"
+     ],
+     [
+      "Häufigkeit",
+      "Etwa 14 direkte Züge am Tag"
+     ],
+     [
+      "Abfahrt",
+      "Bahnhof Tanger Ville"
+     ],
+     [
+      "Ankunft",
+      "Casa-Voyageurs, an der Tramlinie T1"
+     ],
+     [
+      "Buchbar",
+      "Bis zu 3 Monate vorher"
+     ],
+     [
+      "Preis 2. Klasse",
+      "Ab etwa 90 bis 100 DH im Frühangebot, bis etwa 224 DH (gesehen im Dezember 2026)"
+     ],
+     [
+      "Mit dem Bus",
+      "CTM, etwa 5 Std. 35 Min. bis 5 Std. 45 Min. ins Zentrum, ab etwa 170 DH (gesehen im Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Du kommst mit der Fähre in Tanger Med an? Vom Hafen fahren keine Personenzüge. Ein Alsa-Bus fährt in etwa einer Stunde zum Bahnhof Tanger Ville, meist für 7 bis 10 DH in bar. Abends fahren weniger.",
+     "Vom Stadthafen oder der Medina läufst du 30 bis 35 Minuten zum Bahnhof. Ein Petit Taxi kostet etwa 20 DH.",
+     "Suche den Zug nicht in Casa-Port. Der Al Boraq endet in Casa-Voyageurs, davor hält die Tram T1.",
+     "Die günstigsten Yalla-Tickets musst du mindestens 7 Tage vorher kaufen. Umtausch und Erstattung sind ausgeschlossen.",
+     "Für Rabat steigst du in Rabat-Agdal aus. In Rabat-Ville hält der Al Boraq nicht."
+    ],
+    "faq": [
+     {
+      "q": "Muss ich das Ticket ausdrucken?",
+      "a": "Nein. ONCF schickt es per E-Mail, und der Code auf dem Handy reicht bei der Kontrolle."
+     },
+     {
+      "q": "Ist der Platz in der 2. Klasse reserviert?",
+      "a": "Ja. Zu jedem Al-Boraq-Ticket gehört ein fester Sitzplatz, in der 1. und 2. Klasse. Online kannst du Fenster oder Gang wählen."
+     },
+     {
+      "q": "Kann ich mit einer ausländischen Karte zahlen?",
+      "a": "Die meisten sollten auf der ONCF-Seite gehen, einzelne werden abgelehnt. Nimm dann eine andere Karte oder kaufe in Tanger Ville, dort gehen Karte und Bargeld."
+     },
+     {
+      "q": "Stören die Bauarbeiten diesen Zug?",
+      "a": "Gebaut wird zwischen Kenitra und Marrakesch. Der Al Boraq fährt weiter, aber der Fahrplan wurde am 14. September 2026 geändert und kann sich wieder ändern. Prüfe ihn am Vortag in der App ONCF Voyages oder in Marokko unter 2255."
+     },
+     {
+      "q": "Lohnt sich der Bus?",
+      "a": "Selten. CTM zeigt zwei Abfahrten am Tag und braucht mehr als doppelt so lange. Die Station in Tanger liegt an der Straße nach Tetouan, nicht am Bahnhof."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "train-tangier-marrakech": {
+  "mode": "train",
+  "from": {
+   "en": "Tangier",
+   "ar": "طنجة",
+   "fr": "Tanger",
+   "es": "Tánger",
+   "de": "Tanger"
+  },
+  "to": {
+   "en": "Marrakech",
+   "ar": "مراكش",
+   "fr": "Marrakech",
+   "es": "Marrakech",
+   "de": "Marrakesch"
+  },
+  "links": [
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official train tickets and timetables",
+     "ar": "التذاكر والمواقيت الرسمية للقطارات",
+     "fr": "Billets et horaires officiels des trains",
+     "es": "Billetes y horarios oficiales de tren",
+     "de": "Offizielle Zugtickets und Fahrpläne"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "ONCF times, Tangier to Marrakech, 21 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-tanger-a-marrakech-d150-a83-21-12-2026"
+   },
+   {
+    "name": "CTM times, Tangier to Marrakech",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/tanger/marrakech"
+   },
+   {
+    "name": "Seat61: train travel in Morocco",
+    "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+   },
+   {
+    "name": "Medias24: ONCF changes after 14 September 2026",
+    "url": "https://medias24.com/2026/09/14/oncf-ce-qui-change-apres-le-14-septembre-1755271/"
+   },
+   {
+    "name": "L'Economiste: Marrakech trains limited to Sidi Brahim, April 2026",
+    "url": "https://www.leconomiste.com/flash-infos/travaux-lgv-limitation-des-trains-de-et-vers-marrakech-a-la-gare-de-sidi-brahim/"
+   },
+   {
+    "name": "Infopratique: ONCF fares and tickets 2026",
+    "url": "https://infopratique.ma/transport/transports-en-commun/train-oncf/"
+   },
+   {
+    "name": "Top10Marrakech: station guide",
+    "url": "https://top10marrakech.com/marrakech-train-station-guide/"
+   },
+   {
+    "name": "Smart Morocco Travel: Tangier Med to Tangier",
+    "url": "https://smartmoroccotravel.com/tangier-med-to-tangier/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Tangier to Marrakech train: times, change and tickets",
+    "description": "Tangier to Marrakech by train takes about 5 h 37 with one change at Casa-Voyageurs. How to pick the right train, what it costs, and night train news.",
+    "intro": [
+     "The train from Tangier to Marrakech takes about 5 hours 40 minutes with one change at Casa-Voyageurs in Casablanca. ONCF runs both trains: Al Boraq to Casablanca, then an Al Atlas train to Marrakech. The timetable for 21 December 2026 shows 13 such connections.",
+     "There is no direct train at the moment. The night train is not in the December timetable either, and Seat61 reports it suspended indefinitely."
+    ],
+    "facts": [
+     [
+      "Operator",
+      "ONCF: Al Boraq, then Al Atlas"
+     ],
+     [
+      "Duration",
+      "About 5 h 37"
+     ],
+     [
+      "Change",
+      "Casa-Voyageurs, about 26 minutes"
+     ],
+     [
+      "Frequency",
+      "13 connections a day, roughly hourly"
+     ],
+     [
+      "Stations",
+      "Tanger Ville to Marrakech"
+     ],
+     [
+      "Bookings open",
+      "Up to 3 months ahead"
+     ],
+     [
+      "Second class fare",
+      "About 186 to 338 DH (Seat61, seen December 2026)"
+     ],
+     [
+      "Direct CTM bus",
+      "2 a day, 8 h 30 to 9 h 25, from about 270 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "Choose results that change at Casa-Voyageurs. The ones that change at Kenitra or Sidi Kacem use the slow line and take about 9 to 10 hours.",
+     "Buy the whole trip as one ticket. If you book two, leave more than 26 minutes between trains.",
+     "Do not take the last Al Boraq of the evening. It reaches Casablanca after the last Marrakech train has gone.",
+     "Coming off a ferry at Tanger Med, leave at least three hours between the scheduled ferry arrival and your train. The bus to Tanger Ville station alone takes about an hour.",
+     "Al Atlas trains have only one first class car, so book first class early for the second leg."
+    ],
+    "faq": [
+     {
+      "q": "Is there still a night train from Tangier to Marrakech?",
+      "a": "We found none for December 2026. Since 14 September 2026 the Al Atlas trains between the two cities stop short at Kenitra, and Seat61 reports the sleeper suspended indefinitely. Ask ONCF on 2255 for news."
+     },
+     {
+      "q": "Do I change station in Casablanca?",
+      "a": "No. Both trains use Casa-Voyageurs. You only change platform."
+     },
+     {
+      "q": "What if I want to travel overnight?",
+      "a": "CTM has a late afternoon bus from Tangier that reaches Marrakech in the middle of the night. A night in Casablanca or Rabat and a morning train is more comfortable."
+     },
+     {
+      "q": "How do I get from Marrakech station to the medina?",
+      "a": "A petit taxi on the meter costs about 20 to 40 DH by day and takes 10 to 15 minutes. Drivers at the rank often ask for more. On foot it is about 30 minutes."
+     },
+     {
+      "q": "Can the works cancel my train?",
+      "a": "They can. In April 2026 trains stopped at Sidi Brahim for two days, with buses to Marrakech. Check the ONCF Voyages app the day before."
+     }
+    ]
+   },
+   "ar": {
+    "title": "قطار طنجة مراكش: المدة ومحطة التغيير والتذاكر",
+    "description": "الرحلة بالقطار من طنجة إلى مراكش تستغرق حوالي 5 ساعات و37 دقيقة مع تغيير واحد في الدار البيضاء المسافرين. كيف تختار القطار وماذا عن قطار الليل.",
+    "intro": [
+     "تستغرق الرحلة بالقطار من طنجة إلى مراكش حوالي 5 ساعات و40 دقيقة مع تغيير واحد في محطة الدار البيضاء المسافرين. القطاران تابعان للمكتب الوطني للسكك الحديدية ONCF: البراق إلى الدار البيضاء ثم قطار الأطلس إلى مراكش. يعرض جدول 21 دجنبر 2026 ما مجموعه 13 رحلة من هذا النوع.",
+     "لا يوجد حاليا قطار مباشر بين المدينتين. وقطار الليل غير موجود في جدول دجنبر، ويذكر موقع Seat61 أنه متوقف إلى أجل غير محدد."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "ONCF: البراق ثم الأطلس"
+     ],
+     [
+      "المدة",
+      "حوالي 5 ساعات و37 دقيقة"
+     ],
+     [
+      "التغيير",
+      "الدار البيضاء المسافرين، حوالي 26 دقيقة"
+     ],
+     [
+      "عدد الرحلات",
+      "13 رحلة في اليوم، كل ساعة تقريبا"
+     ],
+     [
+      "المحطات",
+      "من طنجة المدينة إلى مراكش"
+     ],
+     [
+      "فتح الحجز",
+      "قبل السفر بمدة تصل إلى 3 أشهر"
+     ],
+     [
+      "ثمن الدرجة الثانية",
+      "حوالي 186 إلى 338 درهما (موقع Seat61، دجنبر 2026)"
+     ],
+     [
+      "حافلة CTM المباشرة",
+      "رحلتان في اليوم، من 8 ساعات ونصف إلى 9 ساعات و25 دقيقة، من حوالي 270 درهما (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "اختر الرحلات التي يكون فيها التغيير في الدار البيضاء المسافرين. أما التغيير في القنيطرة أو سيدي قاسم فيعني الخط العادي ومدة بين 9 و10 ساعات تقريبا.",
+     "اشتر الرحلة كاملة في تذكرة واحدة. إذا حجزت تذكرتين منفصلتين فاترك أكثر من 26 دقيقة بين القطارين.",
+     "لا تأخذ آخر براق في المساء، لأنه يصل إلى الدار البيضاء بعد انطلاق آخر قطار إلى مراكش.",
+     "إذا كنت قادما بالباخرة إلى طنجة المتوسط فاترك 3 ساعات على الأقل بين موعد وصول الباخرة وموعد القطار. الحافلة وحدها إلى محطة طنجة المدينة تستغرق حوالي ساعة.",
+     "في قطارات الأطلس عربة واحدة فقط للدرجة الأولى، لذلك احجزها مبكرا للجزء الثاني من الرحلة."
+    ],
+    "faq": [
+     {
+      "q": "هل ما زال قطار الليل بين طنجة ومراكش يشتغل؟",
+      "a": "لم نجد أي قطار ليلي في جدول دجنبر 2026. منذ 14 شتنبر 2026 تتوقف قطارات الأطلس بين المدينتين في القنيطرة، ويذكر موقع Seat61 أن قطار النوم متوقف إلى أجل غير محدد. اسأل ONCF على الرقم 2255."
+     },
+     {
+      "q": "هل أغير المحطة في الدار البيضاء؟",
+      "a": "لا. القطاران يستعملان محطة الدار البيضاء المسافرين، وتغير الرصيف فقط."
+     },
+     {
+      "q": "ماذا لو أردت السفر ليلا؟",
+      "a": "لدى CTM حافلة تنطلق من طنجة في آخر فترة ما بعد الظهر وتصل إلى مراكش حوالي الثانية صباحا. المبيت في الدار البيضاء أو الرباط ثم أخذ قطار الصباح أكثر راحة."
+     },
+     {
+      "q": "كيف أصل من محطة مراكش إلى المدينة القديمة؟",
+      "a": "ثمن الطاكسي الصغير بالعداد حوالي 20 إلى 40 درهما في النهار، والمدة 10 إلى 15 دقيقة. كثيرا ما يطلب السائقون أمام المحطة أكثر من ذلك. مشيا تحتاج حوالي 30 دقيقة."
+     },
+     {
+      "q": "هل يمكن أن تلغي الأشغال قطاري؟",
+      "a": "نعم، هذا ممكن. في أبريل 2026 توقفت القطارات في سيدي إبراهيم لمدة يومين مع حافلات إلى مراكش. راجع تطبيق ONCF Voyages في اليوم السابق."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Train Tanger Marrakech : durée, correspondance et prix",
+    "description": "De Tanger à Marrakech en train, comptez 5 h 37 environ avec un changement à Casa-Voyageurs. Quel train choisir, les prix et le point sur le train de nuit.",
+    "intro": [
+     "Le train de Tanger à Marrakech met environ 5 h 40, avec un changement à Casa-Voyageurs, à Casablanca. L'ONCF assure les deux trajets : Al Boraq jusqu'à Casablanca, puis un train Al Atlas jusqu'à Marrakech. Les horaires du 21 décembre 2026 affichent 13 trajets de ce type.",
+     "Il n'y a pas de train direct en ce moment. Le train de nuit ne figure pas non plus aux horaires de décembre : selon Seat61, il est suspendu pour une durée indéterminée."
+    ],
+    "facts": [
+     [
+      "Opérateur",
+      "ONCF : Al Boraq puis Al Atlas"
+     ],
+     [
+      "Durée",
+      "Environ 5 h 37"
+     ],
+     [
+      "Changement",
+      "Casa-Voyageurs, environ 26 minutes"
+     ],
+     [
+      "Fréquence",
+      "13 trajets par jour, à peu près une par heure"
+     ],
+     [
+      "Gares",
+      "De Tanger Ville à Marrakech"
+     ],
+     [
+      "Ouverture des ventes",
+      "Jusqu'à 3 mois à l'avance"
+     ],
+     [
+      "Prix en 2e classe",
+      "Environ 186 à 338 DH (Seat61, vu en décembre 2026)"
+     ],
+     [
+      "Autocar CTM direct",
+      "2 par jour, 8 h 30 à 9 h 25, dès 270 DH environ (vu en décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "Prenez un trajet avec changement à Casa-Voyageurs. Ceux qui passent par Kénitra ou Sidi Kacem empruntent la ligne classique et durent 9 à 10 heures environ.",
+     "Achetez le trajet complet en un seul billet. Avec deux billets séparés, prévoyez plus de 26 minutes entre les trains.",
+     "Évitez le dernier Al Boraq du soir : il arrive à Casablanca après le départ du dernier train pour Marrakech.",
+     "Si vous débarquez à Tanger Med, gardez au moins trois heures entre l'arrivée prévue du ferry et le train. Le bus vers la gare de Tanger Ville prend déjà une heure environ.",
+     "Les trains Al Atlas n'ont qu'une voiture de 1re classe. Réservez-la tôt pour le second trajet."
+    ],
+    "faq": [
+     {
+      "q": "Le train de nuit Tanger-Marrakech circule-t-il encore ?",
+      "a": "Nous n'en trouvons aucun en décembre 2026. Depuis le 14 septembre 2026, les trains Al Atlas entre les deux villes sont limités à Kénitra, et Seat61 signale une suspension sans date de retour. Renseignez-vous au 2255."
+     },
+     {
+      "q": "Faut-il changer de gare à Casablanca ?",
+      "a": "Non. Les deux trains passent par Casa-Voyageurs. Vous changez seulement de quai."
+     },
+     {
+      "q": "Comment voyager de nuit ?",
+      "a": "CTM a un autocar qui quitte Tanger en fin d'après-midi et arrive à Marrakech au milieu de la nuit. Une étape à Casablanca ou Rabat suivie d'un train le matin est plus confortable."
+     },
+     {
+      "q": "Comment aller de la gare de Marrakech à la médina ?",
+      "a": "Un petit taxi au compteur coûte environ 20 à 40 DH en journée pour 10 à 15 minutes. Devant la gare, on demande souvent plus. À pied, comptez 30 minutes."
+     },
+     {
+      "q": "Les travaux peuvent-ils supprimer mon train ?",
+      "a": "C'est possible. En avril 2026, les trains se sont arrêtés à Sidi Brahim pendant deux jours, avec des bus vers Marrakech. Vérifiez la veille sur ONCF Voyages."
+     }
+    ]
+   },
+   "es": {
+    "title": "Tren Tánger Marrakech: duración, transbordo y precios",
+    "description": "De Tánger a Marrakech en tren se tarda unas 5 h 37 con un cambio en Casa-Voyageurs. Qué tren elegir, cuánto cuesta y qué pasa con el tren nocturno.",
+    "intro": [
+     "El tren de Tánger a Marrakech tarda unas 5 horas y 40 minutos, con un transbordo en Casa-Voyageurs, en Casablanca. Los dos trenes son de ONCF: Al Boraq hasta Casablanca y después un Al Atlas hasta Marrakech. El horario del 21 de diciembre de 2026 muestra 13 combinaciones así.",
+     "Ahora mismo no hay tren directo. El tren nocturno tampoco aparece en el horario de diciembre, y Seat61 indica que está suspendido por tiempo indefinido."
+    ],
+    "facts": [
+     [
+      "Operador",
+      "ONCF: Al Boraq y después Al Atlas"
+     ],
+     [
+      "Duración",
+      "Unas 5 h 37"
+     ],
+     [
+      "Transbordo",
+      "Casa-Voyageurs, unos 26 minutos"
+     ],
+     [
+      "Frecuencia",
+      "13 combinaciones al día, casi una por hora"
+     ],
+     [
+      "Estaciones",
+      "De Tanger Ville a Marrakech"
+     ],
+     [
+      "Venta de billetes",
+      "Hasta 3 meses antes"
+     ],
+     [
+      "Precio en segunda",
+      "Entre unos 186 y 338 DH (Seat61, visto en diciembre de 2026)"
+     ],
+     [
+      "Autobús directo de CTM",
+      "2 al día, de 8 h 30 a 9 h 25, desde unos 270 DH (visto en diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "Elige un viaje con cambio en Casa-Voyageurs. Los que cambian en Kenitra o Sidi Kacem van por la línea convencional y tardan entre 9 y 10 horas.",
+     "Compra todo el trayecto en un solo billete. Si reservas dos, deja más de 26 minutos entre trenes.",
+     "No cojas el último Al Boraq de la noche. Llega a Casablanca cuando el último tren a Marrakech ya ha salido.",
+     "Si llegas en ferry a Tánger Med, deja al menos tres horas entre la llegada prevista del ferry y el tren. Solo el autobús a Tanger Ville tarda cerca de una hora.",
+     "Los trenes Al Atlas llevan un único coche de primera. Resérvalo pronto para el segundo tramo."
+    ],
+    "faq": [
+     {
+      "q": "¿Sigue funcionando el tren nocturno de Tánger a Marrakech?",
+      "a": "No encontramos ninguno en diciembre de 2026. Desde el 14 de septiembre de 2026 los Al Atlas entre ambas ciudades terminan en Kenitra, y Seat61 informa de una suspensión sin fecha de vuelta. Pregunta a ONCF en el 2255."
+     },
+     {
+      "q": "¿Hay que cambiar de estación en Casablanca?",
+      "a": "No. Los dos trenes usan Casa-Voyageurs. Solo cambias de andén."
+     },
+     {
+      "q": "¿Y si quiero viajar de noche?",
+      "a": "CTM tiene un autobús que sale de Tánger a media tarde y llega a Marrakech de madrugada. Es más cómodo dormir en Casablanca o Rabat y seguir en tren por la mañana."
+     },
+     {
+      "q": "¿Cómo voy de la estación de Marrakech a la medina?",
+      "a": "Un petit taxi con taxímetro cuesta entre 20 y 40 DH de día y tarda de 10 a 15 minutos. En la parada suelen pedir más. A pie son unos 30 minutos."
+     },
+     {
+      "q": "¿Pueden las obras cancelar mi tren?",
+      "a": "Sí, puede pasar. En abril de 2026 los trenes se quedaron dos días en Sidi Brahim, con autobuses hasta Marrakech. Mira la aplicación ONCF Voyages el día antes."
+     }
+    ]
+   },
+   "de": {
+    "title": "Zug Tanger Marrakesch: Fahrzeit, Umstieg und Preise",
+    "description": "Von Tanger nach Marrakesch fährst du mit dem Zug rund 5 Std. 37 Min. mit Umstieg in Casa-Voyageurs. Verbindung, Preise und Stand beim Nachtzug.",
+    "intro": [
+     "Der Zug von Tanger nach Marrakesch braucht rund 5 Stunden 40 Minuten mit einem Umstieg in Casa-Voyageurs in Casablanca. Beide Züge fährt die ONCF: erst der Al Boraq bis Casablanca, dann ein Al Atlas bis Marrakesch. Der Fahrplan für den 21. Dezember 2026 zeigt 13 solche Verbindungen.",
+     "Einen direkten Zug gibt es derzeit nicht. Auch der Nachtzug steht nicht im Dezemberfahrplan. Laut Seat61 ist er auf unbestimmte Zeit ausgesetzt."
+    ],
+    "facts": [
+     [
+      "Betreiber",
+      "ONCF: Al Boraq, dann Al Atlas"
+     ],
+     [
+      "Fahrzeit",
+      "Rund 5 Std. 37 Min."
+     ],
+     [
+      "Umstieg",
+      "Casa-Voyageurs, etwa 26 Minuten"
+     ],
+     [
+      "Häufigkeit",
+      "13 Verbindungen am Tag, etwa stündlich"
+     ],
+     [
+      "Bahnhöfe",
+      "Tanger Ville nach Marrakesch"
+     ],
+     [
+      "Buchbar",
+      "Bis zu 3 Monate vorher"
+     ],
+     [
+      "Preis 2. Klasse",
+      "Etwa 186 bis 338 DH (Seat61, gesehen im Dezember 2026)"
+     ],
+     [
+      "Direkter CTM-Bus",
+      "2 am Tag, 8 Std. 30 Min. bis 9 Std. 25 Min., ab etwa 270 DH (gesehen im Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Wähle eine Verbindung mit Umstieg in Casa-Voyageurs. Mit Umstieg in Kenitra oder Sidi Kacem fährst du über die alte Strecke und brauchst etwa 9 bis 10 Stunden.",
+     "Kaufe die ganze Reise als ein Ticket. Bei zwei Tickets plane mehr als 26 Minuten zwischen den Zügen ein.",
+     "Nimm nicht den letzten Al Boraq am Abend. Er erreicht Casablanca erst nach Abfahrt des letzten Zuges nach Marrakesch.",
+     "Kommst du mit der Fähre in Tanger Med an, plane mindestens drei Stunden zwischen der geplanten Ankunft der Fähre und dem Zug ein. Allein der Bus nach Tanger Ville braucht etwa eine Stunde.",
+     "Al-Atlas-Züge haben nur einen Wagen der 1. Klasse. Buche ihn für den zweiten Abschnitt früh."
+    ],
+    "faq": [
+     {
+      "q": "Fährt der Nachtzug von Tanger nach Marrakesch noch?",
+      "a": "Für Dezember 2026 haben wir keinen gefunden. Seit dem 14. September 2026 enden die Al-Atlas-Züge zwischen beiden Städten in Kenitra, und Seat61 meldet ihn als auf unbestimmte Zeit ausgesetzt. Frage die ONCF unter 2255."
+     },
+     {
+      "q": "Muss ich in Casablanca den Bahnhof wechseln?",
+      "a": "Nein. Beide Züge halten in Casa-Voyageurs. Du wechselst nur den Bahnsteig."
+     },
+     {
+      "q": "Was, wenn ich nachts reisen will?",
+      "a": "CTM hat einen Bus, der Tanger am späten Nachmittag verlässt und mitten in der Nacht in Marrakesch ankommt. Bequemer ist eine Nacht in Casablanca oder Rabat und ein Zug am Morgen."
+     },
+     {
+      "q": "Wie komme ich vom Bahnhof Marrakesch in die Medina?",
+      "a": "Ein Petit Taxi mit Taxameter kostet tagsüber etwa 20 bis 40 DH und braucht 10 bis 15 Minuten. Am Stand wird oft mehr verlangt. Zu Fuß sind es rund 30 Minuten."
+     },
+     {
+      "q": "Kann mein Zug wegen der Bauarbeiten ausfallen?",
+      "a": "Ja. Im April 2026 endeten die Züge zwei Tage lang in Sidi Brahim, Busse fuhren weiter nach Marrakesch. Sieh am Vortag in der App ONCF Voyages nach."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "train-casablanca-marrakech": {
+  "mode": "train",
+  "from": {
+   "en": "Casablanca",
+   "ar": "الدار البيضاء",
+   "fr": "Casablanca",
+   "es": "Casablanca",
+   "de": "Casablanca"
+  },
+  "to": {
+   "en": "Marrakech",
+   "ar": "مراكش",
+   "fr": "Marrakech",
+   "es": "Marrakech",
+   "de": "Marrakesch"
+  },
+  "links": [
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official train tickets and timetables",
+     "ar": "التذاكر والمواقيت الرسمية للقطارات",
+     "fr": "Billets et horaires officiels des trains",
+     "es": "Billetes y horarios oficiales de tren",
+     "de": "Offizielle Zugtickets und Fahrpläne"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "ONCF times, Casa-Voyageurs to Marrakech, 21 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-casa-voyageurs-a-marrakech-d32-a83-21-12-2026"
+   },
+   {
+    "name": "ONCF times, 18 Jan 2027",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-casa-voyageurs-a-marrakech-d32-a83-18-01-2027"
+   },
+   {
+    "name": "CTM times, Casablanca to Marrakech",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/casablanca/marrakech"
+   },
+   {
+    "name": "Seat61: train travel in Morocco",
+    "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+   },
+   {
+    "name": "Medias24: ONCF changes after 14 September 2026",
+    "url": "https://medias24.com/2026/09/14/oncf-ce-qui-change-apres-le-14-septembre-1755271/"
+   },
+   {
+    "name": "L'Economiste: Marrakech trains limited to Sidi Brahim, April 2026",
+    "url": "https://www.leconomiste.com/flash-infos/travaux-lgv-limitation-des-trains-de-et-vers-marrakech-a-la-gare-de-sidi-brahim/"
+   },
+   {
+    "name": "Infopratique: ONCF fares and tickets 2026",
+    "url": "https://infopratique.ma/transport/transports-en-commun/train-oncf/"
+   },
+   {
+    "name": "Top10Marrakech: station guide",
+    "url": "https://top10marrakech.com/marrakech-train-station-guide/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Casablanca to Marrakech train: times, stations, fares",
+    "description": "Direct Al Atlas trains from Casa-Voyageurs reach Marrakech in about 2 h 54, around 15 times a day. Stations, booking, fares, works and the CTM bus.",
+    "intro": [
+     "The train from Casablanca to Marrakech takes about 2 hours 54 minutes. ONCF runs direct Al Atlas trains from Casa-Voyageurs, with 15 a day in the timetable for December 2026 and January 2027, nearly one every hour.",
+     "That is slower than the 2 hours 40 minutes many guides still give. Work on the high-speed line between Kenitra and Marrakech has led to new timetables, the latest from 14 September 2026. There is no high-speed train to Marrakech yet; the opening is planned for 2029."
+    ],
+    "facts": [
+     [
+      "Operator",
+      "ONCF, Al Atlas trains"
+     ],
+     [
+      "Duration",
+      "About 2 h 54; 2 h 49 to 2 h 54 on the way back"
+     ],
+     [
+      "Frequency",
+      "15 direct trains a day"
+     ],
+     [
+      "Departure station",
+      "Casa-Voyageurs, on tram line T1"
+     ],
+     [
+      "Arrival station",
+      "Marrakech, in Gueliz"
+     ],
+     [
+      "Bookings open",
+      "Up to 3 months ahead"
+     ],
+     [
+      "Second class fare",
+      "Limited Yalla offers from about 49 DH (seen December 2026)"
+     ],
+     [
+      "By bus",
+      "CTM, about 2 h 45 to 4 h 10, from about 130 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "Book for Casa-Voyageurs, not Casa-Port. Casa-Port mainly serves the Rabat and Kenitra shuttles.",
+     "Landing at Mohammed V airport? Airport trains now end at Casa-Voyageurs, so you can change there for Marrakech. In the December timetable the last Marrakech train leaves before 10 pm.",
+     "Want the bus? CTM leaves from the FAR station in the centre and from Maarif. The Maarif stop comes about half an hour later, so the ride is shorter.",
+     "For Agadir or Essaouira, ask for one train and Supratours ticket. The coaches leave from beside Marrakech station.",
+     "There is one first class car on an Al Atlas train. Book it early for Fridays, Sundays and holidays."
+    ],
+    "faq": [
+     {
+      "q": "Is the seat reserved?",
+      "a": "Yes, on Al Atlas in both classes. You can pick a window or aisle seat on the ONCF site."
+     },
+     {
+      "q": "Can trains stop before Marrakech because of the works?",
+      "a": "It happened from 21 to 23 April 2026: trains ended at Sidi Brahim and buses covered the rest. Check the ONCF Voyages app the day before."
+     },
+     {
+      "q": "Train or CTM bus?",
+      "a": "The train is usually quicker and avoids traffic. The bus suits you if you stay in Maarif or travel late in the evening. CTM arrives about 450 metres from Marrakech station."
+     },
+     {
+      "q": "How do I reach Jemaa el-Fna from the station?",
+      "a": "By petit taxi in 10 to 15 minutes, for about 20 to 40 DH on the meter by day. Walking takes about 30 minutes along Avenue Mohammed V."
+     },
+     {
+      "q": "Will my foreign card work?",
+      "a": "Most should on the ONCF site, but some are refused. If yours fails, buy at the station. The ticket is electronic and the code on your phone is enough."
+     }
+    ]
+   },
+   "ar": {
+    "title": "قطار الدار البيضاء مراكش: المدة والمحطات والثمن",
+    "description": "قطارات الأطلس المباشرة من الدار البيضاء المسافرين تصل إلى مراكش في حوالي ساعتين و54 دقيقة، بمعدل 15 رحلة في اليوم. المحطات والحجز والأثمان والأشغال.",
+    "intro": [
+     "تستغرق الرحلة بالقطار من الدار البيضاء إلى مراكش حوالي ساعتين و54 دقيقة. يسير المكتب الوطني للسكك الحديدية ONCF قطارات الأطلس المباشرة من محطة الدار البيضاء المسافرين، ويعرض جدول دجنبر 2026 ويناير 2027 حوالي 15 قطارا في اليوم، أي قطار كل ساعة تقريبا.",
+     "هذه المدة أطول من ساعتين و40 دقيقة التي ما زالت تذكرها أدلة كثيرة. أشغال الخط فائق السرعة بين القنيطرة ومراكش أدت إلى تغيير المواقيت، وآخر تغيير كبير كان يوم 14 شتنبر 2026. لا يصل البراق بعد إلى مراكش، والموعد المعلن لذلك هو سنة 2029."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "ONCF، قطارات الأطلس"
+     ],
+     [
+      "المدة",
+      "حوالي ساعتين و54 دقيقة، وفي العودة بين ساعتين و49 وساعتين و54 دقيقة"
+     ],
+     [
+      "عدد الرحلات",
+      "15 قطارا مباشرا في اليوم"
+     ],
+     [
+      "محطة الانطلاق",
+      "الدار البيضاء المسافرين (Casa-Voyageurs)، على خط الترام T1"
+     ],
+     [
+      "محطة الوصول",
+      "مراكش، في حي جليز"
+     ],
+     [
+      "فتح الحجز",
+      "قبل السفر بمدة تصل إلى 3 أشهر"
+     ],
+     [
+      "ثمن الدرجة الثانية",
+      "عروض Yalla محدودة من حوالي 49 درهما (دجنبر 2026)"
+     ],
+     [
+      "بالحافلة",
+      "CTM، من حوالي ساعتين و45 دقيقة إلى 4 ساعات و10 دقائق، من حوالي 130 درهما (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "احجز من محطة الدار البيضاء المسافرين وليس من محطة الميناء. محطة الميناء تخدم أساسا قطارات الرباط والقنيطرة.",
+     "إذا وصلت إلى مطار محمد الخامس فقطارات المطار تنتهي الآن في الدار البيضاء المسافرين، ومنها تأخذ قطار مراكش. في جدول دجنبر ينطلق آخر قطار إلى مراكش قبل العاشرة ليلا.",
+     "إذا فضلت الحافلة فإن CTM تنطلق من محطة الجيش الملكي FAR في وسط المدينة ومن المعاريف. الركوب من المعاريف يكون بعد نصف ساعة تقريبا، فتكون الرحلة أقصر.",
+     "إذا كنت تكمل إلى أكادير أو الصويرة فاطلب تذكرة واحدة للقطار وسوبراتور. الحافلات تنطلق بجوار محطة مراكش.",
+     "في قطار الأطلس عربة واحدة للدرجة الأولى. احجزها مبكرا أيام الجمعة والأحد والعطل."
+    ],
+    "faq": [
+     {
+      "q": "هل المقعد محجوز؟",
+      "a": "نعم، في قطارات الأطلس بالدرجتين. ويمكنك اختيار مقعد قرب النافذة أو الممر على موقع ONCF."
+     },
+     {
+      "q": "هل تتوقف القطارات قبل مراكش بسبب الأشغال؟",
+      "a": "حدث ذلك من 21 إلى 23 أبريل 2026: كانت آخر محطة هي سيدي إبراهيم، وأكملت الحافلات الطريق. راجع تطبيق ONCF Voyages في اليوم السابق للسفر."
+     },
+     {
+      "q": "القطار أم حافلة CTM؟",
+      "a": "القطار أسرع في الغالب ولا يتأثر بحركة السير. تناسبك الحافلة إذا كنت تقيم في المعاريف أو تسافر في آخر المساء. محطة CTM في مراكش تبعد حوالي 450 مترا عن محطة القطار."
+     },
+     {
+      "q": "كيف أصل من المحطة إلى جامع الفنا؟",
+      "a": "بالطاكسي الصغير في 10 إلى 15 دقيقة، وثمنه بالعداد حوالي 20 إلى 40 درهما في النهار. المشي عبر شارع محمد الخامس يستغرق حوالي 30 دقيقة."
+     },
+     {
+      "q": "هل تقبل البطاقات البنكية الأجنبية؟",
+      "a": "يفترض أن يقبل موقع ONCF معظمها، لكن بعضها يرفض. في هذه الحالة اشتر التذكرة من المحطة. التذكرة إلكترونية ويكفي إظهار الرمز على الهاتف."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Train Casablanca Marrakech : durée, gares et prix",
+    "description": "Les trains directs Al Atlas relient Casa-Voyageurs à Marrakech en 2 h 54 environ, 15 fois par jour. Gares, réservation, prix, travaux et autocar CTM.",
+    "intro": [
+     "Le train de Casablanca à Marrakech met environ 2 h 54. L'ONCF fait circuler des trains Al Atlas directs depuis Casa-Voyageurs : 15 par jour aux horaires de décembre 2026 et janvier 2027, soit presque un par heure.",
+     "C'est plus long que les 2 h 40 encore citées par beaucoup de guides. Le chantier de la ligne à grande vitesse Kénitra-Marrakech a entraîné de nouveaux horaires, les derniers depuis le 14 septembre 2026. Al Boraq ne va pas encore à Marrakech : l'ouverture est prévue en 2029."
+    ],
+    "facts": [
+     [
+      "Opérateur",
+      "ONCF, trains Al Atlas"
+     ],
+     [
+      "Durée",
+      "Environ 2 h 54 ; 2 h 49 à 2 h 54 au retour"
+     ],
+     [
+      "Fréquence",
+      "15 trains directs par jour"
+     ],
+     [
+      "Gare de départ",
+      "Casa-Voyageurs, sur la ligne de tram T1"
+     ],
+     [
+      "Gare d'arrivée",
+      "Marrakech, à Guéliz"
+     ],
+     [
+      "Ouverture des ventes",
+      "Jusqu'à 3 mois à l'avance"
+     ],
+     [
+      "Prix en 2e classe",
+      "Offres Yalla limitées dès 49 DH environ (vu en décembre 2026)"
+     ],
+     [
+      "En autocar",
+      "CTM, environ 2 h 45 à 4 h 10, dès 130 DH environ (vu en décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "Réservez au départ de Casa-Voyageurs, pas de Casa-Port. Casa-Port sert surtout aux navettes de Rabat et Kénitra.",
+     "Vous atterrissez à Mohammed V ? Les trains de l'aéroport ont maintenant leur terminus à Casa-Voyageurs, où vous prenez celui de Marrakech. Aux horaires de décembre, le dernier part avant 22 h.",
+     "En autocar, CTM part de la gare des FAR, au centre, puis du Maarif. En montant au Maarif une demi-heure plus tard, vous raccourcissez le trajet.",
+     "Pour Agadir ou Essaouira, demandez un billet unique train et Supratours. Les autocars partent à côté de la gare de Marrakech.",
+     "Un train Al Atlas n'a qu'une voiture de 1re classe. Réservez tôt pour un vendredi, un dimanche ou un jour férié."
+    ],
+    "faq": [
+     {
+      "q": "La place est-elle réservée ?",
+      "a": "Oui, dans les deux classes sur Al Atlas. Vous pouvez choisir fenêtre ou couloir sur le site de l'ONCF."
+     },
+     {
+      "q": "Les trains peuvent-ils s'arrêter avant Marrakech à cause des travaux ?",
+      "a": "C'est arrivé du 21 au 23 avril 2026 : terminus à Sidi Brahim, puis bus jusqu'à Marrakech. Vérifiez la veille sur l'application ONCF Voyages."
+     },
+     {
+      "q": "Train ou autocar CTM ?",
+      "a": "Le train est en général plus rapide et évite les bouchons. L'autocar convient si vous logez au Maarif ou partez tard le soir. CTM arrive à 450 mètres environ de la gare de Marrakech."
+     },
+     {
+      "q": "Comment rejoindre Jemaa el-Fna depuis la gare ?",
+      "a": "En petit taxi, 10 à 15 minutes et environ 20 à 40 DH au compteur en journée. À pied, comptez 30 minutes par l'avenue Mohammed V."
+     },
+     {
+      "q": "Ma carte étrangère passera-t-elle ?",
+      "a": "La plupart devraient passer sur le site de l'ONCF, mais certaines sont refusées. Dans ce cas, achetez en gare. Le billet est électronique : le code sur le téléphone suffit."
+     }
+    ]
+   },
+   "es": {
+    "title": "Tren Casablanca Marrakech: duración, estaciones, precio",
+    "description": "Los trenes directos Al Atlas van de Casa-Voyageurs a Marrakech en unas 2 h 54, unas 15 veces al día. Estaciones, reserva, precios, obras y autobús CTM.",
+    "intro": [
+     "El tren de Casablanca a Marrakech tarda unas 2 horas y 54 minutos. ONCF tiene trenes directos Al Atlas desde Casa-Voyageurs: 15 al día en los horarios de diciembre de 2026 y enero de 2027, casi uno por hora.",
+     "Es más de las 2 horas y 40 minutos que aún dan muchas guías. Las obras de la línea de alta velocidad entre Kenitra y Marrakech han traído horarios nuevos, los últimos desde el 14 de septiembre de 2026. Al Boraq todavía no llega a Marrakech: está previsto para 2029."
+    ],
+    "facts": [
+     [
+      "Operador",
+      "ONCF, trenes Al Atlas"
+     ],
+     [
+      "Duración",
+      "Unas 2 h 54; a la vuelta, de 2 h 49 a 2 h 54"
+     ],
+     [
+      "Frecuencia",
+      "15 trenes directos al día"
+     ],
+     [
+      "Estación de salida",
+      "Casa-Voyageurs, en la línea T1 del tranvía"
+     ],
+     [
+      "Estación de llegada",
+      "Marrakech, en Gueliz"
+     ],
+     [
+      "Venta de billetes",
+      "Hasta 3 meses antes"
+     ],
+     [
+      "Precio en segunda",
+      "Ofertas Yalla limitadas desde unos 49 DH (visto en diciembre de 2026)"
+     ],
+     [
+      "En autobús",
+      "CTM, entre 2 h 45 y 4 h 10, desde unos 130 DH (visto en diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "Reserva desde Casa-Voyageurs, no desde Casa-Port. Casa-Port sirve sobre todo a los trenes de Rabat y Kenitra.",
+     "¿Aterrizas en Mohamed V? Los trenes del aeropuerto terminan ahora en Casa-Voyageurs, donde puedes cambiar al de Marrakech. En el horario de diciembre, el último sale antes de las 22:00.",
+     "Si prefieres autobús, CTM sale de la estación FAR, en el centro, y después de Maarif. Si subes en Maarif media hora más tarde, el viaje es más corto.",
+     "Si sigues a Agadir o Esauira, pide un solo billete de tren y Supratours. Los autobuses salen junto a la estación de Marrakech.",
+     "Cada Al Atlas lleva un solo coche de primera. Resérvalo pronto para viernes, domingos y festivos."
+    ],
+    "faq": [
+     {
+      "q": "¿El asiento está reservado?",
+      "a": "Sí, en las dos clases de Al Atlas. En la web de ONCF puedes elegir ventana o pasillo."
+     },
+     {
+      "q": "¿Pueden parar los trenes antes de Marrakech por las obras?",
+      "a": "Pasó del 21 al 23 de abril de 2026: los trenes terminaban en Sidi Brahim y unos autobuses hacían el resto. Mira la aplicación ONCF Voyages el día antes."
+     },
+     {
+      "q": "¿Tren o autobús de CTM?",
+      "a": "El tren suele ser más rápido y evita el tráfico. El autobús te conviene si duermes en Maarif o viajas tarde. CTM llega a unos 450 metros de la estación de Marrakech."
+     },
+     {
+      "q": "¿Cómo voy de la estación a Jemaa el-Fna?",
+      "a": "En petit taxi son de 10 a 15 minutos y entre 20 y 40 DH con taxímetro de día. A pie, unos 30 minutos por la avenida Mohammed V."
+     },
+     {
+      "q": "¿Funcionará mi tarjeta extranjera?",
+      "a": "La mayoría debería funcionar en la web de ONCF, pero algunas fallan. En ese caso compra en la estación. El billete es electrónico y basta el código en el móvil."
+     }
+    ]
+   },
+   "de": {
+    "title": "Zug Casablanca Marrakesch: Fahrzeit, Bahnhöfe, Preise",
+    "description": "Direkte Al-Atlas-Züge fahren in rund 2 Std. 54 Min. von Casa-Voyageurs nach Marrakesch, etwa 15-mal am Tag. Bahnhöfe, Preise, Bauarbeiten und CTM-Bus.",
+    "intro": [
+     "Der Zug von Casablanca nach Marrakesch braucht rund 2 Stunden 54 Minuten. Die ONCF fährt mit direkten Al-Atlas-Zügen ab Casa-Voyageurs. Im Fahrplan für Dezember 2026 und Januar 2027 stehen 15 Züge am Tag, also fast einer pro Stunde.",
+     "Viele Reiseführer nennen noch 2 Stunden 40 Minuten. Wegen des Baus der Schnellstrecke Kenitra-Marrakesch gibt es aber neue Fahrpläne, zuletzt seit dem 14. September 2026. Der Al Boraq fährt noch nicht bis Marrakesch, geplant ist das für 2029."
+    ],
+    "facts": [
+     [
+      "Betreiber",
+      "ONCF, Al-Atlas-Züge"
+     ],
+     [
+      "Fahrzeit",
+      "Rund 2 Std. 54 Min., zurück 2 Std. 49 Min. bis 2 Std. 54 Min."
+     ],
+     [
+      "Häufigkeit",
+      "15 direkte Züge am Tag"
+     ],
+     [
+      "Abfahrt",
+      "Casa-Voyageurs, an der Tramlinie T1"
+     ],
+     [
+      "Ankunft",
+      "Bahnhof Marrakesch in Gueliz"
+     ],
+     [
+      "Buchbar",
+      "Bis zu 3 Monate vorher"
+     ],
+     [
+      "Preis 2. Klasse",
+      "Begrenzte Yalla-Angebote ab etwa 49 DH (gesehen im Dezember 2026)"
+     ],
+     [
+      "Mit dem Bus",
+      "CTM, etwa 2 Std. 45 Min. bis 4 Std. 10 Min., ab etwa 130 DH (gesehen im Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Buche ab Casa-Voyageurs, nicht ab Casa-Port. Casa-Port ist vor allem für die Pendelzüge nach Rabat und Kenitra da.",
+     "Du landest am Flughafen Mohammed V? Die Flughafenzüge enden jetzt in Casa-Voyageurs, dort steigst du nach Marrakesch um. Im Dezemberfahrplan fährt der letzte Zug vor 22 Uhr.",
+     "CTM-Busse starten an der Station FAR im Zentrum und halten danach in Maarif. Wenn du dort etwa eine halbe Stunde später einsteigst, ist die Fahrt kürzer.",
+     "Willst du weiter nach Agadir oder Essaouira, frage nach einem gemeinsamen Ticket für Zug und Supratours. Die Busse fahren neben dem Bahnhof Marrakesch ab.",
+     "Ein Al Atlas hat nur einen Wagen der 1. Klasse. Buche ihn für Freitage, Sonntage und Feiertage früh."
+    ],
+    "faq": [
+     {
+      "q": "Ist der Sitzplatz reserviert?",
+      "a": "Ja, im Al Atlas in beiden Klassen. Auf der ONCF-Seite kannst du Fenster oder Gang wählen."
+     },
+     {
+      "q": "Können Züge wegen der Bauarbeiten vor Marrakesch enden?",
+      "a": "Das gab es vom 21. bis 23. April 2026: Endstation war Sidi Brahim, den Rest fuhren Busse. Sieh am Vortag in der App ONCF Voyages nach."
+     },
+     {
+      "q": "Zug oder CTM-Bus?",
+      "a": "Der Zug ist meist schneller und steht nicht im Stau. Der Bus passt, wenn du in Maarif wohnst oder spät abends fährst. CTM kommt etwa 450 Meter vom Bahnhof Marrakesch entfernt an."
+     },
+     {
+      "q": "Wie komme ich vom Bahnhof zum Jemaa el-Fna?",
+      "a": "Mit dem Petit Taxi in 10 bis 15 Minuten, tagsüber etwa 20 bis 40 DH nach Taxameter. Zu Fuß sind es rund 30 Minuten über die Avenue Mohammed V."
+     },
+     {
+      "q": "Geht meine ausländische Karte?",
+      "a": "Die meisten sollten auf der ONCF-Seite gehen, einige werden abgelehnt. Dann kaufst du am Bahnhof. Das Ticket ist elektronisch, der Code auf dem Handy reicht."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "bus-marrakech-agadir": {
+  "mode": "bus",
+  "from": {
+   "en": "Marrakech",
+   "ar": "مراكش",
+   "fr": "Marrakech",
+   "es": "Marrakech",
+   "de": "Marrakesch"
+  },
+  "to": {
+   "en": "Agadir",
+   "ar": "أكادير",
+   "fr": "Agadir",
+   "es": "Agadir",
+   "de": "Agadir"
+  },
+  "links": [
+   {
+    "name": "Supratours",
+    "url": "https://www.supratours.ma/",
+    "note": {
+     "en": "Official Supratours bus tickets",
+     "ar": "تذاكر حافلات سوبراتور الرسمية",
+     "fr": "Billets officiels des autocars Supratours",
+     "es": "Billetes oficiales de autobús Supratours",
+     "de": "Offizielle Supratours-Bustickets"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   },
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official railway site, also sells Supratours buses",
+     "ar": "موقع السكك الحديدية الرسمي، ويبيع أيضا تذاكر سوبراتور",
+     "fr": "Site officiel du rail, vend aussi les cars Supratours",
+     "es": "Web oficial del tren, también vende Supratours",
+     "de": "Offizielle Bahnseite, verkauft auch Supratours-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Supratours times, 21 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-marrakech-a-agadir-suprat-d83-a3-21-12-2026"
+   },
+   {
+    "name": "CTM times, Marrakech to Agadir",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/marrakech/agadir"
+   },
+   {
+    "name": "CTM FAQ",
+    "url": "https://www.ctm.ma/aide-et-faq-ctm/"
+   },
+   {
+    "name": "CTM agencies",
+    "url": "https://www.ctm.ma/nos-agences-ctm/"
+   },
+   {
+    "name": "Seat61: train travel in Morocco",
+    "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+   },
+   {
+    "name": "La Tribune de Marrakech: Al Azzouzia bus station",
+    "url": "https://latribunedemarrakech.com/la-nouvelle-gare-routiere-dal-azzouzia-ouvrira-le-24-juillet-a-marrakech/"
+   },
+   {
+    "name": "Vivre a Marrakech: bus stations",
+    "url": "https://vivreamarrakech.fr/art-de-vivre/bus-marrakech"
+   },
+   {
+    "name": "Experience Agadir: Taghazout bus 32",
+    "url": "https://experienceagadir.com/taghazout-to-agadir/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Marrakech to Agadir bus: Supratours, CTM and stations",
+    "description": "The bus from Marrakech to Agadir takes 3 to 4 hours with Supratours or CTM, about 20 a day. Which station to use, luggage fees, prices and tips.",
+    "intro": [
+     "The bus from Marrakech to Agadir takes about 3 to 4 hours with CTM or Supratours. The December 2026 timetables show 12 Supratours and 9 CTM buses a day, all direct, so you rarely wait more than two hours in the daytime.",
+     "There is no railway to Agadir. Supratours belongs to the railway group and leaves from beside Marrakech train station. CTM has its own station about 450 metres away. Neither is at Bab Doukkala, whose bus station closed in July 2026."
+    ],
+    "facts": [
+     [
+      "Operators",
+      "Supratours and CTM"
+     ],
+     [
+      "Duration",
+      "Supratours 3 h 30 to 4 h; CTM 2 h 50 to 3 h 30"
+     ],
+     [
+      "Frequency",
+      "About 12 Supratours and 9 CTM a day"
+     ],
+     [
+      "Supratours departure",
+      "Avenue Hassan II, beside Marrakech station (confirm on your ticket)"
+     ],
+     [
+      "CTM departure",
+      "Boulevard Aboubaker Seddik, Gueliz (confirm on your ticket)"
+     ],
+     [
+      "Arrival",
+      "Agadir bus station area"
+     ],
+     [
+      "Supratours fare",
+      "About 90 to 110 DH (seen December 2026)"
+     ],
+     [
+      "CTM fare",
+      "From about 135 DH, Premium about 170 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "Read the departure point on your ticket. A 2026 order sends intercity coaches to the Al Azzouzia bus station, about 10.5 km from the railway station. We found no notice that Supratours or CTM have moved, but go by the ticket.",
+     "CTM takes two hold bags per person, up to 20 kg each, from 5 DH a bag. You hand them over at the bus, not earlier.",
+     "For Supratours, expect about 5 to 10 DH per large bag and keep the tag.",
+     "Coming by train from Casablanca? You can buy train and Supratours together on oncf-voyages.ma. Leave time for a late train.",
+     "In Agadir you arrive in town, not at the beach. Use a petit taxi. Check that your ticket says Agadir, not Inezgane, a separate town to the south."
+    ],
+    "faq": [
+     {
+      "q": "Supratours or CTM?",
+      "a": "Pick by departure time first. Supratours is easier after a train and usually a little cheaper. CTM is often quicker and offers a Premium bus."
+     },
+     {
+      "q": "Can I travel at night?",
+      "a": "Yes. CTM lists late evening and overnight buses. They reach Agadir between about 1 and 5 in the morning, so arrange a taxi or a late check-in."
+     },
+     {
+      "q": "Do I need to print the ticket?",
+      "a": "CTM says no. You can go to its agency on the day of travel with your e-ticket. Supratours also issues e-tickets."
+     },
+     {
+      "q": "Can I change or cancel?",
+      "a": "A CTM ticket can be changed up to 12 hours before travel, but it is not refunded. For Supratours, check the conditions shown when you pay."
+     },
+     {
+      "q": "How do I get to Taghazout?",
+      "a": "Go to Agadir first, then take local bus 32 (about 7.50 to 10 DH, 40 to 60 minutes) or a taxi. Taghazout is about 20 km north, so agree the taxi fare before you leave."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مراكش أكادير: سوبراتور وCTM والمحطات",
+    "description": "الحافلة من مراكش إلى أكادير تستغرق بين 3 و4 ساعات مع سوبراتور أو CTM، بحوالي 20 رحلة في اليوم. المحطة الصحيحة وثمن الأمتعة والتذاكر ونصائح.",
+    "intro": [
+     "تستغرق الحافلة من مراكش إلى أكادير بين 3 و4 ساعات تقريبا مع CTM أو سوبراتور. تعرض جداول دجنبر 2026 حوالي 12 رحلة لسوبراتور و9 رحلات لـCTM في اليوم، كلها مباشرة، ولذلك نادرا ما تنتظر أكثر من ساعتين في النهار.",
+     "لا توجد سكة حديدية إلى أكادير. سوبراتور تابعة لمجموعة السكك الحديدية وتنطلق من جوار محطة القطار بمراكش. أما CTM فلها محطتها الخاصة على بعد 450 مترا تقريبا. ولا تنطلق أي منهما من باب دكالة، فمحطتها الطرقية أغلقت في يوليوز 2026."
+    ],
+    "facts": [
+     [
+      "الشركات",
+      "سوبراتور وCTM"
+     ],
+     [
+      "المدة",
+      "سوبراتور من 3 ساعات ونصف إلى 4 ساعات، وCTM من ساعتين و50 دقيقة إلى 3 ساعات ونصف"
+     ],
+     [
+      "عدد الرحلات",
+      "حوالي 12 لسوبراتور و9 لـCTM في اليوم"
+     ],
+     [
+      "انطلاق سوبراتور",
+      "شارع الحسن الثاني، بجوار محطة القطار (تأكد من التذكرة)"
+     ],
+     [
+      "انطلاق CTM",
+      "شارع أبي بكر الصديق، جليز (تأكد من التذكرة)"
+     ],
+     [
+      "الوصول",
+      "منطقة المحطة الطرقية بأكادير"
+     ],
+     [
+      "ثمن سوبراتور",
+      "حوالي 90 إلى 110 دراهم (دجنبر 2026)"
+     ],
+     [
+      "ثمن CTM",
+      "من حوالي 135 درهما، وPremium حوالي 170 درهما (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "اقرأ مكان الانطلاق المكتوب على التذكرة. يلزم قرار صدر في 2026 الحافلات بين المدن باستعمال محطة العزوزية التي تبعد حوالي 10.5 كيلومترات عن محطة القطار. لم نجد إعلانا عن انتقال سوبراتور أو CTM إليها، لكن المرجع هو التذكرة.",
+     "تسمح CTM بحقيبتين لكل مسافر في الصندوق، إلى 20 كيلوغراما لكل واحدة، من 5 دراهم للحقيبة. تسلمها عند الحافلة وليس قبل ذلك.",
+     "مع سوبراتور توقع حوالي 5 إلى 10 دراهم لكل حقيبة كبيرة واحتفظ بالوصل.",
+     "إذا كنت قادما بالقطار من الدار البيضاء فيمكنك شراء القطار وسوبراتور معا على oncf-voyages.ma. اترك وقتا احتياطيا لتأخر القطار.",
+     "تصل الحافلة إلى داخل مدينة أكادير وليس إلى الشاطئ، فخذ طاكسي صغيرا. وتأكد أن التذكرة إلى أكادير وليس إلى إنزكان، وهي مدينة أخرى في الجنوب."
+    ],
+    "faq": [
+     {
+      "q": "سوبراتور أم CTM؟",
+      "a": "اختر أولا حسب وقت الانطلاق. سوبراتور أسهل بعد القطار وثمنها أقل قليلا في العادة. أما CTM فغالبا أسرع ولديها حافلة Premium."
+     },
+     {
+      "q": "هل توجد حافلات ليلية؟",
+      "a": "نعم. لدى CTM رحلات في آخر المساء وخلال الليل تصل إلى أكادير بين الواحدة والخامسة صباحا تقريبا، لذلك رتب الطاكسي أو الوصول المتأخر إلى الفندق."
+     },
+     {
+      "q": "هل يجب طبع التذكرة؟",
+      "a": "تقول CTM إن الطبع غير ضروري، ويمكنك التوجه إلى الوكالة يوم السفر بالتذكرة الإلكترونية. سوبراتور أيضا تصدر تذاكر إلكترونية."
+     },
+     {
+      "q": "هل يمكن التغيير أو الإلغاء؟",
+      "a": "يمكن تغيير تذكرة CTM إلى غاية 12 ساعة قبل السفر، لكن ثمنها لا يسترجع. بالنسبة لسوبراتور اقرأ الشروط المعروضة عند الأداء."
+     },
+     {
+      "q": "كيف أصل إلى تغازوت؟",
+      "a": "اذهب أولا إلى أكادير ثم خذ الحافلة المحلية رقم 32 (حوالي 7.50 إلى 10 دراهم، من 40 إلى 60 دقيقة) أو الطاكسي. تبعد تغازوت حوالي 20 كيلومترا شمالا، فاتفق على ثمن الطاكسي قبل الانطلاق."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Marrakech Agadir : Supratours, CTM, gares et prix",
+    "description": "Le bus de Marrakech à Agadir met 3 à 4 heures avec Supratours ou CTM, une vingtaine de départs par jour. Quelle gare choisir, bagages, prix et conseils.",
+    "intro": [
+     "Le bus de Marrakech à Agadir met environ 3 à 4 heures avec CTM ou Supratours. Les horaires de décembre 2026 affichent 12 départs Supratours et 9 départs CTM par jour, tous directs. En journée, vous attendez rarement plus de deux heures.",
+     "Aucune voie ferrée ne va à Agadir. Supratours, filiale du groupe ferroviaire, part à côté de la gare de Marrakech. CTM a sa propre gare à 450 mètres environ. Ni l'une ni l'autre ne part de Bab Doukkala, dont la gare routière a fermé en juillet 2026."
+    ],
+    "facts": [
+     [
+      "Compagnies",
+      "Supratours et CTM"
+     ],
+     [
+      "Durée",
+      "Supratours 3 h 30 à 4 h ; CTM 2 h 50 à 3 h 30"
+     ],
+     [
+      "Fréquence",
+      "Environ 12 Supratours et 9 CTM par jour"
+     ],
+     [
+      "Départ Supratours",
+      "Avenue Hassan II, à côté de la gare ONCF (à vérifier sur le billet)"
+     ],
+     [
+      "Départ CTM",
+      "Boulevard Aboubaker Seddik, Guéliz (à vérifier sur le billet)"
+     ],
+     [
+      "Arrivée",
+      "Secteur de la gare routière d'Agadir"
+     ],
+     [
+      "Prix Supratours",
+      "Environ 90 à 110 DH (vu en décembre 2026)"
+     ],
+     [
+      "Prix CTM",
+      "Dès 135 DH environ, Premium vers 170 DH (vu en décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "Lisez le lieu de départ sur votre billet. Un arrêté de 2026 impose aux autocars interurbains la gare routière d'Al Azzouzia, à 10,5 km environ de la gare ferroviaire. Nous n'avons trouvé aucune annonce de transfert pour Supratours ou CTM, mais fiez-vous au billet.",
+     "CTM accepte deux bagages en soute par personne, de 20 kg maximum chacun, dès 5 DH le bagage. Vous les remettez au pied du car, pas avant.",
+     "Chez Supratours, prévoyez 5 à 10 DH par gros bagage et gardez l'étiquette.",
+     "Vous arrivez en train de Casablanca ? Le site oncf-voyages.ma vend aussi Supratours. Gardez une marge en cas de retard.",
+     "À Agadir, vous arrivez en ville et non à la plage : prenez un petit taxi. Vérifiez que le billet indique Agadir, pas Inezgane, une autre ville plus au sud."
+    ],
+    "faq": [
+     {
+      "q": "Supratours ou CTM ?",
+      "a": "Choisissez d'abord selon l'heure. Supratours est plus pratique après un train et souvent un peu moins cher. CTM est souvent plus rapide et propose un car Premium."
+     },
+     {
+      "q": "Y a-t-il des bus de nuit ?",
+      "a": "Oui. CTM a des départs tard le soir et dans la nuit. Ils arrivent à Agadir entre 1 h et 5 h du matin environ : prévoyez le taxi ou une arrivée tardive à l'hôtel."
+     },
+     {
+      "q": "Faut-il imprimer le billet ?",
+      "a": "Pas chez CTM : vous pouvez vous présenter à l'agence le jour du voyage avec votre e-billet. Supratours émet aussi des billets électroniques."
+     },
+     {
+      "q": "Peut-on échanger ou annuler ?",
+      "a": "Un billet CTM se modifie jusqu'à 12 heures avant le voyage, mais n'est pas remboursé. Pour Supratours, lisez les conditions affichées au paiement."
+     },
+     {
+      "q": "Comment aller à Taghazout ?",
+      "a": "Allez d'abord à Agadir, puis prenez le bus local 32 (environ 7,50 à 10 DH, 40 à 60 minutes) ou un taxi. Taghazout est à une vingtaine de kilomètres au nord. Fixez le prix du taxi avant de partir."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Marrakech Agadir: Supratours, CTM y estaciones",
+    "description": "El autobús de Marrakech a Agadir tarda de 3 a 4 horas con Supratours o CTM, unas 20 salidas al día. Qué estación usar, equipaje, precios y consejos.",
+    "intro": [
+     "El autobús de Marrakech a Agadir tarda entre 3 y 4 horas con CTM o Supratours. Los horarios de diciembre de 2026 muestran 12 salidas de Supratours y 9 de CTM al día, todas directas. De día casi nunca esperas más de dos horas.",
+     "A Agadir no llega el tren. Supratours pertenece al grupo ferroviario y sale junto a la estación de tren de Marrakech. CTM tiene su propia estación a unos 450 metros. Ninguna sale de Bab Doukkala, cuya estación de autobuses cerró en julio de 2026."
+    ],
+    "facts": [
+     [
+      "Compañías",
+      "Supratours y CTM"
+     ],
+     [
+      "Duración",
+      "Supratours, de 3 h 30 a 4 h; CTM, de 2 h 50 a 3 h 30"
+     ],
+     [
+      "Frecuencia",
+      "Unas 12 de Supratours y 9 de CTM al día"
+     ],
+     [
+      "Salida de Supratours",
+      "Avenida Hassan II, junto a la estación de tren (confírmalo en el billete)"
+     ],
+     [
+      "Salida de CTM",
+      "Bulevar Aboubaker Seddik, Gueliz (confírmalo en el billete)"
+     ],
+     [
+      "Llegada",
+      "Zona de la estación de autobuses de Agadir"
+     ],
+     [
+      "Precio de Supratours",
+      "Entre unos 90 y 110 DH (visto en diciembre de 2026)"
+     ],
+     [
+      "Precio de CTM",
+      "Desde unos 135 DH; Premium, unos 170 DH (visto en diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "Lee el lugar de salida en tu billete. Una orden de 2026 obliga a los autobuses interurbanos a usar la estación de Al Azzouzia, a unos 10,5 km de la estación de tren. No hemos encontrado ningún aviso de traslado de Supratours o CTM, pero guíate por el billete.",
+     "CTM admite dos maletas en bodega por persona, de hasta 20 kg cada una, desde 5 DH por bulto. Las entregas al pie del autobús, no antes.",
+     "Con Supratours calcula entre 5 y 10 DH por maleta grande y guarda el resguardo.",
+     "¿Vienes en tren desde Casablanca? En oncf-voyages.ma puedes comprar también Supratours. Deja margen por si el tren se retrasa.",
+     "En Agadir llegas a la ciudad, no a la playa, así que toma un petit taxi. Comprueba que el billete dice Agadir y no Inezgane, otra ciudad más al sur."
+    ],
+    "faq": [
+     {
+      "q": "¿Supratours o CTM?",
+      "a": "Decide primero por la hora. Supratours es más cómodo después de un tren y suele costar algo menos. CTM suele ser más rápido y tiene un autobús Premium."
+     },
+     {
+      "q": "¿Hay autobuses nocturnos?",
+      "a": "Sí. CTM tiene salidas a última hora y de madrugada. Llegan a Agadir entre la 1 y las 5 de la mañana, más o menos, así que organiza el taxi o avisa al hotel."
+     },
+     {
+      "q": "¿Hay que imprimir el billete?",
+      "a": "CTM dice que no. Puedes presentarte en su agencia el día del viaje con el billete electrónico. Supratours también emite billetes electrónicos."
+     },
+     {
+      "q": "¿Puedo cambiar o cancelar?",
+      "a": "El billete de CTM se cambia hasta 12 horas antes del viaje, pero no se devuelve el dinero. Con Supratours, lee las condiciones al pagar."
+     },
+     {
+      "q": "¿Cómo llego a Taghazout?",
+      "a": "Ve primero a Agadir y sigue en el autobús local 32 (unos 7,50 a 10 DH, de 40 a 60 minutos) o en taxi. Taghazout está a unos 20 km al norte. Acuerda el precio del taxi antes de salir."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Marrakesch Agadir: Supratours, CTM und Stationen",
+    "description": "Der Bus von Marrakesch nach Agadir braucht mit Supratours oder CTM 3 bis 4 Stunden, rund 20 Fahrten am Tag. Station, Gepäck, Preise und Tipps.",
+    "intro": [
+     "Der Bus von Marrakesch nach Agadir braucht mit CTM oder Supratours etwa 3 bis 4 Stunden. Die Fahrpläne vom Dezember 2026 zeigen 12 Fahrten von Supratours und 9 von CTM am Tag, alle direkt. Tagsüber wartest du selten länger als zwei Stunden.",
+     "Eine Bahnstrecke nach Agadir gibt es nicht. Supratours gehört zur Bahngruppe und fährt neben dem Bahnhof Marrakesch ab. CTM hat eine eigene Station etwa 450 Meter weiter. Von Bab Doukkala fährt keine der beiden, der Busbahnhof dort ist seit Juli 2026 geschlossen."
+    ],
+    "facts": [
+     [
+      "Anbieter",
+      "Supratours und CTM"
+     ],
+     [
+      "Fahrzeit",
+      "Supratours 3 Std. 30 Min. bis 4 Std., CTM 2 Std. 50 Min. bis 3 Std. 30 Min."
+     ],
+     [
+      "Häufigkeit",
+      "Etwa 12-mal Supratours und 9-mal CTM am Tag"
+     ],
+     [
+      "Abfahrt Supratours",
+      "Avenue Hassan II, neben dem Bahnhof (auf dem Ticket prüfen)"
+     ],
+     [
+      "Abfahrt CTM",
+      "Boulevard Aboubaker Seddik, Gueliz (auf dem Ticket prüfen)"
+     ],
+     [
+      "Ankunft",
+      "Bereich des Busbahnhofs Agadir"
+     ],
+     [
+      "Preis Supratours",
+      "Etwa 90 bis 110 DH (gesehen im Dezember 2026)"
+     ],
+     [
+      "Preis CTM",
+      "Ab etwa 135 DH, Premium etwa 170 DH (gesehen im Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Lies den Abfahrtsort auf deinem Ticket. Eine Verordnung von 2026 schreibt Fernbussen den Busbahnhof Al Azzouzia vor, etwa 10,5 km vom Bahnhof entfernt. Einen Hinweis auf einen Umzug von Supratours oder CTM haben wir nicht gefunden, aber es gilt der Ort auf dem Ticket.",
+     "CTM nimmt pro Person zwei Koffer mit je bis zu 20 kg mit, ab 5 DH pro Stück. Du gibst sie direkt am Bus ab, nicht vorher.",
+     "Bei Supratours rechne mit 5 bis 10 DH pro großem Gepäckstück und behalte den Abschnitt.",
+     "Du kommst mit dem Zug aus Casablanca? Auf oncf-voyages.ma gibt es auch Supratours-Tickets. Plane Puffer für Verspätungen ein.",
+     "In Agadir kommst du in der Stadt an, nicht am Strand. Nimm ein Petit Taxi. Achte darauf, dass auf dem Ticket Agadir steht und nicht Inezgane, ein eigener Ort weiter südlich."
+    ],
+    "faq": [
+     {
+      "q": "Supratours oder CTM?",
+      "a": "Entscheide zuerst nach der Uhrzeit. Supratours passt besser nach einer Zugfahrt und ist meist etwas günstiger. CTM ist oft schneller und hat einen Premium-Bus."
+     },
+     {
+      "q": "Gibt es Nachtbusse?",
+      "a": "Ja. CTM fährt spät abends und nachts. Diese Busse sind etwa zwischen 1 und 5 Uhr in Agadir. Kläre vorher Taxi und späten Check-in."
+     },
+     {
+      "q": "Muss ich das Ticket ausdrucken?",
+      "a": "Bei CTM nicht. Du kannst am Reisetag mit dem E-Ticket zur Agentur kommen. Auch Supratours stellt E-Tickets aus."
+     },
+     {
+      "q": "Kann ich umbuchen oder stornieren?",
+      "a": "Ein CTM-Ticket kannst du bis 12 Stunden vor der Fahrt ändern, Geld zurück gibt es nicht. Bei Supratours lies die Bedingungen beim Bezahlen."
+     },
+     {
+      "q": "Wie komme ich nach Taghazout?",
+      "a": "Fahre erst nach Agadir und dann mit dem Stadtbus 32 (etwa 7,50 bis 10 DH, 40 bis 60 Minuten) oder dem Taxi weiter. Taghazout liegt etwa 20 km nördlich. Vereinbare den Taxipreis vor der Fahrt."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ },
+ "bus-marrakech-essaouira": {
+  "mode": "bus",
+  "from": {
+   "en": "Marrakech",
+   "ar": "مراكش",
+   "fr": "Marrakech",
+   "es": "Marrakech",
+   "de": "Marrakesch"
+  },
+  "to": {
+   "en": "Essaouira",
+   "ar": "الصويرة",
+   "fr": "Essaouira",
+   "es": "Esauira",
+   "de": "Essaouira"
+  },
+  "links": [
+   {
+    "name": "Supratours",
+    "url": "https://www.supratours.ma/",
+    "note": {
+     "en": "Official Supratours bus tickets",
+     "ar": "تذاكر حافلات سوبراتور الرسمية",
+     "fr": "Billets officiels des autocars Supratours",
+     "es": "Billetes oficiales de autobús Supratours",
+     "de": "Offizielle Supratours-Bustickets"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   },
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official railway site, also sells Supratours buses",
+     "ar": "موقع السكك الحديدية الرسمي، ويبيع أيضا تذاكر سوبراتور",
+     "fr": "Site officiel du rail, vend aussi les cars Supratours",
+     "es": "Web oficial del tren, también vende Supratours",
+     "de": "Offizielle Bahnseite, verkauft auch Supratours-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Supratours times, 21 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-marrakech-a-essaouira-supratours-d83-a56-21-12-2026"
+   },
+   {
+    "name": "CTM times, Marrakech to Essaouira",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/marrakech/essaouira"
+   },
+   {
+    "name": "CTM FAQ",
+    "url": "https://www.ctm.ma/aide-et-faq-ctm/"
+   },
+   {
+    "name": "CTM agencies",
+    "url": "https://www.ctm.ma/nos-agences-ctm/"
+   },
+   {
+    "name": "La Tribune de Marrakech: Al Azzouzia bus station",
+    "url": "https://latribunedemarrakech.com/la-nouvelle-gare-routiere-dal-azzouzia-ouvrira-le-24-juillet-a-marrakech/"
+   },
+   {
+    "name": "Espace Maroc: transport in Marrakech",
+    "url": "https://www.espace-maroc.com/guide/marrakech/les-transports-dans-la-ville/"
+   },
+   {
+    "name": "Passport and Stamps: Marrakech to Essaouira bus",
+    "url": "https://passportandstamps.com/bus-marrakech-essaouira/"
+   },
+   {
+    "name": "Wikivoyage: Essaouira",
+    "url": "https://en.wikivoyage.org/wiki/Essaouira"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Marrakech to Essaouira bus: times, stations and prices",
+    "description": "The bus from Marrakech to Essaouira takes about 3 hours. Supratours runs 7 to 8 a day, CTM one. Stations, luggage, prices and how to do a day trip.",
+    "intro": [
+     "The bus from Marrakech to Essaouira takes about 3 hours. Supratours is the main choice, with 7 to 8 direct buses a day in the December 2026 timetable. CTM has one bus, in the morning.",
+     "There is no train to Essaouira. Supratours leaves from beside Marrakech train station and stops close to the Essaouira medina walls. The old Bab Doukkala bus station in Marrakech closed in July 2026, so ignore guides that still send you there."
+    ],
+    "facts": [
+     [
+      "Operators",
+      "Supratours and CTM"
+     ],
+     [
+      "Duration",
+      "About 3 hours"
+     ],
+     [
+      "Frequency",
+      "Supratours 7 to 8 a day, CTM 1"
+     ],
+     [
+      "Supratours departure",
+      "Avenue Hassan II, beside Marrakech station (confirm on your ticket)"
+     ],
+     [
+      "CTM departure",
+      "Boulevard Aboubaker Seddik, Gueliz (confirm on your ticket)"
+     ],
+     [
+      "Supratours arrival",
+      "Beside the medina, near Bab Marrakech"
+     ],
+     [
+      "CTM arrival",
+      "Place 11 Janvier, Lot Azlif, about 15 minutes' walk from the medina"
+     ],
+     [
+      "Fare",
+      "Supratours about 100 to 140 DH, CTM from about 105 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "For a day trip, take an early Supratours bus out and book the return at the same time. CTM alone gives you about five and a half hours in Essaouira.",
+     "Friday and Sunday afternoon buses often sell out. Book those a few days ahead, and earlier for the Gnaoua festival in June.",
+     "With heavy bags, choose Supratours. Its stop is the closer one to the medina, where cars cannot drive you to the door.",
+     "Expect a small hold luggage fee: from 5 DH a bag at CTM (two bags, 20 kg each) and about 5 to 10 DH at Supratours.",
+     "Carrying a surfboard or kite gear? Ask the counter first, because staff can refuse large items on a full bus."
+    ],
+    "faq": [
+     {
+      "q": "Supratours or CTM to Essaouira?",
+      "a": "Supratours for most people: more departures and a better stop. CTM is fine if its morning time suits you. Compare fares, as CTM can be cheaper."
+     },
+     {
+      "q": "Is there a bus from Marrakech airport?",
+      "a": "We found no direct one. City bus 19 (about 30 DH) goes to Jemaa el-Fna first and only then passes the railway station, where Supratours leaves. A taxi is faster with bags."
+     },
+     {
+      "q": "Can I buy the ticket online?",
+      "a": "Yes, on the Supratours site, with ONCF, or on the CTM site. If a foreign card is refused, buy at the counter the day before."
+     },
+     {
+      "q": "Where do other bus companies leave from?",
+      "a": "From Al Azzouzia, the bus station opened on 24 July 2026 and about 12 km from Jemaa el-Fna. A 2026 order sends all intercity coaches there. We found no notice that Supratours or CTM have moved, so read the departure point on your ticket."
+     },
+     {
+      "q": "Can I go on from Essaouira to Agadir?",
+      "a": "Yes. CTM runs about 3 direct buses a day between the two towns and the trip takes 3 to 3 and a half hours. Check days and times before booking a hotel."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مراكش الصويرة: المدة والمحطات والثمن",
+    "description": "الحافلة من مراكش إلى الصويرة تستغرق حوالي 3 ساعات. سوبراتور لها 7 إلى 8 رحلات في اليوم وCTM رحلة واحدة. المحطات والأمتعة والأثمان ونصائح ليوم واحد.",
+    "intro": [
+     "تستغرق الحافلة من مراكش إلى الصويرة حوالي 3 ساعات. سوبراتور هي الخيار الرئيسي، ولها بين 7 و8 رحلات مباشرة في اليوم حسب جدول دجنبر 2026. أما CTM فلها رحلة واحدة في الصباح.",
+     "لا يوجد قطار إلى الصويرة. تنطلق سوبراتور من جوار محطة القطار بمراكش وتصل قرب أسوار المدينة القديمة بالصويرة. المحطة الطرقية القديمة بباب دكالة في مراكش أغلقت في يوليوز 2026، فلا تعتمد على الأدلة التي ما زالت ترسلك إليها."
+    ],
+    "facts": [
+     [
+      "الشركات",
+      "سوبراتور وCTM"
+     ],
+     [
+      "المدة",
+      "حوالي 3 ساعات"
+     ],
+     [
+      "عدد الرحلات",
+      "سوبراتور 7 إلى 8 في اليوم، وCTM رحلة واحدة"
+     ],
+     [
+      "انطلاق سوبراتور",
+      "شارع الحسن الثاني، بجوار محطة القطار (تأكد من التذكرة)"
+     ],
+     [
+      "انطلاق CTM",
+      "شارع أبي بكر الصديق، جليز (تأكد من التذكرة)"
+     ],
+     [
+      "وصول سوبراتور",
+      "بجانب المدينة القديمة، قرب باب مراكش"
+     ],
+     [
+      "وصول CTM",
+      "ساحة 11 يناير، تجزئة أزلف، حوالي 15 دقيقة مشيا من المدينة القديمة"
+     ],
+     [
+      "الثمن",
+      "سوبراتور حوالي 100 إلى 140 درهما، وCTM من حوالي 105 دراهم (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "إذا كانت زيارتك ليوم واحد فخذ حافلة سوبراتور مبكرة واحجز العودة في الوقت نفسه. مع CTM وحدها يبقى لك حوالي خمس ساعات ونصف في الصويرة.",
+     "حافلات بعد ظهر الجمعة والأحد تمتلئ كثيرا. احجزها قبل أيام، وقبل ذلك بكثير في فترة مهرجان كناوة في يونيو.",
+     "إذا كانت أمتعتك ثقيلة فاختر سوبراتور، لأن موقفها أقرب إلى المدينة القديمة التي لا تصل فيها السيارات إلى باب الفندق.",
+     "توقع رسما صغيرا على أمتعة الصندوق: من 5 دراهم للحقيبة مع CTM (حقيبتان، 20 كيلوغراما لكل واحدة) وحوالي 5 إلى 10 دراهم مع سوبراتور.",
+     "إذا كان معك لوح ركوب الأمواج (سورف) أو معدات الكايت سورف فاسأل الشباك أولا، لأن الموظفين قد يرفضون الأغراض الكبيرة عندما تكون الحافلة ممتلئة."
+    ],
+    "faq": [
+     {
+      "q": "سوبراتور أم CTM إلى الصويرة؟",
+      "a": "سوبراتور هي الأنسب لمعظم المسافرين لأن رحلاتها أكثر وموقفها أقرب. وCTM مناسبة إذا كان وقتها الصباحي يلائمك. قارن الأثمان، فقد تكون CTM أرخص."
+     },
+     {
+      "q": "هل توجد حافلة من مطار مراكش؟",
+      "a": "لم نجد خطا مباشرا. حافلة المدينة رقم 19 (حوالي 30 درهما) تمر أولا بجامع الفنا ثم تصل قرب محطة القطار حيث تنطلق سوبراتور. الطاكسي أسرع إذا كانت معك أمتعة."
+     },
+     {
+      "q": "هل يمكن شراء التذكرة عبر الإنترنت؟",
+      "a": "نعم، على موقع سوبراتور أو موقع ONCF أو موقع CTM. إذا رفضت بطاقتك الأجنبية فاشتر التذكرة من الشباك في اليوم السابق."
+     },
+     {
+      "q": "من أين تنطلق الشركات الأخرى؟",
+      "a": "من محطة العزوزية التي فتحت يوم 24 يوليوز 2026 وتبعد حوالي 12 كيلومترا عن جامع الفنا. يلزم قرار صدر في 2026 الحافلات بين المدن باستعمالها. لم نجد إعلانا عن انتقال سوبراتور أو CTM إليها، لذلك اقرأ مكان الانطلاق على التذكرة."
+     },
+     {
+      "q": "هل يمكن المواصلة من الصويرة إلى أكادير؟",
+      "a": "نعم. لدى CTM حوالي 3 حافلات مباشرة في اليوم بين المدينتين، وتستغرق الرحلة من 3 ساعات إلى 3 ساعات ونصف. تأكد من الأيام والمواقيت قبل حجز الفندق."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Marrakech Essaouira : durée, gares et prix",
+    "description": "Le bus de Marrakech à Essaouira met environ 3 heures. Supratours a 7 à 8 départs par jour, CTM un seul. Gares, bagages, prix et conseils pour la journée.",
+    "intro": [
+     "Le bus de Marrakech à Essaouira met environ 3 heures. Supratours est le choix principal, avec 7 à 8 cars directs par jour aux horaires de décembre 2026. CTM n'a qu'un départ, le matin.",
+     "Aucun train ne va à Essaouira. Supratours part à côté de la gare de Marrakech et s'arrête près des remparts de la médina d'Essaouira. L'ancienne gare routière de Bab Doukkala, à Marrakech, a fermé en juillet 2026 : ne suivez plus les guides qui vous y envoient."
+    ],
+    "facts": [
+     [
+      "Compagnies",
+      "Supratours et CTM"
+     ],
+     [
+      "Durée",
+      "Environ 3 heures"
+     ],
+     [
+      "Fréquence",
+      "Supratours 7 à 8 par jour, CTM 1"
+     ],
+     [
+      "Départ Supratours",
+      "Avenue Hassan II, à côté de la gare ONCF (à vérifier sur le billet)"
+     ],
+     [
+      "Départ CTM",
+      "Boulevard Aboubaker Seddik, Guéliz (à vérifier sur le billet)"
+     ],
+     [
+      "Arrivée Supratours",
+      "Au bord de la médina, près de Bab Marrakech"
+     ],
+     [
+      "Arrivée CTM",
+      "Place 11 Janvier, lot Azlif, à 15 minutes à pied environ de la médina"
+     ],
+     [
+      "Prix",
+      "Supratours environ 100 à 140 DH, CTM dès 105 DH environ (vu en décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "Pour une excursion d'un jour, prenez un Supratours tôt le matin et réservez le retour en même temps. Avec CTM seul, il vous reste environ cinq heures et demie sur place.",
+     "Les cars du vendredi et du dimanche après-midi sont souvent complets. Réservez quelques jours avant, et plus tôt pour le festival Gnaoua en juin.",
+     "Avec de gros bagages, préférez Supratours : son arrêt est le plus proche de la médina, où les voitures ne vont pas jusqu'à la porte.",
+     "Prévoyez un petit supplément en soute : dès 5 DH le bagage chez CTM (deux bagages de 20 kg) et environ 5 à 10 DH chez Supratours.",
+     "Vous voyagez avec une planche de surf ou un kite ? Demandez d'abord au guichet, car un grand objet peut être refusé si le car est plein."
+    ],
+    "faq": [
+     {
+      "q": "Supratours ou CTM pour Essaouira ?",
+      "a": "Supratours convient à la plupart des voyageurs : plus de départs et un meilleur arrêt. CTM va bien si son horaire du matin vous arrange. Comparez les prix : CTM peut être moins cher."
+     },
+     {
+      "q": "Y a-t-il un bus depuis l'aéroport de Marrakech ?",
+      "a": "Nous n'avons pas trouvé de ligne directe. Le bus 19 (environ 30 DH) passe d'abord par Jemaa el-Fna, puis près de la gare, d'où part Supratours. Avec des bagages, le taxi est plus rapide."
+     },
+     {
+      "q": "Peut-on acheter en ligne ?",
+      "a": "Oui, sur le site de Supratours, de l'ONCF ou de CTM. Si votre carte étrangère est refusée, achetez au guichet la veille."
+     },
+     {
+      "q": "D'où partent les autres compagnies ?",
+      "a": "D'Al Azzouzia, la gare routière ouverte le 24 juillet 2026, à 12 km environ de Jemaa el-Fna. Un arrêté de 2026 l'impose aux autocars interurbains. Nous n'avons trouvé aucune annonce de transfert pour Supratours ou CTM : lisez donc le lieu de départ sur le billet."
+     },
+     {
+      "q": "Peut-on continuer d'Essaouira à Agadir ?",
+      "a": "Oui. CTM a environ 3 cars directs par jour entre les deux villes, en 3 h à 3 h 30. Vérifiez jours et horaires avant de réserver un hôtel."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Marrakech Esauira: duración, estaciones y precio",
+    "description": "El autobús de Marrakech a Esauira tarda unas 3 horas. Supratours tiene 7 u 8 salidas al día y CTM una. Estaciones, equipaje, precios y excursión de un día.",
+    "intro": [
+     "El autobús de Marrakech a Esauira (Essaouira) tarda unas 3 horas. Supratours es la opción principal, con 7 u 8 autobuses directos al día en el horario de diciembre de 2026. CTM solo tiene uno, por la mañana.",
+     "No hay tren a Esauira. Supratours sale junto a la estación de tren de Marrakech y para cerca de las murallas de la medina de Esauira. La antigua estación de autobuses de Bab Doukkala, en Marrakech, cerró en julio de 2026, así que ignora las guías que aún la citan."
+    ],
+    "facts": [
+     [
+      "Compañías",
+      "Supratours y CTM"
+     ],
+     [
+      "Duración",
+      "Unas 3 horas"
+     ],
+     [
+      "Frecuencia",
+      "Supratours, 7 u 8 al día; CTM, 1"
+     ],
+     [
+      "Salida de Supratours",
+      "Avenida Hassan II, junto a la estación de tren (confírmalo en el billete)"
+     ],
+     [
+      "Salida de CTM",
+      "Bulevar Aboubaker Seddik, Gueliz (confírmalo en el billete)"
+     ],
+     [
+      "Llegada de Supratours",
+      "Al lado de la medina, cerca de Bab Marrakech"
+     ],
+     [
+      "Llegada de CTM",
+      "Place 11 Janvier, Lot Azlif, a unos 15 minutos a pie de la medina"
+     ],
+     [
+      "Precio",
+      "Supratours, entre unos 100 y 140 DH; CTM, desde unos 105 DH (visto en diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "Para ir y volver en el día, toma un Supratours temprano y reserva la vuelta a la vez. Solo con CTM tendrías unas cinco horas y media en Esauira.",
+     "Los autobuses del viernes y el domingo por la tarde se llenan a menudo. Reserva unos días antes, y con más tiempo si vas al festival Gnaoua de junio.",
+     "Con maletas pesadas elige Supratours. Su parada es la más cercana a la medina, donde los coches no llegan hasta la puerta.",
+     "Cuenta con un pequeño pago por la bodega: desde 5 DH por maleta en CTM (dos de 20 kg) y entre 5 y 10 DH en Supratours.",
+     "¿Llevas tabla de surf o equipo de kite? Pregunta antes en taquilla: pueden rechazar bultos grandes si el autobús va lleno."
+    ],
+    "faq": [
+     {
+      "q": "¿Supratours o CTM a Esauira?",
+      "a": "Supratours para casi todo el mundo: más salidas y mejor parada. CTM está bien si te encaja su horario de mañana. Compara precios, porque CTM puede salir más barato."
+     },
+     {
+      "q": "¿Hay autobús desde el aeropuerto de Marrakech?",
+      "a": "No hemos encontrado ninguno directo. El autobús urbano 19 (unos 30 DH) va primero a Jemaa el-Fna y después pasa cerca de la estación de tren, de donde sale Supratours. Con maletas, el taxi es más rápido."
+     },
+     {
+      "q": "¿Puedo comprar el billete por internet?",
+      "a": "Sí, en la web de Supratours, de ONCF o de CTM. Si rechazan tu tarjeta extranjera, compra en taquilla el día antes."
+     },
+     {
+      "q": "¿De dónde salen las demás compañías?",
+      "a": "De Al Azzouzia, la estación abierta el 24 de julio de 2026, a unos 12 km de Jemaa el-Fna. Una orden de 2026 obliga a los autobuses interurbanos a usarla. No hemos encontrado ningún aviso de traslado de Supratours o CTM, así que lee el lugar de salida en el billete."
+     },
+     {
+      "q": "¿Puedo seguir de Esauira a Agadir?",
+      "a": "Sí. CTM tiene unos 3 autobuses directos al día entre las dos ciudades y se tarda de 3 h a 3 h 30. Comprueba días y horas antes de reservar hotel."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Marrakesch Essaouira: Dauer, Stationen und Preise",
+    "description": "Der Bus von Marrakesch nach Essaouira braucht rund 3 Stunden. Supratours fährt 7- bis 8-mal am Tag, CTM einmal. Stationen, Gepäck, Preise, Tagesausflug.",
+    "intro": [
+     "Der Bus von Marrakesch nach Essaouira braucht rund 3 Stunden. Erste Wahl ist Supratours mit 7 bis 8 direkten Bussen am Tag im Fahrplan vom Dezember 2026. CTM fährt nur einmal, am Morgen.",
+     "Einen Zug nach Essaouira gibt es nicht. Supratours startet neben dem Bahnhof Marrakesch und hält nahe der Stadtmauer der Medina von Essaouira. Der alte Busbahnhof Bab Doukkala in Marrakesch ist seit Juli 2026 geschlossen. Reiseführer, die dich dorthin schicken, sind veraltet."
+    ],
+    "facts": [
+     [
+      "Anbieter",
+      "Supratours und CTM"
+     ],
+     [
+      "Fahrzeit",
+      "Rund 3 Stunden"
+     ],
+     [
+      "Häufigkeit",
+      "Supratours 7- bis 8-mal am Tag, CTM 1-mal"
+     ],
+     [
+      "Abfahrt Supratours",
+      "Avenue Hassan II, neben dem Bahnhof (auf dem Ticket prüfen)"
+     ],
+     [
+      "Abfahrt CTM",
+      "Boulevard Aboubaker Seddik, Gueliz (auf dem Ticket prüfen)"
+     ],
+     [
+      "Ankunft Supratours",
+      "Direkt an der Medina, nahe Bab Marrakech"
+     ],
+     [
+      "Ankunft CTM",
+      "Place 11 Janvier, Lot Azlif, etwa 15 Minuten zu Fuß zur Medina"
+     ],
+     [
+      "Preis",
+      "Supratours etwa 100 bis 140 DH, CTM ab etwa 105 DH (gesehen im Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Für einen Tagesausflug nimm früh einen Supratours-Bus und buche die Rückfahrt gleich mit. Nur mit CTM bleiben dir etwa fünfeinhalb Stunden in Essaouira.",
+     "Busse am Freitag- und Sonntagnachmittag sind oft voll. Buche sie ein paar Tage vorher, zum Gnaoua-Festival im Juni noch früher.",
+     "Mit schwerem Gepäck nimm Supratours. Die Haltestelle liegt näher an der Medina, und dort kommen Autos nicht bis vor die Tür.",
+     "Rechne mit einer kleinen Gepäckgebühr: ab 5 DH pro Koffer bei CTM (zwei Stück mit je 20 kg) und etwa 5 bis 10 DH bei Supratours.",
+     "Du hast ein Surfbrett oder Kitezeug dabei? Frage vorher am Schalter, denn sperrige Stücke können bei vollem Bus abgelehnt werden."
+    ],
+    "faq": [
+     {
+      "q": "Supratours oder CTM nach Essaouira?",
+      "a": "Für die meisten Supratours: mehr Abfahrten und die bessere Haltestelle. CTM passt, wenn dir die Abfahrt am Morgen passt. Vergleiche die Preise, CTM kann günstiger sein."
+     },
+     {
+      "q": "Gibt es einen Bus vom Flughafen Marrakesch?",
+      "a": "Einen direkten haben wir nicht gefunden. Der Stadtbus 19 (etwa 30 DH) fährt zuerst zum Jemaa el-Fna und erst danach am Bahnhof vorbei, wo Supratours abfährt. Mit Gepäck ist ein Taxi schneller."
+     },
+     {
+      "q": "Kann ich das Ticket online kaufen?",
+      "a": "Ja, bei Supratours, bei der ONCF oder bei CTM. Wird deine ausländische Karte abgelehnt, kaufe am Vortag am Schalter."
+     },
+     {
+      "q": "Wo fahren die anderen Busfirmen ab?",
+      "a": "In Al Azzouzia, dem Busbahnhof, der am 24. Juli 2026 eröffnet wurde. Er liegt etwa 12 km vom Jemaa el-Fna entfernt. Eine Verordnung von 2026 schreibt ihn Fernbussen vor. Einen Hinweis auf einen Umzug von Supratours oder CTM haben wir nicht gefunden. Lies deshalb den Abfahrtsort auf dem Ticket."
+     },
+     {
+      "q": "Kann ich von Essaouira weiter nach Agadir?",
+      "a": "Ja. CTM fährt etwa 3-mal am Tag direkt zwischen beiden Städten, die Fahrt dauert 3 bis 3,5 Stunden. Prüfe Tage und Zeiten, bevor du ein Hotel buchst."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-19"
+ }
+}

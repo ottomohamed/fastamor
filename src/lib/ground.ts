@@ -1,6 +1,7 @@
 // Trains and buses: city names in the traveller's language, checked facts for the main
 // routes of about thirty countries (ground-data.ts), and two links that open the exact route.
 // Any other route gets an honest general answer: never a guessed time or company.
+import { tripGuide } from './trip-guides';
 import { plain } from './ferries';
 import { longDate } from './ui-text';
 import { CITY_LIST, ROUTE_LIST } from './ground-data';
@@ -187,6 +188,7 @@ export function groundSearch(trip: GroundTrip, lang: string, today = new Date().
   return {
     message,
     links: [
+      ...(a && b ? tripGuide('land', a.names.en, b.names.en, route, l) : []),
       { name: `${impossible ? say.otherWays : say.all}: ${route}`, desc: 'Rome2Rio', url: `https://www.rome2rio.com/map/${slug(trip.from, a)}/${slug(trip.to, b)}`, icon: 'bus' },
       ...(impossible ? [] : [{ name: `${say.maps}: ${route}`, desc: say.mapsDesc, url: `https://www.google.com/maps/dir/?api=1&origin=${q(trip.from, a)}&destination=${q(trip.to, b)}&travelmode=transit&hl=${l}`, icon: 'map' }]),
     ],

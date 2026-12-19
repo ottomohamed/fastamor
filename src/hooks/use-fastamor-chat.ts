@@ -2,6 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import { money, longDate } from '@/lib/ui-text';
 import { trackSearch } from '@/lib/tracking';
 import { ferrySearch, plain } from '@/lib/ferries';
+import { tripGuide } from '@/lib/trip-guides';
 import { linkIntro } from '@/lib/link-intro';
 import { cityCode, knownCity } from '@/lib/cities';
 import { groundSearch, tripFromTag, landNotice, replyLang, askCities, complete } from '@/lib/ground';
@@ -101,7 +102,7 @@ export function useFastamorChat(service: string, lang: string) {
             setFlightResults([]);
             // No line on file: Rome2Rio knows many small crossings that Ferryhopper does not sell.
             const other = f.known ? [] : [{ name: "Rome2Rio", desc: f.route, url: `https://www.rome2rio.com/map/${encodeURIComponent(String(searchData.from).replace(/[,\s]+/g, "-"))}/${encodeURIComponent(String(searchData.to).replace(/[,\s]+/g, "-"))}`, icon: "map" }];
-            setDynamicLinks([...other, { name: "Ferryhopper", desc: f.route, url: f.url, icon: "ferry" }, ...(f.alt ? [{ name: "Ferryhopper", desc: f.alt.route, url: f.alt.url, icon: "ferry" }] : [])]);
+            setDynamicLinks([...other, { name: "Ferryhopper", desc: f.route, url: f.url, icon: "ferry" }, ...(f.alt ? [{ name: "Ferryhopper", desc: f.alt.route, url: f.alt.url, icon: "ferry" }] : []), ...(f.codes ? tripGuide("ferry", f.codes[0], f.codes[1], f.route, said) : [])]);
             if (f.dest) setTripDest(f.dest);
             setHasResults(true);
             trackSearch();

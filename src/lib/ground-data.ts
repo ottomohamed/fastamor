@@ -245,15 +245,15 @@ Lisbon-Faro|180 CP|195 FlixBus,Rede Expressos
 Lisbon-Madrid|645+ CP,Renfe|450 FlixBus,BlaBlaCar Bus
 Lisbon-Seville||390 FlixBus,Rede Expressos
 Porto-Vigo|0 CP|130 FlixBus,Autna|vigo
-Casablanca-Marrakech|160 ONCF|235 CTM
-Casablanca-Tangier|130 ONCF (Al Boraq)|310 CTM
+Casablanca-Marrakech|175 ONCF|235 CTM
+Casablanca-Tangier|135 ONCF (Al Boraq)|335 CTM
 Casablanca-Rabat|60 ONCF|75 CTM
 Casablanca-Fes|230 ONCF|255 CTM
 Rabat-Tangier|80 ONCF (Al Boraq)
 Rabat-Marrakech|245 ONCF|270 CTM
 Rabat-Fes|180 ONCF|180 CTM
 Fes-Marrakech|425 ONCF|610 CTM
-Tangier-Marrakech|315+ ONCF
+Tangier-Marrakech|340+ ONCF
 Tangier-Fes|255 ONCF|405 CTM
 Marrakech-Agadir|-|210 Supratours,CTM
 Marrakech-Essaouira|-|180 Supratours,CTM
