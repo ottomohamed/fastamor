@@ -113,6 +113,7 @@ async function tripKitHtml(slug, lang) {
 const FOOD = { en: 'World food', ar: 'مطابخ العالم', fr: 'Cuisines du monde', es: 'Cocinas del mundo', de: 'Küchen der Welt' };
 // Guides and destinations about one country lead to the dishes of that country.
 const CUISINE = [
+  [/ital|rome|venice|milan|naples|sicil|florence|vatican/, '/food/italy', { en: 'Italian food: dishes and recipes', ar: 'المطبخ الإيطالي: أكلات ووصفات', fr: 'Cuisine italienne : plats et recettes', es: 'Cocina italiana: platos y recetas', de: 'Italienische Küche: Gerichte und Rezepte' }],
   [/spain|spanish/, '/food/spain', { en: 'Spanish food: dishes and recipes', ar: 'المطبخ الإسباني: أكلات ووصفات', fr: 'Cuisine espagnole : plats et recettes', es: 'Cocina española: platos y recetas', de: 'Spanische Küche: Gerichte und Rezepte' }],
   [/morocc|marrakech|agadir|casablanca|rabat|tangier|fes$/, '/food/morocco', { en: 'Moroccan food: dishes and recipes', ar: 'المطبخ المغربي: أكلات ووصفات', fr: 'Cuisine marocaine : plats et recettes', es: 'Cocina marroquí: platos y recetas', de: 'Marokkanische Küche: Gerichte und Rezepte' }],
 ];

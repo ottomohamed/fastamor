@@ -11792,5 +11792,4613 @@
     "description": "Was Churros von Porras trennt, wie sie von Stadt zu Stadt heißen, wann Spanier sie essen, und ein Rezept mit Regeln für sicheres Frittieren."
    }
   }
+ },
+ "pizza-napoletana": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Missvain",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eataly_Las_Vegas_-_Feb_2019_-_Sarah_Stierch_12.jpg",
+   "alt": {
+    "en": "Pizza margherita with a charred, puffy rim, tomato, mozzarella and basil",
+    "ar": "بيتزا مارغريتا بحافة منتفخة ومحمصة مع الطماطم والموزاريلا والريحان",
+    "fr": "Pizza margherita au bord gonflé et tacheté, avec tomate, mozzarella et basilic",
+    "es": "Pizza margherita con el borde hinchado y tostado, tomate, mozzarella y albahaca",
+    "de": "Pizza Margherita mit aufgeblähtem, dunkel geflecktem Rand, Tomate, Mozzarella und Basilikum"
+   }
+  },
+  "sources": [
+   {
+    "name": "AVPN: international regulations 2024",
+    "url": "https://www.pizzanapoletana.org/public/pdf/Disciplinare-2024-ENG.pdf"
+   },
+   {
+    "name": "AVPN: regulations 2022, dough proportions",
+    "url": "https://www.pizzanapoletana.org/public/pdf/Disciplinare_AVPN_2022.pdf"
+   },
+   {
+    "name": "Il Fatto Alimentare: oven and baking time",
+    "url": "https://ilfattoalimentare.it/pizza-napoletana-disciplinare.html"
+   },
+   {
+    "name": "Sky TG24: UNESCO 2017 and ten facts",
+    "url": "https://tg24.sky.it/cronaca/approfondimenti/curiosita-pizza.html"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Neapolitan pizza is soft, not crisp. The middle is thin and a little wet, the rim is puffed up and spotted with black, and it bakes in about a minute in a very hot wood oven.",
+     "In 2017 UNESCO put the art of the Neapolitan pizza maker on its list of intangible heritage."
+    ],
+    "facts": [
+     [
+      "Dough",
+      "Wheat flour, water, salt, yeast. No oil and no sugar"
+     ],
+     [
+      "Oven",
+      "About 430 to 485 °C, for 60 to 90 seconds"
+     ],
+     [
+      "Size",
+      "35 cm at most"
+     ],
+     [
+      "The two classics",
+      "Margherita and marinara"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "What the rules say",
+      "p": [
+       "The association Verace Pizza Napoletana was founded in 1984 and publishes the rules that its members follow."
+      ],
+      "ul": [
+       "The dough is opened by hand, never with a rolling pin.",
+       "The rim, called cornicione, is raised and full of air.",
+       "The pizza must be soft enough to fold in four, like a wallet.",
+       "Dark spots on the rim are normal. A burnt base is not."
+      ]
+     },
+     {
+      "h": "Margherita or marinara",
+      "p": [
+       "Many pizzerias in Naples built their name on these two."
+      ],
+      "ul": [
+       "Margherita: tomato, mozzarella, basil, olive oil. People say it was named after Queen Margherita in 1889. Historians argue about the details.",
+       "Marinara: tomato, garlic, oregano, olive oil. No cheese, and no fish in spite of the name.",
+       "With bufala means buffalo mozzarella: more taste, and more water on the pizza."
+      ]
+     },
+     {
+      "h": "How pizza changes from city to city",
+      "p": [
+       "Outside Naples the word can mean something quite different."
+      ],
+      "ul": [
+       "Rome: thin and crisp, called scrocchiarella. Pizza al taglio is baked in trays and sold by weight.",
+       "Palermo: sfincione, thick and soft, with onion, tomato and breadcrumbs.",
+       "Naples, in the street: pizza a portafoglio, small and folded, and pizza fritta, which is fried."
+      ]
+     },
+     {
+      "h": "Ordering in Naples",
+      "p": [
+       "One pizza per person is the custom, eaten with knife and fork or folded by hand."
+      ],
+      "ul": [
+       "The busiest places take no bookings: give your name at the door and wait.",
+       "Without pork: margherita, marinara, or pizza with vegetables. Ask about prosciutto, salame and salsiccia.",
+       "In Italy pepperoni are sweet peppers. The spicy sausage is called salame piccante."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pizza margherita in a home oven",
+      "serves": 4,
+      "prep_min": 40,
+      "cook_min": 30,
+      "intro": "Four pizzas. The dough needs about 8 hours, most of it waiting.",
+      "ingredients": [
+       "600 g strong white bread flour or type 00 for pizza",
+       "370 ml cool water",
+       "16 g salt",
+       "1 g fresh yeast, or 1/3 g dried",
+       "400 g tinned peeled tomatoes, crushed by hand, with a pinch of salt",
+       "400 g mozzarella, cut up and drained for 2 hours",
+       "Basil",
+       "Olive oil"
+      ],
+      "steps": [
+       "Dissolve the yeast in the water, add most of the flour, then the salt and the rest of the flour. Knead for 10 to 15 minutes, until smooth.",
+       "Cover it and leave it at room temperature for 2 hours. Divide it into 4 balls.",
+       "Put the balls in a closed box and leave them for about 6 hours, until they have doubled.",
+       "Heat the oven to its maximum, 250 °C or more, with a steel plate or a heavy tray inside, for 45 minutes.",
+       "Press each ball out from the middle with your fingers and leave the rim alone. Do not use a rolling pin.",
+       "Spread on the tomato and bake for 4 minutes. Add the mozzarella and bake for 3 to 4 minutes more. Finish with basil and oil."
+      ],
+      "tip": "A home oven is far cooler than a pizza oven, so the pizza takes longer and comes out a little crisper."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Why is the middle wet?",
+      "a": "That is the style. If you like it crisp, ask for ben cotta, well done."
+     },
+     {
+      "q": "Is it vegetarian?",
+      "a": "Margherita is, but many Italian hard cheeses use animal rennet. Marinara has no animal products."
+     }
+    ],
+    "name": "Neapolitan pizza",
+    "title": "Neapolitan pizza: the rules, how to order, and a recipe",
+    "description": "What makes a pizza truly Neapolitan, margherita or marinara, how pizza changes from Naples to Rome, and a dough recipe for a home oven."
+   },
+   "ar": {
+    "intro": [
+     "البيتزا النابوليتانية طرية وليست مقرمشة. وسطها رقيق ورطب قليلا، وحافتها منتفخة وعليها بقع سوداء، وتخبز في نحو دقيقة في فرن حطب شديد الحرارة.",
+     "وفي سنة 2017 أدرجت اليونسكو فن صانع البيتزا النابوليتاني في قائمة التراث غير المادي."
+    ],
+    "facts": [
+     [
+      "العجين",
+      "دقيق قمح وماء وملح وخميرة. بلا زيت ولا سكر"
+     ],
+     [
+      "الفرن",
+      "نحو 430 إلى 485 درجة، من 60 إلى 90 ثانية"
+     ],
+     [
+      "الحجم",
+      "35 سنتيمترا على الأكثر"
+     ],
+     [
+      "النوعان الأصليان",
+      "المارغريتا والمارينارا"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "ماذا تقول القواعد",
+      "p": [
+       "تأسست جمعية «فيراتشي بيتزا نابوليتانا» سنة 1984، وتنشر القواعد التي يلتزم بها أعضاؤها."
+      ],
+      "ul": [
+       "يفتح العجين باليد، لا بالمرقاق أبدا.",
+       "الحافة، واسمها «كورنيتشوني»، مرتفعة ومليئة بالهواء.",
+       "يجب أن تكون البيتزا طرية تطوى على أربع مثل المحفظة.",
+       "البقع الداكنة على الحافة طبيعية. أما القاع المحترق فلا."
+      ]
+     },
+     {
+      "h": "مارغريتا أم مارينارا",
+      "p": [
+       "اشتهرت مطاعم كثيرة في نابولي بهذين النوعين."
+      ],
+      "ul": [
+       "المارغريتا: طماطم وموزاريلا وريحان وزيت زيتون. يقال إنها سميت على اسم الملكة مارغريتا سنة 1889، والمؤرخون يختلفون في التفاصيل.",
+       "المارينارا: طماطم وثوم وزعتر بري وزيت زيتون. بلا جبن، وبلا سمك رغم اسمها.",
+       "«بوفالا» تعني موزاريلا الجاموس: طعمها أقوى وماؤها أكثر."
+      ]
+     },
+     {
+      "h": "كيف تتغير من مدينة إلى أخرى",
+      "p": [
+       "خارج نابولي قد تعني الكلمة شيئا مختلفا تماما."
+      ],
+      "ul": [
+       "روما: رقيقة ومقرمشة. و«بيتزا آل تاليو» تخبز في صواني وتباع بالوزن.",
+       "باليرمو: «سفينتشوني»، سميكة وطرية، بالبصل والطماطم وفتات الخبز.",
+       "نابولي في الشارع: «بيتزا آ بورتافوليو» صغيرة ومطوية، و«بيتزا فريتا» المقلية."
+      ]
+     },
+     {
+      "h": "كيف تطلب في نابولي",
+      "p": [
+       "العادة أن يطلب كل شخص بيتزا كاملة، ويأكلها بالشوكة والسكين أو مطوية باليد."
+      ],
+      "ul": [
+       "أكثر الأماكن ازدحاما لا تقبل الحجز: أعط اسمك عند الباب وانتظر.",
+       "بلا لحم خنزير: المارغريتا والمارينارا وبيتزا الخضر. أما «بروشوتو» و«سلامي» و«سالسيتشا» فمن لحم الخنزير عادة.",
+       "كلمة «بيبيروني» في إيطاليا تعني الفلفل الحلو لا النقانق."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "بيتزا مارغريتا في فرن البيت",
+      "serves": 4,
+      "prep_min": 40,
+      "cook_min": 30,
+      "intro": "أربع حبات. يحتاج العجين إلى نحو 8 ساعات، معظمها انتظار.",
+      "ingredients": [
+       "600 غرام من دقيق الخبز القوي أو دقيق 00 للبيتزا",
+       "370 مل من الماء البارد قليلا",
+       "16 غراما من الملح",
+       "1 غرام من الخميرة الطازجة، أو ثلث غرام من الجافة",
+       "400 غرام من الطماطم المقشرة المعلبة، مهروسة باليد مع رشة ملح",
+       "400 غرام من الموزاريلا، مقطعة ومصفاة ساعتين",
+       "ريحان",
+       "زيت زيتون"
+      ],
+      "steps": [
+       "أذب الخميرة في الماء، وأضف معظم الدقيق، ثم الملح وباقي الدقيق. اعجن من 10 إلى 15 دقيقة حتى ينعم.",
+       "غطه واتركه بحرارة الغرفة ساعتين. قسمه إلى 4 كرات.",
+       "ضع الكرات في علبة مغلقة واتركها نحو 6 ساعات حتى يتضاعف حجمها.",
+       "سخن الفرن إلى أقصى حرارة، 250 درجة أو أكثر، وفيه صفيحة فولاذ أو صينية ثقيلة، 45 دقيقة.",
+       "افتح كل كرة من الوسط بأصابعك ولا تضغط الحافة. لا تستعمل المرقاق.",
+       "ضع الطماطم واخبزها 4 دقائق. أضف الموزاريلا واخبزها من 3 إلى 4 دقائق أخرى. أنهها بالريحان والزيت."
+      ],
+      "tip": "فرن البيت أبرد بكثير من فرن البيتزا، لذلك تحتاج إلى وقت أطول وتخرج أكثر قرمشة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "لماذا وسطها رطب؟",
+      "a": "هذا أسلوبها. إن أردتها أكثر نضجا فاطلبها «بين كوتا»."
+     },
+     {
+      "q": "هل هي نباتية؟",
+      "a": "المارغريتا بلا لحم، لكن أجبانا إيطالية صلبة كثيرة تصنع بمنفحة حيوانية. أما المارينارا فلا مكون حيوانيا فيها."
+     }
+    ],
+    "name": "البيتزا النابوليتانية",
+    "title": "البيتزا النابوليتانية: قواعدها وكيف تطلبها ووصفتها",
+    "description": "ما الذي يجعل البيتزا نابوليتانية حقا، والفرق بين المارغريتا والمارينارا، وكيف تتغير بين نابولي وروما، ووصفة عجين لفرن البيت."
+   },
+   "fr": {
+    "intro": [
+     "La pizza napolitaine est moelleuse, pas croustillante. Le centre est mince et un peu humide, le bord est gonflé et tacheté de noir, et elle cuit en une minute environ dans un four à bois très chaud.",
+     "En 2017, l'UNESCO a inscrit l'art du pizzaïolo napolitain au patrimoine immatériel."
+    ],
+    "facts": [
+     [
+      "Pâte",
+      "Farine de blé, eau, sel, levure. Ni huile ni sucre"
+     ],
+     [
+      "Four",
+      "Environ 430 à 485 °C, pendant 60 à 90 secondes"
+     ],
+     [
+      "Taille",
+      "35 cm au plus"
+     ],
+     [
+      "Les deux classiques",
+      "Margherita et marinara"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ce que disent les règles",
+      "p": [
+       "L'association Verace Pizza Napoletana, fondée en 1984, publie les règles que suivent ses membres."
+      ],
+      "ul": [
+       "La pâte s'ouvre à la main, jamais au rouleau.",
+       "Le bord, appelé cornicione, est relevé et plein d'air.",
+       "La pizza doit être assez souple pour se plier en quatre, comme un portefeuille.",
+       "Les taches sombres sur le bord sont normales. Un fond brûlé ne l'est pas."
+      ]
+     },
+     {
+      "h": "Margherita ou marinara",
+      "p": [
+       "Beaucoup de pizzerias de Naples ont bâti leur nom sur ces deux-là."
+      ],
+      "ul": [
+       "Margherita : tomate, mozzarella, basilic, huile d'olive. On raconte qu'elle doit son nom à la reine Marguerite, en 1889. Les historiens discutent les détails.",
+       "Marinara : tomate, ail, origan, huile d'olive. Pas de fromage, et pas de poisson malgré son nom.",
+       "Bufala veut dire mozzarella de bufflonne : plus de goût, et plus d'eau sur la pizza."
+      ]
+     },
+     {
+      "h": "D'une ville à l'autre",
+      "p": [
+       "Hors de Naples, le mot peut désigner tout autre chose."
+      ],
+      "ul": [
+       "Rome : mince et croustillante, dite scrocchiarella. La pizza al taglio cuit en plaque et se vend au poids.",
+       "Palerme : le sfincione, épais et moelleux, avec oignon, tomate et chapelure.",
+       "Naples, dans la rue : la pizza a portafoglio, petite et pliée, et la pizza fritta, frite."
+      ]
+     },
+     {
+      "h": "Commander à Naples",
+      "p": [
+       "L'usage est d'en prendre une par personne, au couteau et à la fourchette ou pliée à la main."
+      ],
+      "ul": [
+       "Les adresses les plus courues ne réservent pas : donnez votre nom à la porte et attendez.",
+       "Sans porc : margherita, marinara ou pizza aux légumes. Méfiez-vous de prosciutto, salame et salsiccia.",
+       "En Italie, les peperoni sont des poivrons. Le saucisson piquant se dit salame piccante."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pizza margherita au four de la maison",
+      "serves": 4,
+      "prep_min": 40,
+      "cook_min": 30,
+      "intro": "Quatre pizzas. La pâte demande environ 8 heures, surtout d'attente.",
+      "ingredients": [
+       "600 g de farine à pain ou de farine 00 pour pizza",
+       "370 ml d'eau fraîche",
+       "16 g de sel",
+       "1 g de levure fraîche, ou 1/3 g de levure sèche",
+       "400 g de tomates pelées en boîte, écrasées à la main, avec une pincée de sel",
+       "400 g de mozzarella, coupée et égouttée 2 heures",
+       "Basilic",
+       "Huile d'olive"
+      ],
+      "steps": [
+       "Délayez la levure dans l'eau, ajoutez presque toute la farine, puis le sel et le reste. Pétrissez 10 à 15 minutes, jusqu'à obtenir une pâte lisse.",
+       "Couvrez et laissez 2 heures à température ambiante. Divisez en 4 boules.",
+       "Placez les boules dans une boîte fermée environ 6 heures, jusqu'à ce qu'elles doublent.",
+       "Chauffez le four au maximum, 250 °C ou plus, avec une plaque en acier ou une plaque épaisse, 45 minutes.",
+       "Étalez chaque boule du bout des doigts en partant du centre, sans toucher le bord. Pas de rouleau.",
+       "Étalez la tomate et cuisez 4 minutes. Ajoutez la mozzarella et cuisez encore 3 à 4 minutes. Finissez avec basilic et huile."
+      ],
+      "tip": "Le four de la maison est bien moins chaud qu'un four à pizza : la cuisson est plus longue et la pâte un peu plus croustillante."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Pourquoi le centre est-il humide ?",
+      "a": "C'est le style. Si vous la voulez plus cuite, demandez-la ben cotta."
+     },
+     {
+      "q": "Est-elle végétarienne ?",
+      "a": "La margherita est sans viande, mais beaucoup de fromages italiens à pâte dure utilisent de la présure animale. La marinara n'a aucun produit animal."
+     }
+    ],
+    "name": "Pizza napolitaine",
+    "title": "Pizza napolitaine : règles, commande et recette",
+    "description": "Ce qui fait une vraie pizza napolitaine, margherita ou marinara, ce qui change de Naples à Rome, et une recette de pâte pour four de maison."
+   },
+   "es": {
+    "intro": [
+     "La pizza napolitana es blanda, no crujiente. El centro es fino y algo húmedo, el borde está hinchado y con manchas negras, y se hace en un minuto más o menos en un horno de leña muy caliente.",
+     "En 2017 la UNESCO incluyó el arte del pizzero napolitano en su lista de patrimonio inmaterial."
+    ],
+    "facts": [
+     [
+      "Masa",
+      "Harina de trigo, agua, sal y levadura. Sin aceite ni azúcar"
+     ],
+     [
+      "Horno",
+      "De 430 a 485 °C, de 60 a 90 segundos"
+     ],
+     [
+      "Tamaño",
+      "35 cm como máximo"
+     ],
+     [
+      "Las dos clásicas",
+      "Margherita y marinara"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qué dicen las reglas",
+      "p": [
+       "La asociación Verace Pizza Napoletana nació en 1984 y publica las reglas que siguen sus miembros."
+      ],
+      "ul": [
+       "La masa se abre a mano, nunca con rodillo.",
+       "El borde, llamado cornicione, sube y se llena de aire.",
+       "Tiene que ser tan flexible que se pueda doblar en cuatro, como una cartera.",
+       "Las manchas oscuras del borde son normales. Una base quemada, no."
+      ]
+     },
+     {
+      "h": "Margherita o marinara",
+      "p": [
+       "Muchas pizzerías de Nápoles se hicieron famosas con estas dos."
+      ],
+      "ul": [
+       "Margherita: tomate, mozzarella, albahaca y aceite de oliva. Se cuenta que lleva el nombre de la reina Margarita, en 1889. Los historiadores discuten los detalles.",
+       "Marinara: tomate, ajo, orégano y aceite de oliva. Sin queso, y sin pescado pese al nombre.",
+       "Bufala quiere decir mozzarella de búfala: más sabor y más agua en la pizza."
+      ]
+     },
+     {
+      "h": "Cómo cambia de una ciudad a otra",
+      "p": [
+       "Fuera de Nápoles la palabra puede ser otra cosa."
+      ],
+      "ul": [
+       "Roma: fina y crujiente, llamada scrocchiarella. La pizza al taglio se hace en bandeja y se vende al peso.",
+       "Palermo: el sfincione, grueso y blando, con cebolla, tomate y pan rallado.",
+       "Nápoles, en la calle: pizza a portafoglio, pequeña y doblada, y pizza fritta, que va frita."
+      ]
+     },
+     {
+      "h": "Cómo pedir en Nápoles",
+      "p": [
+       "Lo normal es una pizza por persona, con cuchillo y tenedor o doblada con la mano."
+      ],
+      "ul": [
+       "Los sitios con más cola no reservan: da tu nombre en la puerta y espera.",
+       "Sin cerdo: margherita, marinara o de verduras. Ojo con prosciutto, salame y salsiccia.",
+       "En Italia, peperoni son pimientos. El embutido picante se llama salame piccante."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pizza margherita en horno de casa",
+      "serves": 4,
+      "prep_min": 40,
+      "cook_min": 30,
+      "intro": "Cuatro pizzas. La masa necesita unas 8 horas, casi todas de espera.",
+      "ingredients": [
+       "600 g de harina de fuerza o harina 00 para pizza",
+       "370 ml de agua fresca",
+       "16 g de sal",
+       "1 g de levadura fresca, o 1/3 g de seca",
+       "400 g de tomate pelado en conserva, aplastado a mano, con una pizca de sal",
+       "400 g de mozzarella, troceada y escurrida 2 horas",
+       "Albahaca",
+       "Aceite de oliva"
+      ],
+      "steps": [
+       "Disuelve la levadura en el agua, añade casi toda la harina y luego la sal y el resto. Amasa de 10 a 15 minutos, hasta que quede lisa.",
+       "Tápala y déjala 2 horas a temperatura ambiente. Divídela en 4 bolas.",
+       "Pon las bolas en una caja cerrada unas 6 horas, hasta que doblen su tamaño.",
+       "Calienta el horno al máximo, 250 °C o más, con una plancha de acero o una bandeja gruesa dentro, 45 minutos.",
+       "Abre cada bola con los dedos desde el centro, sin aplastar el borde. No uses rodillo.",
+       "Extiende el tomate y hornea 4 minutos. Añade la mozzarella y hornea de 3 a 4 minutos más. Termina con albahaca y aceite."
+      ],
+      "tip": "El horno de casa calienta mucho menos que uno de pizza, así que tarda más y sale algo más crujiente."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Por qué el centro está húmedo?",
+      "a": "Es su estilo. Si la quieres más hecha, pídela ben cotta."
+     },
+     {
+      "q": "¿Es vegetariana?",
+      "a": "La margherita no lleva carne, pero muchos quesos duros italianos usan cuajo animal. La marinara no tiene nada animal."
+     }
+    ],
+    "name": "Pizza napolitana",
+    "title": "Pizza napolitana: las reglas, cómo pedirla y receta",
+    "description": "Qué hace napolitana a una pizza, margherita o marinara, cómo cambia de Nápoles a Roma y una receta de masa para el horno de casa."
+   },
+   "de": {
+    "intro": [
+     "Neapolitanische Pizza ist weich, nicht knusprig. Die Mitte ist dünn und etwas feucht, der Rand aufgebläht und schwarz gefleckt. Sie backt rund eine Minute in einem sehr heißen Holzofen.",
+     "2017 nahm die UNESCO die Kunst der neapolitanischen Pizzabäcker in die Liste des immateriellen Erbes auf."
+    ],
+    "facts": [
+     [
+      "Teig",
+      "Weizenmehl, Wasser, Salz, Hefe. Kein Öl, kein Zucker"
+     ],
+     [
+      "Ofen",
+      "Etwa 430 bis 485 °C, 60 bis 90 Sekunden"
+     ],
+     [
+      "Größe",
+      "Höchstens 35 cm"
+     ],
+     [
+      "Die zwei Klassiker",
+      "Margherita und Marinara"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Was die Regeln sagen",
+      "p": [
+       "Der Verband Verace Pizza Napoletana wurde 1984 gegründet und veröffentlicht die Regeln, an die sich seine Mitglieder halten."
+      ],
+      "ul": [
+       "Der Teig wird von Hand geöffnet, nie mit dem Nudelholz.",
+       "Der Rand, Cornicione genannt, ist hoch und voller Luft.",
+       "Die Pizza muss sich zweimal falten lassen wie eine Brieftasche.",
+       "Dunkle Flecken am Rand sind normal. Ein verbrannter Boden nicht."
+      ]
+     },
+     {
+      "h": "Margherita oder Marinara",
+      "p": [
+       "Viele Pizzerien in Neapel sind mit diesen beiden bekannt geworden."
+      ],
+      "ul": [
+       "Margherita: Tomate, Mozzarella, Basilikum, Olivenöl. Es heißt, sie trage seit 1889 den Namen von Königin Margherita. Über die Einzelheiten streiten Historiker.",
+       "Marinara: Tomate, Knoblauch, Oregano, Olivenöl. Ohne Käse und trotz des Namens ohne Fisch.",
+       "Bufala heißt Büffelmozzarella: mehr Geschmack und mehr Wasser auf der Pizza."
+      ]
+     },
+     {
+      "h": "Wie sie sich von Stadt zu Stadt ändert",
+      "p": [
+       "Außerhalb Neapels kann das Wort etwas ganz anderes meinen."
+      ],
+      "ul": [
+       "Rom: dünn und knusprig, scrocchiarella genannt. Pizza al taglio backt im Blech und wird nach Gewicht verkauft.",
+       "Palermo: Sfincione, dick und weich, mit Zwiebel, Tomate und Semmelbröseln.",
+       "Neapel auf der Straße: Pizza a portafoglio, klein und gefaltet, und Pizza fritta, die frittiert ist."
+      ]
+     },
+     {
+      "h": "Bestellen in Neapel",
+      "p": [
+       "Üblich ist eine Pizza pro Person, mit Messer und Gabel oder von Hand gefaltet."
+      ],
+      "ul": [
+       "Die gefragtesten Lokale nehmen keine Reservierung an: Sag an der Tür deinen Namen und warte.",
+       "Ohne Schwein: Margherita, Marinara oder Gemüsepizza. Vorsicht bei Prosciutto, Salame und Salsiccia.",
+       "Peperoni sind in Italien Paprikaschoten. Scharfe Salami heißt salame piccante."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pizza Margherita im Haushaltsofen",
+      "serves": 4,
+      "prep_min": 40,
+      "cook_min": 30,
+      "intro": "Vier Pizzen. Der Teig braucht etwa 8 Stunden, das meiste davon Wartezeit.",
+      "ingredients": [
+       "600 g Weizenmehl Type 550 oder Pizzamehl Tipo 00",
+       "370 ml kühles Wasser",
+       "16 g Salz",
+       "1 g frische Hefe oder 1/3 g Trockenhefe",
+       "400 g geschälte Dosentomaten, von Hand zerdrückt, mit einer Prise Salz",
+       "400 g Mozzarella, zerteilt und 2 Stunden abgetropft",
+       "Basilikum",
+       "Olivenöl"
+      ],
+      "steps": [
+       "Die Hefe im Wasser auflösen, den größten Teil des Mehls zugeben, dann Salz und das restliche Mehl. 10 bis 15 Minuten glatt kneten.",
+       "Abdecken und 2 Stunden bei Raumtemperatur stehen lassen. In 4 Kugeln teilen.",
+       "Die Kugeln in einer geschlossenen Box etwa 6 Stunden gehen lassen, bis sie sich verdoppelt haben.",
+       "Den Ofen mit einem Pizzastahl oder schweren Blech 45 Minuten auf höchster Stufe, 250 °C oder mehr, vorheizen.",
+       "Jede Kugel mit den Fingern von der Mitte aus öffnen, den Rand nicht drücken. Kein Nudelholz.",
+       "Tomate darauf verteilen und 4 Minuten backen. Mozzarella zugeben und noch 3 bis 4 Minuten backen. Mit Basilikum und Öl fertigstellen."
+      ],
+      "tip": "Ein Haushaltsofen ist viel kühler als ein Pizzaofen. Deshalb dauert es länger, und die Pizza wird etwas knuspriger."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Warum ist die Mitte feucht?",
+      "a": "Das ist der Stil. Magst du sie kräftiger gebacken, bestell sie ben cotta."
+     },
+     {
+      "q": "Ist sie vegetarisch?",
+      "a": "Margherita hat kein Fleisch, aber viele italienische Hartkäse enthalten tierisches Lab. Marinara ist ganz ohne tierische Zutaten."
+     }
+    ],
+    "name": "Neapolitanische Pizza",
+    "title": "Neapolitanische Pizza: Regeln, Bestellen und Rezept",
+    "description": "Was eine Pizza wirklich neapolitanisch macht, Margherita oder Marinara, wie sie sich von Neapel bis Rom ändert, und ein Teigrezept für zu Hause."
+   }
+  }
+ },
+ "spaghetti-carbonara": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Andysun60",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Autentica_Carbonara.jpg",
+   "alt": {
+    "en": "Spaghetti alla carbonara with crisp pieces of guanciale",
+    "ar": "سباغيتي كاربونارا مع قطع لحم مقرمشة",
+    "fr": "Spaghetti alla carbonara avec des morceaux croustillants de guanciale",
+    "es": "Espaguetis a la carbonara con trozos crujientes de guanciale",
+    "de": "Spaghetti alla carbonara mit knusprigen Stücken Guanciale"
+   }
+  },
+  "sources": [
+   {
+    "name": "Gambero Rosso International: history, L. Cesari",
+    "url": "https://www.gamberorossointernational.com/?p=311317"
+   },
+   {
+    "name": "AGI: the recipes of 1952 and 1954",
+    "url": "https://www.agi.it/lifestyle/carbonara_day-5281495/news/2019-04-06/"
+   },
+   {
+    "name": "Focus: origin theories and recipe",
+    "url": "https://www.focus.it/cultura/storia/oggi-e-il-carbonara-day-siamo-sicuri-che-sia-un-piatto-made-in-italy-"
+   },
+   {
+    "name": "Dissapore: nine versions that made its history",
+    "url": "https://www.dissapore.com/cucina/carbonara-le-9-versioni-vere-che-hanno-fatto-la-storia/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Carbonara is pasta with egg, pecorino cheese, black pepper and guanciale, the cured cheek of the pig. The heat of the pasta turns the egg into a sauce. There is no cream in the Roman version.",
+     "It feels ancient, but nobody has found a recipe older than the 1950s."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pasta, guanciale, egg yolks, pecorino romano, black pepper"
+     ],
+     [
+      "Where",
+      "Rome"
+     ],
+     [
+      "Pasta",
+      "Spaghetti, rigatoni or mezze maniche"
+     ],
+     [
+      "Time",
+      "20 minutes"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Younger than it looks",
+      "p": [
+       "The food historian Luca Cesari has traced it on paper, and the story surprises many Italians."
+      ],
+      "ul": [
+       "The first printed recipe appeared in 1952, in a guide to restaurants in Chicago.",
+       "The first one in an Italian magazine came in 1954, with bacon, Gruyère and garlic.",
+       "Many writers link it to Rome in 1944, when American soldiers brought bacon and powdered egg. It is the most repeated theory, not a proven fact.",
+       "Guanciale and pecorino became the rule only later."
+      ]
+     },
+     {
+      "h": "The four pastas of Rome",
+      "p": [
+       "Learn one and you know them all, because they share the same ingredients."
+      ],
+      "ul": [
+       "Cacio e pepe: pecorino and pepper.",
+       "Gricia: cacio e pepe with guanciale.",
+       "Amatriciana: gricia with tomato.",
+       "Carbonara: gricia with egg."
+      ]
+     },
+     {
+      "h": "In a Roman trattoria",
+      "p": [
+       "The dish is simple, so the details show."
+      ],
+      "ul": [
+       "The sauce should be yellow and creamy, not white and not like scrambled egg.",
+       "Ask for it senza maiale and they will usually offer cacio e pepe instead, which has no meat.",
+       "The egg is only lightly cooked. Pregnant women, small children, old people and anyone with weak defences should choose another pasta, or ask for it well cooked."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Spaghetti alla carbonara",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Read it all first: the last step takes one minute.",
+      "ingredients": [
+       "320 g spaghetti",
+       "140 g guanciale, or pancetta",
+       "4 egg yolks and 1 whole egg, very fresh",
+       "70 g pecorino romano, finely grated",
+       "1 tsp freshly ground black pepper",
+       "Salt for the water"
+      ],
+      "steps": [
+       "Cut the guanciale into strips. Put it in a cold pan and let it melt over medium heat for 8 to 10 minutes, until crisp outside. Take the pan off the heat.",
+       "Beat the yolks, the egg, the pecorino and the pepper into a thick cream.",
+       "Boil the spaghetti in lightly salted water, 1 minute less than the packet says. Keep a cup of the water.",
+       "Put the pasta in the pan with the guanciale and toss it for 30 seconds off the heat, so that it cools a little.",
+       "Pour in the egg cream and 3 to 4 tablespoons of the warm water. Toss fast until it is glossy. Add water if it is dry.",
+       "Serve at once with more pecorino and pepper."
+      ],
+      "tip": "The pan must be off the heat when the egg goes in. If it is still too hot for your hand, wait 30 seconds."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I make it without pork?",
+      "a": "Yes: use beef bacon or smoked turkey with a spoonful of olive oil, or crisp courgette. It is not the classic one, but it works."
+     },
+     {
+      "q": "Can I use parmesan?",
+      "a": "Yes, or half and half. Pecorino is saltier and sharper."
+     }
+    ],
+    "name": "Carbonara",
+    "title": "Spaghetti carbonara: no cream, and how not to scramble it",
+    "description": "What goes into a Roman carbonara, why it is younger than you think, its three sister pastas in Rome, and a recipe with the trick for a smooth sauce."
+   },
+   "ar": {
+    "intro": [
+     "الكاربونارا معكرونة بالبيض وجبن البيكورينو والفلفل الأسود و«الغوانتشالي»، وهو خد الخنزير المملح. حرارة المعكرونة هي التي تحول البيض إلى صلصة. وليس في النسخة الرومانية كريمة.",
+     "تبدو وصفة قديمة جدا، لكن لم يجد أحد وصفة مكتوبة لها قبل خمسينيات القرن الماضي."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "معكرونة ولحم مملح وصفار بيض وبيكورينو رومانو وفلفل أسود"
+     ],
+     [
+      "موطنها",
+      "روما"
+     ],
+     [
+      "نوع المعكرونة",
+      "سباغيتي أو ريغاتوني أو ميتسي مانيكي"
+     ],
+     [
+      "المدة",
+      "20 دقيقة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أحدث مما تبدو",
+      "p": [
+       "تتبع المؤرخ لوكا تشيزاري أثرها المكتوب، والنتيجة تفاجئ كثيرا من الإيطاليين."
+      ],
+      "ul": [
+       "ظهرت أول وصفة مطبوعة سنة 1952 في دليل لمطاعم شيكاغو.",
+       "وظهرت أول وصفة في مجلة إيطالية سنة 1954، بالبانشيتا وجبن الغرويير والثوم.",
+       "يربطها كتاب كثيرون بروما سنة 1944، حين جلب الجنود الأمريكيون اللحم المدخن ومسحوق البيض. هذه أكثر الروايات انتشارا، لكنها غير مثبتة.",
+       "لم يصبح الغوانتشالي والبيكورينو قاعدة إلا لاحقا."
+      ]
+     },
+     {
+      "h": "معكرونات روما الأربع",
+      "p": [
+       "إذا تعلمت واحدة عرفتها كلها، لأن مكوناتها متشابهة."
+      ],
+      "ul": [
+       "«كاتشو إي بيبي»: بيكورينو وفلفل أسود.",
+       "«غريتشا»: كاتشو إي بيبي مع الغوانتشالي.",
+       "«أماتريتشانا»: غريتشا مع الطماطم.",
+       "الكاربونارا: غريتشا مع البيض."
+      ]
+     },
+     {
+      "h": "في مطعم روماني",
+      "p": [
+       "الطبق بسيط، لذلك تظهر التفاصيل."
+      ],
+      "ul": [
+       "يجب أن تكون الصلصة صفراء وكريمية، لا بيضاء ولا مثل البيض المخفوق المقلي.",
+       "إن كنت لا تأكل لحم الخنزير فاطلب «كاتشو إي بيبي»، فليس فيها لحم.",
+       "البيض فيها نصف ناضج. على الحوامل والأطفال الصغار وكبار السن وضعاف المناعة اختيار معكرونة أخرى أو طلبها ناضجة جيدا."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كاربونارا بلا لحم خنزير",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "اقرأ الوصفة كلها أولا، فالخطوة الأخيرة تستغرق دقيقة واحدة.",
+      "ingredients": [
+       "320 غراما من السباغيتي",
+       "140 غراما من لحم البقر المدخن أو الديك الرومي المدخن",
+       "ملعقة كبيرة من زيت الزيتون",
+       "صفار 4 بيضات وبيضة كاملة، طازجة جدا",
+       "70 غراما من البيكورينو رومانو، مبشورة ناعما",
+       "ملعقة صغيرة من الفلفل الأسود المطحون حديثا",
+       "ملح للماء"
+      ],
+      "steps": [
+       "قطع اللحم شرائح وحمره في الزيت على نار متوسطة من 5 إلى 8 دقائق حتى يقرمش. ارفع المقلاة عن النار.",
+       "اخفق الصفار والبيضة والبيكورينو والفلفل حتى تصير كريمة كثيفة.",
+       "اسلق السباغيتي في ماء قليل الملح، أقل بدقيقة مما تقوله العلبة. احتفظ بكوب من الماء.",
+       "ضع المعكرونة في المقلاة مع اللحم وقلبها 30 ثانية بعيدا عن النار لتبرد قليلا.",
+       "صب كريمة البيض و3 إلى 4 ملاعق كبيرة من الماء الدافئ. قلب بسرعة حتى تلمع. أضف ماء إن جفت.",
+       "قدمها فورا مع مزيد من البيكورينو والفلفل."
+      ],
+      "tip": "يجب أن تكون المقلاة بعيدة عن النار حين تضيف البيض. إن كانت ما زالت ساخنة جدا فانتظر 30 ثانية."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل أستعمل البارميزان؟",
+      "a": "نعم، أو نصفا بنصف. البيكورينو أملح وأقوى."
+     },
+     {
+      "q": "هل يمكن تحضيرها قبل الوقت؟",
+      "a": "لا. تفقد الصلصة نعومتها عند التسخين، فاطبخها وكلها فورا."
+     }
+    ],
+    "name": "الكاربونارا",
+    "title": "سباغيتي كاربونارا بلا كريمة: سر الصلصة الناعمة",
+    "description": "مكونات الكاربونارا الرومانية، ولماذا هي أحدث مما تظن، وأخواتها الثلاث في روما، ووصفة بلا لحم خنزير مع سر الصلصة الناعمة."
+   },
+   "fr": {
+    "intro": [
+     "La carbonara, ce sont des pâtes avec de l'œuf, du pecorino, du poivre noir et du guanciale, la joue de porc séchée. La chaleur des pâtes transforme l'œuf en sauce. La version romaine n'a pas de crème.",
+     "On la croit très ancienne, mais personne n'a trouvé de recette antérieure aux années 1950."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pâtes, guanciale, jaunes d'œufs, pecorino romano, poivre noir"
+     ],
+     [
+      "Où",
+      "Rome"
+     ],
+     [
+      "Pâtes",
+      "Spaghetti, rigatoni ou mezze maniche"
+     ],
+     [
+      "Temps",
+      "20 minutes"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Plus jeune qu'elle n'en a l'air",
+      "p": [
+       "L'historien Luca Cesari a suivi sa trace écrite, et l'histoire surprend beaucoup d'Italiens."
+      ],
+      "ul": [
+       "La première recette imprimée date de 1952, dans un guide des restaurants de Chicago.",
+       "La première dans une revue italienne paraît en 1954, avec pancetta, gruyère et ail.",
+       "Beaucoup d'auteurs la rattachent à Rome en 1944, quand les soldats américains apportaient bacon et œufs en poudre. C'est la thèse la plus répandue, pas un fait prouvé.",
+       "Guanciale et pecorino ne sont devenus la règle que plus tard."
+      ]
+     },
+     {
+      "h": "Les quatre pâtes de Rome",
+      "p": [
+       "Apprenez-en une et vous les connaissez toutes : elles partagent les mêmes ingrédients."
+      ],
+      "ul": [
+       "Cacio e pepe : pecorino et poivre.",
+       "Gricia : cacio e pepe avec du guanciale.",
+       "Amatriciana : gricia avec de la tomate.",
+       "Carbonara : gricia avec de l'œuf."
+      ]
+     },
+     {
+      "h": "Dans une trattoria romaine",
+      "p": [
+       "Le plat est simple, donc les détails se voient."
+      ],
+      "ul": [
+       "La sauce doit être jaune et crémeuse, ni blanche ni brouillée.",
+       "Demandez senza maiale : on vous proposera en général une cacio e pepe, sans viande.",
+       "L'œuf est à peine cuit. Femmes enceintes, jeunes enfants, personnes âgées ou immunodéprimées : choisissez d'autres pâtes ou demandez-la bien cuite."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Spaghetti alla carbonara",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Lisez tout d'abord : la dernière étape dure une minute.",
+      "ingredients": [
+       "320 g de spaghetti",
+       "140 g de guanciale, ou de pancetta",
+       "4 jaunes d'œufs et 1 œuf entier, très frais",
+       "70 g de pecorino romano, râpé fin",
+       "1 c. à café de poivre noir fraîchement moulu",
+       "Sel pour l'eau"
+      ],
+      "steps": [
+       "Coupez le guanciale en lanières. Mettez-le dans une poêle froide et laissez-le fondre à feu moyen 8 à 10 minutes, jusqu'à ce qu'il soit croustillant. Retirez du feu.",
+       "Battez les jaunes, l'œuf, le pecorino et le poivre en une crème épaisse.",
+       "Cuisez les spaghetti dans une eau peu salée, 1 minute de moins qu'indiqué. Gardez une tasse d'eau.",
+       "Mettez les pâtes dans la poêle avec le guanciale et remuez 30 secondes hors du feu, pour qu'elles tiédissent un peu.",
+       "Versez la crème d'œufs et 3 à 4 cuillères à soupe d'eau tiède. Remuez vite jusqu'à ce que ce soit brillant. Ajoutez de l'eau si c'est sec.",
+       "Servez aussitôt avec encore du pecorino et du poivre."
+      ],
+      "tip": "La poêle doit être hors du feu quand l'œuf arrive. Si elle est encore brûlante, attendez 30 secondes."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on la faire sans porc ?",
+      "a": "Oui : bacon de bœuf ou dinde fumée avec une cuillère d'huile d'olive, ou courgette croustillante. Ce n'est plus la classique, mais cela marche."
+     },
+     {
+      "q": "Peut-on prendre du parmesan ?",
+      "a": "Oui, ou moitié-moitié. Le pecorino est plus salé et plus fort."
+     }
+    ],
+    "name": "Carbonara",
+    "title": "Spaghetti carbonara : sans crème, et sans œufs brouillés",
+    "description": "Ce que contient la carbonara romaine, pourquoi elle est plus jeune qu'on ne croit, ses trois sœurs à Rome, et une recette à la sauce bien lisse."
+   },
+   "es": {
+    "intro": [
+     "La carbonara es pasta con huevo, queso pecorino, pimienta negra y guanciale, la carrillada curada del cerdo. El calor de la pasta convierte el huevo en salsa. La versión romana no lleva nata.",
+     "Parece antiquísima, pero nadie ha encontrado una receta anterior a los años cincuenta."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pasta, guanciale, yemas, pecorino romano y pimienta negra"
+     ],
+     [
+      "De dónde es",
+      "Roma"
+     ],
+     [
+      "Pasta",
+      "Espaguetis, rigatoni o mezze maniche"
+     ],
+     [
+      "Tiempo",
+      "20 minutos"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Más joven de lo que parece",
+      "p": [
+       "El historiador Luca Cesari ha seguido su rastro escrito y la historia sorprende a muchos italianos."
+      ],
+      "ul": [
+       "La primera receta impresa es de 1952, en una guía de restaurantes de Chicago.",
+       "La primera en una revista italiana salió en 1954, con panceta, gruyer y ajo.",
+       "Muchos autores la relacionan con la Roma de 1944, cuando los soldados americanos llevaban beicon y huevo en polvo. Es la teoría más repetida, no un hecho probado.",
+       "El guanciale y el pecorino se volvieron norma más tarde."
+      ]
+     },
+     {
+      "h": "Las cuatro pastas de Roma",
+      "p": [
+       "Si aprendes una, las sabes todas, porque comparten ingredientes."
+      ],
+      "ul": [
+       "Cacio e pepe: pecorino y pimienta.",
+       "Gricia: cacio e pepe con guanciale.",
+       "Amatriciana: gricia con tomate.",
+       "Carbonara: gricia con huevo."
+      ]
+     },
+     {
+      "h": "En una trattoria romana",
+      "p": [
+       "El plato es sencillo y por eso se notan los detalles."
+      ],
+      "ul": [
+       "La salsa debe ser amarilla y cremosa, ni blanca ni como un revuelto.",
+       "Pídela senza maiale y te ofrecerán normalmente cacio e pepe, que no lleva carne.",
+       "El huevo queda poco hecho. Embarazadas, niños pequeños, mayores y personas con defensas bajas deben elegir otra pasta o pedirla muy hecha."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Espaguetis a la carbonara",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Léela entera antes: el último paso dura un minuto.",
+      "ingredients": [
+       "320 g de espaguetis",
+       "140 g de guanciale, o panceta curada",
+       "4 yemas y 1 huevo entero, muy frescos",
+       "70 g de pecorino romano, rallado fino",
+       "1 cucharadita de pimienta negra recién molida",
+       "Sal para el agua"
+      ],
+      "steps": [
+       "Corta el guanciale en tiras. Ponlo en la sartén fría y deja que suelte la grasa a fuego medio de 8 a 10 minutos, hasta que esté crujiente. Aparta la sartén.",
+       "Bate las yemas, el huevo, el pecorino y la pimienta hasta tener una crema espesa.",
+       "Cuece los espaguetis en agua con poca sal, 1 minuto menos de lo que dice el paquete. Guarda una taza del agua.",
+       "Echa la pasta en la sartén con el guanciale y remueve 30 segundos fuera del fuego, para que se temple.",
+       "Añade la crema de huevo y 3 o 4 cucharadas del agua templada. Remueve deprisa hasta que brille. Pon más agua si queda seca.",
+       "Sirve enseguida con más pecorino y pimienta."
+      ],
+      "tip": "La sartén tiene que estar fuera del fuego cuando entra el huevo. Si sigue muy caliente, espera 30 segundos."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede hacer sin cerdo?",
+      "a": "Sí: con beicon de ternera o pavo ahumado y una cucharada de aceite, o con calabacín crujiente. No es la clásica, pero funciona."
+     },
+     {
+      "q": "¿Vale el parmesano?",
+      "a": "Sí, o mitad y mitad. El pecorino es más salado y fuerte."
+     }
+    ],
+    "name": "Carbonara",
+    "title": "Espaguetis carbonara: sin nata y sin que se cuaje",
+    "description": "Qué lleva la carbonara romana, por qué es más joven de lo que parece, sus tres hermanas de Roma y una receta con el truco de la salsa fina."
+   },
+   "de": {
+    "intro": [
+     "Carbonara ist Pasta mit Ei, Pecorino, schwarzem Pfeffer und Guanciale, der luftgetrockneten Schweinebacke. Die Hitze der Nudeln macht aus dem Ei eine Soße. In die römische Art gehört keine Sahne.",
+     "Sie wirkt uralt, aber niemand hat ein Rezept gefunden, das älter ist als die 1950er-Jahre."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Pasta, Guanciale, Eigelb, Pecorino Romano, schwarzer Pfeffer"
+     ],
+     [
+      "Wo",
+      "Rom"
+     ],
+     [
+      "Pasta",
+      "Spaghetti, Rigatoni oder Mezze Maniche"
+     ],
+     [
+      "Zeit",
+      "20 Minuten"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Jünger, als sie aussieht",
+      "p": [
+       "Der Historiker Luca Cesari hat ihre schriftliche Spur verfolgt, und die Geschichte überrascht viele Italiener."
+      ],
+      "ul": [
+       "Das erste gedruckte Rezept erschien 1952 in einem Restaurantführer für Chicago.",
+       "Das erste in einer italienischen Zeitschrift folgte 1954, mit Pancetta, Gruyère und Knoblauch.",
+       "Viele Autoren verbinden sie mit Rom im Jahr 1944, als amerikanische Soldaten Bacon und Eipulver mitbrachten. Das ist die bekannteste Theorie, aber nicht bewiesen.",
+       "Guanciale und Pecorino wurden erst später zur Regel."
+      ]
+     },
+     {
+      "h": "Die vier Pastagerichte Roms",
+      "p": [
+       "Kannst du eins, kannst du alle, denn sie teilen sich die Zutaten."
+      ],
+      "ul": [
+       "Cacio e pepe: Pecorino und Pfeffer.",
+       "Gricia: Cacio e pepe mit Guanciale.",
+       "Amatriciana: Gricia mit Tomate.",
+       "Carbonara: Gricia mit Ei."
+      ]
+     },
+     {
+      "h": "In einer römischen Trattoria",
+      "p": [
+       "Das Gericht ist einfach, deshalb fallen Fehler auf."
+      ],
+      "ul": [
+       "Die Soße soll gelb und cremig sein, nicht weiß und kein Rührei.",
+       "Frag nach senza maiale: Meist bietet man dir dann Cacio e pepe an, ganz ohne Fleisch.",
+       "Das Ei ist nur leicht gegart. Schwangere, kleine Kinder, ältere Menschen und Menschen mit schwacher Abwehr sollten andere Pasta wählen oder sie gut durchgegart bestellen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Spaghetti alla carbonara",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Lies erst alles: Der letzte Schritt dauert eine Minute.",
+      "ingredients": [
+       "320 g Spaghetti",
+       "140 g Guanciale oder Pancetta",
+       "4 Eigelb und 1 ganzes Ei, sehr frisch",
+       "70 g Pecorino Romano, fein gerieben",
+       "1 TL frisch gemahlener schwarzer Pfeffer",
+       "Salz für das Wasser"
+      ],
+      "steps": [
+       "Den Guanciale in Streifen schneiden, in die kalte Pfanne geben und bei mittlerer Hitze 8 bis 10 Minuten auslassen, bis er knusprig ist. Vom Herd nehmen.",
+       "Eigelb, Ei, Pecorino und Pfeffer zu einer dicken Creme verrühren.",
+       "Die Spaghetti in wenig gesalzenem Wasser 1 Minute kürzer kochen, als auf der Packung steht. Eine Tasse Wasser aufheben.",
+       "Die Pasta zum Guanciale geben und 30 Sekunden abseits vom Herd schwenken, damit sie etwas abkühlt.",
+       "Eicreme und 3 bis 4 EL warmes Nudelwasser zugeben. Schnell schwenken, bis alles glänzt. Bei Bedarf mehr Wasser nehmen.",
+       "Sofort mit mehr Pecorino und Pfeffer servieren."
+      ],
+      "tip": "Die Pfanne darf nicht auf dem Herd stehen, wenn das Ei dazukommt. Ist sie noch sehr heiß, warte 30 Sekunden."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Geht sie ohne Schwein?",
+      "a": "Ja: mit Rinderbacon oder geräucherter Pute und einem Löffel Olivenöl oder mit knuspriger Zucchini. Klassisch ist das nicht, aber es klappt."
+     },
+     {
+      "q": "Geht auch Parmesan?",
+      "a": "Ja, oder halb und halb. Pecorino ist salziger und kräftiger."
+     }
+    ],
+    "name": "Carbonara",
+    "title": "Spaghetti Carbonara ohne Sahne: so gerinnt nichts",
+    "description": "Was in eine römische Carbonara gehört, warum sie jünger ist als gedacht, ihre drei Schwestern in Rom und ein Rezept mit dem Trick für glatte Soße."
+   }
+  }
+ },
+ "lasagne-bolognese": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Sentimentalna",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B7%D0%B0%D1%9A%D0%B8_%D1%81%D0%BE_%D0%BC%D0%B5%D1%81%D0%BE.jpg",
+   "alt": {
+    "en": "Two portions of lasagne with layers of pasta, meat sauce and béchamel",
+    "ar": "قطعتان من اللازانيا بطبقات من العجين وصلصة اللحم والبشاميل",
+    "fr": "Deux parts de lasagnes aux couches de pâte, de sauce à la viande et de béchamel",
+    "es": "Dos porciones de lasaña con capas de pasta, salsa de carne y bechamel",
+    "de": "Zwei Stücke Lasagne mit Schichten aus Pasta, Fleischsoße und Béchamel"
+   }
+  },
+  "sources": [
+   {
+    "name": "Bologna Welcome: the registered recipe",
+    "url": "https://www.bolognawelcome.com/en/other/recipes-and-typical-products/lasagne-verdi-alla-bolognese"
+   },
+   {
+    "name": "Accademia Italiana della Cucina: ragù, updated 20 April 2023",
+    "url": "https://accademiaitalianadellacucina.it/sites/default/files/Rag%C3%B9%20alla%20bolognese%20-%20ricetta%20aggiornata%2020%20aprile%202023.pdf"
+   },
+   {
+    "name": "AGI: the updated ragù",
+    "url": "https://www.agi.it/cronaca/news/2023-04-20/vero_ragu_bolognese_ricetta_aggiornata_ingredienti-21053153/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "In Bologna, lasagne means thin layers of fresh egg pasta, often green with spinach, with ragù, béchamel and Parmigiano Reggiano between them. It has no ricotta and no mozzarella.",
+     "The city takes it seriously. The recipe was registered with the Bologna Chamber of Commerce in 2003, and the ragù, first registered in 1982, was updated in April 2023."
+    ],
+    "facts": [
+     [
+      "Pasta",
+      "Egg and spinach, rolled thin"
+     ],
+     [
+      "Filling",
+      "Ragù, béchamel, Parmigiano Reggiano"
+     ],
+     [
+      "Time",
+      "About 4 hours, most of it the ragù"
+     ],
+     [
+      "When",
+      "Sunday lunch and holidays"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "What goes into the ragù",
+      "p": [
+       "The Italian Academy of Cuisine published what it accepts and what it does not."
+      ],
+      "ul": [
+       "Yes: coarsely minced beef, fresh pancetta, onion, carrot, celery, wine, a little tomato, broth. Milk is optional.",
+       "Yes: part of the beef can be replaced by pork.",
+       "No: garlic, rosemary, parsley or other herbs.",
+       "No: smoked pancetta, or flour to thicken it.",
+       "It simmers for 2 to 3 hours. The colour is dark orange, not bright red."
+      ]
+     },
+     {
+      "h": "From Bologna to Naples",
+      "p": [
+       "The same word gives a different dish in the south."
+      ],
+      "ul": [
+       "Naples at Carnival: dried pasta with ricotta, mozzarella, small meatballs and often boiled egg.",
+       "Liguria: thin sheets with pesto, called mandilli de saea, silk handkerchiefs.",
+       "Spaghetti bolognese is not on the table in Bologna. There ragù goes with tagliatelle."
+      ]
+     },
+     {
+      "h": "Ordering it in Bologna",
+      "p": [
+       "Two small checks tell you a lot."
+      ],
+      "ul": [
+       "Look for lasagne verdi al forno. Green pasta is a good sign.",
+       "The slice should stand up, with many thin layers.",
+       "It nearly always contains pork, from the pancetta. For a meatless choice ask for tortelloni with ricotta, burro e salvia."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lasagne alla bolognese",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 210,
+      "intro": "You can make the ragù the day before.",
+      "ingredients": [
+       "600 g coarsely minced beef",
+       "200 g fresh pancetta, finely chopped",
+       "1 onion, 1 carrot and 1 celery stick, finely chopped",
+       "3 tbsp olive oil",
+       "1 glass of red or white wine",
+       "300 g tomato passata and 1 tbsp tomato paste",
+       "500 ml hot light broth",
+       "1 glass of whole milk, optional",
+       "1 litre of whole milk, 100 g butter and 100 g flour, for the béchamel",
+       "Nutmeg, salt and pepper",
+       "500 g fresh lasagne sheets, green if you find them",
+       "200 g Parmigiano Reggiano, grated"
+      ],
+      "steps": [
+       "Melt the pancetta in the oil. Add the vegetables and cook slowly for 10 minutes. Turn up the heat and brown the beef for 10 minutes.",
+       "Add the wine and let it evaporate. Add the tomato and a cup of broth, cover and simmer for 2 hours and a half. Add broth when it dries. Put in the milk halfway.",
+       "For the béchamel, melt the butter, stir in the flour for 1 minute, add the milk little by little and cook for 5 minutes, until it is like cream. Season with salt and nutmeg.",
+       "Boil the sheets for 1 minute, unless the packet says otherwise, and dry them on a cloth.",
+       "Butter a 30 by 20 cm dish. Make 5 or 6 thin layers: pasta, ragù, béchamel, Parmigiano. Finish with béchamel and cheese.",
+       "Bake at 180 °C for 30 to 35 minutes, until golden. Rest for 15 minutes before cutting."
+      ],
+      "tip": "Thin layers are the secret. If you see more meat than pasta, you have put in too much."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I make it without pork?",
+      "a": "Yes: leave out the pancetta and use 800 g of beef with 4 tablespoons of oil."
+     },
+     {
+      "q": "Can I freeze it?",
+      "a": "Yes, baked and cooled, in portions, for up to 3 months. Reheat it until it is steaming in the middle."
+     }
+    ],
+    "name": "Lasagne alla bolognese",
+    "title": "Lasagne alla bolognese: the real ragù, step by step",
+    "description": "How Bologna makes lasagne: green pasta, ragù, béchamel and Parmigiano. What the registered recipe allows, how Naples differs, and a recipe for eight."
+   },
+   "ar": {
+    "intro": [
+     "اللازانيا في بولونيا طبقات رقيقة من عجين البيض الطازج، وغالبا أخضر بالسبانخ، بينها الراغو والبشاميل وجبن البارميجانو ريجانو. لا ريكوتا فيها ولا موزاريلا.",
+     "والمدينة تأخذ الأمر بجد. سجلت الوصفة في غرفة تجارة بولونيا سنة 2003، أما وصفة الراغو المسجلة أول مرة سنة 1982 فحدثت في أبريل 2023."
+    ],
+    "facts": [
+     [
+      "العجين",
+      "بالبيض والسبانخ، رقيق"
+     ],
+     [
+      "الحشوة",
+      "راغو وبشاميل وبارميجانو ريجانو"
+     ],
+     [
+      "المدة",
+      "نحو 4 ساعات، معظمها للراغو"
+     ],
+     [
+      "وقتها",
+      "غداء الأحد والأعياد"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "ماذا يدخل في الراغو",
+      "p": [
+       "نشرت الأكاديمية الإيطالية للمطبخ ما تقبله وما لا تقبله."
+      ],
+      "ul": [
+       "نعم: لحم بقر مفروم خشن، وبانشيتا طازجة وهي من لحم الخنزير، وبصل وجزر وكرفس ونبيذ وقليل من الطماطم ومرق. والحليب اختياري.",
+       "نعم: يمكن استبدال جزء من لحم البقر بلحم الخنزير.",
+       "لا: الثوم وإكليل الجبل والبقدونس وسائر الأعشاب.",
+       "لا: البانشيتا المدخنة، ولا الدقيق لتكثيفه.",
+       "يطهى على نار هادئة من ساعتين إلى ثلاث. لونه برتقالي داكن لا أحمر فاقع."
+      ]
+     },
+     {
+      "h": "من بولونيا إلى نابولي",
+      "p": [
+       "الكلمة نفسها تعني طبقا آخر في الجنوب."
+      ],
+      "ul": [
+       "نابولي في الكرنفال: عجين مجفف مع ريكوتا وموزاريلا وكريات لحم صغيرة وبيض مسلوق غالبا.",
+       "ليغوريا: رقائق ناعمة مع البيستو، اسمها «مانديلي دي سايا» أي مناديل الحرير.",
+       "لا تجد «سباغيتي بولونيز» على مائدة بولونيا، فالراغو هناك يقدم مع التالياتيلي."
+      ]
+     },
+     {
+      "h": "كيف تطلبها في بولونيا",
+      "p": [
+       "علامتان صغيرتان تكفيان."
+      ],
+      "ul": [
+       "ابحث عن «لازانيي فيردي آل فورنو». العجين الأخضر علامة جيدة.",
+       "يجب أن تقف القطعة متماسكة وفيها طبقات رقيقة كثيرة.",
+       "فيها لحم خنزير دائما تقريبا بسبب البانشيتا. إن كنت لا تأكله فاطلب «تورتيلوني» بالريكوتا مع الزبدة والميرمية."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "لازانيا بلحم البقر",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 210,
+      "intro": "يمكنك تحضير الراغو قبل يوم.",
+      "ingredients": [
+       "800 غرام من لحم البقر المفروم خشنا",
+       "بصلة وجزرة وعود كرفس، مفرومة ناعما",
+       "4 ملاعق كبيرة من زيت الزيتون",
+       "300 غرام من عصير الطماطم المصفى وملعقة كبيرة من مركزها",
+       "700 مل من المرق الخفيف الساخن",
+       "كأس من الحليب الكامل، اختياري",
+       "لتر من الحليب الكامل و100 غرام من الزبدة و100 غرام من الدقيق، للبشاميل",
+       "جوزة الطيب وملح وفلفل",
+       "500 غرام من رقائق اللازانيا الطازجة، خضراء إن وجدت",
+       "200 غرام من البارميجانو ريجانو المبشور"
+      ],
+      "steps": [
+       "لين الخضر في الزيت على مهل 10 دقائق. ارفع النار وحمر اللحم 10 دقائق.",
+       "أضف كوبا من المرق واتركه يتبخر. أضف الطماطم وكوبا آخر من المرق، وغطه واتركه على نار هادئة ساعتين ونصفا. أضف المرق كلما جف، والحليب في منتصف الوقت.",
+       "للبشاميل: أذب الزبدة وحرك الدقيق فيها دقيقة، وأضف الحليب شيئا فشيئا، واطهها 5 دقائق حتى تصير مثل الكريمة. تبلها بالملح وجوزة الطيب.",
+       "اسلق الرقائق دقيقة واحدة، إلا إذا قالت العلبة غير ذلك، وجففها على قماش.",
+       "ادهن صينية 30 في 20 سنتيمترا بالزبدة. رتب 5 أو 6 طبقات رقيقة: عجين ثم راغو ثم بشاميل ثم بارميجانو. وانته بالبشاميل والجبن.",
+       "اخبزها على 180 درجة من 30 إلى 35 دقيقة حتى تصير ذهبية. اتركها 15 دقيقة قبل التقطيع."
+      ],
+      "tip": "السر في الطبقات الرقيقة. إن رأيت اللحم أكثر من العجين فقد أكثرت منه."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل أستطيع إضافة الموزاريلا؟",
+      "a": "نعم إن أحببت، لكنها تصير قريبة من لازانيا الجنوب لا من لازانيا بولونيا."
+     },
+     {
+      "q": "هل يمكن تجميدها؟",
+      "a": "نعم، بعد خبزها وتبريدها، قطعا، حتى 3 أشهر. سخنها حتى يتصاعد البخار من وسطها."
+     }
+    ],
+    "name": "اللازانيا البولونيزية",
+    "title": "اللازانيا البولونيزية: الراغو الأصلي خطوة بخطوة",
+    "description": "كيف تحضر بولونيا اللازانيا: عجين أخضر وراغو وبشاميل وبارميجانو. ماذا تسمح به الوصفة المسجلة، ووصفة لثمانية أشخاص بلحم البقر فقط."
+   },
+   "fr": {
+    "intro": [
+     "À Bologne, les lasagnes sont de fines couches de pâte fraîche aux œufs, souvent verte aux épinards, avec du ragù, de la béchamel et du Parmigiano Reggiano. Ni ricotta ni mozzarella.",
+     "La ville ne plaisante pas avec elles. La recette a été déposée à la Chambre de commerce de Bologne en 2003, et celle du ragù, déposée en 1982, a été mise à jour en avril 2023."
+    ],
+    "facts": [
+     [
+      "Pâte",
+      "Aux œufs et aux épinards, étalée fine"
+     ],
+     [
+      "Garniture",
+      "Ragù, béchamel, Parmigiano Reggiano"
+     ],
+     [
+      "Temps",
+      "Environ 4 heures, surtout pour le ragù"
+     ],
+     [
+      "Quand",
+      "Le dimanche midi et les jours de fête"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ce qui entre dans le ragù",
+      "p": [
+       "L'Académie italienne de la cuisine a publié ce qu'elle accepte et ce qu'elle refuse."
+      ],
+      "ul": [
+       "Oui : bœuf haché gros, pancetta fraîche, oignon, carotte, céleri, vin, un peu de tomate, bouillon. Le lait est facultatif.",
+       "Oui : une partie du bœuf peut être remplacée par du porc.",
+       "Non : ail, romarin, persil ou autres herbes.",
+       "Non : pancetta fumée, ni farine pour épaissir.",
+       "Il mijote 2 à 3 heures. Sa couleur est orange foncé, pas rouge vif."
+      ]
+     },
+     {
+      "h": "De Bologne à Naples",
+      "p": [
+       "Le même mot donne un autre plat dans le sud."
+      ],
+      "ul": [
+       "Naples au carnaval : pâtes sèches avec ricotta, mozzarella, petites boulettes et souvent œuf dur.",
+       "Ligurie : de fines feuilles au pesto, les mandilli de saea, mouchoirs de soie.",
+       "Les spaghettis bolognaise ne se mangent pas à Bologne. Là-bas, le ragù va avec les tagliatelles."
+      ]
+     },
+     {
+      "h": "Les commander à Bologne",
+      "p": [
+       "Deux petits contrôles en disent long."
+      ],
+      "ul": [
+       "Cherchez lasagne verdi al forno. La pâte verte est bon signe.",
+       "La part doit tenir debout, avec beaucoup de couches fines.",
+       "Elles contiennent presque toujours du porc, à cause de la pancetta. Sans viande, demandez des tortelloni à la ricotta, burro e salvia."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lasagnes à la bolognaise",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 210,
+      "intro": "Vous pouvez préparer le ragù la veille.",
+      "ingredients": [
+       "600 g de bœuf haché gros",
+       "200 g de pancetta fraîche, hachée fin",
+       "1 oignon, 1 carotte et 1 branche de céleri, hachés fin",
+       "3 c. à soupe d'huile d'olive",
+       "1 verre de vin rouge ou blanc",
+       "300 g de purée de tomates et 1 c. à soupe de concentré",
+       "500 ml de bouillon léger chaud",
+       "1 verre de lait entier, facultatif",
+       "1 litre de lait entier, 100 g de beurre et 100 g de farine, pour la béchamel",
+       "Muscade, sel et poivre",
+       "500 g de feuilles de lasagnes fraîches, vertes si possible",
+       "200 g de Parmigiano Reggiano râpé"
+      ],
+      "steps": [
+       "Faites fondre la pancetta dans l'huile. Ajoutez les légumes et cuisez doucement 10 minutes. Montez le feu et faites dorer le bœuf 10 minutes.",
+       "Versez le vin et laissez-le s'évaporer. Ajoutez la tomate et une tasse de bouillon, couvrez et laissez mijoter 2 h 30. Rajoutez du bouillon au besoin, et le lait à mi-cuisson.",
+       "Pour la béchamel, faites fondre le beurre, mélangez la farine 1 minute, versez le lait peu à peu et cuisez 5 minutes, jusqu'à ce qu'elle soit comme une crème. Salez, ajoutez la muscade.",
+       "Cuisez les feuilles 1 minute à l'eau, sauf avis contraire du paquet, et séchez-les sur un torchon.",
+       "Beurrez un plat de 30 x 20 cm. Montez 5 ou 6 couches fines : pâte, ragù, béchamel, parmesan. Finissez par béchamel et fromage.",
+       "Enfournez à 180 °C pendant 30 à 35 minutes, jusqu'à ce que le dessus soit doré. Laissez reposer 15 minutes avant de couper."
+      ],
+      "tip": "Le secret, ce sont des couches fines. Si vous voyez plus de viande que de pâte, vous en avez trop mis."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on les faire sans porc ?",
+      "a": "Oui : retirez la pancetta et prenez 800 g de bœuf avec 4 cuillères à soupe d'huile."
+     },
+     {
+      "q": "Peut-on les congeler ?",
+      "a": "Oui, cuites et refroidies, en parts, jusqu'à 3 mois. Réchauffez jusqu'à ce que le cœur fume."
+     }
+    ],
+    "name": "Lasagnes à la bolognaise",
+    "title": "Lasagnes à la bolognaise : le vrai ragù pas à pas",
+    "description": "Comment Bologne fait ses lasagnes : pâte verte, ragù, béchamel et parmesan. Ce que permet la recette déposée, la version de Naples, et une recette pour huit."
+   },
+   "es": {
+    "intro": [
+     "En Bolonia, la lasaña son capas finas de pasta fresca al huevo, muchas veces verde por las espinacas, con ragú, bechamel y Parmigiano Reggiano. No lleva ricota ni mozzarella.",
+     "La ciudad se lo toma en serio. La receta se registró en la Cámara de Comercio de Bolonia en 2003, y la del ragú, registrada en 1982, se actualizó en abril de 2023."
+    ],
+    "facts": [
+     [
+      "Pasta",
+      "Al huevo y con espinacas, estirada fina"
+     ],
+     [
+      "Relleno",
+      "Ragú, bechamel y Parmigiano Reggiano"
+     ],
+     [
+      "Tiempo",
+      "Unas 4 horas, casi todas para el ragú"
+     ],
+     [
+      "Cuándo",
+      "Domingos a mediodía y fiestas"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qué lleva el ragú",
+      "p": [
+       "La Academia Italiana de la Cocina publicó lo que acepta y lo que no."
+      ],
+      "ul": [
+       "Sí: ternera picada gruesa, panceta fresca, cebolla, zanahoria, apio, vino, un poco de tomate y caldo. La leche es opcional.",
+       "Sí: parte de la ternera se puede cambiar por cerdo.",
+       "No: ajo, romero, perejil ni otras hierbas.",
+       "No: panceta ahumada ni harina para espesar.",
+       "Cuece de 2 a 3 horas a fuego suave. El color es naranja oscuro, no rojo vivo."
+      ]
+     },
+     {
+      "h": "De Bolonia a Nápoles",
+      "p": [
+       "La misma palabra da otro plato en el sur."
+      ],
+      "ul": [
+       "Nápoles en carnaval: pasta seca con ricota, mozzarella, albondiguillas y a menudo huevo duro.",
+       "Liguria: láminas finas con pesto, los mandilli de saea, pañuelos de seda.",
+       "Los espaguetis a la boloñesa no se comen en Bolonia. Allí el ragú va con tallarines, las tagliatelle."
+      ]
+     },
+     {
+      "h": "Cómo pedirla en Bolonia",
+      "p": [
+       "Dos detalles dicen mucho."
+      ],
+      "ul": [
+       "Busca lasagne verdi al forno. La pasta verde es buena señal.",
+       "La porción debe mantenerse en pie, con muchas capas finas.",
+       "Lleva cerdo casi siempre, por la panceta. Sin carne, pide tortelloni de ricota, burro e salvia."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lasaña a la boloñesa",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 210,
+      "intro": "Puedes hacer el ragú el día antes.",
+      "ingredients": [
+       "600 g de ternera picada gruesa",
+       "200 g de panceta fresca, muy picada",
+       "1 cebolla, 1 zanahoria y 1 rama de apio, muy picadas",
+       "3 cucharadas de aceite de oliva",
+       "1 vaso de vino tinto o blanco",
+       "300 g de tomate triturado y 1 cucharada de concentrado",
+       "500 ml de caldo suave caliente",
+       "1 vaso de leche entera, opcional",
+       "1 litro de leche entera, 100 g de mantequilla y 100 g de harina, para la bechamel",
+       "Nuez moscada, sal y pimienta",
+       "500 g de láminas de lasaña fresca, verdes si las encuentras",
+       "200 g de Parmigiano Reggiano rallado"
+      ],
+      "steps": [
+       "Derrite la panceta en el aceite. Añade las verduras y cocina despacio 10 minutos. Sube el fuego y dora la carne 10 minutos.",
+       "Echa el vino y deja que se evapore. Añade el tomate y una taza de caldo, tapa y cuece a fuego suave 2 horas y media. Pon más caldo si se seca, y la leche a mitad de cocción.",
+       "Para la bechamel, derrite la mantequilla, remueve la harina 1 minuto, echa la leche poco a poco y cocina 5 minutos, hasta que quede como una crema. Sal y nuez moscada.",
+       "Cuece las láminas 1 minuto, salvo que el paquete diga otra cosa, y sécalas en un paño.",
+       "Unta de mantequilla una fuente de 30 x 20 cm. Monta 5 o 6 capas finas: pasta, ragú, bechamel y parmesano. Acaba con bechamel y queso.",
+       "Hornea a 180 °C de 30 a 35 minutos, hasta que se dore. Déjala reposar 15 minutos antes de cortar."
+      ],
+      "tip": "El secreto son las capas finas. Si ves más carne que pasta, te has pasado."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede hacer sin cerdo?",
+      "a": "Sí: quita la panceta y usa 800 g de ternera con 4 cucharadas de aceite."
+     },
+     {
+      "q": "¿Se puede congelar?",
+      "a": "Sí, horneada y fría, en porciones, hasta 3 meses. Caliéntala hasta que humee por dentro."
+     }
+    ],
+    "name": "Lasaña a la boloñesa",
+    "title": "Lasaña a la boloñesa: el ragú auténtico, paso a paso",
+    "description": "Cómo hace Bolonia la lasaña: pasta verde, ragú, bechamel y parmesano. Qué permite la receta registrada, la de Nápoles y una receta para ocho."
+   },
+   "de": {
+    "intro": [
+     "In Bologna besteht Lasagne aus dünnen Schichten frischer Eierpasta, oft grün von Spinat, mit Ragù, Béchamel und Parmigiano Reggiano. Ricotta und Mozzarella gehören nicht hinein.",
+     "Die Stadt nimmt das ernst. Das Rezept wurde 2003 bei der Handelskammer Bologna hinterlegt. Das Ragù, hinterlegt seit 1982, wurde im April 2023 aktualisiert."
+    ],
+    "facts": [
+     [
+      "Pasta",
+      "Mit Ei und Spinat, dünn ausgerollt"
+     ],
+     [
+      "Füllung",
+      "Ragù, Béchamel, Parmigiano Reggiano"
+     ],
+     [
+      "Zeit",
+      "Etwa 4 Stunden, das meiste für das Ragù"
+     ],
+     [
+      "Wann",
+      "Sonntagmittag und an Feiertagen"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Was ins Ragù gehört",
+      "p": [
+       "Die Italienische Akademie der Küche hat veröffentlicht, was sie zulässt und was nicht."
+      ],
+      "ul": [
+       "Ja: grob gehacktes Rind, frische Pancetta, Zwiebel, Karotte, Sellerie, Wein, etwas Tomate, Brühe. Milch nach Wunsch.",
+       "Ja: Ein Teil des Rinds darf durch Schwein ersetzt werden.",
+       "Nein: Knoblauch, Rosmarin, Petersilie oder andere Kräuter.",
+       "Nein: geräucherte Pancetta oder Mehl zum Binden.",
+       "Es köchelt 2 bis 3 Stunden. Die Farbe ist dunkles Orange, kein grelles Rot."
+      ]
+     },
+     {
+      "h": "Von Bologna nach Neapel",
+      "p": [
+       "Dasselbe Wort meint im Süden ein anderes Gericht."
+      ],
+      "ul": [
+       "Neapel zu Karneval: getrocknete Pasta mit Ricotta, Mozzarella, kleinen Fleischbällchen und oft gekochtem Ei.",
+       "Ligurien: hauchdünne Blätter mit Pesto, mandilli de saea, seidene Taschentücher.",
+       "Spaghetti Bolognese gibt es in Bologna nicht. Dort isst man Ragù mit Tagliatelle."
+      ]
+     },
+     {
+      "h": "Bestellen in Bologna",
+      "p": [
+       "Zwei kleine Zeichen verraten viel."
+      ],
+      "ul": [
+       "Such nach lasagne verdi al forno. Grüne Pasta ist ein gutes Zeichen.",
+       "Das Stück soll stehen bleiben und viele dünne Schichten haben.",
+       "Wegen der Pancetta ist fast immer Schwein drin. Ohne Fleisch bestellst du Tortelloni mit Ricotta, burro e salvia."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Lasagne alla bolognese",
+      "serves": 8,
+      "prep_min": 60,
+      "cook_min": 210,
+      "intro": "Das Ragù kannst du am Vortag kochen.",
+      "ingredients": [
+       "600 g grob gehacktes Rindfleisch",
+       "200 g frische Pancetta, fein gehackt",
+       "1 Zwiebel, 1 Karotte und 1 Stange Sellerie, fein gehackt",
+       "3 EL Olivenöl",
+       "1 Glas Rot- oder Weißwein",
+       "300 g passierte Tomaten und 1 EL Tomatenmark",
+       "500 ml heiße leichte Brühe",
+       "1 Glas Vollmilch, nach Wunsch",
+       "1 Liter Vollmilch, 100 g Butter und 100 g Mehl für die Béchamel",
+       "Muskat, Salz und Pfeffer",
+       "500 g frische Lasagneblätter, wenn möglich grün",
+       "200 g Parmigiano Reggiano, gerieben"
+      ],
+      "steps": [
+       "Die Pancetta im Öl auslassen. Das Gemüse zugeben und 10 Minuten langsam dünsten. Hitze erhöhen und das Rind 10 Minuten anbraten.",
+       "Den Wein zugießen und verdampfen lassen. Tomate und eine Tasse Brühe zugeben, zugedeckt zweieinhalb Stunden köcheln. Brühe nachgießen, wenn es trocken wird, nach der Hälfte die Milch zugeben.",
+       "Für die Béchamel die Butter schmelzen, das Mehl 1 Minute einrühren, die Milch nach und nach zugießen und 5 Minuten kochen, bis sie cremig ist. Mit Salz und Muskat würzen.",
+       "Die Blätter 1 Minute kochen, falls die Packung nichts anderes sagt, und auf einem Tuch trocknen.",
+       "Eine Form von 30 x 20 cm buttern. 5 oder 6 dünne Schichten legen: Pasta, Ragù, Béchamel, Parmesan. Mit Béchamel und Käse abschließen.",
+       "Bei 180 °C 30 bis 35 Minuten goldbraun backen. Vor dem Schneiden 15 Minuten ruhen lassen."
+      ],
+      "tip": "Dünne Schichten sind das Geheimnis. Siehst du mehr Fleisch als Pasta, war es zu viel."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Geht sie ohne Schwein?",
+      "a": "Ja: Pancetta weglassen und 800 g Rind mit 4 EL Öl nehmen."
+     },
+     {
+      "q": "Kann ich sie einfrieren?",
+      "a": "Ja, gebacken und abgekühlt, in Portionen, bis zu 3 Monate. Erhitze sie, bis die Mitte dampft."
+     }
+    ],
+    "name": "Lasagne alla bolognese",
+    "title": "Lasagne alla bolognese: das echte Ragù, Schritt für Schritt",
+    "description": "Wie Bologna Lasagne macht: grüne Pasta, Ragù, Béchamel und Parmesan. Was das hinterlegte Rezept erlaubt, die Art aus Neapel, ein Rezept für acht."
+   }
+  }
+ },
+ "risotto-milanese": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Michele Ursino",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Risotto_giallo_(6954045202).jpg",
+   "alt": {
+    "en": "Dish of golden saffron risotto alla milanese",
+    "ar": "طبق ريزوتو ميلاني ذهبي بالزعفران",
+    "fr": "Plat de risotto à la milanaise doré au safran",
+    "es": "Plato de risotto a la milanesa dorado por el azafrán",
+    "de": "Teller mit goldgelbem Safranrisotto alla milanese"
+   }
+  },
+  "sources": [
+   {
+    "name": "Dissapore: recipe and the De.Co. label of 2007",
+    "url": "https://www.dissapore.com/ricette/risotto-alla-milanese/"
+   },
+   {
+    "name": "Giallozafferano: the legend of 1574",
+    "url": "https://giallozafferano.com/recipes/Risotto-alla-milanese-con-zafferano.html"
+   },
+   {
+    "name": "Scatti di Gusto: history and the recipe of 1829",
+    "url": "https://www.scattidigusto.it/risotto-milanese-ricetta-perfetta"
+   },
+   {
+    "name": "Google Arts & Culture: the legend",
+    "url": "https://artsandculture.google.com/story/vAUxhRe9GVJFKA"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Risotto alla milanese is rice cooked slowly in broth, coloured and scented with saffron, and finished with butter and Grana cheese. It should be creamy and flow on the plate.",
+     "What sets it apart from any other saffron risotto is a little beef marrow, melted with the onion at the start."
+    ],
+    "facts": [
+     [
+      "Rice",
+      "Carnaroli, Arborio or Vialone Nano"
+     ],
+     [
+      "Colour",
+      "Saffron, nothing else"
+     ],
+     [
+      "Time",
+      "About 18 minutes from the first ladle of broth"
+     ],
+     [
+      "Eaten with",
+      "Alone as a first course, or with ossobuco"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "A legend from the cathedral",
+      "p": [
+       "Milan tells this story, and it is a legend."
+      ],
+      "ul": [
+       "In 1574 the Flemish master Valerio was working on the windows of the Duomo. An assistant used to put saffron in his colours.",
+       "At the wedding of Valerio's daughter, on 8 September, the rice arrived dyed yellow as a joke. The guests liked it.",
+       "A recipe close to today's was printed only in the 19th century.",
+       "In 2007 the city of Milan gave the dish its own municipal label, De.Co."
+      ]
+     },
+     {
+      "h": "How it gets creamy",
+      "p": [
+       "There is no cream in it. The starch of the rice does the work."
+      ],
+      "ul": [
+       "Never wash the rice, because you would lose the starch.",
+       "Toast it dry for 2 minutes, until the grains are hot.",
+       "Add hot broth a little at a time. Cold broth stops the cooking.",
+       "The last step is called mantecatura: off the heat, cold butter and cheese, beaten in fast.",
+       "The right texture is all'onda: the risotto moves like a wave when you shake the plate."
+      ]
+     },
+     {
+      "h": "Other risottos of northern Italy",
+      "p": [
+       "Each rice area has its own."
+      ],
+      "ul": [
+       "Risotto al salto: yesterday's yellow risotto, fried into a crisp cake. Milan again.",
+       "Risi e bisi: rice and peas from Venice, looser, almost a soup.",
+       "Risotto al nero di seppia: black, with cuttlefish ink, also from Venice.",
+       "Panissa: from Vercelli, with beans and salami."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Risotto alla milanese",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 25,
+      "intro": "Stay by the pan: it does not wait.",
+      "ingredients": [
+       "320 g Carnaroli rice",
+       "1.2 litres of beef or vegetable broth, kept hot",
+       "1 small onion, chopped very fine",
+       "60 g butter, half of it cold",
+       "20 g beef marrow, optional",
+       "0.3 g saffron, threads or powder",
+       "60 g Grana Padano, grated",
+       "Salt"
+      ],
+      "steps": [
+       "If you use threads, soak them in a small cup of hot broth for at least 30 minutes.",
+       "Melt half of the butter with the marrow. Cook the onion in it over low heat for 8 minutes, without letting it colour.",
+       "Add the rice and stir for 2 minutes, until it is hot.",
+       "Add two ladles of hot broth. Stir now and then, and add more when it is nearly absorbed. Go on for 15 to 18 minutes.",
+       "Add the saffron with its broth 5 minutes before the end. Taste for salt.",
+       "Take the pan off the heat. Beat in the cold butter and the cheese. Cover for 1 minute and serve on flat plates."
+      ],
+      "tip": "If it is stiff, add half a ladle of broth before you serve. It thickens on the plate."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Does it contain wine?",
+      "a": "Many cooks add white wine, but you can leave it out. This recipe has none."
+     },
+     {
+      "q": "Is it gluten-free?",
+      "a": "The rice is. Check the broth, because some stock cubes contain wheat."
+     }
+    ],
+    "name": "Risotto alla milanese",
+    "title": "Risotto alla milanese: the saffron risotto of Milan",
+    "description": "Where Milan's yellow risotto comes from, which rice to buy, how to get it creamy without cream, other risottos of the north, and a recipe for four."
+   },
+   "ar": {
+    "intro": [
+     "الريزوتو الميلاني أرز يطهى على مهل في المرق، ويلونه الزعفران ويعطره، وينتهي بالزبدة وجبن الغرانا. يجب أن يكون كريميا ينساب في الطبق.",
+     "وما يميزه عن أي ريزوتو آخر بالزعفران قليل من نخاع عظم البقر، يذاب مع البصل في البداية."
+    ],
+    "facts": [
+     [
+      "الأرز",
+      "كارنارولي أو أربوريو أو فيالوني نانو"
+     ],
+     [
+      "اللون",
+      "من الزعفران وحده"
+     ],
+     [
+      "المدة",
+      "نحو 18 دقيقة من أول مغرفة مرق"
+     ],
+     [
+      "يؤكل",
+      "وحده طبقا أول، أو مع الأوسوبوكو"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أسطورة من الكاتدرائية",
+      "p": [
+       "ترويها ميلانو، وهي أسطورة."
+      ],
+      "ul": [
+       "سنة 1574 كان المعلم الفلمنكي فاليريو يعمل على نوافذ الكاتدرائية، وكان أحد مساعديه يضع الزعفران في ألوانه.",
+       "في عرس ابنة فاليريو يوم 8 سبتمبر وصل الأرز مصبوغا بالأصفر على سبيل المزاح، فأعجب الضيوف.",
+       "لم تطبع وصفة قريبة من وصفة اليوم إلا في القرن التاسع عشر.",
+       "سنة 2007 منحت بلدية ميلانو الطبق علامتها الخاصة «دي كو»."
+      ]
+     },
+     {
+      "h": "كيف يصير كريميا",
+      "p": [
+       "ليس فيه كريمة. نشا الأرز هو الذي يصنع القوام."
+      ],
+      "ul": [
+       "لا تغسل الأرز أبدا، فتفقد النشا.",
+       "حمصه جافا دقيقتين حتى تسخن الحبات.",
+       "أضف المرق الساخن قليلا قليلا. المرق البارد يوقف الطهي.",
+       "الخطوة الأخيرة اسمها «مانتيكاتورا»: بعيدا عن النار، تخفق الزبدة الباردة والجبن بسرعة.",
+       "القوام الصحيح هو «آلوندا»: يتحرك الريزوتو مثل الموجة حين تهز الطبق."
+      ]
+     },
+     {
+      "h": "أنواع أخرى في شمال إيطاليا",
+      "p": [
+       "لكل منطقة أرز ريزوتو خاص بها."
+      ],
+      "ul": [
+       "«ريزوتو آل سالتو»: ريزوتو الأمس يقلى قرصا مقرمشا. من ميلانو أيضا.",
+       "«ريزي إي بيزي»: أرز وبازلاء من البندقية، أخف، يكاد يكون حساء.",
+       "ريزوتو حبر الحبار: أسود، من البندقية أيضا.",
+       "«بانيسا»: من فيرتشيلي، بالفاصوليا والسلامي، وفيه لحم خنزير."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "ريزوتو ميلاني",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 25,
+      "intro": "ابق بجانب القدر، فهو لا ينتظر.",
+      "ingredients": [
+       "320 غراما من أرز كارنارولي",
+       "1.2 لتر من مرق البقر أو الخضر، يبقى ساخنا",
+       "بصلة صغيرة مفرومة ناعما جدا",
+       "60 غراما من الزبدة، نصفها بارد",
+       "20 غراما من نخاع عظم البقر، اختياري",
+       "0.3 غرام من الزعفران، خيوط أو مسحوق",
+       "60 غراما من الغرانا بادانو المبشور",
+       "ملح"
+      ],
+      "steps": [
+       "إن استعملت الخيوط فانقعها في فنجان مرق ساخن 30 دقيقة على الأقل.",
+       "أذب نصف الزبدة مع النخاع. لين فيها البصل على نار هادئة 8 دقائق من غير أن يحمر.",
+       "أضف الأرز وحركه دقيقتين حتى يسخن.",
+       "أضف مغرفتين من المرق الساخن. حرك من حين إلى آخر، وزد المرق حين يكاد يجف. استمر من 15 إلى 18 دقيقة.",
+       "أضف الزعفران مع مرقه قبل النهاية بـ 5 دقائق. ذق الملح.",
+       "ارفع القدر عن النار. اخفق الزبدة الباردة والجبن فيه. غطه دقيقة وقدمه في أطباق مسطحة."
+      ],
+      "tip": "إن كان متماسكا فأضف نصف مغرفة من المرق قبل التقديم، لأنه يتكثف في الطبق."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل فيه نبيذ؟",
+      "a": "يضيفه كثير من الطهاة، ويمكن الاستغناء عنه. هذه الوصفة بلا نبيذ. في المطعم اسأل: «تشي فينو؟»."
+     },
+     {
+      "q": "هل هو خال من الغلوتين؟",
+      "a": "الأرز نعم. تحقق من المرق، فبعض مكعبات المرق فيها قمح."
+     }
+    ],
+    "name": "الريزوتو الميلاني",
+    "title": "الريزوتو الميلاني بالزعفران: أصله وسر قوامه",
+    "description": "من أين جاء ريزوتو ميلانو الأصفر، وأي أرز تشتري، وكيف يصير كريميا بلا كريمة، وأنواع الريزوتو الأخرى في الشمال، ووصفة لأربعة أشخاص."
+   },
+   "fr": {
+    "intro": [
+     "Le risotto à la milanaise est un riz cuit lentement dans du bouillon, coloré et parfumé au safran, puis lié au beurre et au grana. Il doit être crémeux et s'étaler dans l'assiette.",
+     "Ce qui le distingue d'un autre risotto au safran, c'est un peu de moelle de bœuf, fondue avec l'oignon au départ."
+    ],
+    "facts": [
+     [
+      "Riz",
+      "Carnaroli, Arborio ou Vialone Nano"
+     ],
+     [
+      "Couleur",
+      "Le safran, rien d'autre"
+     ],
+     [
+      "Temps",
+      "Environ 18 minutes après la première louche"
+     ],
+     [
+      "Service",
+      "Seul en entrée, ou avec l'ossobuco"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Une légende de cathédrale",
+      "p": [
+       "Milan raconte cette histoire, et c'est une légende."
+      ],
+      "ul": [
+       "En 1574, le maître flamand Valerio travaillait aux vitraux du Duomo. Un de ses aides mettait du safran dans ses couleurs.",
+       "Au mariage de la fille de Valerio, le 8 septembre, le riz arriva teint en jaune, pour rire. Les invités l'aimèrent.",
+       "Une recette proche de l'actuelle n'a été imprimée qu'au XIXe siècle.",
+       "En 2007, la ville de Milan a donné au plat son label municipal, De.Co."
+      ]
+     },
+     {
+      "h": "Comment il devient crémeux",
+      "p": [
+       "Il n'y a pas de crème. C'est l'amidon du riz qui fait le travail."
+      ],
+      "ul": [
+       "Ne lavez jamais le riz : vous perdriez l'amidon.",
+       "Nacrez-le à sec 2 minutes, jusqu'à ce que les grains soient chauds.",
+       "Versez le bouillon chaud peu à peu. Froid, il arrête la cuisson.",
+       "La dernière étape s'appelle la mantecatura : hors du feu, beurre froid et fromage, battus vite.",
+       "La bonne texture est all'onda : le risotto bouge comme une vague quand on secoue l'assiette."
+      ]
+     },
+     {
+      "h": "D'autres risottos du nord",
+      "p": [
+       "Chaque pays du riz a le sien."
+      ],
+      "ul": [
+       "Risotto al salto : le risotto jaune de la veille, poêlé en galette croustillante. Toujours Milan.",
+       "Risi e bisi : riz et petits pois de Venise, plus liquide, presque une soupe.",
+       "Risotto al nero di seppia : noir, à l'encre de seiche, aussi de Venise.",
+       "Panissa : de Verceil, avec haricots et salami."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Risotto à la milanaise",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 25,
+      "intro": "Restez près de la casserole : il n'attend pas.",
+      "ingredients": [
+       "320 g de riz Carnaroli",
+       "1,2 litre de bouillon de bœuf ou de légumes, gardé chaud",
+       "1 petit oignon haché très fin",
+       "60 g de beurre, dont la moitié froid",
+       "20 g de moelle de bœuf, facultatif",
+       "0,3 g de safran, en filaments ou en poudre",
+       "60 g de Grana Padano râpé",
+       "Sel"
+      ],
+      "steps": [
+       "Si vous avez des filaments, faites-les infuser dans une petite tasse de bouillon chaud au moins 30 minutes.",
+       "Faites fondre la moitié du beurre avec la moelle. Cuisez-y l'oignon à feu doux 8 minutes, sans coloration.",
+       "Ajoutez le riz et remuez 2 minutes, jusqu'à ce qu'il soit chaud.",
+       "Versez deux louches de bouillon chaud. Remuez de temps en temps et rajoutez-en quand il est presque absorbé. Continuez 15 à 18 minutes.",
+       "Ajoutez le safran avec son bouillon 5 minutes avant la fin. Goûtez le sel.",
+       "Retirez du feu. Incorporez en battant le beurre froid et le fromage. Couvrez 1 minute et servez dans des assiettes plates."
+      ],
+      "tip": "S'il est trop ferme, ajoutez une demi-louche de bouillon avant de servir. Il épaissit dans l'assiette."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Contient-il du vin ?",
+      "a": "Beaucoup de cuisiniers mettent du vin blanc, mais on peut s'en passer. Cette recette n'en a pas."
+     },
+     {
+      "q": "Est-il sans gluten ?",
+      "a": "Le riz, oui. Vérifiez le bouillon : certains cubes contiennent du blé."
+     }
+    ],
+    "name": "Risotto à la milanaise",
+    "title": "Risotto à la milanaise : le risotto au safran de Milan",
+    "description": "D'où vient le risotto jaune de Milan, quel riz acheter, comment l'avoir crémeux sans crème, les autres risottos du nord, et une recette pour quatre."
+   },
+   "es": {
+    "intro": [
+     "El risotto a la milanesa es arroz cocido despacio en caldo, con el color y el aroma del azafrán, que se termina con mantequilla y queso grana. Debe quedar cremoso y extenderse por el plato.",
+     "Lo que lo distingue de otro risotto de azafrán es un poco de tuétano de ternera, que se derrite con la cebolla al principio."
+    ],
+    "facts": [
+     [
+      "Arroz",
+      "Carnaroli, Arborio o Vialone Nano"
+     ],
+     [
+      "Color",
+      "Azafrán y nada más"
+     ],
+     [
+      "Tiempo",
+      "Unos 18 minutos desde el primer cazo de caldo"
+     ],
+     [
+      "Se come",
+      "Solo, de primero, o con ossobuco"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Una leyenda de catedral",
+      "p": [
+       "Milán cuenta esta historia, y es una leyenda."
+      ],
+      "ul": [
+       "En 1574 el maestro flamenco Valerio trabajaba en las vidrieras del Duomo. Un ayudante ponía azafrán en sus colores.",
+       "En la boda de la hija de Valerio, el 8 de septiembre, el arroz llegó teñido de amarillo, en broma. A los invitados les gustó.",
+       "Una receta parecida a la de hoy no se imprimió hasta el siglo XIX.",
+       "En 2007 el Ayuntamiento de Milán dio al plato su sello municipal, De.Co."
+      ]
+     },
+     {
+      "h": "Cómo queda cremoso",
+      "p": [
+       "No lleva nata. El trabajo lo hace el almidón del arroz."
+      ],
+      "ul": [
+       "No laves nunca el arroz, porque perderías el almidón.",
+       "Tuéstalo en seco 2 minutos, hasta que los granos estén calientes.",
+       "Añade el caldo caliente poco a poco. El caldo frío corta la cocción.",
+       "El último paso se llama mantecatura: fuera del fuego, mantequilla fría y queso, batidos deprisa.",
+       "La textura buena es all'onda: el risotto se mueve como una ola al agitar el plato."
+      ]
+     },
+     {
+      "h": "Otros risottos del norte de Italia",
+      "p": [
+       "Cada zona arrocera tiene el suyo."
+      ],
+      "ul": [
+       "Risotto al salto: el risotto amarillo de ayer, frito como una torta crujiente. También de Milán.",
+       "Risi e bisi: arroz con guisantes de Venecia, más caldoso, casi una sopa.",
+       "Risotto al nero di seppia: negro, con tinta de sepia, también de Venecia.",
+       "Panissa: de Vercelli, con alubias y salami."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Risotto a la milanesa",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 25,
+      "intro": "No te alejes de la cazuela: no espera.",
+      "ingredients": [
+       "320 g de arroz Carnaroli",
+       "1,2 litros de caldo de ternera o de verduras, siempre caliente",
+       "1 cebolla pequeña muy picada",
+       "60 g de mantequilla, la mitad fría",
+       "20 g de tuétano de ternera, opcional",
+       "0,3 g de azafrán, en hebras o en polvo",
+       "60 g de Grana Padano rallado",
+       "Sal"
+      ],
+      "steps": [
+       "Si usas hebras, déjalas en una tacita de caldo caliente al menos 30 minutos.",
+       "Derrite la mitad de la mantequilla con el tuétano. Cocina ahí la cebolla a fuego suave 8 minutos, sin que tome color.",
+       "Echa el arroz y remueve 2 minutos, hasta que esté caliente.",
+       "Añade dos cazos de caldo caliente. Remueve de vez en cuando y pon más cuando casi se haya absorbido. Sigue de 15 a 18 minutos.",
+       "Añade el azafrán con su caldo 5 minutos antes del final. Prueba de sal.",
+       "Aparta la cazuela. Bate dentro la mantequilla fría y el queso. Tapa 1 minuto y sirve en platos llanos."
+      ],
+      "tip": "Si está duro, añade medio cazo de caldo antes de servir. En el plato espesa."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Lleva vino?",
+      "a": "Muchos cocineros añaden vino blanco, pero se puede quitar. Esta receta no lleva."
+     },
+     {
+      "q": "¿Tiene gluten?",
+      "a": "El arroz no. Mira el caldo, porque algunas pastillas llevan trigo."
+     }
+    ],
+    "name": "Risotto a la milanesa",
+    "title": "Risotto a la milanesa: el risotto de azafrán de Milán",
+    "description": "De dónde viene el risotto amarillo de Milán, qué arroz comprar, cómo queda cremoso sin nata, otros risottos del norte y una receta para cuatro."
+   },
+   "de": {
+    "intro": [
+     "Risotto alla milanese ist Reis, der langsam in Brühe gart, Farbe und Duft vom Safran bekommt und mit Butter und Grana vollendet wird. Er soll cremig sein und auf dem Teller fließen.",
+     "Was ihn von anderem Safranrisotto unterscheidet, ist etwas Rindermark, das am Anfang mit der Zwiebel schmilzt."
+    ],
+    "facts": [
+     [
+      "Reis",
+      "Carnaroli, Arborio oder Vialone Nano"
+     ],
+     [
+      "Farbe",
+      "Safran, sonst nichts"
+     ],
+     [
+      "Zeit",
+      "Etwa 18 Minuten ab der ersten Kelle Brühe"
+     ],
+     [
+      "Serviert",
+      "Allein als erster Gang oder zu Ossobuco"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Eine Legende aus dem Dom",
+      "p": [
+       "Mailand erzählt diese Geschichte, und sie ist eine Legende."
+      ],
+      "ul": [
+       "1574 arbeitete der flämische Meister Valerio an den Fenstern des Doms. Ein Gehilfe gab Safran in seine Farben.",
+       "Bei der Hochzeit von Valerios Tochter am 8. September kam der Reis aus Spaß gelb gefärbt auf den Tisch. Den Gästen schmeckte es.",
+       "Ein Rezept, das dem heutigen ähnelt, wurde erst im 19. Jahrhundert gedruckt.",
+       "2007 verlieh die Stadt Mailand dem Gericht ihr eigenes Siegel, De.Co."
+      ]
+     },
+     {
+      "h": "So wird er cremig",
+      "p": [
+       "Sahne ist keine drin. Die Stärke im Reis macht die Arbeit."
+      ],
+      "ul": [
+       "Wasch den Reis nie, sonst verlierst du die Stärke.",
+       "Röste ihn 2 Minuten trocken an, bis die Körner heiß sind.",
+       "Gieß heiße Brühe nach und nach zu. Kalte Brühe unterbricht das Garen.",
+       "Der letzte Schritt heißt Mantecatura: vom Herd nehmen, kalte Butter und Käse schnell unterschlagen.",
+       "Richtig ist er all'onda: Er bewegt sich wie eine Welle, wenn du den Teller schüttelst."
+      ]
+     },
+     {
+      "h": "Andere Risotti aus Norditalien",
+      "p": [
+       "Jede Reisgegend hat ihren eigenen."
+      ],
+      "ul": [
+       "Risotto al salto: gelber Risotto vom Vortag, knusprig als Fladen gebraten. Auch aus Mailand.",
+       "Risi e bisi: Reis mit Erbsen aus Venedig, flüssiger, fast eine Suppe.",
+       "Risotto al nero di seppia: schwarz durch Sepiatinte, ebenfalls aus Venedig.",
+       "Panissa: aus Vercelli, mit Bohnen und Salami."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Risotto alla milanese",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 25,
+      "intro": "Bleib am Topf: Er wartet nicht.",
+      "ingredients": [
+       "320 g Carnaroli-Reis",
+       "1,2 Liter Rinder- oder Gemüsebrühe, heiß gehalten",
+       "1 kleine Zwiebel, sehr fein gehackt",
+       "60 g Butter, die Hälfte davon kalt",
+       "20 g Rindermark, nach Wunsch",
+       "0,3 g Safran, Fäden oder Pulver",
+       "60 g Grana Padano, gerieben",
+       "Salz"
+      ],
+      "steps": [
+       "Safranfäden mindestens 30 Minuten in einer kleinen Tasse heißer Brühe ziehen lassen.",
+       "Die Hälfte der Butter mit dem Mark schmelzen. Die Zwiebel darin bei kleiner Hitze 8 Minuten dünsten, ohne dass sie Farbe nimmt.",
+       "Den Reis zugeben und 2 Minuten rühren, bis er heiß ist.",
+       "Zwei Kellen heiße Brühe zugeben. Ab und zu rühren und nachgießen, wenn sie fast aufgesogen ist. 15 bis 18 Minuten so weitermachen.",
+       "5 Minuten vor Schluss den Safran mit seiner Brühe zugeben. Mit Salz abschmecken.",
+       "Vom Herd nehmen. Kalte Butter und Käse kräftig unterschlagen. 1 Minute abdecken und auf flachen Tellern servieren."
+      ],
+      "tip": "Ist er zu fest, gib vor dem Servieren eine halbe Kelle Brühe dazu. Auf dem Teller wird er dicker."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Wein drin?",
+      "a": "Viele Köche nehmen Weißwein, aber es geht auch ohne. Dieses Rezept enthält keinen."
+     },
+     {
+      "q": "Ist er glutenfrei?",
+      "a": "Der Reis ja. Prüf die Brühe, manche Würfel enthalten Weizen."
+     }
+    ],
+    "name": "Risotto alla milanese",
+    "title": "Risotto alla milanese: Mailands Safranrisotto",
+    "description": "Woher Mailands gelber Risotto kommt, welcher Reis passt, wie er ohne Sahne cremig wird, andere Risotti des Nordens und ein Rezept für vier."
+   }
+  }
+ },
+ "pesto-genovese": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Superchilum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pesto_with_focaccia_04.jpg",
+   "alt": {
+    "en": "Small bowl of bright green pesto with strips of focaccia on a wooden board",
+    "ar": "وعاء صغير من البيستو الأخضر مع قطع من خبز الفوكاتشا على لوح خشبي",
+    "fr": "Petit bol de pesto vert vif et bandes de focaccia sur une planche en bois",
+    "es": "Cuenco de pesto verde intenso con tiras de focaccia en una tabla de madera",
+    "de": "Schälchen mit leuchtend grünem Pesto und Focaccia-Streifen auf einem Holzbrett"
+   }
+  },
+  "sources": [
+   {
+    "name": "Mangiare in Liguria: the official mortar recipe",
+    "url": "https://www.mangiareinliguria.it/pesto-genovese/pesto-genovese-recipe"
+   },
+   {
+    "name": "Italia.it: pesto alla genovese",
+    "url": "https://www.italia.it/it/liguria/cosa-fare/pesto-alla-genovese"
+   },
+   {
+    "name": "Il Fatto Alimentare: what is in the jar",
+    "url": "https://ilfattoalimentare.it/pesto-genovese-ricetta-tradizione-industria.html"
+   },
+   {
+    "name": "Linkiesta: basil, cheeses, potatoes and beans",
+    "url": "https://www.linkiesta.it/2026/02/pesto-ricetta-autentica-ligure/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Pesto is a raw sauce from Genoa, in Liguria: basil, pine nuts, garlic, two cheeses, olive oil and coarse salt. The name comes from pestare, to pound, because it was made in a mortar.",
+     "Heat spoils it. You never cook pesto. You only loosen it with a spoonful of the pasta water."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Basil, pine nuts, garlic, Parmigiano, pecorino, olive oil, coarse salt"
+     ],
+     [
+      "Where",
+      "Genoa and the Ligurian coast"
+     ],
+     [
+      "Pasta",
+      "Trofie, trenette, or lasagne sheets"
+     ],
+     [
+      "Time",
+      "20 minutes"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The seven ingredients",
+      "p": [
+       "The consortium of Genoa publishes the recipe, and each item has a reason."
+      ],
+      "ul": [
+       "Basil: small young leaves. Genovese basil has its own protected label, DOP.",
+       "Oil: mild extra virgin, from Liguria if you can.",
+       "Cheese: more Parmigiano Reggiano, less pecorino Fiore Sardo, from Sardinia.",
+       "Pine nuts and garlic: few. They should not cover the basil.",
+       "Salt: coarse, because it helps to grind the leaves."
+      ]
+     },
+     {
+      "h": "How to keep it green",
+      "p": [
+       "Pesto turns dark when it gets warm or meets the air."
+      ],
+      "ul": [
+       "Use dry leaves. Pat them with a cloth after washing.",
+       "In a blender, chill the bowl and the blade, and work in short bursts.",
+       "In a mortar, turn the pestle round the sides. Do not hammer.",
+       "Keep it in the fridge under a layer of oil, for 2 to 3 days, or freeze it in small portions."
+      ]
+     },
+     {
+      "h": "In the shop and at the table",
+      "p": [
+       "The word alone guarantees little, so read the label."
+      ],
+      "ul": [
+       "Look for basilico genovese DOP and olio extravergine near the top of the list. Cheap jars use sunflower oil, cashews and potato flakes.",
+       "In Liguria, pasta al pesto often comes with potato and green beans in the same plate. It is the tradition, not a mistake.",
+       "Allergies: it has nuts and milk. Ask if cashews were used.",
+       "Sicily has other pestos: trapanese, with almonds and tomato, and pistachio."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Trofie al pesto with potatoes and beans",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "With mortar or blender, everything cooks in one pot.",
+      "ingredients": [
+       "60 g basil leaves, washed and dried",
+       "20 g pine nuts",
+       "1 small garlic clove",
+       "50 g Parmigiano Reggiano, grated",
+       "20 g pecorino sardo, grated",
+       "80 ml mild extra virgin olive oil",
+       "1 pinch of coarse salt",
+       "400 g trofie or trenette",
+       "200 g potatoes, in small cubes",
+       "150 g green beans, cut in short pieces"
+      ],
+      "steps": [
+       "Pound the garlic with the salt until it is a cream. Add the pine nuts and pound again.",
+       "Add the basil a little at a time and turn the pestle until there are no whole leaves. In a blender, use short bursts.",
+       "Mix in the cheeses and then the oil, in a thin stream.",
+       "Boil the potatoes in plenty of salted water for 5 minutes. Add the beans and the pasta and cook for as long as the pasta needs.",
+       "Keep a cup of the water and drain. Loosen the pesto with 2 tablespoons of it.",
+       "Mix everything off the heat and serve at once."
+      ],
+      "tip": "If the garlic is strong, take out the green shoot in the middle."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is pesto vegetarian?",
+      "a": "Not strictly: Parmigiano Reggiano is made with animal rennet. Use a hard cheese with vegetable rennet."
+     },
+     {
+      "q": "What can I use instead of pine nuts?",
+      "a": "Walnuts are the old substitute in Liguria. Cashews make it sweeter."
+     }
+    ],
+    "name": "Pesto genovese",
+    "title": "Pesto genovese: the 7 ingredients, and how to make it",
+    "description": "The seven ingredients of real pesto from Genoa, mortar or blender, how to keep it green, how to read the jar in a shop, and the pasta that goes with it."
+   },
+   "ar": {
+    "intro": [
+     "البيستو صلصة نيئة من جنوة في ليغوريا: ريحان وصنوبر وثوم ونوعان من الجبن وزيت زيتون وملح خشن. واسمه من «بيستاري» أي دق، لأنه كان يصنع في الهاون.",
+     "الحرارة تفسده، فالبيستو لا يطبخ أبدا. يكفي أن تخففه بملعقة من ماء سلق المعكرونة."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "ريحان وصنوبر وثوم وبارميجانو وبيكورينو وزيت زيتون وملح خشن"
+     ],
+     [
+      "موطنه",
+      "جنوة وساحل ليغوريا"
+     ],
+     [
+      "المعكرونة",
+      "تروفيي أو ترينيتي أو رقائق اللازانيا"
+     ],
+     [
+      "المدة",
+      "20 دقيقة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "المكونات السبعة",
+      "p": [
+       "تنشر هيئة البيستو في جنوة الوصفة، ولكل مكون سبب."
+      ],
+      "ul": [
+       "الريحان: أوراق صغيرة فتية. ولريحان جنوة علامة حماية خاصة «DOP».",
+       "الزيت: زيتون بكر ممتاز خفيف، من ليغوريا إن أمكن.",
+       "الجبن: بارميجانو ريجانو أكثر، وبيكورينو «فيوري ساردو» من سردينيا أقل.",
+       "الصنوبر والثوم: قليل، حتى لا يغطيا طعم الريحان.",
+       "الملح: خشن، لأنه يساعد على طحن الأوراق."
+      ]
+     },
+     {
+      "h": "كيف يبقى أخضر",
+      "p": [
+       "يسود البيستو حين يسخن أو يلامس الهواء."
+      ],
+      "ul": [
+       "استعمل أوراقا جافة. جففها بقماش بعد غسلها.",
+       "في الخلاط: برد الوعاء والشفرة، واخلط على دفعات قصيرة.",
+       "في الهاون: أدر المدقة على الجوانب ولا تضرب.",
+       "احفظه في الثلاجة تحت طبقة زيت من يومين إلى 3 أيام، أو جمده حصصا صغيرة."
+      ]
+     },
+     {
+      "h": "في المتجر وعلى المائدة",
+      "p": [
+       "الكلمة وحدها لا تضمن الكثير، فاقرأ الملصق."
+      ],
+      "ul": [
+       "ابحث عن «بازيليكو جينوفيزي DOP» و«أوليو إكسترافيرجيني» في أول القائمة. في العلب الرخيصة زيت دوار الشمس وكاجو ورقائق بطاطس.",
+       "في ليغوريا تأتي المعكرونة بالبيستو غالبا مع البطاطس والفاصوليا الخضراء في الطبق نفسه. هذا تقليد وليس خطأ.",
+       "الحساسية: فيه مكسرات وحليب. اسأل هل استعمل الكاجو.",
+       "في صقلية أنواع أخرى: بيستو تراباني باللوز والطماطم، وبيستو الفستق."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "تروفيي بالبيستو والبطاطس والفاصوليا",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "بالهاون أو الخلاط، وكل شيء يسلق في قدر واحدة.",
+      "ingredients": [
+       "60 غراما من أوراق الريحان، مغسولة ومجففة",
+       "20 غراما من الصنوبر",
+       "فص ثوم صغير",
+       "50 غراما من البارميجانو ريجانو المبشور",
+       "20 غراما من البيكورينو ساردو المبشور",
+       "80 مل من زيت الزيتون البكر الممتاز الخفيف",
+       "رشة ملح خشن",
+       "400 غرام من التروفيي أو الترينيتي",
+       "200 غرام من البطاطس، مكعبات صغيرة",
+       "150 غراما من الفاصوليا الخضراء، قطع قصيرة"
+      ],
+      "steps": [
+       "دق الثوم مع الملح حتى يصير كريمة. أضف الصنوبر ودقه معهما.",
+       "أضف الريحان قليلا قليلا وأدر المدقة حتى لا تبقى أوراق كاملة. في الخلاط استعمل دفعات قصيرة.",
+       "اخلط الجبن ثم الزيت خيطا رقيقا.",
+       "اسلق البطاطس في ماء كثير مملح 5 دقائق. أضف الفاصوليا والمعكرونة واطهها المدة التي تحتاجها المعكرونة.",
+       "احتفظ بكوب من الماء وصفها. خفف البيستو بملعقتين كبيرتين منه.",
+       "اخلط كل شيء بعيدا عن النار وقدمه فورا."
+      ],
+      "tip": "إن كان الثوم قويا فانزع البرعم الأخضر من وسطه."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل البيستو نباتي؟",
+      "a": "ليس تماما: يصنع البارميجانو ريجانو بمنفحة حيوانية. استعمل جبنا صلبا بمنفحة نباتية."
+     },
+     {
+      "q": "بماذا أستبدل الصنوبر؟",
+      "a": "الجوز هو البديل القديم في ليغوريا. والكاجو يجعله أحلى."
+     }
+    ],
+    "name": "البيستو الجنوي",
+    "title": "البيستو الجنوي: مكوناته السبعة وكيف تحضره أخضر",
+    "description": "المكونات السبعة للبيستو الأصلي من جنوة، بالهاون أو الخلاط، وكيف يبقى أخضر، وكيف تقرأ العلبة في المتجر، والمعكرونة التي تناسبه."
+   },
+   "fr": {
+    "intro": [
+     "Le pesto est une sauce crue de Gênes, en Ligurie : basilic, pignons, ail, deux fromages, huile d'olive et gros sel. Son nom vient de pestare, piler, car on le faisait au mortier.",
+     "La chaleur l'abîme. On ne cuit jamais le pesto. On le détend seulement avec une cuillère d'eau des pâtes."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Basilic, pignons, ail, parmesan, pecorino, huile d'olive, gros sel"
+     ],
+     [
+      "Où",
+      "Gênes et la côte ligure"
+     ],
+     [
+      "Pâtes",
+      "Trofie, trenette ou feuilles de lasagnes"
+     ],
+     [
+      "Temps",
+      "20 minutes"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les sept ingrédients",
+      "p": [
+       "Le consortium de Gênes publie la recette, et chaque élément a sa raison."
+      ],
+      "ul": [
+       "Basilic : de petites feuilles jeunes. Le basilic génois a son appellation protégée, DOP.",
+       "Huile : vierge extra douce, de Ligurie si possible.",
+       "Fromages : davantage de Parmigiano Reggiano, moins de pecorino Fiore Sardo, de Sardaigne.",
+       "Pignons et ail : peu. Ils ne doivent pas couvrir le basilic.",
+       "Sel : gros, car il aide à broyer les feuilles."
+      ]
+     },
+     {
+      "h": "Comment le garder vert",
+      "p": [
+       "Le pesto noircit quand il chauffe ou reste à l'air."
+      ],
+      "ul": [
+       "Prenez des feuilles sèches. Tamponnez-les dans un torchon après les avoir lavées.",
+       "Au mixeur, refroidissez le bol et la lame, et procédez par à-coups.",
+       "Au mortier, faites tourner le pilon contre les bords. Ne frappez pas.",
+       "Gardez-le au réfrigérateur sous une couche d'huile, 2 à 3 jours, ou congelez-le en petites portions."
+      ]
+     },
+     {
+      "h": "Au magasin et à table",
+      "p": [
+       "Le mot seul ne garantit pas grand-chose : lisez l'étiquette."
+      ],
+      "ul": [
+       "Cherchez basilico genovese DOP et olio extravergine en tête de liste. Les bocaux bon marché contiennent huile de tournesol, cajou et flocons de pomme de terre.",
+       "En Ligurie, les pâtes au pesto arrivent souvent avec pommes de terre et haricots verts dans la même assiette. C'est la tradition, pas une erreur.",
+       "Allergies : il contient des fruits à coque et du lait. Demandez s'il y a des noix de cajou.",
+       "La Sicile a d'autres pestos : le trapanese, aux amandes et à la tomate, et celui de pistache."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Trofie au pesto, pommes de terre et haricots",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Au mortier ou au mixeur, et tout cuit dans une seule casserole.",
+      "ingredients": [
+       "60 g de feuilles de basilic, lavées et séchées",
+       "20 g de pignons",
+       "1 petite gousse d'ail",
+       "50 g de Parmigiano Reggiano râpé",
+       "20 g de pecorino sarde râpé",
+       "80 ml d'huile d'olive vierge extra douce",
+       "1 pincée de gros sel",
+       "400 g de trofie ou de trenette",
+       "200 g de pommes de terre, en petits dés",
+       "150 g de haricots verts, en tronçons"
+      ],
+      "steps": [
+       "Pilez l'ail avec le sel jusqu'à obtenir une crème. Ajoutez les pignons et pilez encore.",
+       "Ajoutez le basilic peu à peu et tournez le pilon jusqu'à ce qu'il n'y ait plus de feuilles entières. Au mixeur, procédez par à-coups.",
+       "Mélangez les fromages, puis l'huile en filet.",
+       "Cuisez les pommes de terre 5 minutes dans beaucoup d'eau salée. Ajoutez les haricots et les pâtes et cuisez le temps qu'il faut aux pâtes.",
+       "Gardez une tasse d'eau et égouttez. Détendez le pesto avec 2 cuillères à soupe de cette eau.",
+       "Mélangez le tout hors du feu et servez aussitôt."
+      ],
+      "tip": "Si l'ail est fort, retirez le germe vert au centre."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Le pesto est-il végétarien ?",
+      "a": "Pas strictement : le Parmigiano Reggiano contient de la présure animale. Prenez un fromage dur à présure végétale."
+     },
+     {
+      "q": "Par quoi remplacer les pignons ?",
+      "a": "Par des noix, le vieux substitut ligure. La noix de cajou le rend plus doux."
+     }
+    ],
+    "name": "Pesto génois",
+    "title": "Pesto génois : les 7 ingrédients et la recette",
+    "description": "Les sept ingrédients du vrai pesto de Gênes, mortier ou mixeur, comment le garder vert, lire l'étiquette du bocal, et les pâtes qui vont avec."
+   },
+   "es": {
+    "intro": [
+     "El pesto es una salsa cruda de Génova, en Liguria: albahaca, piñones, ajo, dos quesos, aceite de oliva y sal gorda. El nombre viene de pestare, majar, porque se hacía en mortero.",
+     "El calor lo estropea. El pesto no se cocina nunca. Solo se aclara con una cucharada del agua de la pasta."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Albahaca, piñones, ajo, parmesano, pecorino, aceite de oliva y sal gorda"
+     ],
+     [
+      "De dónde es",
+      "Génova y la costa de Liguria"
+     ],
+     [
+      "Pasta",
+      "Trofie, trenette o láminas de lasaña"
+     ],
+     [
+      "Tiempo",
+      "20 minutos"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Los siete ingredientes",
+      "p": [
+       "El consorcio de Génova publica la receta, y cada cosa tiene su motivo."
+      ],
+      "ul": [
+       "Albahaca: hojas pequeñas y tiernas. La genovesa tiene denominación protegida, DOP.",
+       "Aceite: virgen extra suave, de Liguria si puedes.",
+       "Queso: más Parmigiano Reggiano y menos pecorino Fiore Sardo, de Cerdeña.",
+       "Piñones y ajo: pocos. No deben tapar la albahaca.",
+       "Sal: gorda, porque ayuda a triturar las hojas."
+      ]
+     },
+     {
+      "h": "Cómo mantenerlo verde",
+      "p": [
+       "El pesto se oscurece cuando se calienta o le da el aire."
+      ],
+      "ul": [
+       "Usa hojas secas. Sécalas con un paño después de lavarlas.",
+       "Con batidora, enfría el vaso y la cuchilla y trabaja a golpes cortos.",
+       "Con mortero, gira la mano contra las paredes. No des golpes.",
+       "Guárdalo en la nevera con una capa de aceite, de 2 a 3 días, o congélalo en porciones pequeñas."
+      ]
+     },
+     {
+      "h": "En la tienda y en la mesa",
+      "p": [
+       "La palabra sola garantiza poco, así que lee la etiqueta."
+      ],
+      "ul": [
+       "Busca basilico genovese DOP y olio extravergine al principio de la lista. Los tarros baratos llevan aceite de girasol, anacardos y copos de patata.",
+       "En Liguria, la pasta al pesto viene a menudo con patata y judías verdes en el mismo plato. Es la tradición, no un error.",
+       "Alergias: lleva frutos secos y leche. Pregunta si hay anacardos.",
+       "Sicilia tiene otros: el trapanese, con almendra y tomate, y el de pistacho."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Trofie al pesto con patata y judías",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Con mortero o batidora, y todo se cuece en una olla.",
+      "ingredients": [
+       "60 g de hojas de albahaca, lavadas y secas",
+       "20 g de piñones",
+       "1 diente de ajo pequeño",
+       "50 g de Parmigiano Reggiano rallado",
+       "20 g de pecorino sardo rallado",
+       "80 ml de aceite de oliva virgen extra suave",
+       "1 pizca de sal gorda",
+       "400 g de trofie o trenette",
+       "200 g de patata, en dados pequeños",
+       "150 g de judías verdes, en trozos cortos"
+      ],
+      "steps": [
+       "Maja el ajo con la sal hasta que sea una crema. Añade los piñones y sigue majando.",
+       "Añade la albahaca poco a poco y gira la mano del mortero hasta que no queden hojas enteras. Con batidora, a golpes cortos.",
+       "Mezcla los quesos y después el aceite, en hilo.",
+       "Cuece la patata 5 minutos en abundante agua con sal. Añade las judías y la pasta y cuece el tiempo que pida la pasta.",
+       "Guarda una taza del agua y escurre. Aclara el pesto con 2 cucharadas de esa agua.",
+       "Mézclalo todo fuera del fuego y sirve enseguida."
+      ],
+      "tip": "Si el ajo es fuerte, quítale el brote verde del centro."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿El pesto es vegetariano?",
+      "a": "No del todo: el Parmigiano Reggiano lleva cuajo animal. Usa un queso duro con cuajo vegetal."
+     },
+     {
+      "q": "¿Qué pongo en lugar de piñones?",
+      "a": "Nueces, el sustituto antiguo en Liguria. El anacardo lo hace más dulce."
+     }
+    ],
+    "name": "Pesto genovés",
+    "title": "Pesto genovés: los 7 ingredientes y cómo hacerlo",
+    "description": "Los siete ingredientes del pesto de Génova, con mortero o batidora, cómo mantenerlo verde, cómo leer el tarro y la pasta que le va."
+   },
+   "de": {
+    "intro": [
+     "Pesto ist eine rohe Soße aus Genua in Ligurien: Basilikum, Pinienkerne, Knoblauch, zwei Käse, Olivenöl und grobes Salz. Der Name kommt von pestare, zerstoßen, denn man machte es im Mörser.",
+     "Hitze verdirbt es. Pesto wird nie gekocht. Man verdünnt es nur mit einem Löffel Nudelwasser."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Basilikum, Pinienkerne, Knoblauch, Parmesan, Pecorino, Olivenöl, grobes Salz"
+     ],
+     [
+      "Wo",
+      "Genua und die ligurische Küste"
+     ],
+     [
+      "Pasta",
+      "Trofie, Trenette oder Lasagneblätter"
+     ],
+     [
+      "Zeit",
+      "20 Minuten"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die sieben Zutaten",
+      "p": [
+       "Das Konsortium von Genua veröffentlicht das Rezept, und jede Zutat hat ihren Grund."
+      ],
+      "ul": [
+       "Basilikum: kleine, junge Blätter. Basilikum aus Genua trägt ein eigenes Schutzsiegel, DOP.",
+       "Öl: mildes natives Olivenöl extra, möglichst aus Ligurien.",
+       "Käse: mehr Parmigiano Reggiano, weniger Pecorino Fiore Sardo aus Sardinien.",
+       "Pinienkerne und Knoblauch: wenig. Sie sollen das Basilikum nicht überdecken.",
+       "Salz: grob, weil es hilft, die Blätter zu zerreiben."
+      ]
+     },
+     {
+      "h": "So bleibt es grün",
+      "p": [
+       "Pesto wird dunkel, wenn es warm wird oder an die Luft kommt."
+      ],
+      "ul": [
+       "Nimm trockene Blätter. Tupf sie nach dem Waschen mit einem Tuch ab.",
+       "Im Mixer: Becher und Klinge kühlen und in kurzen Stößen arbeiten.",
+       "Im Mörser: den Stößel an der Wand entlang drehen. Nicht hämmern.",
+       "Unter einer Ölschicht hält es im Kühlschrank 2 bis 3 Tage. Oder in kleinen Portionen einfrieren."
+      ]
+     },
+     {
+      "h": "Im Laden und am Tisch",
+      "p": [
+       "Das Wort allein garantiert wenig, also lies das Etikett."
+      ],
+      "ul": [
+       "Such basilico genovese DOP und olio extravergine weit vorn in der Liste. Billige Gläser enthalten Sonnenblumenöl, Cashews und Kartoffelflocken.",
+       "In Ligurien kommt Pasta al pesto oft mit Kartoffeln und grünen Bohnen auf demselben Teller. Das ist Tradition, kein Versehen.",
+       "Allergien: Es enthält Nüsse und Milch. Frag, ob Cashews drin sind.",
+       "Sizilien hat andere Pestos: Trapanese mit Mandeln und Tomate sowie Pistazienpesto."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Trofie al pesto mit Kartoffeln und Bohnen",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Mit Mörser oder Mixer, und alles kocht in einem Topf.",
+      "ingredients": [
+       "60 g Basilikumblätter, gewaschen und trocken",
+       "20 g Pinienkerne",
+       "1 kleine Knoblauchzehe",
+       "50 g Parmigiano Reggiano, gerieben",
+       "20 g Pecorino Sardo, gerieben",
+       "80 ml mildes natives Olivenöl extra",
+       "1 Prise grobes Salz",
+       "400 g Trofie oder Trenette",
+       "200 g Kartoffeln, in kleinen Würfeln",
+       "150 g grüne Bohnen, in kurzen Stücken"
+      ],
+      "steps": [
+       "Knoblauch und Salz zu einer Creme zerstoßen. Pinienkerne zugeben und weiter zerstoßen.",
+       "Basilikum nach und nach zugeben und den Stößel drehen, bis keine ganzen Blätter mehr da sind. Im Mixer in kurzen Stößen.",
+       "Erst die Käse untermischen, dann das Öl in dünnem Strahl.",
+       "Die Kartoffeln in reichlich Salzwasser 5 Minuten kochen. Bohnen und Pasta zugeben und so lange kochen, wie die Pasta braucht.",
+       "Eine Tasse Wasser aufheben und abgießen. Das Pesto mit 2 EL davon verdünnen.",
+       "Alles abseits vom Herd mischen und sofort servieren."
+      ],
+      "tip": "Ist der Knoblauch scharf, nimm den grünen Keim in der Mitte heraus."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Pesto vegetarisch?",
+      "a": "Nicht streng genommen: Parmigiano Reggiano enthält tierisches Lab. Nimm Hartkäse mit pflanzlichem Lab."
+     },
+     {
+      "q": "Was nehme ich statt Pinienkernen?",
+      "a": "Walnüsse, der alte Ersatz in Ligurien. Cashews machen es süßer."
+     }
+    ],
+    "name": "Pesto genovese",
+    "title": "Pesto genovese: die 7 Zutaten und das Rezept",
+    "description": "Die sieben Zutaten für echtes Pesto aus Genua, Mörser oder Mixer, wie es grün bleibt, was auf dem Glas stehen soll und welche Pasta passt."
+   }
+  }
+ },
+ "tiramisu": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Hungry Dudes",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_serving_of_tiramisu_dusted_with_cacao.jpg",
+   "alt": {
+    "en": "Slice of tiramisù with layers of cream and coffee biscuits, dusted with cocoa",
+    "ar": "قطعة تيراميسو بطبقات من الكريمة وبسكويت القهوة وعليها كاكاو",
+    "fr": "Part de tiramisù aux couches de crème et de biscuits au café, poudrée de cacao",
+    "es": "Porción de tiramisú con capas de crema y bizcocho de café, con cacao por encima",
+    "de": "Stück Tiramisù mit Schichten aus Creme und Kaffeebiskuit, mit Kakao bestäubt"
+   }
+  },
+  "sources": [
+   {
+    "name": "Le Beccherie: the story of its tiramisù",
+    "url": "https://www.lebeccherie.it/allegati/il-tiramisu-de-le-beccherie-it.pdf"
+   },
+   {
+    "name": "Dissapore: Veneto and Friuli",
+    "url": "https://www.dissapore.com/ricette/tiramisu-veneto/"
+   },
+   {
+    "name": "Rolling Stone Italia: the bill of 1959",
+    "url": "https://www.rollingstone.it/cultura/si-fa-presto-a-dire-tiramisu/994524/"
+   },
+   {
+    "name": "Gourmet Traveller: the six ingredients",
+    "url": "https://gourmettraveller.com.au/explainers/what-is-tiramisu-history"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Tiramisù is a cold dessert of sponge fingers dipped in coffee, layers of mascarpone cream, and bitter cocoa on top. The name means pick me up.",
+     "It is young: no version with mascarpone and coffee biscuits is known before the 1950s. It needs no oven, only a night in the fridge."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Savoiardi biscuits, mascarpone, egg yolks, sugar, coffee, cocoa"
+     ],
+     [
+      "Where",
+      "Veneto and Friuli, in the north-east"
+     ],
+     [
+      "Alcohol",
+      "None in the classic recipe from Treviso"
+     ],
+     [
+      "Time",
+      "40 minutes, and 6 hours in the fridge"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Who invented it",
+      "p": [
+       "Two regions claim it, and each has papers."
+      ],
+      "ul": [
+       "Treviso: the restaurant Le Beccherie put it on the menu in 1972. Its recipe was deposited with a notary in 2010.",
+       "Friuli: the hotel Roma in Tolmezzo served a similar dessert. A bill from December 1959 is the proof people quote.",
+       "Italy's food ministry sided with Friuli in 2017, and Treviso protested."
+      ]
+     },
+     {
+      "h": "The classic and the variations",
+      "p": [
+       "The Treviso recipe has six ingredients and nothing more."
+      ],
+      "ul": [
+       "Marsala, rum or Amaretto: common in restaurants, but a later habit. Ask if you avoid alcohol.",
+       "Whipped egg white or cream: makes it lighter and stretches it.",
+       "Strawberry, pistachio or lemon: nice desserts, with the same name."
+      ]
+     },
+     {
+      "h": "How to tell a good one",
+      "p": [
+       "Look at it before you taste."
+      ],
+      "ul": [
+       "The biscuits are moist but still have a shape. There is no puddle of coffee on the plate.",
+       "The cream is pale yellow and holds its edge when it is cut.",
+       "The cocoa is dusted on just before serving, so it is dry.",
+       "The classic is made with raw egg yolk. Pregnant women, small children, old people and anyone with weak defences should ask for one with pasteurised egg."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tiramisù with cooked egg, without alcohol",
+      "serves": 8,
+      "prep_min": 30,
+      "cook_min": 10,
+      "intro": "The yolks are heated, so they are safer than raw ones.",
+      "ingredients": [
+       "5 egg yolks",
+       "120 g sugar",
+       "3 tbsp water",
+       "500 g mascarpone, cold",
+       "300 ml strong coffee, cooled",
+       "About 30 savoiardi biscuits",
+       "Unsweetened cocoa powder"
+      ],
+      "steps": [
+       "Whisk the yolks, the sugar and the water in a metal bowl over a pan of simmering water. The bowl must not touch the water.",
+       "Keep whisking for 6 to 8 minutes, until the cream is thick and pale and a thermometer shows 71 °C or more.",
+       "Take it off the heat and whisk until it is cold, about 5 minutes.",
+       "Soften the mascarpone with a spoon and fold in the egg cream in three goes.",
+       "Dip each biscuit in the coffee for 1 second on each side. Lay a row in a 20 by 25 cm dish, cover with half of the cream, and repeat.",
+       "Cover and chill for at least 6 hours. Dust with cocoa just before you serve."
+      ],
+      "tip": "Do not beat the mascarpone with a mixer for long: it turns grainy."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "How long does it keep?",
+      "a": "Two days in the fridge, covered. You can also freeze it without the cocoa."
+     },
+     {
+      "q": "Can I make it without coffee?",
+      "a": "Yes, for children: use cocoa made with milk, or barley coffee, orzo."
+     }
+    ],
+    "name": "Tiramisù",
+    "title": "Tiramisù: who invented it, and a recipe with cooked egg",
+    "description": "Treviso or Friuli? The story of tiramisù, the six ingredients of the classic one, how to spot a good one, and a recipe without alcohol and raw egg."
+   },
+   "ar": {
+    "intro": [
+     "التيراميسو حلوى باردة من بسكويت مغموس في القهوة، وطبقات من كريمة الماسكاربوني، وكاكاو مر على الوجه. ومعنى اسمه «ارفعني» أو «أنعشني».",
+     "وهو حديث العهد: لا تعرف نسخة منه بالماسكاربوني وبسكويت القهوة قبل خمسينيات القرن الماضي. لا يحتاج إلى فرن، بل إلى ليلة في الثلاجة."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "بسكويت سافوياردي وماسكاربوني وصفار بيض وسكر وقهوة وكاكاو"
+     ],
+     [
+      "موطنه",
+      "فينيتو وفريولي في الشمال الشرقي"
+     ],
+     [
+      "الكحول",
+      "لا كحول في وصفة تريفيزو الأصلية"
+     ],
+     [
+      "المدة",
+      "40 دقيقة و6 ساعات في الثلاجة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "من اخترعه",
+      "p": [
+       "تتنازعه منطقتان، ولكل منهما أوراقها."
+      ],
+      "ul": [
+       "تريفيزو: وضعه مطعم «لي بيكيريي» في قائمته سنة 1972، وأودعت وصفته عند موثق سنة 2010.",
+       "فريولي: قدم فندق «روما» في تولميتسو حلوى مشابهة. والدليل الذي يذكره الناس فاتورة من ديسمبر 1959.",
+       "انحازت وزارة الأغذية الإيطالية إلى فريولي سنة 2017، فاحتجت تريفيزو."
+      ]
+     },
+     {
+      "h": "الأصلي والمتغير",
+      "p": [
+       "في وصفة تريفيزو ستة مكونات لا غير."
+      ],
+      "ul": [
+       "المارسالا أو الروم أو الأماريتو: كحول شائع في المطاعم، لكنه عادة لاحقة. اسأل قبل أن تطلب: «تشي ألكول؟».",
+       "بياض البيض المخفوق أو الكريمة: يجعله أخف ويزيد كميته.",
+       "الفراولة والفستق والليمون: حلويات طيبة تحمل الاسم نفسه."
+      ]
+     },
+     {
+      "h": "كيف تعرف الجيد",
+      "p": [
+       "انظر إليه قبل أن تذوقه."
+      ],
+      "ul": [
+       "البسكويت رطب لكنه محتفظ بشكله، ولا بركة قهوة في الطبق.",
+       "الكريمة صفراء فاتحة وتبقى حافتها قائمة عند القطع.",
+       "يرش الكاكاو قبل التقديم مباشرة فيكون جافا.",
+       "يصنع الأصلي بصفار بيض نيئ. على الحوامل والأطفال الصغار وكبار السن وضعاف المناعة طلب نوع بالبيض المبستر."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "تيراميسو بصفار مطبوخ وبلا كحول",
+      "serves": 8,
+      "prep_min": 30,
+      "cook_min": 10,
+      "intro": "يسخن الصفار هنا، فيكون أأمن من النيئ.",
+      "ingredients": [
+       "صفار 5 بيضات",
+       "120 غراما من السكر",
+       "3 ملاعق كبيرة من الماء",
+       "500 غرام من الماسكاربوني البارد",
+       "300 مل من القهوة القوية المبردة",
+       "نحو 30 قطعة من بسكويت سافوياردي",
+       "كاكاو غير محلى"
+      ],
+      "steps": [
+       "اخفق الصفار والسكر والماء في وعاء معدني فوق قدر ماء على نار هادئة. يجب ألا يلامس الوعاء الماء.",
+       "استمر في الخفق من 6 إلى 8 دقائق حتى تصير الكريمة كثيفة وفاتحة ويشير الميزان إلى 71 درجة أو أكثر.",
+       "ارفعها عن النار واخفقها حتى تبرد، نحو 5 دقائق.",
+       "لين الماسكاربوني بملعقة وادمج كريمة البيض فيه على ثلاث مرات.",
+       "اغمس كل قطعة بسكويت في القهوة ثانية واحدة من كل جهة. رتب طبقة في صينية 20 في 25 سنتيمترا، وغطها بنصف الكريمة، ثم كرر.",
+       "غطه وبرده 6 ساعات على الأقل. رش الكاكاو قبل التقديم مباشرة."
+      ],
+      "tip": "لا تخفق الماسكاربوني بالخلاط مدة طويلة، لأنه يتحبب."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "كم يحفظ؟",
+      "a": "يومين في الثلاجة مغطى. ويمكن تجميده بلا كاكاو."
+     },
+     {
+      "q": "هل يصنع بلا قهوة؟",
+      "a": "نعم للأطفال: استعمل الكاكاو بالحليب أو قهوة الشعير «أورزو»."
+     }
+    ],
+    "name": "التيراميسو",
+    "title": "التيراميسو: من اخترعه؟ ووصفة بلا كحول ولا بيض نيئ",
+    "description": "تريفيزو أم فريولي؟ قصة التيراميسو ومكوناته الستة الأصلية، وكيف تعرف الجيد منه، ووصفة بلا كحول وبصفار بيض مطبوخ."
+   },
+   "fr": {
+    "intro": [
+     "Le tiramisù est un dessert froid : des biscuits trempés dans le café, des couches de crème au mascarpone et du cacao amer dessus. Son nom veut dire remonte-moi.",
+     "Il est jeune : on ne connaît aucune version au mascarpone et aux biscuits au café avant les années 1950. Pas de four, juste une nuit au frais."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Biscuits savoiardi, mascarpone, jaunes d'œufs, sucre, café, cacao"
+     ],
+     [
+      "Où",
+      "La Vénétie et le Frioul, au nord-est"
+     ],
+     [
+      "Alcool",
+      "Aucun dans la recette classique de Trévise"
+     ],
+     [
+      "Temps",
+      "40 minutes, et 6 heures au réfrigérateur"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qui l'a inventé",
+      "p": [
+       "Deux régions le revendiquent, et chacune a ses papiers."
+      ],
+      "ul": [
+       "Trévise : le restaurant Le Beccherie l'a mis à la carte en 1972. Sa recette a été déposée chez un notaire en 2010.",
+       "Frioul : l'hôtel Roma de Tolmezzo servait un dessert semblable. La preuve que l'on cite est une note de décembre 1959.",
+       "Le ministère italien de l'Agriculture a donné raison au Frioul en 2017, et Trévise a protesté."
+      ]
+     },
+     {
+      "h": "Le classique et les variantes",
+      "p": [
+       "La recette de Trévise compte six ingrédients, rien de plus."
+      ],
+      "ul": [
+       "Marsala, rhum ou Amaretto : courants au restaurant, mais l'habitude est plus récente. Demandez si vous évitez l'alcool.",
+       "Blancs montés ou crème fouettée : plus léger, et cela fait du volume.",
+       "Fraise, pistache ou citron : de bons desserts, qui portent le même nom."
+      ]
+     },
+     {
+      "h": "En reconnaître un bon",
+      "p": [
+       "Regardez-le avant de goûter."
+      ],
+      "ul": [
+       "Les biscuits sont moelleux mais gardent leur forme. Pas de flaque de café dans l'assiette.",
+       "La crème est jaune pâle et se tient quand on la coupe.",
+       "Le cacao est ajouté au dernier moment, donc il est sec.",
+       "Le classique se fait avec du jaune cru. Femmes enceintes, jeunes enfants, personnes âgées ou immunodéprimées : demandez-en un à l'œuf pasteurisé."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tiramisù à l'œuf cuit, sans alcool",
+      "serves": 8,
+      "prep_min": 30,
+      "cook_min": 10,
+      "intro": "Les jaunes sont chauffés, donc plus sûrs que crus.",
+      "ingredients": [
+       "5 jaunes d'œufs",
+       "120 g de sucre",
+       "3 c. à soupe d'eau",
+       "500 g de mascarpone froid",
+       "300 ml de café fort refroidi",
+       "Environ 30 biscuits savoiardi",
+       "Cacao en poudre non sucré"
+      ],
+      "steps": [
+       "Fouettez les jaunes, le sucre et l'eau dans un bol en métal posé sur une casserole d'eau frémissante. Le bol ne doit pas toucher l'eau.",
+       "Continuez 6 à 8 minutes, jusqu'à ce que la crème soit épaisse et pâle et que le thermomètre indique 71 °C ou plus.",
+       "Retirez du feu et fouettez jusqu'à refroidissement, environ 5 minutes.",
+       "Assouplissez le mascarpone à la cuillère et incorporez la crème d'œufs en trois fois.",
+       "Trempez chaque biscuit 1 seconde par face dans le café. Rangez-les dans un plat de 20 x 25 cm, couvrez de la moitié de la crème, puis recommencez.",
+       "Couvrez et réfrigérez au moins 6 heures. Poudrez de cacao juste avant de servir."
+      ],
+      "tip": "Ne battez pas longtemps le mascarpone au batteur : il devient granuleux."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Combien de temps se garde-t-il ?",
+      "a": "Deux jours au réfrigérateur, couvert. On peut aussi le congeler sans le cacao."
+     },
+     {
+      "q": "Peut-on le faire sans café ?",
+      "a": "Oui, pour les enfants : prenez du cacao au lait ou du café d'orge, l'orzo."
+     }
+    ],
+    "name": "Tiramisù",
+    "title": "Tiramisù : qui l'a inventé, et une recette à l'œuf cuit",
+    "description": "Trévise ou Frioul ? L'histoire du tiramisù, les six ingrédients du classique, comment en reconnaître un bon, et une recette sans alcool ni œuf cru."
+   },
+   "es": {
+    "intro": [
+     "El tiramisú es un postre frío de bizcochos mojados en café, capas de crema de mascarpone y cacao amargo por encima. El nombre quiere decir levántame el ánimo.",
+     "Es joven: no se conoce ninguna versión con mascarpone y bizcochos de café anterior a los años cincuenta. No necesita horno, solo una noche en la nevera."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Bizcochos savoiardi, mascarpone, yemas, azúcar, café y cacao"
+     ],
+     [
+      "De dónde es",
+      "Véneto y Friuli, en el noreste"
+     ],
+     [
+      "Alcohol",
+      "Ninguno en la receta clásica de Treviso"
+     ],
+     [
+      "Tiempo",
+      "40 minutos y 6 horas de nevera"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Quién lo inventó",
+      "p": [
+       "Se lo disputan dos regiones, y las dos tienen papeles."
+      ],
+      "ul": [
+       "Treviso: el restaurante Le Beccherie lo puso en la carta en 1972. Su receta se depositó ante notario en 2010.",
+       "Friuli: el hotel Roma, en Tolmezzo, servía un postre parecido. La prueba que se cita es una cuenta de diciembre de 1959.",
+       "El Ministerio de Agricultura italiano dio la razón a Friuli en 2017, y Treviso protestó."
+      ]
+     },
+     {
+      "h": "El clásico y las variantes",
+      "p": [
+       "La receta de Treviso lleva seis ingredientes y nada más."
+      ],
+      "ul": [
+       "Marsala, ron o Amaretto: habituales en restaurantes, pero es una costumbre posterior. Pregunta si evitas el alcohol.",
+       "Claras montadas o nata: lo hacen más ligero y cunde más.",
+       "Fresa, pistacho o limón: buenos postres con el mismo nombre."
+      ]
+     },
+     {
+      "h": "Cómo reconocer uno bueno",
+      "p": [
+       "Míralo antes de probarlo."
+      ],
+      "ul": [
+       "Los bizcochos están húmedos pero conservan la forma. No hay charco de café en el plato.",
+       "La crema es amarillo pálido y aguanta el corte.",
+       "El cacao se espolvorea justo antes de servir, así que está seco.",
+       "El clásico lleva yema cruda. Embarazadas, niños pequeños, mayores y personas con defensas bajas deben pedir uno con huevo pasteurizado."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tiramisú con huevo cocido, sin alcohol",
+      "serves": 8,
+      "prep_min": 30,
+      "cook_min": 10,
+      "intro": "Las yemas se calientan, así que son más seguras que crudas.",
+      "ingredients": [
+       "5 yemas",
+       "120 g de azúcar",
+       "3 cucharadas de agua",
+       "500 g de mascarpone frío",
+       "300 ml de café fuerte, ya frío",
+       "Unos 30 bizcochos savoiardi o de soletilla secos",
+       "Cacao puro en polvo"
+      ],
+      "steps": [
+       "Bate las yemas, el azúcar y el agua en un bol metálico sobre un cazo con agua a punto de hervir. El bol no debe tocar el agua.",
+       "Sigue batiendo de 6 a 8 minutos, hasta que la crema esté espesa y pálida y el termómetro marque 71 °C o más.",
+       "Aparta del calor y bate hasta que se enfríe, unos 5 minutos.",
+       "Ablanda el mascarpone con una cuchara e incorpora la crema de huevo en tres veces.",
+       "Moja cada bizcocho en el café 1 segundo por lado. Pon una capa en una fuente de 20 x 25 cm, cubre con la mitad de la crema y repite.",
+       "Tapa y enfría 6 horas como mínimo. Espolvorea el cacao justo antes de servir."
+      ],
+      "tip": "No batas mucho el mascarpone con varillas eléctricas: se corta."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Cuánto aguanta?",
+      "a": "Dos días en la nevera, tapado. También se puede congelar sin el cacao."
+     },
+     {
+      "q": "¿Se puede hacer sin café?",
+      "a": "Sí, para niños: con cacao y leche o con café de cebada, orzo."
+     }
+    ],
+    "name": "Tiramisú",
+    "title": "Tiramisú: quién lo inventó y receta con huevo cocido",
+    "description": "¿Treviso o Friuli? La historia del tiramisú, los seis ingredientes del clásico, cómo reconocer uno bueno y una receta sin alcohol ni huevo crudo."
+   },
+   "de": {
+    "intro": [
+     "Tiramisù ist ein kaltes Dessert aus in Kaffee getauchten Löffelbiskuits, Mascarponecreme und bitterem Kakao obendrauf. Der Name heißt etwa: Zieh mich hoch.",
+     "Es ist jung: Vor den 1950er-Jahren ist keine Fassung mit Mascarpone und Kaffeebiskuits bekannt. Es braucht keinen Ofen, nur eine Nacht im Kühlschrank."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Löffelbiskuits, Mascarpone, Eigelb, Zucker, Kaffee, Kakao"
+     ],
+     [
+      "Wo",
+      "Venetien und Friaul im Nordosten"
+     ],
+     [
+      "Alkohol",
+      "Keiner im klassischen Rezept aus Treviso"
+     ],
+     [
+      "Zeit",
+      "40 Minuten und 6 Stunden im Kühlschrank"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Wer es erfunden hat",
+      "p": [
+       "Zwei Regionen beanspruchen es, und beide haben Belege."
+      ],
+      "ul": [
+       "Treviso: Das Restaurant Le Beccherie setzte es 1972 auf die Karte. Das Rezept wurde 2010 bei einem Notar hinterlegt.",
+       "Friaul: Das Hotel Roma in Tolmezzo servierte ein ähnliches Dessert. Als Beleg gilt eine Rechnung vom Dezember 1959.",
+       "Italiens Landwirtschaftsministerium gab 2017 Friaul recht, und Treviso protestierte."
+      ]
+     },
+     {
+      "h": "Klassisch und abgewandelt",
+      "p": [
+       "Das Rezept aus Treviso hat sechs Zutaten und nicht mehr."
+      ],
+      "ul": [
+       "Marsala, Rum oder Amaretto: in Restaurants üblich, aber erst später dazugekommen. Frag nach, wenn du keinen Alkohol willst.",
+       "Eischnee oder Sahne: macht es leichter und ergiebiger.",
+       "Erdbeere, Pistazie oder Zitrone: gute Desserts unter demselben Namen."
+      ]
+     },
+     {
+      "h": "Woran du ein gutes erkennst",
+      "p": [
+       "Schau es dir an, bevor du probierst."
+      ],
+      "ul": [
+       "Die Biskuits sind feucht, haben aber noch ihre Form. Auf dem Teller steht keine Kaffeepfütze.",
+       "Die Creme ist hellgelb und behält beim Schneiden ihre Kante.",
+       "Der Kakao kommt erst kurz vor dem Servieren darauf und ist deshalb trocken.",
+       "Klassisch enthält es rohes Eigelb. Schwangere, kleine Kinder, ältere Menschen und Menschen mit schwacher Abwehr sollten nach pasteurisiertem Ei fragen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tiramisù mit erhitztem Ei, ohne Alkohol",
+      "serves": 8,
+      "prep_min": 30,
+      "cook_min": 10,
+      "intro": "Das Eigelb wird erhitzt und ist damit sicherer als rohes.",
+      "ingredients": [
+       "5 Eigelb",
+       "120 g Zucker",
+       "3 EL Wasser",
+       "500 g Mascarpone, kalt",
+       "300 ml starker Kaffee, abgekühlt",
+       "Etwa 30 Löffelbiskuits",
+       "Ungesüßtes Kakaopulver"
+      ],
+      "steps": [
+       "Eigelb, Zucker und Wasser in einer Metallschüssel über leise kochendem Wasser aufschlagen. Die Schüssel darf das Wasser nicht berühren.",
+       "6 bis 8 Minuten weiterschlagen, bis die Creme dick und hell ist und das Thermometer 71 °C oder mehr zeigt.",
+       "Vom Herd nehmen und etwa 5 Minuten kalt schlagen.",
+       "Den Mascarpone mit einem Löffel glatt rühren und die Eicreme in drei Portionen unterheben.",
+       "Jeden Biskuit 1 Sekunde pro Seite in den Kaffee tauchen. Eine Lage in eine Form von 20 x 25 cm legen, mit der halben Creme bedecken und wiederholen.",
+       "Abdecken und mindestens 6 Stunden kühlen. Erst kurz vor dem Servieren mit Kakao bestäuben."
+      ],
+      "tip": "Schlag den Mascarpone nicht lange mit dem Mixer: Er wird grießig."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Wie lange hält es sich?",
+      "a": "Zwei Tage im Kühlschrank, abgedeckt. Ohne Kakao kannst du es auch einfrieren."
+     },
+     {
+      "q": "Geht es ohne Kaffee?",
+      "a": "Ja, für Kinder: mit Kakao in Milch oder mit Gerstenkaffee, Orzo."
+     }
+    ],
+    "name": "Tiramisù",
+    "title": "Tiramisù: wer hat es erfunden? Rezept ohne rohes Ei",
+    "description": "Treviso oder Friaul? Die Geschichte des Tiramisù, die sechs klassischen Zutaten, woran du ein gutes erkennst, und ein Rezept ohne Alkohol."
+   }
+  }
+ },
+ "gelato-granita": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Joy",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Flavors_at_Gelateria_del_Teatro_(8951081604)_(2).jpg",
+   "alt": {
+    "en": "Flat metal tins of gelato in pale, natural colours at a gelateria in Rome",
+    "ar": "علب معدنية مسطحة من الجيلاتو بألوان طبيعية فاتحة في محل بروما",
+    "fr": "Bacs plats de gelato aux couleurs pâles et naturelles dans une gelateria de Rome",
+    "es": "Cubetas metálicas de gelato, planas y de colores naturales, en una heladería de Roma",
+    "de": "Flache Metallwannen mit Gelato in blassen, natürlichen Farben in einer Gelateria in Rom"
+   }
+  },
+  "sources": [
+   {
+    "name": "Appetito: gelato, sorbetto, granita",
+    "url": "https://appetitomagazine.com/features/gelato-sorbetto-granita-and-how-to-spot-the-real-thing"
+   },
+   {
+    "name": "Idealista: gelato and ice cream",
+    "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/08/20/263186-gelato-vs-ice-cream-the-inside-scoop-on-italy-s-fave-treat"
+   },
+   {
+    "name": "Saveur: making gelato at home",
+    "url": "https://www.saveur.com/how-to-make-gelato/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Gelato is simply the Italian word for ice cream, but the Italian way gives something denser and softer: more milk, less cream, less air, and served a little warmer.",
+     "Granita is something else: water, sugar and fruit, coffee or almond, frozen while it is stirred. In Sicily people have it for breakfast, with a soft brioche."
+    ],
+    "facts": [
+     [
+      "Gelato",
+      "Milk, sugar, a little cream. About 6 to 9% fat"
+     ],
+     [
+      "Sorbetto",
+      "Fruit, water, sugar. No milk"
+     ],
+     [
+      "Granita",
+      "Coarser crystals, from Sicily"
+     ],
+     [
+      "Season",
+      "Gelato all year, granita from spring to autumn"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Five signs of a good gelateria",
+      "p": [
+       "You can judge most shops from the door."
+      ],
+      "ul": [
+       "The colours are calm. Pistachio is grey-green or beige, banana is nearly white. Neon means colouring.",
+       "The gelato lies flat in metal tins, sometimes under lids. High, decorated mountains need stabilisers.",
+       "The list is short and changes with the season. Dozens of flavours cannot all be made that day.",
+       "The ingredients are on show. In Italy allergens must be available to customers.",
+       "There is no bubble-gum or blue flavour in the first row."
+      ]
+     },
+     {
+      "h": "Granita, town by town",
+      "p": [
+       "The whole of Sicily has it, and everyone says theirs is the best."
+      ],
+      "ul": [
+       "Messina: coffee, with whipped cream on top, con panna.",
+       "Catania: almond, or black mulberry in early summer.",
+       "Palermo: lemon, and in summer jasmine, harder to find.",
+       "The brioche has a small ball on top, the tuppo. Pull it off, dip it, and start there."
+      ]
+     },
+     {
+      "h": "How to order",
+      "p": [
+       "In busy places you pay first and take the receipt to the counter."
+      ],
+      "ul": [
+       "Choose the size: cono or coppetta, small, medium or large. Even a small one can take two flavours.",
+       "First choices: pistacchio, nocciola (hazelnut), fior di latte (plain milk), stracciatella, limone.",
+       "Check the price before you order near famous squares. It should be displayed.",
+       "No alcohol: avoid zabaione, malaga and rum. No egg: ask, because crema usually has it. No gelatine: ask if you avoid pork."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Fior di latte gelato without egg",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "Sicilian style, thickened with cornflour. Works without a machine.",
+      "ingredients": [
+       "600 ml whole milk",
+       "150 ml cream, 35% fat",
+       "130 g sugar",
+       "25 g cornflour",
+       "1 pinch of salt",
+       "80 g pure pistachio paste, if you want pistachio"
+      ],
+      "steps": [
+       "Mix the cornflour with 100 ml of the cold milk.",
+       "Heat the rest of the milk with the sugar, the cream and the salt. When it steams, add the cornflour mixture and stir for 3 minutes, until it thickens.",
+       "For pistachio, stir in the paste now. Cool quickly and chill for 4 hours.",
+       "With a machine: churn for 25 to 30 minutes. Without: freeze in a shallow box and beat it with a fork every 40 minutes, 5 times.",
+       "Take it out 10 minutes before you serve."
+      ],
+      "tip": "Eat it within 2 days. Homemade gelato turns icy after that."
+     },
+     {
+      "name": "Lemon granita",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "Only four ingredients.",
+      "ingredients": [
+       "500 ml water",
+       "180 g sugar",
+       "250 ml fresh lemon juice, about 6 lemons",
+       "Grated zest of 1 lemon"
+      ],
+      "steps": [
+       "Heat the water with the sugar until it dissolves. Let it cool.",
+       "Add the juice and the zest. Strain it if you like.",
+       "Pour into a wide, shallow box and freeze. Scrape and stir with a fork every 30 minutes, for 3 to 4 hours, until you have fine, wet crystals.",
+       "Serve at once in a glass, with a brioche."
+      ],
+      "tip": "If it freezes solid, leave it for 10 minutes and scrape it again."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is sorbetto vegan?",
+      "a": "Usually, but ask: some shops add milk or egg white."
+     },
+     {
+      "q": "Is dark chocolate gelato dairy-free?",
+      "a": "Sometimes. Ask for fondente all'acqua, made with water."
+     }
+    ],
+    "name": "Gelato and granita",
+    "title": "Gelato and granita: spot the good ones, and 2 recipes",
+    "description": "How gelato differs from ice cream, five signs of a good gelateria, how Sicilians eat granita for breakfast, how to order, and two recipes for home."
+   },
+   "ar": {
+    "intro": [
+     "الجيلاتو هو ببساطة الكلمة الإيطالية للمثلجات، لكن الطريقة الإيطالية تعطي شيئا أكثف وأنعم: حليب أكثر، وكريمة أقل، وهواء أقل، ويقدم أدفأ قليلا.",
+     "أما الغرانيتا فشيء آخر: ماء وسكر مع فاكهة أو قهوة أو لوز، يجمد مع التحريك. وفي صقلية يفطر بها الناس مع بريوش طري."
+    ],
+    "facts": [
+     [
+      "الجيلاتو",
+      "حليب وسكر وقليل من الكريمة. نحو 6 إلى 9% دهونا"
+     ],
+     [
+      "السوربيتو",
+      "فاكهة وماء وسكر. بلا حليب"
+     ],
+     [
+      "الغرانيتا",
+      "بلورات أخشن، من صقلية"
+     ],
+     [
+      "الموسم",
+      "الجيلاتو طوال السنة، والغرانيتا من الربيع إلى الخريف"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "خمس علامات للمحل الجيد",
+      "p": [
+       "تستطيع الحكم على معظم المحلات من الباب."
+      ],
+      "ul": [
+       "الألوان هادئة. الفستق رمادي مخضر أو بيج، والموز شبه أبيض. اللون الفاقع يعني صبغة.",
+       "الجيلاتو مسطح في علب معدنية، وأحيانا تحت أغطية. الجبال العالية المزينة تحتاج إلى مثبتات.",
+       "القائمة قصيرة وتتغير مع الموسم. لا يمكن صنع عشرات النكهات في اليوم نفسه.",
+       "المكونات معروضة. وفي إيطاليا يجب أن تكون معلومات الحساسية متاحة للزبائن.",
+       "ليس في الصف الأول نكهة علكة أو لون أزرق."
+      ]
+     },
+     {
+      "h": "الغرانيتا من مدينة إلى أخرى",
+      "p": [
+       "صقلية كلها تصنعها، وكل مدينة تقول إن غرانيتتها هي الأفضل."
+      ],
+      "ul": [
+       "ميسينا: بالقهوة وفوقها كريمة مخفوقة، «كون بانا».",
+       "كاتانيا: باللوز، أو بالتوت الأسود في أول الصيف.",
+       "باليرمو: بالليمون، وفي الصيف بالياسمين، وهو أندر.",
+       "فوق البريوش كرة صغيرة اسمها «توبو». انزعها واغمسها وابدأ بها."
+      ]
+     },
+     {
+      "h": "كيف تطلب",
+      "p": [
+       "في المحلات المزدحمة تدفع أولا وتحمل الإيصال إلى الكونتوار."
+      ],
+      "ul": [
+       "اختر الحجم: «كونو» أو «كوبيتا»، صغير أو متوسط أو كبير. حتى الصغير قد يتسع لنكهتين.",
+       "أول ما تجرب: «بيستاكيو» فستق، و«نوتشولا» بندق، و«فيور دي لاتي» حليب، و«ستراتشاتيلا»، و«ليموني».",
+       "انظر إلى السعر قبل الطلب قرب الساحات المشهورة. يجب أن يكون معروضا.",
+       "بلا كحول: تجنب «زاباييوني» و«مالاغا» و«روم». بلا بيض: اسأل، ففي «كريما» بيض عادة. الجيلاتين: اسأل إن كنت تتجنب الخنزير."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "جيلاتو الحليب بلا بيض",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "على الطريقة الصقلية، بنشا الذرة. ينجح بلا آلة.",
+      "ingredients": [
+       "600 مل من الحليب الكامل",
+       "150 مل من الكريمة، 35% دسما",
+       "130 غراما من السكر",
+       "25 غراما من نشا الذرة",
+       "رشة ملح",
+       "80 غراما من معجون الفستق الصافي، لمن يريده بالفستق"
+      ],
+      "steps": [
+       "اخلط النشا مع 100 مل من الحليب البارد.",
+       "سخن باقي الحليب مع السكر والكريمة والملح. حين يتصاعد البخار أضف خليط النشا وحرك 3 دقائق حتى يتكثف.",
+       "للفستق: أضف المعجون الآن وحركه. برد الخليط بسرعة ثم ضعه في الثلاجة 4 ساعات.",
+       "بالآلة: اخفقه من 25 إلى 30 دقيقة. بلا آلة: جمده في علبة قليلة العمق واخفقه بالشوكة كل 40 دقيقة، 5 مرات.",
+       "أخرجه قبل التقديم بـ 10 دقائق."
+      ],
+      "tip": "كله في غضون يومين. بعد ذلك تتكون فيه بلورات ثلج."
+     },
+     {
+      "name": "غرانيتا الليمون",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "أربعة مكونات فقط.",
+      "ingredients": [
+       "500 مل من الماء",
+       "180 غراما من السكر",
+       "250 مل من عصير الليمون الطازج، نحو 6 ليمونات",
+       "قشر ليمونة مبشور"
+      ],
+      "steps": [
+       "سخن الماء مع السكر حتى يذوب. اتركه يبرد.",
+       "أضف العصير والقشر. صفه إن شئت.",
+       "صبه في علبة واسعة قليلة العمق وجمده. اكشطه وحركه بالشوكة كل 30 دقيقة، من 3 إلى 4 ساعات، حتى تحصل على بلورات ناعمة رطبة.",
+       "قدمه فورا في كأس مع البريوش."
+      ],
+      "tip": "إن تجمد كله فاتركه 10 دقائق ثم اكشطه من جديد."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل السوربيتو نباتي؟",
+      "a": "عادة نعم، لكن اسأل: بعض المحلات تضيف حليبا أو بياض بيض."
+     },
+     {
+      "q": "هل في جيلاتو الشوكولاتة الداكنة حليب؟",
+      "a": "أحيانا. اطلب «فوندينتي آل أكوا» المصنوع بالماء."
+     }
+    ],
+    "name": "الجيلاتو والغرانيتا",
+    "title": "الجيلاتو والغرانيتا: كيف تعرف الجيد؟ مع وصفتين",
+    "description": "الفرق بين الجيلاتو والآيس كريم، وخمس علامات للمحل الجيد، وكيف يفطر الصقليون على الغرانيتا، وكيف تطلب، ووصفتان للبيت."
+   },
+   "fr": {
+    "intro": [
+     "Gelato est simplement le mot italien pour glace, mais la façon italienne donne quelque chose de plus dense et de plus souple : plus de lait, moins de crème, moins d'air, et servi un peu moins froid.",
+     "La granita est autre chose : eau, sucre et fruit, café ou amande, congelés en remuant. En Sicile, on la prend au petit déjeuner avec une brioche moelleuse."
+    ],
+    "facts": [
+     [
+      "Gelato",
+      "Lait, sucre, un peu de crème. Environ 6 à 9 % de matière grasse"
+     ],
+     [
+      "Sorbetto",
+      "Fruit, eau, sucre. Sans lait"
+     ],
+     [
+      "Granita",
+      "Cristaux plus gros, de Sicile"
+     ],
+     [
+      "Saison",
+      "Gelato toute l'année, granita du printemps à l'automne"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Cinq signes d'une bonne gelateria",
+      "p": [
+       "On juge la plupart des boutiques depuis la porte."
+      ],
+      "ul": [
+       "Les couleurs sont sages. La pistache est gris-vert ou beige, la banane presque blanche. Le fluo trahit un colorant.",
+       "Le gelato est à plat dans des bacs en métal, parfois couverts. Les hautes montagnes décorées demandent des stabilisants.",
+       "La liste est courte et suit les saisons. On ne fabrique pas des dizaines de parfums le même jour.",
+       "Les ingrédients sont visibles. En Italie, l'information sur les allergènes doit être accessible aux clients.",
+       "Pas de parfum chewing-gum ni de bleu au premier rang."
+      ]
+     },
+     {
+      "h": "La granita, ville par ville",
+      "p": [
+       "Toute la Sicile en fait, et chacun dit que la sienne est la meilleure."
+      ],
+      "ul": [
+       "Messine : au café, avec de la crème fouettée, con panna.",
+       "Catane : à l'amande, ou à la mûre noire au début de l'été.",
+       "Palerme : au citron et, l'été, au jasmin, plus rare.",
+       "La brioche porte une petite boule, le tuppo. Détachez-la, trempez-la et commencez par là."
+      ]
+     },
+     {
+      "h": "Comment commander",
+      "p": [
+       "Dans les endroits fréquentés, on paie d'abord, puis on donne le ticket au comptoir."
+      ],
+      "ul": [
+       "Choisissez la taille : cono ou coppetta, petite, moyenne ou grande. Même une petite peut prendre deux parfums.",
+       "Premiers choix : pistacchio, nocciola (noisette), fior di latte (lait), stracciatella, limone.",
+       "Regardez le prix avant de commander près des places célèbres. Il doit être affiché.",
+       "Sans alcool : évitez zabaione, malaga et rhum. Sans œuf : demandez, la crema en contient souvent. Gélatine : demandez si vous évitez le porc."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Gelato fior di latte sans œuf",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "À la sicilienne, lié à la fécule. Possible sans machine.",
+      "ingredients": [
+       "600 ml de lait entier",
+       "150 ml de crème à 35 %",
+       "130 g de sucre",
+       "25 g de fécule de maïs",
+       "1 pincée de sel",
+       "80 g de pâte de pistache pure, pour un gelato à la pistache"
+      ],
+      "steps": [
+       "Délayez la fécule dans 100 ml de lait froid.",
+       "Chauffez le reste du lait avec le sucre, la crème et le sel. Quand il fume, ajoutez la fécule et remuez 3 minutes, jusqu'à épaississement.",
+       "Pour la pistache, ajoutez la pâte maintenant. Refroidissez vite et mettez 4 heures au réfrigérateur.",
+       "Avec une machine : 25 à 30 minutes. Sans : congelez dans une boîte peu profonde et battez à la fourchette toutes les 40 minutes, 5 fois.",
+       "Sortez-le 10 minutes avant de servir."
+      ],
+      "tip": "Mangez-le sous 2 jours. Ensuite, le gelato maison cristallise."
+     },
+     {
+      "name": "Granita au citron",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "Quatre ingrédients seulement.",
+      "ingredients": [
+       "500 ml d'eau",
+       "180 g de sucre",
+       "250 ml de jus de citron frais, environ 6 citrons",
+       "Zeste râpé de 1 citron"
+      ],
+      "steps": [
+       "Chauffez l'eau avec le sucre jusqu'à ce qu'il fonde. Laissez refroidir.",
+       "Ajoutez le jus et le zeste. Filtrez si vous voulez.",
+       "Versez dans une boîte large et peu profonde et congelez. Grattez et remuez à la fourchette toutes les 30 minutes, pendant 3 à 4 heures, jusqu'à obtenir des cristaux fins et humides.",
+       "Servez aussitôt dans un verre, avec une brioche."
+      ],
+      "tip": "Si elle prend en bloc, attendez 10 minutes et grattez de nouveau."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Le sorbetto est-il végétalien ?",
+      "a": "En général, mais demandez : certains ajoutent du lait ou du blanc d'œuf."
+     },
+     {
+      "q": "Le gelato au chocolat noir est-il sans lait ?",
+      "a": "Parfois. Demandez fondente all'acqua, fait à l'eau."
+     }
+    ],
+    "name": "Gelato et granita",
+    "title": "Gelato et granita : reconnaître les bons, et 2 recettes",
+    "description": "Gelato ou crème glacée, cinq signes d'une bonne gelateria, la granita au petit déjeuner en Sicile, comment commander, et deux recettes."
+   },
+   "es": {
+    "intro": [
+     "Gelato es solo la palabra italiana para helado, pero la manera italiana da algo más denso y suave: más leche, menos nata, menos aire y servido un poco menos frío.",
+     "La granita es otra cosa: agua, azúcar y fruta, café o almendra, que se congela removiendo. En Sicilia se desayuna con un brioche tierno."
+    ],
+    "facts": [
+     [
+      "Gelato",
+      "Leche, azúcar y algo de nata. Entre un 6 y un 9 % de grasa"
+     ],
+     [
+      "Sorbetto",
+      "Fruta, agua y azúcar. Sin leche"
+     ],
+     [
+      "Granita",
+      "Cristales más gruesos, de Sicilia"
+     ],
+     [
+      "Temporada",
+      "Gelato todo el año, granita de primavera a otoño"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Cinco señales de una buena heladería",
+      "p": [
+       "La mayoría se juzga desde la puerta."
+      ],
+      "ul": [
+       "Los colores son discretos. El pistacho es verde grisáceo o beis, el plátano casi blanco. Si parece fosforito, lleva colorante.",
+       "El gelato está plano en cubetas de metal, a veces con tapa. Las montañas altas y adornadas necesitan estabilizantes.",
+       "La lista es corta y cambia con la temporada. No se hacen decenas de sabores en un día.",
+       "Los ingredientes están a la vista. En Italia la información de alérgenos debe estar disponible para el cliente.",
+       "No hay sabor chicle ni azul en primera fila."
+      ]
+     },
+     {
+      "h": "La granita, ciudad a ciudad",
+      "p": [
+       "Toda Sicilia la hace y cada uno dice que la suya es la mejor."
+      ],
+      "ul": [
+       "Mesina: de café, con nata montada, con panna.",
+       "Catania: de almendra, o de mora negra al empezar el verano.",
+       "Palermo: de limón y, en verano, de jazmín, más difícil de encontrar.",
+       "El brioche lleva encima una bolita, el tuppo. Arráncala, mójala y empieza por ahí."
+      ]
+     },
+     {
+      "h": "Cómo pedir",
+      "p": [
+       "En los sitios con mucha gente se paga primero y se lleva el tique al mostrador."
+      ],
+      "ul": [
+       "Elige el tamaño: cono o coppetta, pequeño, mediano o grande. Hasta en uno pequeño pueden caber dos sabores.",
+       "Para empezar: pistacchio, nocciola (avellana), fior di latte (leche), stracciatella, limone.",
+       "Mira el precio antes de pedir cerca de las plazas famosas. Tiene que estar expuesto.",
+       "Sin alcohol: evita zabaione, malaga y ron. Sin huevo: pregunta, la crema suele llevar. Gelatina: pregunta si no comes cerdo."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Gelato fior di latte sin huevo",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "A la siciliana, espesado con maicena. Sale sin máquina.",
+      "ingredients": [
+       "600 ml de leche entera",
+       "150 ml de nata, 35 % de grasa",
+       "130 g de azúcar",
+       "25 g de maicena",
+       "1 pizca de sal",
+       "80 g de pasta pura de pistacho, si lo quieres de pistacho"
+      ],
+      "steps": [
+       "Disuelve la maicena en 100 ml de leche fría.",
+       "Calienta el resto de la leche con el azúcar, la nata y la sal. Cuando humee, añade la maicena y remueve 3 minutos, hasta que espese.",
+       "Para el de pistacho, añade ahora la pasta. Enfría deprisa y deja 4 horas en la nevera.",
+       "Con máquina: de 25 a 30 minutos. Sin máquina: congela en un recipiente bajo y bate con un tenedor cada 40 minutos, 5 veces.",
+       "Sácalo 10 minutos antes de servir."
+      ],
+      "tip": "Cómelo en 2 días. Después, el gelato casero cristaliza."
+     },
+     {
+      "name": "Granita de limón",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "Solo cuatro ingredientes.",
+      "ingredients": [
+       "500 ml de agua",
+       "180 g de azúcar",
+       "250 ml de zumo de limón recién exprimido, unos 6 limones",
+       "Ralladura de 1 limón"
+      ],
+      "steps": [
+       "Calienta el agua con el azúcar hasta que se disuelva. Deja que se enfríe.",
+       "Añade el zumo y la ralladura. Cuélalo si quieres.",
+       "Échalo en un recipiente ancho y bajo y congélalo. Rasca y remueve con un tenedor cada 30 minutos, de 3 a 4 horas, hasta tener cristales finos y húmedos.",
+       "Sirve enseguida en un vaso, con un brioche."
+      ],
+      "tip": "Si se congela en bloque, espera 10 minutos y vuelve a rascar."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿El sorbetto es vegano?",
+      "a": "Normalmente sí, pero pregunta: algunos añaden leche o clara de huevo."
+     },
+     {
+      "q": "¿El gelato de chocolate negro lleva leche?",
+      "a": "A veces. Pide fondente all'acqua, hecho con agua."
+     }
+    ],
+    "name": "Gelato y granita",
+    "title": "Gelato y granita: cómo reconocer el bueno y 2 recetas",
+    "description": "En qué se diferencia el gelato del helado, cinco señales de una buena heladería, la granita del desayuno siciliano, cómo pedir y dos recetas."
+   },
+   "de": {
+    "intro": [
+     "Gelato ist einfach das italienische Wort für Eis. Die italienische Art ist aber dichter und weicher: mehr Milch, weniger Sahne, weniger Luft und etwas wärmer serviert.",
+     "Granita ist etwas anderes: Wasser, Zucker und Frucht, Kaffee oder Mandel, unter Rühren gefroren. Auf Sizilien isst man sie zum Frühstück mit einer weichen Brioche."
+    ],
+    "facts": [
+     [
+      "Gelato",
+      "Milch, Zucker, etwas Sahne. Etwa 6 bis 9 % Fett"
+     ],
+     [
+      "Sorbetto",
+      "Frucht, Wasser, Zucker. Keine Milch"
+     ],
+     [
+      "Granita",
+      "Gröbere Kristalle, aus Sizilien"
+     ],
+     [
+      "Saison",
+      "Gelato das ganze Jahr, Granita vom Frühling bis Herbst"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Fünf Zeichen einer guten Gelateria",
+      "p": [
+       "Die meisten Läden kannst du schon an der Tür beurteilen."
+      ],
+      "ul": [
+       "Die Farben sind ruhig. Pistazie ist graugrün oder beige, Banane fast weiß. Neonfarben bedeuten Farbstoff.",
+       "Das Gelato liegt flach in Metallwannen, manchmal unter Deckeln. Hohe, verzierte Berge brauchen Stabilisatoren.",
+       "Die Liste ist kurz und wechselt mit der Jahreszeit. Dutzende Sorten macht niemand an einem Tag frisch.",
+       "Die Zutaten hängen aus. In Italien müssen Angaben zu Allergenen für Kunden verfügbar sein.",
+       "In der ersten Reihe steht weder Kaugummi noch Blau."
+      ]
+     },
+     {
+      "h": "Granita von Stadt zu Stadt",
+      "p": [
+       "Ganz Sizilien macht sie, und jeder hält seine für die beste."
+      ],
+      "ul": [
+       "Messina: mit Kaffee und Schlagsahne, con panna.",
+       "Catania: mit Mandel oder im Frühsommer mit schwarzer Maulbeere.",
+       "Palermo: mit Zitrone und im Sommer mit Jasmin, was seltener ist.",
+       "Auf der Brioche sitzt eine kleine Kugel, der Tuppo. Zupf sie ab, tunk sie ein und fang damit an."
+      ]
+     },
+     {
+      "h": "So bestellst du",
+      "p": [
+       "In vollen Läden zahlst du zuerst und gehst mit dem Bon an die Theke."
+      ],
+      "ul": [
+       "Wähl die Größe: Cono oder Coppetta, klein, mittel oder groß. Auch in eine kleine passen oft zwei Sorten.",
+       "Für den Anfang: Pistacchio, Nocciola (Haselnuss), Fior di latte (Milch), Stracciatella, Limone.",
+       "Schau an berühmten Plätzen vor dem Bestellen auf den Preis. Er sollte aushängen.",
+       "Ohne Alkohol: Zabaione, Malaga und Rum meiden. Ohne Ei: nachfragen, Crema enthält meist welches. Gelatine: frag nach, wenn du kein Schwein isst."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Gelato Fior di latte ohne Ei",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "Nach sizilianischer Art mit Stärke gebunden. Geht auch ohne Maschine.",
+      "ingredients": [
+       "600 ml Vollmilch",
+       "150 ml Sahne, 35 % Fett",
+       "130 g Zucker",
+       "25 g Speisestärke",
+       "1 Prise Salz",
+       "80 g reines Pistazienmus, für Pistaziengelato"
+      ],
+      "steps": [
+       "Die Stärke in 100 ml kalter Milch anrühren.",
+       "Die übrige Milch mit Zucker, Sahne und Salz erhitzen. Wenn sie dampft, die Stärke zugeben und 3 Minuten rühren, bis es andickt.",
+       "Für Pistazie jetzt das Mus einrühren. Schnell abkühlen und 4 Stunden kalt stellen.",
+       "Mit Maschine: 25 bis 30 Minuten rühren lassen. Ohne: in einer flachen Dose einfrieren und alle 40 Minuten mit einer Gabel durchschlagen, 5 Mal.",
+       "10 Minuten vor dem Servieren herausnehmen."
+      ],
+      "tip": "Iss es innerhalb von 2 Tagen. Danach bilden sich Eiskristalle."
+     },
+     {
+      "name": "Zitronengranita",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "Nur vier Zutaten.",
+      "ingredients": [
+       "500 ml Wasser",
+       "180 g Zucker",
+       "250 ml frischer Zitronensaft, etwa 6 Zitronen",
+       "Abgeriebene Schale von 1 Zitrone"
+      ],
+      "steps": [
+       "Das Wasser mit dem Zucker erhitzen, bis er sich löst. Abkühlen lassen.",
+       "Saft und Schale zugeben. Nach Wunsch durchsieben.",
+       "In eine weite, flache Dose gießen und einfrieren. 3 bis 4 Stunden lang alle 30 Minuten mit einer Gabel abkratzen und rühren, bis feine, feuchte Kristalle entstehen.",
+       "Sofort im Glas servieren, mit Brioche."
+      ],
+      "tip": "Ist sie durchgefroren, warte 10 Minuten und kratz sie wieder auf."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Sorbetto vegan?",
+      "a": "Meistens, aber frag nach: Manche geben Milch oder Eiweiß dazu."
+     },
+     {
+      "q": "Ist dunkles Schokoladengelato milchfrei?",
+      "a": "Manchmal. Frag nach fondente all'acqua, mit Wasser gemacht."
+     }
+    ],
+    "name": "Gelato und Granita",
+    "title": "Gelato und Granita: gute Eisdielen erkennen, 2 Rezepte",
+    "description": "Was Gelato von Eiscreme unterscheidet, fünf Zeichen einer guten Gelateria, Granita zum Frühstück auf Sizilien, richtig bestellen und zwei Rezepte."
+   }
+  }
+ },
+ "arancini": {
+  "country": "italy",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Ensahequ",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Arancina_alla_carne_del_Bar_Grazia_di_Alcamo_(tagliata_a_met%C3%A0).jpg",
+   "alt": {
+    "en": "Sicilian arancina cut in half, showing saffron rice with a meat and pea filling",
+    "ar": "أرانتشينا صقلية مقطوعة نصفين يظهر فيها أرز الزعفران وحشوة اللحم والبازلاء",
+    "fr": "Arancina sicilienne coupée en deux : riz au safran, farce de viande et petits pois",
+    "es": "Arancina siciliana partida por la mitad, con arroz al azafrán, carne y guisantes",
+    "de": "Halbierte sizilianische Arancina mit Safranreis, Fleisch und Erbsen"
+   }
+  },
+  "sources": [
+   {
+    "name": "Geopop: arancino or arancina, the Crusca answer",
+    "url": "https://www.geopop.it/si-dice-arancino-o-arancina-ecco-la-risposta-dellaccademia-della-crusca/"
+   },
+   {
+    "name": "Quotidiano di Ragusa: quantities, oil, Saint Lucy",
+    "url": "https://www.quotidianodiragusa.it/2026/12/09/cucina/arancine-fatte-in-casa-santa-lucia/"
+   },
+   {
+    "name": "Visititaly.eu: shapes and fillings",
+    "url": "https://www.visititaly.eu/it/cibo-e-sapori/specialita-gastronomiche-italiane-gli-arancini-siciliani"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Arancini are balls of cold rice around a filling, coated in breadcrumbs and fried. They are Sicily's great street food: one makes lunch, and you eat it warm, in your hand.",
+     "The name comes from the orange, for its colour and shape."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Rice, saffron, a filling, batter, breadcrumbs"
+     ],
+     [
+      "Classic filling",
+      "Meat ragù, peas and caciocavallo cheese"
+     ],
+     [
+      "Day",
+      "13 December, Saint Lucy"
+     ],
+     [
+      "Where",
+      "Any friggitoria or bar in Sicily"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Arancina or arancino",
+      "p": [
+       "The name is a matter of pride, so use the local one."
+      ],
+      "ul": [
+       "Palermo and the west: arancina, feminine, and round like an orange.",
+       "Catania and the east: arancino, masculine, and often pointed like a cone. People there say it looks like Etna.",
+       "The Accademia della Crusca, which watches over the Italian language, accepts both.",
+       "People often say that the dish is Arab. The same academy found no trace of it before the second half of the 19th century."
+      ]
+     },
+     {
+      "h": "The fillings",
+      "p": [
+       "Every bar has its list, and the shape tells you what is inside."
+      ],
+      "ul": [
+       "Al ragù or alla carne: meat sauce with peas and cheese.",
+       "Al burro: béchamel, mozzarella and ham.",
+       "Alla Norma: aubergine and tomato, from Catania.",
+       "Al pistacchio: with pistachio from Bronte, often with ham or mortadella.",
+       "Without pork: alla Norma or spinach. For ragù, ask if it has pork: c'è maiale?"
+      ]
+     },
+     {
+      "h": "The thirteenth of December",
+      "p": [
+       "On Saint Lucy's day many people in Palermo eat no bread and no pasta."
+      ],
+      "ul": [
+       "The story says that in 1646, during a famine, a ship of wheat came into port on that day. People were so hungry that they boiled the grain without milling it.",
+       "They still eat cuccìa, boiled wheat, often sweet. And they eat arancine, from morning to night."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Arancini al ragù",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 90,
+      "intro": "Makes about 12. Cook the rice and the ragù the day before.",
+      "ingredients": [
+       "500 g Arborio or Carnaroli rice",
+       "1.2 litres of light broth",
+       "2 sachets of saffron, 0.25 g in all",
+       "40 g butter",
+       "50 g pecorino or caciocavallo, grated",
+       "250 g minced beef",
+       "1/2 onion and 1 small carrot, chopped",
+       "250 ml tomato passata and 1 tbsp tomato paste",
+       "100 g peas",
+       "100 g caciocavallo or firm mozzarella, in cubes",
+       "200 g flour and 300 ml water, for the batter",
+       "300 g fine breadcrumbs",
+       "1.5 litres of oil for frying",
+       "Olive oil, salt and pepper"
+      ],
+      "steps": [
+       "Ragù: soften the onion and the carrot in 2 tablespoons of olive oil, brown the beef, add the passata and the paste and simmer for 50 minutes. Add the peas for the last 10. It must be thick.",
+       "Rice: bring the broth to the boil with the saffron, add the rice and cook for 15 minutes over low heat, stirring at the end, until it is dry. Stir in the butter and the grated cheese.",
+       "Spread the rice on a tray and cool it quickly, then chill it and the ragù for at least 4 hours.",
+       "With wet hands, flatten 100 g of rice in your palm. Put a spoonful of ragù and a cube of cheese in the middle, close it and press firmly into a ball.",
+       "Whisk the flour and water into a smooth batter. Dip each ball, let it drip and roll it in breadcrumbs. Chill for 30 minutes.",
+       "Heat the oil to 170 to 175 °C, with the pan no more than half full. Fry 3 at a time for 5 to 6 minutes, until deep gold and hot in the middle."
+      ],
+      "tip": "Cold rice and a batter without gaps stop them from splitting. If one opens, the filling makes the oil spit: step back."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I bake them?",
+      "a": "Yes: brush with oil and bake at 200 °C for 25 to 30 minutes, turning once. They are drier, but good."
+     },
+     {
+      "q": "How long can cooked rice wait?",
+      "a": "Cool it within an hour, keep it in the fridge, and use it the next day."
+     }
+    ],
+    "name": "Arancini",
+    "title": "Arancini or arancine: Sicily's rice balls, and a recipe",
+    "description": "Why Palermo says arancina and Catania arancino, the shapes and fillings, the day Sicily eats them all day long, and a recipe that does not split in the oil."
+   },
+   "ar": {
+    "intro": [
+     "الأرانتشيني كرات من الأرز البارد حول حشوة، تغلف بفتات الخبز وتقلى. وهي أكلة الشارع الأولى في صقلية: واحدة تكفي للغداء، وتؤكل دافئة باليد.",
+     "واسمها من البرتقالة، للونها وشكلها."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "أرز وزعفران وحشوة وخليط سائل وفتات خبز"
+     ],
+     [
+      "الحشوة التقليدية",
+      "راغو اللحم والبازلاء وجبن كاتشوكافالو"
+     ],
+     [
+      "يومها",
+      "13 ديسمبر، عيد القديسة لوتشيا"
+     ],
+     [
+      "أين",
+      "في أي محل مقالي أو مقهى في صقلية"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أرانتشينا أم أرانتشينو",
+      "p": [
+       "الاسم مسألة كبرياء، فاستعمل اسم المدينة التي أنت فيها."
+      ],
+      "ul": [
+       "باليرمو والغرب: «أرانتشينا» مؤنثة، ومستديرة مثل البرتقالة.",
+       "كاتانيا والشرق: «أرانتشينو» مذكر، وغالبا مدبب مثل المخروط. يقولون إنه يشبه جبل إتنا.",
+       "تقبل أكاديمية «ديلا كروسكا»، وهي مرجع اللغة الإيطالية، الاسمين معا.",
+       "يقال كثيرا إن أصلها عربي. لكن الأكاديمية نفسها لم تجد لها أثرا قبل النصف الثاني من القرن التاسع عشر، وتعد الأصل العربي مجرد فرضية."
+      ]
+     },
+     {
+      "h": "الحشوات",
+      "p": [
+       "لكل محل قائمته، والشكل يدل على ما في الداخل."
+      ],
+      "ul": [
+       "«آل راغو» أو «آلا كارني»: صلصة لحم مع بازلاء وجبن.",
+       "«آل بورو»: بشاميل وموزاريلا ولحم خنزير.",
+       "«آلا نورما»: باذنجان وطماطم، من كاتانيا.",
+       "«آل بيستاكيو»: بفستق برونتي، وغالبا مع لحم خنزير.",
+       "بلا لحم خنزير: «آلا نورما» أو السبانخ. وفي الراغو اسأل: «تشي مايالي؟» أي هل فيه خنزير؟"
+      ]
+     },
+     {
+      "h": "الثالث عشر من ديسمبر",
+      "p": [
+       "في عيد القديسة لوتشيا لا يأكل كثير من أهل باليرمو خبزا ولا معكرونة."
+      ],
+      "ul": [
+       "تقول القصة إن سفينة قمح دخلت الميناء في ذلك اليوم سنة 1646 في زمن مجاعة، وكان الناس جائعين حتى إنهم سلقوا الحبوب من غير طحنها.",
+       "وما زالوا يأكلون «كوتشيا»، وهو قمح مسلوق محلى غالبا. ويأكلون الأرانتشيني من الصباح إلى الليل."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "أرانتشيني باللحم",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 90,
+      "intro": "تعطي نحو 12 حبة. حضر الأرز والراغو قبل يوم.",
+      "ingredients": [
+       "500 غرام من أرز أربوريو أو كارنارولي",
+       "1.2 لتر من المرق الخفيف",
+       "كيسان من الزعفران، 0.25 غرام في المجموع",
+       "40 غراما من الزبدة",
+       "50 غراما من البيكورينو أو الكاتشوكافالو المبشور",
+       "250 غراما من لحم البقر المفروم",
+       "نصف بصلة وجزرة صغيرة، مفرومتان",
+       "250 مل من عصير الطماطم المصفى وملعقة كبيرة من مركزها",
+       "100 غرام من البازلاء",
+       "100 غرام من الكاتشوكافالو أو الموزاريلا المتماسكة، مكعبات",
+       "200 غرام من الدقيق و300 مل من الماء، للخليط السائل",
+       "300 غرام من فتات الخبز الناعم",
+       "1.5 لتر من زيت القلي",
+       "زيت زيتون وملح وفلفل"
+      ],
+      "steps": [
+       "الراغو: لين البصل والجزر في ملعقتين كبيرتين من زيت الزيتون، وحمر اللحم، وأضف الطماطم ومركزها واتركه على نار هادئة 50 دقيقة. أضف البازلاء في آخر 10 دقائق. يجب أن يكون كثيفا.",
+       "الأرز: اغل المرق مع الزعفران، وأضف الأرز واطهه 15 دقيقة على نار هادئة، وحركه في النهاية حتى يجف. أضف الزبدة والجبن المبشور.",
+       "افرد الأرز على صينية ليبرد بسرعة، ثم ضعه مع الراغو في الثلاجة 4 ساعات على الأقل.",
+       "بيدين مبللتين ابسط 100 غرام من الأرز في كفك. ضع ملعقة راغو ومكعب جبن في الوسط، وأغلقها واضغطها جيدا كرة.",
+       "اخفق الدقيق والماء حتى ينعم الخليط. اغمس كل كرة ودعها تقطر ثم لفها في فتات الخبز. بردها 30 دقيقة.",
+       "سخن الزيت إلى ما بين 170 و175 درجة، ولا تملأ القدر أكثر من نصفها. اقل 3 كرات كل مرة من 5 إلى 6 دقائق حتى يصير لونها ذهبيا داكنا ويسخن وسطها."
+      ],
+      "tip": "الأرز البارد والتغليف بلا ثغرات يمنعان انفتاحها. إذا انفتحت واحدة تطاير الزيت، فابتعد."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يمكن خبزها؟",
+      "a": "نعم: ادهنها بالزيت واخبزها على 200 درجة من 25 إلى 30 دقيقة مع قلبها مرة. تكون أجف لكنها طيبة."
+     },
+     {
+      "q": "كم ينتظر الأرز المطبوخ؟",
+      "a": "برده خلال ساعة، واحفظه في الثلاجة، واستعمله في اليوم التالي."
+     }
+    ],
+    "name": "الأرانتشيني",
+    "title": "الأرانتشيني: كرات الأرز الصقلية وأسرارها ووصفتها",
+    "description": "لماذا تسميها باليرمو «أرانتشينا» وكاتانيا «أرانتشينو»، وأشكالها وحشواتها، ويومها الخاص في صقلية، ووصفة لا تنفتح في الزيت."
+   },
+   "fr": {
+    "intro": [
+     "Les arancini sont des boules de riz froid autour d'une farce, panées et frites. C'est la grande cuisine de rue de Sicile : une seule fait un déjeuner, tiède, à la main.",
+     "Le nom vient de l'orange, pour la couleur et la forme."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Riz, safran, farce, pâte liquide, chapelure"
+     ],
+     [
+      "Farce classique",
+      "Ragù de viande, petits pois et caciocavallo"
+     ],
+     [
+      "Jour",
+      "Le 13 décembre, la Sainte-Lucie"
+     ],
+     [
+      "Où",
+      "Dans toute friggitoria ou bar de Sicile"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Arancina ou arancino",
+      "p": [
+       "Le nom est affaire de fierté : employez celui de la ville."
+      ],
+      "ul": [
+       "Palerme et l'ouest : arancina, au féminin, ronde comme une orange.",
+       "Catane et l'est : arancino, au masculin, souvent pointu comme un cône. On dit là-bas qu'il ressemble à l'Etna.",
+       "L'Accademia della Crusca, qui veille sur la langue italienne, admet les deux.",
+       "On dit souvent le plat d'origine arabe. La même académie n'en a trouvé aucune trace avant la seconde moitié du XIXe siècle."
+      ]
+     },
+     {
+      "h": "Les farces",
+      "p": [
+       "Chaque bar a sa liste, et la forme indique le contenu."
+      ],
+      "ul": [
+       "Al ragù ou alla carne : sauce à la viande, petits pois et fromage.",
+       "Al burro : béchamel, mozzarella et jambon.",
+       "Alla Norma : aubergine et tomate, de Catane.",
+       "Al pistacchio : à la pistache de Bronte, souvent avec jambon ou mortadelle.",
+       "Sans porc : alla Norma ou aux épinards. Pour le ragù, demandez : c'è maiale ?"
+      ]
+     },
+     {
+      "h": "Le 13 décembre",
+      "p": [
+       "Le jour de la Sainte-Lucie, beaucoup de Palermitains ne mangent ni pain ni pâtes."
+      ],
+      "ul": [
+       "On raconte qu'en 1646, en pleine famine, un navire de blé entra au port ce jour-là. Les gens avaient si faim qu'ils firent bouillir le grain sans le moudre.",
+       "On mange toujours la cuccìa, du blé bouilli souvent sucré. Et des arancine, du matin au soir."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Arancini au ragù",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 90,
+      "intro": "Pour environ 12 pièces. Préparez riz et ragù la veille.",
+      "ingredients": [
+       "500 g de riz Arborio ou Carnaroli",
+       "1,2 litre de bouillon léger",
+       "2 doses de safran, 0,25 g en tout",
+       "40 g de beurre",
+       "50 g de pecorino ou de caciocavallo râpé",
+       "250 g de bœuf haché",
+       "1/2 oignon et 1 petite carotte, hachés",
+       "250 ml de purée de tomates et 1 c. à soupe de concentré",
+       "100 g de petits pois",
+       "100 g de caciocavallo ou de mozzarella ferme, en dés",
+       "200 g de farine et 300 ml d'eau, pour la pâte",
+       "300 g de chapelure fine",
+       "1,5 litre d'huile de friture",
+       "Huile d'olive, sel et poivre"
+      ],
+      "steps": [
+       "Ragù : faites fondre l'oignon et la carotte dans 2 cuillères à soupe d'huile d'olive, dorez le bœuf, ajoutez la tomate et le concentré et laissez mijoter 50 minutes. Mettez les petits pois pour les 10 dernières. Il doit être épais.",
+       "Riz : portez le bouillon à ébullition avec le safran, versez le riz et cuisez 15 minutes à feu doux, en remuant à la fin, jusqu'à ce qu'il soit sec. Ajoutez le beurre et le fromage râpé.",
+       "Étalez le riz sur une plaque pour qu'il refroidisse vite, puis réfrigérez-le avec le ragù au moins 4 heures.",
+       "Les mains mouillées, aplatissez 100 g de riz dans la paume. Placez une cuillère de ragù et un dé de fromage au centre, refermez et serrez en boule.",
+       "Fouettez la farine et l'eau en pâte lisse. Trempez chaque boule, égouttez et roulez-la dans la chapelure. Réfrigérez 30 minutes.",
+       "Chauffez l'huile entre 170 et 175 °C, casserole à moitié pleine au plus. Faites frire 3 boules à la fois 5 à 6 minutes, jusqu'à ce qu'elles soient bien dorées et chaudes à cœur."
+      ],
+      "tip": "Un riz froid et une pâte sans trou les empêchent de s'ouvrir. Si l'une s'ouvre, la farce fait gicler l'huile : reculez."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on les cuire au four ?",
+      "a": "Oui : huilez-les et cuisez à 200 °C pendant 25 à 30 minutes, en les retournant une fois. Plus sèches, mais bonnes."
+     },
+     {
+      "q": "Combien de temps le riz cuit peut-il attendre ?",
+      "a": "Refroidissez-le en moins d'une heure, gardez-le au frais et utilisez-le le lendemain."
+     }
+    ],
+    "name": "Arancini",
+    "title": "Arancini ou arancine : les boules de riz de Sicile",
+    "description": "Pourquoi Palerme dit arancina et Catane arancino, les formes et les farces, le jour où la Sicile en mange du matin au soir, et une recette qui tient."
+   },
+   "es": {
+    "intro": [
+     "Los arancini son bolas de arroz frío alrededor de un relleno, empanadas y fritas. Son la gran comida callejera de Sicilia: con una se almuerza, templada y con la mano.",
+     "El nombre viene de la naranja, por el color y la forma."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Arroz, azafrán, relleno, pasta líquida y pan rallado"
+     ],
+     [
+      "Relleno clásico",
+      "Ragú de carne, guisantes y queso caciocavallo"
+     ],
+     [
+      "Su día",
+      "13 de diciembre, Santa Lucía"
+     ],
+     [
+      "Dónde",
+      "En cualquier friggitoria o bar de Sicilia"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Arancina o arancino",
+      "p": [
+       "El nombre es cuestión de orgullo, así que usa el de la ciudad."
+      ],
+      "ul": [
+       "Palermo y el oeste: arancina, en femenino, y redonda como una naranja.",
+       "Catania y el este: arancino, en masculino, y muchas veces en punta, como un cono. Dicen que se parece al Etna.",
+       "La Accademia della Crusca, que vela por el italiano, acepta las dos formas.",
+       "Se suele decir que el plato es árabe. La misma academia no halló rastro de él antes de la segunda mitad del siglo XIX."
+      ]
+     },
+     {
+      "h": "Los rellenos",
+      "p": [
+       "Cada bar tiene su lista y la forma indica qué hay dentro."
+      ],
+      "ul": [
+       "Al ragù o alla carne: salsa de carne con guisantes y queso.",
+       "Al burro: bechamel, mozzarella y jamón cocido.",
+       "Alla Norma: berenjena y tomate, de Catania.",
+       "Al pistacchio: con pistacho de Bronte, a menudo con jamón o mortadela.",
+       "Sin cerdo: alla Norma o de espinacas. En el de ragú, pregunta: c'è maiale?"
+      ]
+     },
+     {
+      "h": "El 13 de diciembre",
+      "p": [
+       "El día de Santa Lucía mucha gente de Palermo no come pan ni pasta."
+      ],
+      "ul": [
+       "Se cuenta que en 1646, en plena hambruna, entró en el puerto un barco de trigo ese mismo día. Había tanta hambre que hirvieron el grano sin molerlo.",
+       "Todavía se come cuccìa, trigo cocido, casi siempre dulce. Y arancine de la mañana a la noche."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Arancini de ragú",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 90,
+      "intro": "Salen unos 12. Haz el arroz y el ragú el día antes.",
+      "ingredients": [
+       "500 g de arroz Arborio o Carnaroli",
+       "1,2 litros de caldo suave",
+       "2 sobres de azafrán, 0,25 g en total",
+       "40 g de mantequilla",
+       "50 g de pecorino o caciocavallo rallado",
+       "250 g de ternera picada",
+       "1/2 cebolla y 1 zanahoria pequeña, picadas",
+       "250 ml de tomate triturado y 1 cucharada de concentrado",
+       "100 g de guisantes",
+       "100 g de caciocavallo o mozzarella firme, en dados",
+       "200 g de harina y 300 ml de agua, para la pasta líquida",
+       "300 g de pan rallado fino",
+       "1,5 litros de aceite para freír",
+       "Aceite de oliva, sal y pimienta"
+      ],
+      "steps": [
+       "Ragú: pocha la cebolla y la zanahoria en 2 cucharadas de aceite de oliva, dora la carne, añade el tomate y el concentrado y cuece a fuego suave 50 minutos. Los guisantes, en los últimos 10. Tiene que quedar espeso.",
+       "Arroz: lleva el caldo a ebullición con el azafrán, echa el arroz y cuece 15 minutos a fuego suave, removiendo al final, hasta que quede seco. Mezcla la mantequilla y el queso rallado.",
+       "Extiende el arroz en una bandeja para que se enfríe deprisa y déjalo en la nevera, con el ragú, al menos 4 horas.",
+       "Con las manos mojadas, aplasta 100 g de arroz en la palma. Pon en el centro una cucharada de ragú y un dado de queso, cierra y aprieta bien hasta formar una bola.",
+       "Bate la harina y el agua hasta que no haya grumos. Baña cada bola, escúrrela y pásala por pan rallado. Enfría 30 minutos.",
+       "Calienta el aceite entre 170 y 175 °C, con el cazo lleno hasta la mitad como mucho. Fríe de 3 en 3, de 5 a 6 minutos, hasta que estén bien dorados y calientes por dentro."
+      ],
+      "tip": "El arroz frío y una capa sin huecos evitan que se abran. Si uno se abre, el relleno hace saltar el aceite: aléjate."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se pueden hacer al horno?",
+      "a": "Sí: úntalos de aceite y hornea a 200 °C de 25 a 30 minutos, con una vuelta. Quedan más secos, pero buenos."
+     },
+     {
+      "q": "¿Cuánto puede esperar el arroz cocido?",
+      "a": "Enfríalo en menos de una hora, guárdalo en la nevera y úsalo al día siguiente."
+     }
+    ],
+    "name": "Arancini",
+    "title": "Arancini o arancine: las bolas de arroz de Sicilia",
+    "description": "Por qué Palermo dice arancina y Catania arancino, formas y rellenos, el día en que Sicilia los come a todas horas y una receta que no se abre."
+   },
+   "de": {
+    "intro": [
+     "Arancini sind Bällchen aus kaltem Reis um eine Füllung, paniert und frittiert. Sie sind Siziliens großes Straßenessen: Eins reicht als Mittagessen, warm und aus der Hand.",
+     "Der Name kommt von der Orange, wegen Farbe und Form."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Reis, Safran, Füllung, flüssiger Teig, Semmelbrösel"
+     ],
+     [
+      "Klassische Füllung",
+      "Fleischragù, Erbsen und Caciocavallo"
+     ],
+     [
+      "Tag",
+      "13. Dezember, Santa Lucia"
+     ],
+     [
+      "Wo",
+      "In jeder Friggitoria oder Bar auf Sizilien"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Arancina oder Arancino",
+      "p": [
+       "Der Name ist Ehrensache, also nimm den örtlichen."
+      ],
+      "ul": [
+       "Palermo und der Westen: Arancina, weiblich und rund wie eine Orange.",
+       "Catania und der Osten: Arancino, männlich und oft spitz wie ein Kegel. Dort heißt es, er sehe aus wie der Ätna.",
+       "Die Accademia della Crusca, die über die italienische Sprache wacht, lässt beides gelten.",
+       "Oft heißt es, das Gericht sei arabisch. Dieselbe Akademie fand keine Spur davon vor der zweiten Hälfte des 19. Jahrhunderts."
+      ]
+     },
+     {
+      "h": "Die Füllungen",
+      "p": [
+       "Jede Bar hat ihre Liste, und die Form verrät den Inhalt."
+      ],
+      "ul": [
+       "Al ragù oder alla carne: Fleischsoße mit Erbsen und Käse.",
+       "Al burro: Béchamel, Mozzarella und Schinken.",
+       "Alla Norma: Aubergine und Tomate, aus Catania.",
+       "Al pistacchio: mit Pistazien aus Bronte, oft mit Schinken oder Mortadella.",
+       "Ohne Schwein: alla Norma oder mit Spinat. Beim Ragù fragst du: c'è maiale?"
+      ]
+     },
+     {
+      "h": "Der 13. Dezember",
+      "p": [
+       "Am Tag der heiligen Lucia essen viele in Palermo weder Brot noch Pasta."
+      ],
+      "ul": [
+       "Man erzählt, dass 1646 in einer Hungersnot an diesem Tag ein Schiff mit Weizen einlief. Die Leute waren so hungrig, dass sie das Korn ungemahlen kochten.",
+       "Bis heute isst man Cuccìa, gekochten Weizen, meist süß. Und Arancine, von morgens bis abends."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Arancini al ragù",
+      "serves": 6,
+      "prep_min": 60,
+      "cook_min": 90,
+      "intro": "Ergibt etwa 12 Stück. Reis und Ragù am Vortag kochen.",
+      "ingredients": [
+       "500 g Arborio- oder Carnaroli-Reis",
+       "1,2 Liter leichte Brühe",
+       "2 Tütchen Safran, zusammen 0,25 g",
+       "40 g Butter",
+       "50 g Pecorino oder Caciocavallo, gerieben",
+       "250 g Rinderhack",
+       "1/2 Zwiebel und 1 kleine Karotte, gehackt",
+       "250 ml passierte Tomaten und 1 EL Tomatenmark",
+       "100 g Erbsen",
+       "100 g Caciocavallo oder fester Mozzarella, gewürfelt",
+       "200 g Mehl und 300 ml Wasser für den flüssigen Teig",
+       "300 g feine Semmelbrösel",
+       "1,5 Liter Öl zum Frittieren",
+       "Olivenöl, Salz und Pfeffer"
+      ],
+      "steps": [
+       "Ragù: Zwiebel und Karotte in 2 EL Olivenöl dünsten, das Hack anbraten, Tomaten und Mark zugeben und 50 Minuten köcheln. Die Erbsen in den letzten 10 Minuten zugeben. Es muss dick sein.",
+       "Reis: Die Brühe mit dem Safran aufkochen, den Reis zugeben und 15 Minuten bei kleiner Hitze garen, am Ende rühren, bis er trocken ist. Butter und geriebenen Käse unterrühren.",
+       "Den Reis auf einem Blech ausbreiten, damit er schnell abkühlt. Dann mit dem Ragù mindestens 4 Stunden kalt stellen.",
+       "Mit nassen Händen 100 g Reis in der Handfläche flach drücken. Einen Löffel Ragù und einen Käsewürfel in die Mitte geben, schließen und fest zur Kugel drücken.",
+       "Mehl und Wasser glatt rühren. Jede Kugel eintauchen, abtropfen lassen und in Bröseln wälzen. 30 Minuten kühlen.",
+       "Das Öl auf 170 bis 175 °C erhitzen, den Topf höchstens halb voll. Je 3 Stück 5 bis 6 Minuten frittieren, bis sie kräftig goldbraun und innen heiß sind."
+      ],
+      "tip": "Kalter Reis und ein lückenloser Überzug verhindern, dass sie aufgehen. Platzt eins auf, spritzt das Öl: Geh einen Schritt zurück."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Kann ich sie backen?",
+      "a": "Ja: mit Öl bestreichen und bei 200 °C 25 bis 30 Minuten backen, einmal wenden. Sie werden trockener, schmecken aber gut."
+     },
+     {
+      "q": "Wie lange darf gekochter Reis stehen?",
+      "a": "Kühl ihn innerhalb einer Stunde ab, stell ihn in den Kühlschrank und verbrauch ihn am nächsten Tag."
+     }
+    ],
+    "name": "Arancini",
+    "title": "Arancini oder Arancine: Siziliens Reisbällchen",
+    "description": "Warum Palermo Arancina sagt und Catania Arancino, Formen und Füllungen, der Tag, an dem Sizilien sie ständig isst, und ein Rezept, das hält."
+   }
+  }
  }
 }

@@ -34,6 +34,13 @@ const CUISINES = {
     es: { hub: 'Cocina española', hubTitle: 'Cocina española: platos, regiones y recetas', hubDesc: 'Los platos españoles uno a uno: sus variantes, qué cambia de una región a otra y recetas con cantidades exactas para hacer en casa.', trip: 'Planifica un viaje a España con el asistente' },
     de: { hub: 'Spanische Küche', hubTitle: 'Spanische Küche: Gerichte, Regionen, Rezepte', hubDesc: 'Spanische Gerichte einzeln erklärt: ihre Arten, die Unterschiede von Region zu Region und Rezepte mit genauen Mengen für zu Hause.', trip: 'Plane eine Spanien-Reise mit dem Assistenten' },
   },
+  italy: { adjective: 'Italian', article: 'italian-cuisine-art',
+    en: { hub: 'Italian food', hubTitle: 'Italian food: dishes, cities and recipes', hubDesc: 'Italian dishes one by one: where each one comes from, how it changes from city to city, and recipes with exact quantities you can cook at home.', cuisine: 'Italian cuisine: what to eat and where', trip: 'Plan a trip to Italy with the assistant' },
+    ar: { hub: 'المطبخ الإيطالي', hubTitle: 'المطبخ الإيطالي: الأكلات والمدن والوصفات', hubDesc: 'الأكلات الإيطالية واحدة واحدة: موطن كل منها، وكيف تتغير من مدينة إلى أخرى، ووصفات بمقادير دقيقة يمكنك طهيها في البيت.', cuisine: 'المطبخ الإيطالي: ماذا تأكل وأين', trip: 'خطط لرحلة إلى إيطاليا مع المساعد' },
+    fr: { hub: 'Cuisine italienne', hubTitle: 'Cuisine italienne : plats, villes et recettes', hubDesc: 'Les plats italiens un par un : d’où vient chacun, ce qui change d’une ville à l’autre et des recettes aux quantités précises à faire chez vous.', cuisine: 'La cuisine italienne : que manger et où', trip: 'Préparez un voyage en Italie avec l’assistant' },
+    es: { hub: 'Cocina italiana', hubTitle: 'Cocina italiana: platos, ciudades y recetas', hubDesc: 'Los platos italianos uno a uno: de dónde es cada uno, qué cambia de una ciudad a otra y recetas con cantidades exactas para hacer en casa.', cuisine: 'La cocina italiana: qué comer y dónde', trip: 'Planifica un viaje a Italia con el asistente' },
+    de: { hub: 'Italienische Küche', hubTitle: 'Italienische Küche: Gerichte, Städte, Rezepte', hubDesc: 'Italienische Gerichte einzeln erklärt: woher sie kommen, die Unterschiede von Stadt zu Stadt und Rezepte mit genauen Mengen für zu Hause.', cuisine: 'Italienische Küche: was du wo isst', trip: 'Plane eine Italien-Reise mit dem Assistenten' },
+  },
 };
 const WORLD = {
   en: { hub: 'World food', hubTitle: 'World food: famous dishes, their cities and recipes', hubDesc: 'Famous dishes from the great cuisines of the world: their kinds, where each one is at home, and recipes with exact quantities.' },
