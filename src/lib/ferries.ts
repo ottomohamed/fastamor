@@ -39,18 +39,22 @@ const PORTS: Port[] = [
 ];
 
 // Both directions. Hours: typical for the short crossings, shortest listed for the long ones.
-const ROUTES: Record<string, { h?: number; by?: string[] }> = {
+// months: the line only sails from month m1 to month m2. pause: suspended between two dates.
+// rare: a few sailings a week at most. alt: the line to propose instead (Europe first, like the keys).
+// Checked on ferryhopper.com, marokkofaehre.de and shippax.com on 19 December 2026.
+type Route = { h?: number; by?: string[]; months?: [number, number]; pause?: [string, string]; rare?: boolean; alt?: string };
+const ROUTES: Record<string, Route> = {
   'TRF-PTM': { h: 1, by: ['Baleària', 'AML'] },
   'ALG-TNG': { h: 1.5, by: ['Baleària', 'DFDS', 'AML'] },
   'ALG-CEU': { h: 1, by: ['Baleària', 'DFDS'] },
-  'GIB-TNG': { h: 1.5, by: ['DFDS'] },
+  'GIB-TNG': { h: 1.5, by: ['DFDS'], rare: true, alt: 'ALG-TNG' },
   'LEI-NDR': { h: 5, by: ['Baleària', 'GNV'] },
-  'MOT-NDR': { h: 5 }, 'MOT-AHU': { h: 5 }, 'MOT-MLN': { h: 5 }, 'LEI-MLN': { h: 6 },
+  'MOT-NDR': { h: 5, months: [7, 9], alt: 'LEI-NDR' }, 'MOT-AHU': { h: 5, months: [6, 9], alt: 'LEI-NDR' }, 'MOT-MLN': { h: 5 }, 'LEI-MLN': { h: 6 },
   'MAL-MLN': { h: 6, by: ['Baleària'] },
   'BRC-TNG': { h: 25, by: ['GNV'] }, 'BRC-NDR': { h: 24, by: ['GNV'] },
   'SET-TNG': { h: 31, by: ['GNV'] }, 'SET-NDR': { h: 31, by: ['GNV'] },
-  'GOA-TNG': { h: 40, by: ['GNV'] }, 'CIV-TNG': { h: 56, by: ['GNV'] },
-  'MRS-TNG': { h: 41, by: ['La Méridionale'] },
+  'GOA-TNG': { h: 40, by: ['GNV'] }, 'CIV-TNG': { h: 56, by: ['GNV'], months: [6, 8], alt: 'GOA-TNG' },
+  'MRS-TNG': { h: 41, by: ['La Méridionale'], pause: ['2026-09-15', '2027-06-15'], alt: 'SET-TNG' },
   'MRS-TUN': { h: 21, by: ['CTN', 'Corsica Linea'] }, 'MRS-DZALG': { h: 21, by: ['Corsica Linea'] }, 'MRS-BJA': { h: 23, by: ['Corsica Linea'] },
   'BRC-PAL': { h: 7, by: ['Baleària', 'Trasmed', 'GNV'] }, 'VAL-PAL': { h: 7, by: ['Baleària', 'Trasmed', 'GNV'] }, 'DEN-PAL': { h: 5, by: ['Baleària'] },
   'BRC-IBZ': { h: 8, by: ['Baleària', 'Trasmed', 'GNV'] }, 'VAL-IBZ': { h: 4, by: ['Baleària', 'Trasmed', 'GNV'] }, 'DEN-IBZ': { h: 2, by: ['Baleària'] },
@@ -99,7 +103,18 @@ const SAY: Record<string, { ferry: (a: string, b: string) => string; time: (t: s
     unknown: 'Für diese Strecke habe ich keine direkte Fähre gespeichert. Hier siehst du, welche Überfahrten es gibt, mit Zeiten und Preisen.' },
 };
 
-export type FerryAnswer = { known: boolean; url: string; route: string; message: string; dest?: { name: string; city: string; checkin?: string } };
+// When a line does not sail on the traveller's date, say so first and give the nearest one that does.
+const NOTE: Record<string, { season: (r: string, a: string, b: string) => string; summer: (a: string, b: string) => string; pause: (r: string, a: string, b: string) => string; rare: string; alt: (r: string) => string }> = {
+  en: { season: (r, a, b) => `The ${r} ferry only sails in summer, from ${a} to ${b}, so there are no sailings in that period.`, summer: (a, b) => `This line only sails from about ${a} to ${b}, so check that your day is on sale.`, pause: (r, a, b) => `The ${r} ferry is suspended from ${a} to ${b}.`, rare: 'It only sails one or two days a week, and not all year.', alt: r => `The nearest alternative is ${r}` },
+  ar: { season: (r, a, b) => `باخرة ${r} تعمل في الصيف فقط، من ${a} إلى ${b}، فلا توجد رحلات في هذه الفترة.`, summer: (a, b) => `هذا الخط يعمل تقريباً من ${a} إلى ${b} فقط، فتأكد أن يومك معروض للبيع.`, pause: (r, a, b) => `باخرة ${r} متوقفة من ${a} إلى ${b}.`, rare: 'تعمل يوماً أو يومين في الأسبوع فقط، وليس طوال السنة.', alt: r => `أقرب بديل هو ${r}` },
+  fr: { season: (r, a, b) => `Le ferry ${r} ne circule qu’en été, de ${a} à ${b} : pas de départ à cette période.`, summer: (a, b) => `Cette ligne ne circule que de ${a} à ${b} environ : vérifiez que votre jour est en vente.`, pause: (r, a, b) => `Le ferry ${r} est suspendu du ${a} au ${b}.`, rare: 'Il ne part qu’un ou deux jours par semaine, et pas toute l’année.', alt: r => `L’alternative la plus proche est ${r}` },
+  es: { season: (r, a, b) => `El ferri ${r} solo navega en verano, de ${a} a ${b}, así que no hay salidas en ese periodo.`, summer: (a, b) => `Esta línea solo navega de ${a} a ${b} aproximadamente: comprueba que tu día está a la venta.`, pause: (r, a, b) => `El ferri ${r} está suspendido del ${a} al ${b}.`, rare: 'Solo sale uno o dos días por semana, y no todo el año.', alt: r => `La alternativa más cercana es ${r}` },
+  de: { season: (r, a, b) => `Die Fähre ${r} fährt nur im Sommer, von ${a} bis ${b}, also nicht in diesem Zeitraum.`, summer: (a, b) => `Diese Linie fährt nur etwa von ${a} bis ${b}. Prüfe, ob dein Tag buchbar ist.`, pause: (r, a, b) => `Die Fähre ${r} ist vom ${a} bis zum ${b} eingestellt.`, rare: 'Sie fährt nur an ein bis zwei Tagen pro Woche und nicht das ganze Jahr.', alt: r => `Die nächste Alternative ist ${r}` },
+};
+const monthName = (m: number, l: string) => new Date(Date.UTC(2026, m - 1, 15)).toLocaleDateString(l === 'ar' ? 'ar-MA' : l, { month: 'long', timeZone: 'UTC' });
+const dayName = (d: string, l: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString(l === 'ar' ? 'ar-MA-u-nu-latn' : l === 'en' ? 'en-GB' : l, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+export type FerryAnswer = { alt?: { url: string; route: string }; known: boolean; url: string; route: string; message: string; dest?: { name: string; city: string; checkin?: string } };
 
 export function ferrySearch(from: string, to: string, date: string, lang: string): FerryAnswer {
   const l = SAY[lang] ? lang : 'en';
@@ -122,12 +137,30 @@ export function ferrySearch(from: string, to: string, date: string, lang: string
   const info = pa && pb && (ROUTES[`${pa.code}-${pb.code}`] || ROUTES[`${pb.code}-${pa.code}`]);
   if (!pa || !pb || !info) return { known: false, url: site, route: `${nameA} – ${nameB}`, message: say.unknown, dest };
 
-  const facts = [info.h && say.time(hours(info.h, l), info.h >= 4), info.by && say.by(list(info.by, l))].filter(Boolean).join(l === 'ar' ? '، ' : ', ');
+  const factsOf = (r: Route) => [r.h && say.time(hours(r.h, l), r.h >= 4), r.by && say.by(list(r.by, l))].filter(Boolean).join(l === 'ar' ? '، ' : ', ');
+  const when = given || month || today;
+  const link = (x: Port, y: Port) => `${site}booking/results?itinerary=${x.code},${y.code}&dates=${(given || month || tomorrow).replace(/-/g, '')}`;
+  const route = `${nameA} – ${nameB}`, note = NOTE[l];
+  const stopped = !!info.pause && when >= info.pause[0] && when < info.pause[1];
+  const m = +when.slice(5, 7), closed = !!info.months && (m < info.months[0] || m > info.months[1]);
+  const other = info.alt ? info.alt.split('-').map(byCode) : null;
+  if (other && !ROUTES[`${pa.code}-${pb.code}`]) other.reverse(); // same direction as the traveller
+  const alt = other ? { url: link(other[0], other[1]), route: `${label(other[0].name, l)} – ${label(other[1].name, l)}` } : undefined;
+  const opening = say.open(given ? longDate(given, l) : '');
+
+  if ((stopped || closed) && alt) {
+    const why = stopped ? note.pause(route, dayName(info.pause![0], l), dayName(info.pause![1], l)) : note.season(route, monthName(info.months![0], l), monthName(info.months![1], l));
+    const facts = factsOf(ROUTES[info.alt!]);
+    return { known: true, url: alt.url, route: alt.route, dest, message: `${why} ${note.alt(alt.route)}${facts ? `: ${facts}` : ''}. ${opening}` };
+  }
+  const facts = factsOf(info);
+  const extra = info.months ? ` ${note.summer(monthName(info.months[0], l), monthName(info.months[1], l))}` : info.rare ? ` ${note.rare}${alt ? ` ${note.alt(alt.route)}.` : ''}` : '';
   return {
     known: true,
-    url: `${site}booking/results?itinerary=${pa.code},${pb.code}&dates=${(given || month || tomorrow).replace(/-/g, '')}`,
-    route: `${nameA} – ${nameB}`,
-    message: `${say.ferry(nameA, nameB)}${facts ? `: ${facts}` : ''}. ${say.open(given ? longDate(given, l) : '')}`,
+    url: link(pa, pb),
+    route,
+    alt: info.rare ? alt : undefined,
+    message: `${say.ferry(nameA, nameB)}${facts ? `: ${facts}` : ''}.${extra} ${opening}`,
     dest,
   };
 }

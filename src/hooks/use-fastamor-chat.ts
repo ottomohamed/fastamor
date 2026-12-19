@@ -101,7 +101,7 @@ export function useFastamorChat(service: string, lang: string) {
             setFlightResults([]);
             // No line on file: Rome2Rio knows many small crossings that Ferryhopper does not sell.
             const other = f.known ? [] : [{ name: "Rome2Rio", desc: f.route, url: `https://www.rome2rio.com/map/${encodeURIComponent(String(searchData.from).replace(/[,\s]+/g, "-"))}/${encodeURIComponent(String(searchData.to).replace(/[,\s]+/g, "-"))}`, icon: "map" }];
-            setDynamicLinks([...other, { name: "Ferryhopper", desc: f.route, url: f.url, icon: "ferry" }]);
+            setDynamicLinks([...other, { name: "Ferryhopper", desc: f.route, url: f.url, icon: "ferry" }, ...(f.alt ? [{ name: "Ferryhopper", desc: f.alt.route, url: f.alt.url, icon: "ferry" }] : [])]);
             if (f.dest) setTripDest(f.dest);
             setHasResults(true);
             trackSearch();
