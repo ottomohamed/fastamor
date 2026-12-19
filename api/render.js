@@ -360,6 +360,6 @@ export default async function handler(req, res) {
       })
     );
   }
-  res.setHeader('Cache-Control', 's-maxage=600, stale-while-revalidate=86400');
+  res.setHeader('Cache-Control', 's-maxage=600, stale-while-revalidate=86400, stale-if-error=604800');
   return res.status(200).send(render(template, page));
 }

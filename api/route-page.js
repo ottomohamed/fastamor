@@ -285,7 +285,7 @@ export default async function handler(req, res) {
     return res.status(404).send(template.replace('</head>', '<meta name="robots" content="noindex" /></head>')
       .replace('<div id="root"></div>', `<div id="root"><main style="padding:40px;font-family:system-ui"><h1>404</h1><p><a href="${urlFor('/flights', lang)}">${T[lang].routes}</a></p></main></div>`));
   }
-  res.setHeader('Cache-Control', 's-maxage=21600, stale-while-revalidate=86400');
+  res.setHeader('Cache-Control', 's-maxage=21600, stale-while-revalidate=86400, stale-if-error=604800');
   return res.status(200).send(page.html);
 }
 

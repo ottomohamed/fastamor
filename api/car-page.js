@@ -217,7 +217,7 @@ export default async function handler(req, res) {
     const template = await getTemplate(req);
     const html = await render(lang, template, getPlace(req.query));
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
+    res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400, stale-if-error=604800');
     return res.status(200).send(html);
   } catch (e) {
     console.error('[car-page]', e);

@@ -82,6 +82,6 @@ export default async function handler(req, res) {
     '\n</urlset>\n';
 
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');
-  res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
+  res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400, stale-if-error=604800');
   return res.status(200).send(xml);
 }
