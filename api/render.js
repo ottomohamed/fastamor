@@ -105,12 +105,21 @@ async function tripKitHtml(slug, lang) {
     ? a(`https://www.stay22.com/allez/roam?aid=fastamor&campaign=${encodeURIComponent(sub('hotel'))}&address=${encodeURIComponent(d.city)}`, k.hotel) +
       a(go('yesim', 'esim'), k.esim) + a(go('kiwitaxi', 'transfer'), k.transfer) + a(go('klook', 'tours'), k.tours)
     : a(go('yesim', 'esim'), k.esim) + a(go('kiwitaxi', 'transfer'), k.transfer) + `<li><a href="${urlFor('/food', lang)}">${FOOD[lang]}</a> · <a href="${urlFor('/car', lang)}">${esc(k.car)}</a></li>`;
-  const name = d ? (d.name[lang] || d.name.en) : '';
-  return `<aside><h2>${esc(k.t(name))}</h2><ul>${links}</ul><p>${esc(k.note)}</p></aside>`;
+  const name = d ? (d.name[lang] || d.name.en) : '', food = cuisineLink(slug, lang);
+  return `<aside><h2>${esc(k.t(name))}</h2><ul>${links}${food ? `<li>${food}</li>` : ''}</ul><p>${esc(k.note)}</p></aside>`;
 }
 
 
-const FOOD = { en: 'Moroccan food', ar: 'المطبخ المغربي', fr: 'Cuisine marocaine', es: 'Cocina marroquí', de: 'Marokkanische Küche' };
+const FOOD = { en: 'World food', ar: 'مطابخ العالم', fr: 'Cuisines du monde', es: 'Cocinas del mundo', de: 'Küchen der Welt' };
+// Guides and destinations about one country lead to the dishes of that country.
+const CUISINE = [
+  [/spain|spanish/, '/food/spain', { en: 'Spanish food: dishes and recipes', ar: 'المطبخ الإسباني: أكلات ووصفات', fr: 'Cuisine espagnole : plats et recettes', es: 'Cocina española: platos y recetas', de: 'Spanische Küche: Gerichte und Rezepte' }],
+  [/morocc|marrakech|agadir|casablanca|rabat|tangier|fes$/, '/food/morocco', { en: 'Moroccan food: dishes and recipes', ar: 'المطبخ المغربي: أكلات ووصفات', fr: 'Cuisine marocaine : plats et recettes', es: 'Cocina marroquí: platos y recetas', de: 'Marokkanische Küche: Gerichte und Rezepte' }],
+];
+const cuisineLink = (slug, lang) => {
+  const c = CUISINE.find(([re]) => re.test(slug));
+  return c ? `<a href="${urlFor(c[1], lang)}">${c[2][lang]}</a>` : '';
+};
 const TRAVEL = { en: 'Ferries, trains and buses', ar: 'بواخر وقطارات وحافلات', fr: 'Ferries, trains et bus', es: 'Ferris, trenes y autobuses', de: 'Fähren, Züge und Busse' };
 const UI = {
   en: { flights: 'Flights to Morocco', blog: 'Blog', home: 'Home', guides: 'Travel guides', dests: 'Popular destinations', latest: 'Latest travel guides', attractions: 'Top attractions',
@@ -278,7 +287,7 @@ async function destinationPage(slug, lang) {
       (arts.filter(x => x[`title_${lang}`]).length
         ? `<h2>${UI[lang].guides}</h2><ul>${arts.filter(x => x[`title_${lang}`]).map(x => `<li><a href="${urlFor(`/article/${esc(x.slug)}`, lang)}">${esc(x[`title_${lang}`])}</a></li>`).join('')}</ul>`
         : (await relatedHtml(lang, null, 6))) +
-      `<p><a href="${urlFor('/flights', lang)}">${UI[lang].flights}</a> · <a href="${urlFor('/blog', lang)}">${UI[lang].blog}</a></p>` +
+      `<p><a href="${urlFor('/flights', lang)}">${UI[lang].flights}</a> · <a href="${urlFor('/blog', lang)}">${UI[lang].blog}</a>${cuisineLink(d.slug, lang) ? ` · ${cuisineLink(d.slug, lang)}` : ''}</p>` +
       `</main>`,
   };
 }

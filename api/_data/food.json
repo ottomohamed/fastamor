@@ -7031,5 +7031,4766 @@
     ]
    }
   }
+ },
+ "paella-valenciana": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Alexander Baranov from Montpellier, France",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:File_by_Alexander_Baranov_-_%D0%97%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D0%B0%D1%8F_%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D1%8D%D0%BB%D1%8C%D1%8F_%D1%81_%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BA%D0%B0%D0%BC%D0%B8_%D0%BA%D1%80%D0%BE%D0%BB%D0%B8%D0%BA%D0%B0_(15660630296).jpg",
+   "alt": {
+    "en": "Valencian paella with chicken, flat green beans and white beans in its pan",
+    "ar": "باييا فالنسية بالدجاج والفاصوليا الخضراء والبيضاء في مقلاتها",
+    "fr": "Paella valencienne au poulet, haricots plats et haricots blancs dans sa poêle",
+    "es": "Paella valenciana con pollo, judía verde plana y garrofó en su paella",
+    "de": "Paella valenciana mit Hähnchen, grünen Bohnen und weißen Bohnen in der Pfanne"
+   }
+  },
+  "sources": [
+   {
+    "name": "Diari de Tarragona: study of the ten ingredients",
+    "url": "https://www.diaridetarragona.com/sociedad/154625/la-autentica-paella-10-ingredientes-y-los-domingos-20220318-0065-hjdt202203180065.html"
+   },
+   {
+    "name": "València Bonita: many local versions",
+    "url": "https://www.valenciabonita.es/2016/01/13/la-receta-de-la-verdadera-paella-valenciana/"
+   },
+   {
+    "name": "Visit València: recipe",
+    "url": "https://www.visitvalencia.com/que-hacer-valencia/gastronomia/que-comer-valencia/receta-paella-valenciana"
+   },
+   {
+    "name": "Directo al Paladar: chicken and rabbit paella",
+    "url": "https://www.directoalpaladar.com/recetas-de-arroces/paella-de-pollo-y-conejo-receta-tradicional"
+   },
+   {
+    "name": "El Español: 3 litres of water per kilo of rice, V. Rioja",
+    "url": "https://www.elespanol.com/cocinillas/recetas/20260306/vicente-rioja-chef-valenciano-paella-no-lleva-caldo-litros-agua-kilo-arroz/1003744136799_30.html"
+   },
+   {
+    "name": "Spain.info: paella",
+    "url": "https://www.spain.info/es/receta/paella/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Paella is a rice dish from Valencia, cooked in a wide, shallow pan over strong heat. In Valencian the word simply means the pan. The rice lies in a thin layer, dry and loose, and a crust forms underneath.",
+     "The one known abroad is full of seafood. The one people in Valencia cook on Sundays has chicken, rabbit and beans."
+    ],
+    "facts": [
+     [
+      "Home",
+      "Valencia and the rice fields of the Albufera"
+     ],
+     [
+      "Base",
+      "Short-grain rice, chicken, rabbit, flat green beans, garrofó beans, tomato, saffron"
+     ],
+     [
+      "Liquid",
+      "About 3 parts water to 1 part rice"
+     ],
+     [
+      "When",
+      "Lunch, above all on Sundays"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "What goes into a Valencian paella",
+      "p": [
+       "A study of home cooks in the province found ten ingredients that almost everybody uses: rice, water, olive oil, salt, saffron or colouring, tomato, flat green beans, garrofó beans, chicken and rabbit."
+      ],
+      "ul": [
+       "Often added: rosemary, paprika, snails, artichokes in winter, duck.",
+       "Not used: chorizo. It starts an argument every time.",
+       "Local writers also say that there is no single recipe: each district of Valencia has its own."
+      ]
+     },
+     {
+      "h": "Other rice dishes from the same coast",
+      "p": [
+       "They are cooked in the same pan, but people there do not call all of them Valencian paella."
+      ],
+      "ul": [
+       "Seafood paella: prawns, mussels and squid instead of meat.",
+       "Mixed paella: meat and seafood together. Common in tourist restaurants.",
+       "Arròs negre: black rice, coloured with squid ink.",
+       "Arroz a banda: rice cooked in fish stock, with the fish served apart."
+      ]
+     },
+     {
+      "h": "How to order a good one",
+      "p": [
+       "Rice cooked to order needs time, and that is the best sign."
+      ],
+      "ul": [
+       "Expect to wait 30 to 40 minutes. If it comes in 5 minutes, it was reheated.",
+       "Many places cook it for two people or more, and only at lunch. Ring and book it.",
+       "The rice should be a thin layer, not a mountain, and not bright yellow.",
+       "The toasted layer at the bottom is called socarrat. Scrape it off and share it."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Paella valenciana",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 80,
+      "intro": "For a pan of about 40 cm.",
+      "ingredients": [
+       "400 g bomba or other short-grain rice",
+       "600 g chicken on the bone, in small pieces",
+       "500 g rabbit in pieces, or more chicken",
+       "200 g flat green beans, cut up",
+       "150 g cooked garrofó or tinned butter beans",
+       "1 large ripe tomato, grated",
+       "80 ml olive oil",
+       "1 tsp sweet paprika",
+       "1 good pinch of saffron",
+       "1.7 litres of water",
+       "1 sprig of rosemary",
+       "Salt"
+      ],
+      "steps": [
+       "Heat the oil in the pan, salt the meat and brown it slowly for 25 minutes. This is where the taste comes from.",
+       "Add the green beans and cook for 5 minutes.",
+       "Make room in the middle, fry the tomato there for 5 minutes, stir in the paprika for a few seconds and pour in the water at once.",
+       "Add the saffron and the butter beans. Simmer for 25 minutes and taste: the stock should be a little salty. You need about 1.2 litres left in the pan.",
+       "Spread the rice evenly and do not stir again. Cook for 10 minutes over high heat and 8 to 10 over low heat, with the rosemary on top at the end.",
+       "Take the pan off the heat, cover it with a cloth and leave it for 5 minutes."
+      ],
+      "tip": "If the rice is still hard and the pan is dry, sprinkle a little hot water over it and cover it. Do not stir."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is paella spicy?",
+      "a": "No. It has saffron and sweet paprika, but nothing hot."
+     },
+     {
+      "q": "Can I use basmati or risotto rice?",
+      "a": "Basmati stays dry and takes little taste. Risotto rice turns creamy. Use a Spanish short-grain rice such as bomba."
+     },
+     {
+      "q": "Is there a paella without meat?",
+      "a": "Yes, with vegetables: artichoke, beans, pepper, mushrooms. Ask whether it was cooked in meat stock."
+     }
+    ],
+    "name": "Paella",
+    "title": "Paella valenciana: what goes in it, and the recipe",
+    "description": "What a Valencian paella contains, how it differs from seafood and mixed paella, how to order one in Spain, and a recipe with exact quantities."
+   },
+   "ar": {
+    "intro": [
+     "الباييا طبق أرز من فالنسيا يطهى في مقلاة واسعة قليلة العمق على نار قوية. والكلمة في لغة أهل فالنسيا تعني المقلاة نفسها. يكون الأرز طبقة رقيقة جافة ومفككة، وتتكون تحته قشرة محمصة.",
+     "الباييا المشهورة في الخارج مليئة بالمأكولات البحرية. أما التي يطبخها أهل فالنسيا يوم الأحد ففيها الدجاج والأرنب والفاصوليا."
+    ],
+    "facts": [
+     [
+      "موطنها",
+      "فالنسيا وحقول الأرز في الألبوفيرا"
+     ],
+     [
+      "الأساس",
+      "أرز قصير الحبة ودجاج وأرنب وفاصوليا خضراء عريضة وفاصوليا «غاروفو» وطماطم وزعفران"
+     ],
+     [
+      "الماء",
+      "نحو 3 مقادير من الماء لكل مقدار من الأرز"
+     ],
+     [
+      "وقتها",
+      "الغداء، خصوصا يوم الأحد"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "مكونات الباييا الفالنسية",
+      "p": [
+       "وجدت دراسة عن الطهاة في بيوت الإقليم عشرة مكونات يستعملها الجميع تقريبا: الأرز والماء وزيت الزيتون والملح والزعفران أو الملون والطماطم والفاصوليا الخضراء العريضة والغاروفو والدجاج والأرنب."
+      ],
+      "ul": [
+       "يضاف إليها أحيانا: إكليل الجبل والبابريكا والحلزون والخرشوف في الشتاء والبط.",
+       "لا يضاف إليها: نقانق التشوريثو. وهي سبب جدال دائم.",
+       "يقول كتاب من المنطقة أيضا إنه لا توجد وصفة واحدة، فلكل ناحية في فالنسيا طريقتها."
+      ]
+     },
+     {
+      "h": "أطباق أرز أخرى من الساحل نفسه",
+      "p": [
+       "تطهى في المقلاة نفسها، لكن أهل المنطقة لا يسمونها كلها باييا فالنسية."
+      ],
+      "ul": [
+       "باييا المأكولات البحرية: الجمبري وبلح البحر والحبار بدل اللحم.",
+       "الباييا المختلطة: لحم ومأكولات بحرية معا. شائعة في المطاعم السياحية.",
+       "الأرز الأسود: يلونه حبر الحبار.",
+       "أرز «أباندا»: أرز مطبوخ في مرق السمك، ويقدم السمك وحده."
+      ]
+     },
+     {
+      "h": "كيف تطلب باييا جيدة",
+      "p": [
+       "الأرز الذي يطبخ عند الطلب يحتاج إلى وقت، وهذه أفضل علامة."
+      ],
+      "ul": [
+       "انتظر من 30 إلى 40 دقيقة. إذا وصلت في 5 دقائق فقد أعيد تسخينها.",
+       "تطبخها مطاعم كثيرة لشخصين أو أكثر، وفي الغداء فقط. اتصل واحجزها.",
+       "يجب أن يكون الأرز طبقة رقيقة لا كومة، ولونه غير أصفر فاقع.",
+       "الطبقة المحمصة في القاع اسمها «سوكارات». اكشطها وتقاسمها مع من معك.",
+       "إن كنت لا تأكل لحم الخنزير فاسأل عنه، فبعض المطاعم تضيفه إلى الباييا المختلطة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "باييا فالنسية",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 80,
+      "intro": "لمقلاة قطرها نحو 40 سنتيمترا.",
+      "ingredients": [
+       "400 غرام من أرز «بومبا» أو أرز آخر قصير الحبة",
+       "600 غرام من الدجاج بعظمه، قطع صغيرة",
+       "500 غرام من الأرنب مقطعا، أو دجاج إضافي",
+       "200 غرام من الفاصوليا الخضراء العريضة، مقطعة",
+       "150 غراما من الغاروفو المطبوخ أو الفاصوليا البيضاء الكبيرة المعلبة",
+       "حبة طماطم كبيرة ناضجة، مبشورة",
+       "80 مل من زيت الزيتون",
+       "ملعقة صغيرة من البابريكا الحلوة",
+       "رشة وافرة من الزعفران",
+       "1.7 لتر من الماء",
+       "عود من إكليل الجبل",
+       "ملح"
+      ],
+      "steps": [
+       "سخن الزيت في المقلاة، وملح اللحم وحمره على مهل 25 دقيقة. من هنا يأتي الطعم.",
+       "أضف الفاصوليا الخضراء واطهها 5 دقائق.",
+       "أفسح مكانا في الوسط واقل الطماطم فيه 5 دقائق، ثم حرك البابريكا ثواني قليلة وصب الماء فورا.",
+       "أضف الزعفران والفاصوليا البيضاء. اتركها على نار هادئة 25 دقيقة وذق المرق: يجب أن يكون مالحا قليلا. ينبغي أن يبقى في المقلاة نحو 1.2 لتر.",
+       "وزع الأرز بالتساوي ولا تحركه بعد ذلك. اطهه 10 دقائق على نار قوية ثم من 8 إلى 10 دقائق على نار هادئة، وضع إكليل الجبل فوقه في النهاية.",
+       "ارفع المقلاة عن النار وغطها بقطعة قماش واتركها 5 دقائق."
+      ],
+      "tip": "إذا بقي الأرز قاسيا وجف المرق، فرش عليه قليلا من الماء الساخن وغطه. لا تحركه."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل الباييا حارة؟",
+      "a": "لا. فيها الزعفران والبابريكا الحلوة، وليس فيها ما يلسع."
+     },
+     {
+      "q": "هل أستعمل الأرز البسمتي أو أرز الريزوتو؟",
+      "a": "البسمتي يبقى جافا ولا يأخذ الطعم، وأرز الريزوتو يصير كريميا. استعمل أرزا إسبانيا قصير الحبة مثل «بومبا»."
+     },
+     {
+      "q": "هل توجد باييا بلا لحم؟",
+      "a": "نعم، بالخضر: الخرشوف والفاصوليا والفلفل والفطر. اسأل هل طبخت في مرق اللحم."
+     }
+    ],
+    "name": "الباييا",
+    "title": "باييا فالنسيا: مكوناتها الأصلية ووصفتها بالمقادير",
+    "description": "مكونات الباييا الفالنسية، والفرق بينها وبين باييا المأكولات البحرية والمختلطة، وكيف تطلبها في إسبانيا، ووصفة بمقادير دقيقة."
+   },
+   "fr": {
+    "intro": [
+     "La paella est un plat de riz de Valence, cuit dans une poêle large et peu profonde sur un feu vif. En valencien, le mot désigne simplement la poêle. Le riz forme une couche mince, sèche et détachée, avec une croûte dessous.",
+     "Celle que l'on connaît à l'étranger déborde de fruits de mer. Celle que les Valenciens font le dimanche contient du poulet, du lapin et des haricots."
+    ],
+    "facts": [
+     [
+      "Origine",
+      "Valence et les rizières de l'Albufera"
+     ],
+     [
+      "Base",
+      "Riz à grain court, poulet, lapin, haricots plats, garrofó, tomate, safran"
+     ],
+     [
+      "Liquide",
+      "Environ 3 volumes d'eau pour 1 de riz"
+     ],
+     [
+      "Quand",
+      "Au déjeuner, surtout le dimanche"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ce que contient une paella valencienne",
+      "p": [
+       "Une étude menée auprès de cuisiniers de la province a relevé dix ingrédients que presque tous utilisent : riz, eau, huile d'olive, sel, safran ou colorant, tomate, haricots verts plats, garrofó, poulet et lapin."
+      ],
+      "ul": [
+       "Souvent ajoutés : romarin, paprika, escargots, artichauts en hiver, canard.",
+       "Jamais : le chorizo. Il déclenche une dispute à chaque fois.",
+       "Des auteurs locaux rappellent aussi qu'il n'existe pas une seule recette : chaque comarque a la sienne."
+      ]
+     },
+     {
+      "h": "Les autres riz de la même côte",
+      "p": [
+       "Ils se cuisent dans la même poêle, mais on ne les appelle pas tous paella valencienne."
+      ],
+      "ul": [
+       "Paella aux fruits de mer : crevettes, moules et calamars à la place de la viande.",
+       "Paella mixte : viande et fruits de mer ensemble. Fréquente dans les restaurants touristiques.",
+       "Arròs negre : riz noir, coloré à l'encre de seiche.",
+       "Arroz a banda : riz cuit dans un bouillon de poisson, le poisson étant servi à part."
+      ]
+     },
+     {
+      "h": "Bien la commander",
+      "p": [
+       "Un riz cuit à la commande demande du temps, et c'est le meilleur signe."
+      ],
+      "ul": [
+       "Comptez 30 à 40 minutes d'attente. Si elle arrive en 5 minutes, elle a été réchauffée.",
+       "Beaucoup de restaurants la font pour deux personnes au moins, et seulement à midi. Appelez pour réserver.",
+       "Le riz doit former une couche mince, pas une montagne, et ne pas être jaune vif.",
+       "La couche grillée du fond s'appelle le socarrat. Grattez-la et partagez-la."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Paella valencienne",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 80,
+      "intro": "Pour une poêle d'environ 40 cm.",
+      "ingredients": [
+       "400 g de riz bomba ou d'un autre riz à grain court",
+       "600 g de poulet avec os, en petits morceaux",
+       "500 g de lapin en morceaux, ou davantage de poulet",
+       "200 g de haricots verts plats, coupés",
+       "150 g de garrofó cuit ou de gros haricots blancs en boîte",
+       "1 grosse tomate mûre, râpée",
+       "80 ml d'huile d'olive",
+       "1 c. à café de paprika doux",
+       "1 bonne pincée de safran",
+       "1,7 litre d'eau",
+       "1 branche de romarin",
+       "Sel"
+      ],
+      "steps": [
+       "Chauffez l'huile dans la poêle, salez la viande et faites-la dorer doucement 25 minutes. C'est de là que vient le goût.",
+       "Ajoutez les haricots verts et laissez cuire 5 minutes.",
+       "Faites de la place au centre, faites-y revenir la tomate 5 minutes, mélangez le paprika quelques secondes et versez l'eau aussitôt.",
+       "Ajoutez le safran et les haricots blancs. Laissez frémir 25 minutes et goûtez : le bouillon doit être un peu salé. Il doit en rester environ 1,2 litre.",
+       "Répartissez le riz et ne remuez plus. Cuisez 10 minutes à feu vif, puis 8 à 10 minutes à feu doux, avec le romarin posé dessus à la fin.",
+       "Retirez du feu, couvrez d'un torchon et laissez reposer 5 minutes."
+      ],
+      "tip": "Si le riz reste dur alors que la poêle est sèche, aspergez-le d'un peu d'eau chaude et couvrez. Ne remuez pas."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "La paella est-elle épicée ?",
+      "a": "Non. Elle contient du safran et du paprika doux, rien de piquant."
+     },
+     {
+      "q": "Peut-on prendre du basmati ou du riz à risotto ?",
+      "a": "Le basmati reste sec et prend peu de goût. Le riz à risotto devient crémeux. Prenez un riz espagnol à grain court comme le bomba."
+     },
+     {
+      "q": "Existe-t-il une paella sans viande ?",
+      "a": "Oui, aux légumes : artichaut, haricots, poivron, champignons. Demandez si elle est cuite dans un bouillon de viande."
+     }
+    ],
+    "name": "Paella",
+    "title": "Paella valencienne : les vrais ingrédients et la recette",
+    "description": "Ce que contient la paella valencienne, ce qui la distingue de celle aux fruits de mer, comment la commander en Espagne, et une recette précise."
+   },
+   "es": {
+    "intro": [
+     "La paella es un arroz de Valencia que se hace en un recipiente ancho y bajo, a fuego vivo. En valenciano la palabra significa sartén, sin más. El arroz queda en una capa fina, seco y suelto, con una costra debajo.",
+     "Fuera de España se conoce la de marisco. La que se hace los domingos en Valencia lleva pollo, conejo y judías."
+    ],
+    "facts": [
+     [
+      "De dónde es",
+      "Valencia y los arrozales de la Albufera"
+     ],
+     [
+      "Base",
+      "Arroz de grano corto, pollo, conejo, judía plana, garrofó, tomate y azafrán"
+     ],
+     [
+      "Líquido",
+      "Unas 3 partes de agua por 1 de arroz"
+     ],
+     [
+      "Cuándo",
+      "A mediodía, sobre todo en domingo"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qué lleva la paella valenciana",
+      "p": [
+       "Un estudio con cocineros de la provincia encontró diez ingredientes que usan casi todos: arroz, agua, aceite de oliva, sal, azafrán o colorante, tomate, judía verde plana, garrofó, pollo y conejo."
+      ],
+      "ul": [
+       "A menudo se añaden: romero, pimentón, caracoles, alcachofa en invierno, pato.",
+       "No lleva chorizo. Cada vez que alguien lo pone, hay discusión.",
+       "En la propia Valencia recuerdan que no hay una sola receta: cada comarca tiene la suya."
+      ]
+     },
+     {
+      "h": "Otros arroces de la misma costa",
+      "p": [
+       "Se hacen en el mismo recipiente, pero allí no llaman paella valenciana a todos."
+      ],
+      "ul": [
+       "Paella de marisco: gambas, mejillones y calamar en lugar de carne.",
+       "Paella mixta: carne y marisco juntos. Es habitual en restaurantes turísticos.",
+       "Arroz negro: con tinta de sepia o calamar.",
+       "Arroz a banda: cocido en caldo de pescado, con el pescado aparte."
+      ]
+     },
+     {
+      "h": "Cómo pedirla bien",
+      "p": [
+       "Un arroz hecho al momento tarda, y esa es la mejor señal."
+      ],
+      "ul": [
+       "Cuenta con 30 o 40 minutos de espera. Si llega en 5, está recalentada.",
+       "Muchos sitios la hacen para dos personas como mínimo y solo a mediodía. Llama y encárgala.",
+       "El arroz debe ser una capa fina, no una montaña, y no tener un amarillo chillón.",
+       "La capa tostada del fondo es el socarrat. Ráscala y compártela."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Paella valenciana",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 80,
+      "intro": "Para una paella de unos 40 cm.",
+      "ingredients": [
+       "400 g de arroz bomba u otro de grano corto",
+       "600 g de pollo con hueso, en trozos pequeños",
+       "500 g de conejo troceado, o más pollo",
+       "200 g de judía verde plana, troceada",
+       "150 g de garrofó cocido o judión en conserva",
+       "1 tomate grande maduro, rallado",
+       "80 ml de aceite de oliva",
+       "1 cucharadita de pimentón dulce",
+       "1 buen pellizco de azafrán",
+       "1,7 litros de agua",
+       "1 rama de romero",
+       "Sal"
+      ],
+      "steps": [
+       "Calienta el aceite en la paella, sala la carne y dórala despacio 25 minutos. De aquí sale el sabor.",
+       "Añade la judía verde y cocina 5 minutos.",
+       "Haz un hueco en el centro, sofríe ahí el tomate 5 minutos, remueve el pimentón unos segundos y echa el agua enseguida.",
+       "Añade el azafrán y el garrofó. Deja cocer a fuego suave 25 minutos y prueba: el caldo debe estar un punto salado. Tiene que quedar alrededor de 1,2 litros.",
+       "Reparte el arroz y no vuelvas a remover. Cuece 10 minutos a fuego fuerte y de 8 a 10 a fuego suave, con el romero encima al final.",
+       "Aparta la paella, tápala con un paño y déjala reposar 5 minutos."
+      ],
+      "tip": "Si el arroz sigue duro y ya no hay caldo, rocíalo con un poco de agua caliente y tápalo. No remuevas."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿La paella pica?",
+      "a": "No. Lleva azafrán y pimentón dulce, nada picante."
+     },
+     {
+      "q": "¿Vale el basmati o el arroz de risotto?",
+      "a": "El basmati queda seco y coge poco sabor. El de risotto sale cremoso. Usa un arroz español de grano corto, como el bomba."
+     },
+     {
+      "q": "¿Hay paella sin carne?",
+      "a": "Sí, de verduras: alcachofa, judía, pimiento, setas. Pregunta si está hecha con caldo de carne."
+     }
+    ],
+    "name": "Paella",
+    "title": "Paella valenciana: qué lleva y receta con cantidades",
+    "description": "Qué lleva la paella valenciana, en qué se diferencia de la de marisco y la mixta, cómo pedirla bien y una receta con cantidades exactas."
+   },
+   "de": {
+    "intro": [
+     "Paella ist ein Reisgericht aus Valencia. Es wird in einer weiten, flachen Pfanne bei starker Hitze gekocht. Auf Valencianisch heißt das Wort schlicht Pfanne. Der Reis liegt in einer dünnen Schicht, trocken und locker, und unten bildet sich eine Kruste.",
+     "Im Ausland kennt man sie voller Meeresfrüchte. Die Paella, die Familien in Valencia sonntags kochen, enthält Hähnchen, Kaninchen und Bohnen."
+    ],
+    "facts": [
+     [
+      "Heimat",
+      "Valencia und die Reisfelder der Albufera"
+     ],
+     [
+      "Basis",
+      "Rundkornreis, Hähnchen, Kaninchen, breite grüne Bohnen, Garrofó-Bohnen, Tomate, Safran"
+     ],
+     [
+      "Flüssigkeit",
+      "Etwa 3 Teile Wasser auf 1 Teil Reis"
+     ],
+     [
+      "Wann",
+      "Mittags, vor allem am Sonntag"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Was in eine Paella valenciana gehört",
+      "p": [
+       "Eine Untersuchung unter Köchen der Provinz fand zehn Zutaten, die fast alle verwenden: Reis, Wasser, Olivenöl, Salz, Safran oder Farbstoff, Tomate, breite grüne Bohnen, Garrofó-Bohnen, Hähnchen und Kaninchen."
+      ],
+      "ul": [
+       "Oft dazu: Rosmarin, Paprikapulver, Schnecken, im Winter Artischocken, Ente.",
+       "Nicht hinein gehört Chorizo. Darüber gibt es jedes Mal Streit.",
+       "Autoren aus Valencia betonen auch, dass es nicht nur ein Rezept gibt: Jede Gegend hat ihr eigenes."
+      ]
+     },
+     {
+      "h": "Andere Reisgerichte von derselben Küste",
+      "p": [
+       "Sie entstehen in derselben Pfanne, aber nicht alle heißen dort Paella valenciana."
+      ],
+      "ul": [
+       "Paella mit Meeresfrüchten: Garnelen, Muscheln und Tintenfisch statt Fleisch.",
+       "Gemischte Paella: Fleisch und Meeresfrüchte zusammen. Häufig in Touristenlokalen.",
+       "Arròs negre: schwarzer Reis, gefärbt mit Tintenfischtinte.",
+       "Arroz a banda: in Fischbrühe gekochter Reis, der Fisch kommt extra."
+      ]
+     },
+     {
+      "h": "So bestellst du eine gute Paella",
+      "p": [
+       "Frisch gekochter Reis braucht Zeit, und das ist das beste Zeichen."
+      ],
+      "ul": [
+       "Rechne mit 30 bis 40 Minuten. Kommt sie nach 5 Minuten, wurde sie aufgewärmt.",
+       "Viele Lokale kochen sie erst ab zwei Personen und nur mittags. Ruf an und bestell sie vor.",
+       "Der Reis sollte eine dünne Schicht sein, kein Berg, und nicht knallgelb.",
+       "Die geröstete Schicht am Boden heißt Socarrat. Kratz sie ab und teil sie."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Paella valenciana",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 80,
+      "intro": "Für eine Pfanne von etwa 40 cm.",
+      "ingredients": [
+       "400 g Bomba-Reis oder anderer Rundkornreis",
+       "600 g Hähnchen mit Knochen, in kleinen Stücken",
+       "500 g Kaninchen in Stücken, oder mehr Hähnchen",
+       "200 g breite grüne Bohnen, geschnitten",
+       "150 g gekochte Garrofó- oder große weiße Bohnen aus der Dose",
+       "1 große reife Tomate, gerieben",
+       "80 ml Olivenöl",
+       "1 TL edelsüßes Paprikapulver",
+       "1 kräftige Prise Safran",
+       "1,7 Liter Wasser",
+       "1 Zweig Rosmarin",
+       "Salz"
+      ],
+      "steps": [
+       "Das Öl in der Pfanne erhitzen, das Fleisch salzen und 25 Minuten langsam bräunen. Daher kommt der Geschmack.",
+       "Die grünen Bohnen zugeben und 5 Minuten mitbraten.",
+       "In der Mitte Platz machen, dort die Tomate 5 Minuten braten, das Paprikapulver ein paar Sekunden einrühren und sofort das Wasser angießen.",
+       "Safran und weiße Bohnen zugeben. 25 Minuten köcheln und abschmecken: Die Brühe soll leicht salzig sein. Etwa 1,2 Liter sollen übrig bleiben.",
+       "Den Reis gleichmäßig verteilen und nicht mehr rühren. 10 Minuten bei starker und 8 bis 10 bei schwacher Hitze garen, am Ende den Rosmarin darauflegen.",
+       "Vom Herd nehmen, mit einem Tuch abdecken und 5 Minuten ruhen lassen."
+      ],
+      "tip": "Ist der Reis noch hart und die Pfanne trocken, etwas heißes Wasser darübersprenkeln und abdecken. Nicht rühren."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Paella scharf?",
+      "a": "Nein. Sie enthält Safran und mildes Paprikapulver, nichts Scharfes."
+     },
+     {
+      "q": "Geht auch Basmati- oder Risottoreis?",
+      "a": "Basmati bleibt trocken und nimmt wenig Geschmack an. Risottoreis wird cremig. Nimm spanischen Rundkornreis wie Bomba."
+     },
+     {
+      "q": "Gibt es Paella ohne Fleisch?",
+      "a": "Ja, mit Gemüse: Artischocke, Bohnen, Paprika, Pilze. Frag, ob sie in Fleischbrühe gekocht wurde."
+     }
+    ],
+    "name": "Paella",
+    "title": "Paella valenciana: Zutaten und Rezept mit Mengen",
+    "description": "Was in eine Paella aus Valencia gehört, was sie von der mit Meeresfrüchten trennt, wie man sie in Spanien bestellt, und ein Rezept mit genauen Mengen."
+   }
+  }
+ },
+ "tortilla-espanola": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Tamorlan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Estudio_-_Tortilla_Espa%C3%B1ola.JPG",
+   "alt": {
+    "en": "Whole Spanish potato tortilla on a plate with a knife beside it",
+    "ar": "تورتيا بطاطس إسبانية كاملة في طبق وبجانبها سكين",
+    "fr": "Tortilla espagnole entière aux pommes de terre, sur une assiette avec un couteau",
+    "es": "Tortilla de patatas entera en un plato con un cuchillo al lado",
+    "de": "Ganze spanische Kartoffeltortilla auf einem Teller mit Messer daneben"
+   }
+  },
+  "sources": [
+   {
+    "name": "MICHELIN Guide: history of the tortilla",
+    "url": "https://guide.michelin.com/es/es/articulo/features/la-tortilla-de-patata-historia-de-un-icono-nacional"
+   },
+   {
+    "name": "El Debate: origin, J. López Linage",
+    "url": "https://www.eldebate.com/estilo-vida/20240708/origen-tortilla-patatas-donde-cuando-invento_209475.html"
+   },
+   {
+    "name": "Universidad Isabel I: CIS survey and food safety",
+    "url": "https://www.ui1.es/node/16283"
+   },
+   {
+    "name": "Xataka: preference for runny tortilla and the 63 °C rule",
+    "url": "https://www.xataka.com/medicina-y-salud/53-espanoles-prefiere-comer-tortilla-poco-hecha-salmonella-lleva-anos-esperando-pacientemente-a-que-hagan"
+   },
+   {
+    "name": "Comunidad de Madrid: safe tortilla",
+    "url": "https://www.comunidad.madrid/node/73458"
+   },
+   {
+    "name": "EscapadaRural: Lesaka and Betanzos",
+    "url": "https://www.escapadarural.com/blog/las-mejores-tortillas-de-patatas/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Tortilla de patatas is a thick omelette of potatoes and eggs, gently cooked in olive oil. You find it in every bar in Spain, from breakfast to midnight, in a wedge or inside bread.",
+     "It has nothing to do with the Mexican tortilla, which is a flat bread."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Potatoes, eggs, olive oil, salt, and usually onion"
+     ],
+     [
+      "Origin",
+      "Villanueva de la Serena, in Extremadura, is the theory accepted today: 1798"
+     ],
+     [
+      "Served",
+      "Warm or at room temperature"
+     ],
+     [
+      "Ask for",
+      "Un pincho de tortilla: one portion"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Onion or no onion",
+      "p": [
+       "It is the most famous food quarrel in Spain. In a 2023 survey by the state institute CIS, 70.4% said they preferred it with onion."
+      ],
+      "ul": [
+       "With onion it is sweeter and moister.",
+       "Without onion you taste the potato and the egg more.",
+       "In a bar, ask: ¿Lleva cebolla?"
+      ]
+     },
+     {
+      "h": "From town to town",
+      "p": [
+       "The same three ingredients give very different results."
+      ],
+      "ul": [
+       "Betanzos, in Galicia: potato cut very thin, no onion, and egg so soft that it runs.",
+       "Lesaka, in Navarre: oval and folded over, with potato, onion and pepper.",
+       "Paisana: with vegetables and often chorizo or ham. Ask if you do not eat pork."
+      ]
+     },
+     {
+      "h": "Runny or set",
+      "p": [
+       "About half of Spaniards, 52.9%, like it runny. Egg that is not cooked through can carry salmonella."
+      ],
+      "ul": [
+       "Pregnant women, small children, old people and anyone with weak defences should eat it fully set.",
+       "Bars must heat fresh egg to at least 63 °C and serve it at once, or use pasteurised egg.",
+       "At home, never serve it on the plate you used to flip it, unless you have washed it."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Potato tortilla with onion",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "For a non-stick pan of 24 cm.",
+      "ingredients": [
+       "600 g potatoes",
+       "6 large eggs",
+       "1 onion",
+       "300 ml olive oil, most of which you keep",
+       "1 tsp salt"
+      ],
+      "steps": [
+       "Peel the potatoes and cut them into thin slices. Slice the onion and salt both.",
+       "Cook them in the oil over medium-low heat for 25 minutes. They should soften, not brown.",
+       "Drain them well. Strain the oil and keep it for another day.",
+       "Beat the eggs, mix in the hot potatoes and wait 10 minutes.",
+       "Heat 1 tablespoon of the oil in the pan, pour everything in and cook for 4 to 5 minutes over medium heat.",
+       "Put a flat plate on top, turn the pan over in one move above the sink, and slide the tortilla back in. Cook for 4 to 5 minutes more, until the middle is set."
+      ],
+      "tip": "Protect your hand with a cloth when you flip it: hot oil can run out."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I keep it?",
+      "a": "Yes, in the fridge within 2 hours, for a day or two, if it is fully set."
+     },
+     {
+      "q": "Is it vegetarian?",
+      "a": "The plain one is: egg, potato, onion and oil. Ask about the paisana."
+     }
+    ],
+    "name": "Spanish tortilla",
+    "title": "Spanish tortilla: with or without onion, and the recipe",
+    "description": "Where the Spanish potato omelette comes from, the onion argument, the runny Betanzos kind, how to flip it and a recipe for four."
+   },
+   "ar": {
+    "intro": [
+     "تورتيا البطاطس عجة سميكة من البطاطس والبيض تطهى على مهل في زيت الزيتون. تجدها في كل مقهى في إسبانيا من الفطور إلى منتصف الليل، قطعة في طبق أو داخل الخبز.",
+     "ولا علاقة لها بالتورتيا المكسيكية، فتلك خبز رقيق."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "بطاطس وبيض وزيت زيتون وملح، ومعها البصل غالبا"
+     ],
+     [
+      "الأصل",
+      "بلدة بيانويبا دي لا سيرينا في إكستريمادورا، سنة 1798، وهي الرواية المقبولة اليوم"
+     ],
+     [
+      "التقديم",
+      "دافئة أو بحرارة الغرفة"
+     ],
+     [
+      "كيف تطلبها",
+      "«أون بينتشو دي تورتيا»: قطعة واحدة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "بالبصل أم بدونه",
+      "p": [
+       "هذا أشهر خلاف على الطعام في إسبانيا. في استطلاع لمركز البحوث الاجتماعية الحكومي سنة 2023 قال 70.4% إنهم يفضلونها بالبصل."
+      ],
+      "ul": [
+       "بالبصل تكون أحلى وأطرى.",
+       "بدون البصل يظهر طعم البطاطس والبيض أكثر.",
+       "في المقهى اسأل: «ييبا ثيبويا؟» أي هل فيها بصل؟"
+      ]
+     },
+     {
+      "h": "من بلدة إلى أخرى",
+      "p": [
+       "المكونات الثلاثة نفسها تعطي نتائج مختلفة جدا."
+      ],
+      "ul": [
+       "بيتانثوس في غاليسيا: بطاطس رقيقة جدا بلا بصل، وبيض طري إلى حد السيلان.",
+       "ليساكا في نافارا: بيضوية ومطوية، بالبطاطس والبصل والفلفل.",
+       "«بايسانا»: بالخضر، وغالبا مع التشوريثو أو الخامون، وهما من لحم الخنزير. اسأل قبل أن تطلبها."
+      ]
+     },
+     {
+      "h": "طرية أم متماسكة",
+      "p": [
+       "يفضلها طرية نحو نصف الإسبان، 52.9%. لكن البيض غير الناضج قد يحمل السالمونيلا."
+      ],
+      "ul": [
+       "على الحوامل والأطفال الصغار وكبار السن وضعاف المناعة أن يأكلوها ناضجة تماما.",
+       "على المقاهي تسخين البيض الطازج إلى 63 درجة على الأقل وتقديمه فورا، أو استعمال البيض المبستر.",
+       "في البيت لا تقدمها في الطبق الذي قلبتها به إلا بعد غسله."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "تورتيا البطاطس بالبصل",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "لمقلاة غير لاصقة قطرها 24 سنتيمترا.",
+      "ingredients": [
+       "600 غرام من البطاطس",
+       "6 بيضات كبيرة",
+       "بصلة",
+       "300 مل من زيت الزيتون، تحتفظ بمعظمه",
+       "ملعقة صغيرة من الملح"
+      ],
+      "steps": [
+       "قشر البطاطس وقطعها شرائح رقيقة. قطع البصل شرائح وملحهما.",
+       "اطههما في الزيت على نار بين الهادئة والمتوسطة 25 دقيقة. المطلوب أن يلينا لا أن يحمرا.",
+       "صفهما جيدا. صف الزيت واحتفظ به ليوم آخر.",
+       "اخفق البيض واخلط معه البطاطس الساخنة وانتظر 10 دقائق.",
+       "سخن ملعقة كبيرة من الزيت في المقلاة، وصب الخليط واطهه من 4 إلى 5 دقائق على نار متوسطة.",
+       "ضع طبقا مسطحا فوق المقلاة واقلبها بحركة واحدة فوق المغسلة، ثم أعد التورتيا إليها. اطهها من 4 إلى 5 دقائق أخرى حتى يتماسك الوسط."
+      ],
+      "tip": "احم يدك بقطعة قماش عند القلب، فقد يسيل الزيت الساخن."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يمكن حفظها؟",
+      "a": "نعم، في الثلاجة قبل مرور ساعتين، ليوم أو يومين، إذا كانت ناضجة تماما."
+     },
+     {
+      "q": "هل هي نباتية؟",
+      "a": "العادية نعم لمن يأكل البيض: بيض وبطاطس وبصل وزيت. اسأل عن «البايسانا»."
+     }
+    ],
+    "name": "التورتيا الإسبانية",
+    "title": "التورتيا الإسبانية: بالبصل أم بدونه؟ مع الوصفة",
+    "description": "من أين جاءت تورتيا البطاطس الإسبانية، والخلاف على البصل، وتورتيا بيتانثوس السائلة، وكيف تقلبها، ووصفة لأربعة أشخاص."
+   },
+   "fr": {
+    "intro": [
+     "La tortilla de patatas est une omelette épaisse aux pommes de terre, cuites doucement dans l'huile d'olive. On la trouve dans tous les bars d'Espagne, du petit déjeuner à minuit, en part ou dans du pain.",
+     "Elle n'a rien à voir avec la tortilla mexicaine, qui est une galette."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pommes de terre, œufs, huile d'olive, sel et, le plus souvent, oignon"
+     ],
+     [
+      "Origine",
+      "Villanueva de la Serena, en Estrémadure, en 1798, selon la thèse admise aujourd'hui"
+     ],
+     [
+      "Service",
+      "Tiède ou à température ambiante"
+     ],
+     [
+      "À demander",
+      "Un pincho de tortilla : une part"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Avec ou sans oignon",
+      "p": [
+       "C'est la dispute culinaire la plus célèbre d'Espagne. Dans une enquête de 2023 du CIS, l'institut public de sondage, 70,4 % la préféraient avec oignon."
+      ],
+      "ul": [
+       "Avec oignon, elle est plus douce et plus moelleuse.",
+       "Sans oignon, on sent mieux la pomme de terre et l'œuf.",
+       "Au bar, demandez : ¿Lleva cebolla?"
+      ]
+     },
+     {
+      "h": "D'une ville à l'autre",
+      "p": [
+       "Les trois mêmes ingrédients donnent des résultats très différents."
+      ],
+      "ul": [
+       "Betanzos, en Galice : pommes de terre très fines, pas d'oignon, et un œuf si tendre qu'il coule.",
+       "Lesaka, en Navarre : ovale et repliée, avec pomme de terre, oignon et poivron.",
+       "Paisana : aux légumes, souvent avec du chorizo ou du jambon. Demandez si vous ne mangez pas de porc."
+      ]
+     },
+     {
+      "h": "Coulante ou bien prise",
+      "p": [
+       "Environ la moitié des Espagnols, 52,9 %, l'aiment coulante. Or un œuf mal cuit peut contenir des salmonelles."
+      ],
+      "ul": [
+       "Femmes enceintes, jeunes enfants, personnes âgées ou immunodéprimées : mangez-la bien cuite.",
+       "Les bars doivent chauffer l'œuf frais à 63 °C au moins et le servir aussitôt, ou utiliser de l'œuf pasteurisé.",
+       "Chez vous, ne la servez jamais sur l'assiette qui a servi à la retourner sans l'avoir lavée."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tortilla aux pommes de terre et à l'oignon",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Pour une poêle antiadhésive de 24 cm.",
+      "ingredients": [
+       "600 g de pommes de terre",
+       "6 gros œufs",
+       "1 oignon",
+       "300 ml d'huile d'olive, dont vous garderez la plus grande partie",
+       "1 c. à café de sel"
+      ],
+      "steps": [
+       "Épluchez les pommes de terre et coupez-les en fines lamelles. Émincez l'oignon et salez le tout.",
+       "Faites cuire dans l'huile à feu moyen-doux 25 minutes. Il faut que ce soit tendre, pas doré.",
+       "Égouttez bien. Filtrez l'huile et gardez-la pour un autre jour.",
+       "Battez les œufs, mélangez-y les pommes de terre chaudes et attendez 10 minutes.",
+       "Chauffez 1 cuillère à soupe d'huile dans la poêle, versez le tout et cuisez 4 à 5 minutes à feu moyen.",
+       "Posez une assiette plate dessus, retournez la poêle d'un seul geste au-dessus de l'évier et faites glisser la tortilla dedans. Cuisez encore 4 à 5 minutes, jusqu'à ce que le centre soit pris."
+      ],
+      "tip": "Protégez votre main avec un torchon en la retournant : de l'huile brûlante peut couler."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on la garder ?",
+      "a": "Oui, au réfrigérateur avant 2 heures, un jour ou deux, si elle est bien cuite."
+     },
+     {
+      "q": "Est-elle végétarienne ?",
+      "a": "La version simple, oui : œuf, pomme de terre, oignon et huile. Renseignez-vous pour la paisana."
+     }
+    ],
+    "name": "Tortilla espagnole",
+    "title": "Tortilla espagnole : avec ou sans oignon, et la recette",
+    "description": "D'où vient l'omelette espagnole aux pommes de terre, la querelle de l'oignon, la version coulante de Betanzos, et une recette pour quatre."
+   },
+   "es": {
+    "intro": [
+     "La tortilla de patatas es una tortilla gruesa de patata y huevo, con la patata confitada despacio en aceite de oliva. Está en todos los bares de España, del desayuno a la medianoche, en pincho o en bocadillo.",
+     "No tiene nada que ver con la tortilla mexicana, que es un pan plano."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Patata, huevo, aceite de oliva, sal y casi siempre cebolla"
+     ],
+     [
+      "Origen",
+      "Villanueva de la Serena (Extremadura), 1798, según la teoría más aceptada hoy"
+     ],
+     [
+      "Cómo se sirve",
+      "Templada o a temperatura ambiente"
+     ],
+     [
+      "Cómo pedirla",
+      "Un pincho de tortilla: una porción"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Con cebolla o sin cebolla",
+      "p": [
+       "Es la discusión de cocina más famosa de España. En una encuesta del CIS de 2023, el 70,4 % dijo que la prefería con cebolla."
+      ],
+      "ul": [
+       "Con cebolla queda más dulce y jugosa.",
+       "Sin cebolla se notan más la patata y el huevo.",
+       "En el bar, pregunta: ¿Lleva cebolla?"
+      ]
+     },
+     {
+      "h": "De un pueblo a otro",
+      "p": [
+       "Los mismos tres ingredientes dan resultados muy distintos."
+      ],
+      "ul": [
+       "Betanzos (Galicia): patata muy fina, sin cebolla y con el huevo tan tierno que corre por el plato.",
+       "Lesaka (Navarra): ovalada y doblada, con patata, cebolla y pimiento.",
+       "Paisana: con verduras y a menudo chorizo o jamón. Pregunta si no comes cerdo."
+      ]
+     },
+     {
+      "h": "Jugosa o cuajada",
+      "p": [
+       "A algo más de la mitad de los españoles, el 52,9 %, les gusta poco hecha. El huevo sin cuajar puede llevar salmonela."
+      ],
+      "ul": [
+       "Embarazadas, niños pequeños, mayores y personas con defensas bajas deben comerla bien cuajada.",
+       "Los bares tienen que calentar el huevo fresco a 63 °C como mínimo y servirlo al momento, o usar huevo pasteurizado.",
+       "En casa, no la sirvas en el plato con el que le diste la vuelta si no lo has lavado."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tortilla de patatas con cebolla",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Para una sartén antiadherente de 24 cm.",
+      "ingredients": [
+       "600 g de patatas",
+       "6 huevos grandes",
+       "1 cebolla",
+       "300 ml de aceite de oliva, que guardarás casi entero",
+       "1 cucharadita de sal"
+      ],
+      "steps": [
+       "Pela las patatas y córtalas en láminas finas. Corta la cebolla en tiras y sala todo.",
+       "Cocínalas en el aceite a fuego medio-bajo 25 minutos. Tienen que ablandarse, no dorarse.",
+       "Escúrrelas bien. Cuela el aceite y guárdalo para otro día.",
+       "Bate los huevos, mezcla la patata caliente y espera 10 minutos.",
+       "Calienta 1 cucharada de aceite en la sartén, echa la mezcla y cocina de 4 a 5 minutos a fuego medio.",
+       "Pon un plato llano encima, dale la vuelta de un solo golpe sobre el fregadero y devuelve la tortilla a la sartén. Cocina de 4 a 5 minutos más, hasta que el centro esté cuajado."
+      ],
+      "tip": "Protégete la mano con un paño al darle la vuelta: puede caer aceite caliente."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede guardar?",
+      "a": "Sí, en la nevera antes de 2 horas, uno o dos días, si está bien cuajada."
+     },
+     {
+      "q": "¿Es vegetariana?",
+      "a": "La normal sí: huevo, patata, cebolla y aceite. Pregunta por la paisana."
+     }
+    ],
+    "name": "Tortilla de patatas",
+    "title": "Tortilla de patatas: con o sin cebolla, y receta",
+    "description": "De dónde viene la tortilla de patatas, la pelea de la cebolla, la de Betanzos, cómo darle la vuelta y una receta para cuatro personas."
+   },
+   "de": {
+    "intro": [
+     "Tortilla de patatas ist ein dickes Omelett aus Eiern und Kartoffeln, die langsam in Olivenöl garen. Es gibt sie in jeder Bar Spaniens, vom Frühstück bis Mitternacht, als Stück oder im Brot.",
+     "Mit der mexikanischen Tortilla hat sie nichts zu tun. Die ist ein Fladenbrot."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Kartoffeln, Eier, Olivenöl, Salz und meist Zwiebel"
+     ],
+     [
+      "Herkunft",
+      "Villanueva de la Serena in der Extremadura, 1798, nach heute anerkannter Theorie"
+     ],
+     [
+      "Serviert",
+      "Lauwarm oder zimmerwarm"
+     ],
+     [
+      "Bestellen",
+      "Un pincho de tortilla: ein Stück"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Mit oder ohne Zwiebel",
+      "p": [
+       "Das ist der bekannteste Küchenstreit Spaniens. In einer Umfrage des staatlichen Instituts CIS von 2023 wollten 70,4 % sie mit Zwiebel."
+      ],
+      "ul": [
+       "Mit Zwiebel wird sie süßer und saftiger.",
+       "Ohne Zwiebel schmeckt man Kartoffel und Ei deutlicher.",
+       "In der Bar fragst du: ¿Lleva cebolla?"
+      ]
+     },
+     {
+      "h": "Von Ort zu Ort",
+      "p": [
+       "Dieselben drei Zutaten ergeben sehr verschiedene Tortillas."
+      ],
+      "ul": [
+       "Betanzos in Galicien: hauchdünne Kartoffeln, keine Zwiebel und ein Ei, das beim Anschneiden fließt.",
+       "Lesaka in Navarra: oval und gefaltet, mit Kartoffel, Zwiebel und Paprika.",
+       "Paisana: mit Gemüse und oft Chorizo oder Schinken. Frag nach, wenn du kein Schwein isst."
+      ]
+     },
+     {
+      "h": "Flüssig oder durchgegart",
+      "p": [
+       "Gut die Hälfte der Spanier, 52,9 %, mag sie innen flüssig. Nicht durchgegartes Ei kann Salmonellen enthalten."
+      ],
+      "ul": [
+       "Schwangere, kleine Kinder, ältere Menschen und Menschen mit schwacher Abwehr sollten sie nur durchgegart essen.",
+       "Bars müssen frisches Ei auf mindestens 63 °C erhitzen und sofort servieren oder pasteurisiertes Ei nehmen.",
+       "Zu Hause nie auf dem Teller servieren, mit dem du sie gewendet hast, ohne ihn zu spülen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Kartoffeltortilla mit Zwiebel",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Für eine beschichtete Pfanne von 24 cm.",
+      "ingredients": [
+       "600 g Kartoffeln",
+       "6 große Eier",
+       "1 Zwiebel",
+       "300 ml Olivenöl, das meiste davon bleibt übrig",
+       "1 TL Salz"
+      ],
+      "steps": [
+       "Die Kartoffeln schälen und in dünne Scheiben schneiden. Die Zwiebel in Streifen schneiden, beides salzen.",
+       "Im Öl bei kleiner bis mittlerer Hitze 25 Minuten garen. Sie sollen weich werden, nicht braun.",
+       "Gut abtropfen lassen. Das Öl durchsieben und aufheben.",
+       "Die Eier verquirlen, die heißen Kartoffeln untermischen und 10 Minuten warten.",
+       "1 EL Öl in der Pfanne erhitzen, alles hineingeben und 4 bis 5 Minuten bei mittlerer Hitze garen.",
+       "Einen flachen Teller auflegen, die Pfanne über der Spüle in einem Zug umdrehen und die Tortilla zurückgleiten lassen. Noch 4 bis 5 Minuten garen, bis die Mitte fest ist."
+      ],
+      "tip": "Schütz deine Hand beim Wenden mit einem Tuch: Heißes Öl kann herauslaufen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Kann ich sie aufheben?",
+      "a": "Ja, innerhalb von 2 Stunden in den Kühlschrank und ein bis zwei Tage, wenn sie durchgegart ist."
+     },
+     {
+      "q": "Ist sie vegetarisch?",
+      "a": "Die einfache ja: Ei, Kartoffel, Zwiebel und Öl. Bei der Paisana fragst du besser nach."
+     }
+    ],
+    "name": "Spanische Tortilla",
+    "title": "Spanische Tortilla: mit oder ohne Zwiebel, mit Rezept",
+    "description": "Woher das spanische Kartoffelomelett kommt, der Streit um die Zwiebel, die flüssige Art aus Betanzos, das Wenden und ein Rezept für vier."
+   }
+  }
+ },
+ "gazpacho-salmorejo": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Tamorlan",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Gazpacho_-_La_Ola.JPG",
+   "alt": {
+    "en": "Glass of gazpacho with chopped pepper, onion and bread on a wooden tray",
+    "ar": "كأس غاسباتشو مع فلفل وبصل وخبز مقطعة على صينية خشبية",
+    "fr": "Verre de gazpacho avec poivron, oignon et pain coupés sur un plateau en bois",
+    "es": "Vaso de gazpacho con pimiento, cebolla y pan picados en una bandeja de madera",
+    "de": "Glas Gazpacho mit geschnittener Paprika, Zwiebel und Brot auf einem Holztablett"
+   }
+  },
+  "sources": [
+   {
+    "name": "Directo al Paladar: the cold soups of Andalusia",
+    "url": "https://www.directoalpaladar.com/cultura-gastronomica/gazpacho-al-salmorejo-porra-a-mazamorra-parecidos-diferencias-cremas-sopas-frias-andaluzas"
+   },
+   {
+    "name": "Study of the standard salmorejo recipe (Redalyc)",
+    "url": "https://www.redalyc.org/pdf/3092/309245772020.pdf"
+   },
+   {
+    "name": "¡Hola!: salmorejo by province",
+    "url": "https://www.hola.com/cocina/noticias/20200709621419/salmorejos-diferentes-andalucia/"
+   },
+   {
+    "name": "Directo al Paladar: gazpacho recipe",
+    "url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/receta-de-gazpacho-andaluz-tradicional"
+   },
+   {
+    "name": "Público: gazpacho recipe",
+    "url": "https://www.publico.es/culturas/recetas/receta-gazpacho-andaluz.html"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "These are the two cold tomato soups of Andalusia. Gazpacho is thin and sharp, with cucumber and pepper, and many people drink it from a glass. Salmorejo, from Córdoba, is a thick cream of tomato and bread.",
+     "Both began as bread pounded with garlic, oil and water. Tomato came from America and joined much later."
+    ],
+    "facts": [
+     [
+      "Gazpacho",
+      "Tomato, cucumber, green pepper, garlic, oil, vinegar, water, a little bread"
+     ],
+     [
+      "Salmorejo",
+      "Tomato, bread, garlic, olive oil, salt"
+     ],
+     [
+      "On top",
+      "Gazpacho: chopped vegetables. Salmorejo: boiled egg and ham"
+     ],
+     [
+      "Season",
+      "Summer, when tomatoes are ripe"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "How to tell them apart",
+      "p": [
+       "Bread makes the difference."
+      ],
+      "ul": [
+       "Salmorejo has about 200 g of bread per kilo of tomatoes. Gazpacho has 50 g, or none.",
+       "Salmorejo has no cucumber and no pepper.",
+       "Gazpacho has vinegar and water. Classic salmorejo has neither."
+      ]
+     },
+     {
+      "h": "Their cousins",
+      "p": [
+       "Each area of Andalusia has its own."
+      ],
+      "ul": [
+       "Porra antequerana, from Antequera: even thicker than salmorejo, served with tuna and egg. People say that a spoon must stand up in it.",
+       "Ajoblanco: white, made of almonds, bread, garlic, oil and vinegar, without tomato.",
+       "Mazamorra, from Córdoba: almonds and bread, thicker than ajoblanco."
+      ]
+     },
+     {
+      "h": "Before you order",
+      "p": [
+       "Restaurants often add things that the menu does not mention."
+      ],
+      "ul": [
+       "Salmorejo usually comes with ham. Ask for it sin jamón if you do not eat pork.",
+       "Both normally contain wheat bread. In Spanish, gluten-free is sin gluten.",
+       "Supermarkets sell fresh gazpacho in cartons, in the fridge: handy on a hot day of travelling."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Gazpacho andaluz",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 0,
+      "intro": "Ready in 15 minutes, better after 2 hours in the fridge.",
+      "ingredients": [
+       "1 kg very ripe tomatoes",
+       "1 long green pepper",
+       "1/2 cucumber, peeled",
+       "1 small garlic clove",
+       "50 g day-old bread",
+       "50 ml extra virgin olive oil",
+       "30 ml sherry vinegar",
+       "250 ml cold water",
+       "1 tsp salt"
+      ],
+      "steps": [
+       "Soak the bread in the water for 10 minutes.",
+       "Cut up the vegetables and blend them with the bread, its water, the vinegar and the salt for 2 to 3 minutes.",
+       "Pour in the oil slowly while the blender is running.",
+       "Strain it if you want it smooth. Chill for 2 hours, taste again and serve with chopped vegetables."
+      ],
+      "tip": "Do not cool it with ice cubes, because they water it down. Put the glasses in the fridge instead."
+     },
+     {
+      "name": "Salmorejo cordobés",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "The 10 minutes of cooking are for the eggs.",
+      "ingredients": [
+       "1 kg ripe tomatoes",
+       "200 g white bread with a dense crumb, one day old",
+       "100 ml extra virgin olive oil",
+       "1 garlic clove",
+       "10 g salt",
+       "2 hard-boiled eggs",
+       "60 g cured ham, optional"
+      ],
+      "steps": [
+       "Blend the tomatoes and strain them, to take out skin and seeds.",
+       "Add the bread in pieces and leave it for 10 minutes.",
+       "Add the garlic and the salt and blend until it is completely smooth.",
+       "Pour in the oil slowly while blending: the cream turns orange and shiny.",
+       "Chill for 2 hours. Serve in bowls with chopped egg and ham."
+      ],
+      "tip": "For a version without pork, use tuna or fried aubergine on top."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "How long does it keep?",
+      "a": "Two to three days in the fridge, in a closed jar. The garlic gets stronger."
+     },
+     {
+      "q": "Are they vegan?",
+      "a": "Gazpacho is. Salmorejo is too, if you leave out the egg and the ham."
+     }
+    ],
+    "name": "Gazpacho and salmorejo",
+    "title": "Gazpacho and salmorejo: the difference, and 2 recipes",
+    "description": "Gazpacho you drink, salmorejo you eat with a spoon. What goes in each, their cousins in Málaga and Antequera, and two recipes with quantities."
+   },
+   "ar": {
+    "intro": [
+     "هما حساءا الطماطم الباردان في الأندلس. الغاسباتشو خفيف وحامض، فيه الخيار والفلفل، ويشربه كثيرون من الكأس. أما السالموريخو القرطبي فكريمة كثيفة من الطماطم والخبز.",
+     "بدأ كلاهما خبزا مهروسا مع الثوم والزيت والماء. أما الطماطم فجاءت من أمريكا ودخلت إليهما بعد ذلك بكثير."
+    ],
+    "facts": [
+     [
+      "الغاسباتشو",
+      "طماطم وخيار وفلفل أخضر وثوم وزيت وخل وماء وقليل من الخبز"
+     ],
+     [
+      "السالموريخو",
+      "طماطم وخبز وثوم وزيت زيتون وملح"
+     ],
+     [
+      "فوقهما",
+      "الغاسباتشو: خضر مقطعة. السالموريخو: بيض مسلوق وخامون"
+     ],
+     [
+      "الموسم",
+      "الصيف، حين تنضج الطماطم"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "كيف تفرق بينهما",
+      "p": [
+       "الفرق في الخبز."
+      ],
+      "ul": [
+       "في السالموريخو نحو 200 غرام من الخبز لكل كيلو طماطم. وفي الغاسباتشو 50 غراما أو لا شيء.",
+       "ليس في السالموريخو خيار ولا فلفل.",
+       "في الغاسباتشو خل وماء، وليسا في السالموريخو التقليدي."
+      ]
+     },
+     {
+      "h": "أقاربهما",
+      "p": [
+       "لكل منطقة في الأندلس حساؤها."
+      ],
+      "ul": [
+       "«بورا أنتيكيرانا» من أنتقيرة: أكثف من السالموريخو، وتقدم بالتونة والبيض. يقال إن الملعقة يجب أن تقف فيها.",
+       "«أخوبلانكو»: أبيض، من اللوز والخبز والثوم والزيت والخل، بلا طماطم.",
+       "«ماثامورا» من قرطبة: لوز وخبز، أكثف من الأخوبلانكو."
+      ]
+     },
+     {
+      "h": "قبل أن تطلب",
+      "p": [
+       "كثيرا ما تضيف المطاعم أشياء لا تذكرها القائمة."
+      ],
+      "ul": [
+       "يقدم السالموريخو عادة مع الخامون، وهو لحم خنزير. اطلبه «سين خامون» أي من دونه.",
+       "في كليهما خبز قمح عادة. وعبارة «خال من الغلوتين» بالإسبانية هي «سين غلوتين».",
+       "تبيع المتاجر الكبرى غاسباتشو طازجا في علب كرتون في الثلاجة، وهو مفيد في يوم سفر حار."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "غاسباتشو أندلسي",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 0,
+      "intro": "جاهز في 15 دقيقة، وأطيب بعد ساعتين في الثلاجة.",
+      "ingredients": [
+       "1 كيلوغرام من الطماطم الناضجة جدا",
+       "حبة فلفل أخضر طويلة",
+       "نصف خيارة مقشرة",
+       "فص ثوم صغير",
+       "50 غراما من خبز اليوم السابق",
+       "50 مل من زيت الزيتون البكر الممتاز",
+       "30 مل من خل الخيريث أو خل آخر",
+       "250 مل من الماء البارد",
+       "ملعقة صغيرة من الملح"
+      ],
+      "steps": [
+       "انقع الخبز في الماء 10 دقائق.",
+       "قطع الخضر واخلطها في الخلاط مع الخبز ومائه والخل والملح من دقيقتين إلى 3 دقائق.",
+       "صب الزيت ببطء والخلاط يعمل.",
+       "صفه إن أردته ناعما. برده ساعتين وذقه من جديد، ثم قدمه مع الخضر المقطعة."
+      ],
+      "tip": "لا تبرده بمكعبات الثلج لأنها تخففه بالماء. ضع الكؤوس في الثلاجة بدلا من ذلك."
+     },
+     {
+      "name": "سالموريخو قرطبي",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "الدقائق العشر للطهي هي لسلق البيض.",
+      "ingredients": [
+       "1 كيلوغرام من الطماطم الناضجة",
+       "200 غرام من الخبز الأبيض الكثيف، عمره يوم",
+       "100 مل من زيت الزيتون البكر الممتاز",
+       "فص ثوم",
+       "10 غرامات من الملح",
+       "بيضتان مسلوقتان",
+       "علبة تونة صغيرة مصفاة، بدل الخامون"
+      ],
+      "steps": [
+       "اخلط الطماطم وصفها لتزيل القشور والبذور.",
+       "أضف الخبز قطعا واتركه 10 دقائق.",
+       "أضف الثوم والملح واخلط حتى يصير ناعما تماما.",
+       "صب الزيت ببطء مع الخلط: تصير الكريمة برتقالية ولامعة.",
+       "بردها ساعتين. قدمها في أوعية مع البيض المفروم والتونة."
+      ],
+      "tip": "يمكنك وضع الباذنجان المقلي فوقها بدل التونة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "كم يحفظان؟",
+      "a": "من يومين إلى ثلاثة أيام في الثلاجة في وعاء مغلق. ويقوى طعم الثوم."
+     },
+     {
+      "q": "هل هما نباتيان؟",
+      "a": "الغاسباتشو نعم. والسالموريخو أيضا إذا قدم بلا بيض ولا لحم ولا سمك."
+     }
+    ],
+    "name": "الغاسباتشو والسالموريخو",
+    "title": "الغاسباتشو والسالموريخو: الفرق بينهما ووصفتان",
+    "description": "الغاسباتشو يشرب والسالموريخو يؤكل بالملعقة. مكونات كل منهما، وأقاربهما في أنتقيرة وقرطبة، ووصفتان بمقادير دقيقة."
+   },
+   "fr": {
+    "intro": [
+     "Ce sont les deux soupes froides à la tomate d'Andalousie. Le gazpacho est fluide et acidulé, avec concombre et poivron, et beaucoup le boivent au verre. Le salmorejo, de Cordoue, est une crème épaisse de tomate et de pain.",
+     "Tous deux étaient au départ du pain pilé avec de l'ail, de l'huile et de l'eau. La tomate, venue d'Amérique, n'est arrivée que bien plus tard."
+    ],
+    "facts": [
+     [
+      "Gazpacho",
+      "Tomate, concombre, poivron vert, ail, huile, vinaigre, eau, un peu de pain"
+     ],
+     [
+      "Salmorejo",
+      "Tomate, pain, ail, huile d'olive, sel"
+     ],
+     [
+      "Garniture",
+      "Gazpacho : légumes coupés. Salmorejo : œuf dur et jambon"
+     ],
+     [
+      "Saison",
+      "L'été, quand les tomates sont mûres"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Comment les distinguer",
+      "p": [
+       "Tout est dans le pain."
+      ],
+      "ul": [
+       "Le salmorejo compte environ 200 g de pain par kilo de tomates. Le gazpacho en a 50 g, ou pas du tout.",
+       "Pas de concombre ni de poivron dans le salmorejo.",
+       "Le gazpacho contient du vinaigre et de l'eau. Le salmorejo classique, non."
+      ]
+     },
+     {
+      "h": "Leurs cousins",
+      "p": [
+       "Chaque coin d'Andalousie a le sien."
+      ],
+      "ul": [
+       "Porra antequerana, d'Antequera : encore plus épaisse que le salmorejo, servie avec du thon et de l'œuf. On dit que la cuillère doit y tenir debout.",
+       "Ajoblanco : blanc, aux amandes, pain, ail, huile et vinaigre, sans tomate.",
+       "Mazamorra, de Cordoue : amandes et pain, plus épaisse que l'ajoblanco."
+      ]
+     },
+     {
+      "h": "Avant de commander",
+      "p": [
+       "Les restaurants ajoutent souvent des choses que la carte ne dit pas."
+      ],
+      "ul": [
+       "Le salmorejo arrive en général avec du jambon. Demandez-le sin jamón si vous ne mangez pas de porc.",
+       "Les deux contiennent d'ordinaire du pain de blé. Sans gluten se dit sin gluten.",
+       "Les supermarchés vendent du gazpacho frais en brique, au rayon réfrigéré : pratique un jour de route en été."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Gazpacho andalou",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 0,
+      "intro": "Prêt en 15 minutes, meilleur après 2 heures au frais.",
+      "ingredients": [
+       "1 kg de tomates bien mûres",
+       "1 poivron vert long",
+       "1/2 concombre épluché",
+       "1 petite gousse d'ail",
+       "50 g de pain de la veille",
+       "50 ml d'huile d'olive vierge extra",
+       "30 ml de vinaigre de Xérès",
+       "250 ml d'eau froide",
+       "1 c. à café de sel"
+      ],
+      "steps": [
+       "Faites tremper le pain dans l'eau 10 minutes.",
+       "Coupez les légumes et mixez-les avec le pain, son eau, le vinaigre et le sel pendant 2 à 3 minutes.",
+       "Versez l'huile doucement, mixeur en marche.",
+       "Passez au tamis si vous l'aimez lisse. Réfrigérez 2 heures, goûtez de nouveau et servez avec des légumes coupés."
+      ],
+      "tip": "N'y mettez pas de glaçons, ils le diluent. Placez plutôt les verres au réfrigérateur."
+     },
+     {
+      "name": "Salmorejo de Cordoue",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "Les 10 minutes de cuisson sont pour les œufs.",
+      "ingredients": [
+       "1 kg de tomates mûres",
+       "200 g de pain blanc à mie serrée, de la veille",
+       "100 ml d'huile d'olive vierge extra",
+       "1 gousse d'ail",
+       "10 g de sel",
+       "2 œufs durs",
+       "60 g de jambon cru, facultatif"
+      ],
+      "steps": [
+       "Mixez les tomates et passez-les au tamis pour retirer peau et pépins.",
+       "Ajoutez le pain en morceaux et laissez reposer 10 minutes.",
+       "Ajoutez l'ail et le sel, et mixez jusqu'à obtenir une crème parfaitement lisse.",
+       "Versez l'huile doucement en mixant : la crème devient orange et brillante.",
+       "Réfrigérez 2 heures. Servez en bols avec l'œuf et le jambon hachés."
+      ],
+      "tip": "Pour une version sans porc, mettez du thon ou des aubergines frites dessus."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Combien de temps se gardent-ils ?",
+      "a": "Deux à trois jours au réfrigérateur, dans un bocal fermé. L'ail devient plus fort."
+     },
+     {
+      "q": "Sont-ils végétaliens ?",
+      "a": "Le gazpacho, oui. Le salmorejo aussi, sans l'œuf ni le jambon."
+     }
+    ],
+    "name": "Gazpacho et salmorejo",
+    "title": "Gazpacho et salmorejo : la différence et 2 recettes",
+    "description": "Le gazpacho se boit, le salmorejo se mange à la cuillère. Ce que contient chacun, leurs cousins d'Antequera et de Cordoue, et deux recettes."
+   },
+   "es": {
+    "intro": [
+     "Son las dos sopas frías de tomate de Andalucía. El gazpacho es ligero y ácido, con pepino y pimiento, y mucha gente lo bebe en vaso. El salmorejo, de Córdoba, es una crema espesa de tomate y pan.",
+     "Los dos empezaron siendo pan majado con ajo, aceite y agua. El tomate llegó de América y se sumó mucho después."
+    ],
+    "facts": [
+     [
+      "Gazpacho",
+      "Tomate, pepino, pimiento verde, ajo, aceite, vinagre, agua y un poco de pan"
+     ],
+     [
+      "Salmorejo",
+      "Tomate, pan, ajo, aceite de oliva y sal"
+     ],
+     [
+      "Por encima",
+      "Gazpacho: verduras picadas. Salmorejo: huevo duro y jamón"
+     ],
+     [
+      "Temporada",
+      "Verano, con el tomate maduro"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Cómo distinguirlos",
+      "p": [
+       "La diferencia está en el pan."
+      ],
+      "ul": [
+       "El salmorejo lleva unos 200 g de pan por kilo de tomate. El gazpacho, 50 g o nada.",
+       "El salmorejo no lleva pepino ni pimiento.",
+       "El gazpacho lleva vinagre y agua. El salmorejo clásico, no."
+      ]
+     },
+     {
+      "h": "Sus primos",
+      "p": [
+       "Cada zona de Andalucía tiene el suyo."
+      ],
+      "ul": [
+       "Porra antequerana: más espesa aún que el salmorejo, con atún y huevo. Dicen que la cuchara tiene que sostenerse de pie.",
+       "Ajoblanco: blanco, de almendra, pan, ajo, aceite y vinagre, sin tomate.",
+       "Mazamorra cordobesa: almendra y pan, más espesa que el ajoblanco."
+      ]
+     },
+     {
+      "h": "Antes de pedir",
+      "p": [
+       "Los restaurantes añaden a menudo cosas que la carta no dice."
+      ],
+      "ul": [
+       "El salmorejo suele venir con jamón. Pídelo sin jamón si no comes cerdo.",
+       "Los dos llevan normalmente pan de trigo. Si eres celíaco, pregunta.",
+       "En los supermercados hay gazpacho fresco en brik, en la nevera: viene bien en un día de viaje con calor."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Gazpacho andaluz",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 0,
+      "intro": "Listo en 15 minutos, mejor tras 2 horas en la nevera.",
+      "ingredients": [
+       "1 kg de tomates muy maduros",
+       "1 pimiento verde italiano",
+       "1/2 pepino pelado",
+       "1 diente de ajo pequeño",
+       "50 g de pan del día anterior",
+       "50 ml de aceite de oliva virgen extra",
+       "30 ml de vinagre de Jerez",
+       "250 ml de agua fría",
+       "1 cucharadita de sal"
+      ],
+      "steps": [
+       "Remoja el pan en el agua 10 minutos.",
+       "Trocea las verduras y tritúralas con el pan, su agua, el vinagre y la sal de 2 a 3 minutos.",
+       "Echa el aceite poco a poco con la batidora en marcha.",
+       "Cuélalo si lo quieres fino. Enfríalo 2 horas, vuelve a probarlo y sírvelo con verduras picadas."
+      ],
+      "tip": "No lo enfríes con hielo, porque lo agua. Mete los vasos en la nevera."
+     },
+     {
+      "name": "Salmorejo cordobés",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "Los 10 minutos de cocción son para los huevos.",
+      "ingredients": [
+       "1 kg de tomates maduros",
+       "200 g de pan blanco de miga prieta (telera), del día anterior",
+       "100 ml de aceite de oliva virgen extra",
+       "1 diente de ajo",
+       "10 g de sal",
+       "2 huevos duros",
+       "60 g de jamón, opcional"
+      ],
+      "steps": [
+       "Tritura los tomates y cuélalos para quitar pieles y pepitas.",
+       "Añade el pan en trozos y déjalo 10 minutos.",
+       "Añade el ajo y la sal y tritura hasta que quede muy fino.",
+       "Echa el aceite poco a poco mientras bates: la crema se vuelve naranja y brillante.",
+       "Enfría 2 horas. Sirve en cuencos con el huevo y el jamón picados."
+      ],
+      "tip": "Para una versión sin cerdo, pon atún o berenjena frita por encima."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Cuánto aguantan?",
+      "a": "De dos a tres días en la nevera, en un bote cerrado. El ajo se nota cada vez más."
+     },
+     {
+      "q": "¿Son veganos?",
+      "a": "El gazpacho sí. El salmorejo también, sin huevo ni jamón."
+     }
+    ],
+    "name": "Gazpacho y salmorejo",
+    "title": "Gazpacho y salmorejo: en qué se diferencian y 2 recetas",
+    "description": "El gazpacho se bebe y el salmorejo se come con cuchara. Qué lleva cada uno, sus primos de Antequera y Córdoba, y dos recetas con cantidades."
+   },
+   "de": {
+    "intro": [
+     "Das sind die beiden kalten Tomatensuppen Andalusiens. Gazpacho ist dünn und säuerlich, mit Gurke und Paprika, und viele trinken ihn aus dem Glas. Salmorejo aus Córdoba ist eine dicke Creme aus Tomate und Brot.",
+     "Beide waren anfangs Brot, das man mit Knoblauch, Öl und Wasser zerstieß. Die Tomate kam aus Amerika und erst viel später dazu."
+    ],
+    "facts": [
+     [
+      "Gazpacho",
+      "Tomate, Gurke, grüne Paprika, Knoblauch, Öl, Essig, Wasser, etwas Brot"
+     ],
+     [
+      "Salmorejo",
+      "Tomate, Brot, Knoblauch, Olivenöl, Salz"
+     ],
+     [
+      "Obendrauf",
+      "Gazpacho: gewürfeltes Gemüse. Salmorejo: gekochtes Ei und Schinken"
+     ],
+     [
+      "Saison",
+      "Sommer, wenn die Tomaten reif sind"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "So unterscheidest du sie",
+      "p": [
+       "Es kommt auf das Brot an."
+      ],
+      "ul": [
+       "Salmorejo enthält rund 200 g Brot pro Kilo Tomaten. Gazpacho nur 50 g oder gar keins.",
+       "In Salmorejo gehören weder Gurke noch Paprika.",
+       "In Gazpacho sind Essig und Wasser. In klassischem Salmorejo nicht."
+      ]
+     },
+     {
+      "h": "Ihre Verwandten",
+      "p": [
+       "Jede Gegend Andalusiens hat ihre eigene Suppe."
+      ],
+      "ul": [
+       "Porra antequerana aus Antequera: noch dicker als Salmorejo, mit Thunfisch und Ei. Der Löffel soll darin stehen bleiben.",
+       "Ajoblanco: weiß, aus Mandeln, Brot, Knoblauch, Öl und Essig, ohne Tomate.",
+       "Mazamorra aus Córdoba: Mandeln und Brot, dicker als Ajoblanco."
+      ]
+     },
+     {
+      "h": "Vor dem Bestellen",
+      "p": [
+       "Restaurants geben oft etwas dazu, das nicht auf der Karte steht."
+      ],
+      "ul": [
+       "Salmorejo kommt meist mit Schinken. Wenn du kein Schwein isst, bestell ihn sin jamón.",
+       "Beide enthalten normalerweise Weizenbrot. Glutenfrei heißt sin gluten.",
+       "Supermärkte verkaufen frischen Gazpacho im Karton, im Kühlregal: praktisch an heißen Reisetagen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Andalusischer Gazpacho",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 0,
+      "intro": "In 15 Minuten fertig, nach 2 Stunden im Kühlschrank besser.",
+      "ingredients": [
+       "1 kg sehr reife Tomaten",
+       "1 lange grüne Paprika",
+       "1/2 Gurke, geschält",
+       "1 kleine Knoblauchzehe",
+       "50 g Brot vom Vortag",
+       "50 ml natives Olivenöl extra",
+       "30 ml Sherryessig",
+       "250 ml kaltes Wasser",
+       "1 TL Salz"
+      ],
+      "steps": [
+       "Das Brot 10 Minuten im Wasser einweichen.",
+       "Das Gemüse schneiden und mit Brot, Einweichwasser, Essig und Salz 2 bis 3 Minuten pürieren.",
+       "Bei laufendem Mixer das Öl langsam zugießen.",
+       "Wer ihn fein mag, streicht ihn durch ein Sieb. 2 Stunden kühlen, nochmals abschmecken und mit Gemüsewürfeln servieren."
+      ],
+      "tip": "Nicht mit Eiswürfeln kühlen, sie verwässern ihn. Stell lieber die Gläser in den Kühlschrank."
+     },
+     {
+      "name": "Salmorejo aus Córdoba",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 10,
+      "intro": "Die 10 Minuten Kochzeit sind für die Eier.",
+      "ingredients": [
+       "1 kg reife Tomaten",
+       "200 g Weißbrot mit fester Krume, vom Vortag",
+       "100 ml natives Olivenöl extra",
+       "1 Knoblauchzehe",
+       "10 g Salz",
+       "2 hart gekochte Eier",
+       "60 g roher Schinken, nach Wunsch"
+      ],
+      "steps": [
+       "Die Tomaten pürieren und durch ein Sieb streichen, damit Haut und Kerne zurückbleiben.",
+       "Das Brot in Stücken zugeben und 10 Minuten stehen lassen.",
+       "Knoblauch und Salz zugeben und ganz glatt pürieren.",
+       "Beim Mixen langsam das Öl zugießen: Die Creme wird orange und glänzend.",
+       "2 Stunden kühlen. In Schalen mit gehacktem Ei und Schinken servieren."
+      ],
+      "tip": "Ohne Schwein schmeckt er mit Thunfisch oder gebratener Aubergine."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Wie lange halten sie sich?",
+      "a": "Zwei bis drei Tage im Kühlschrank, im geschlossenen Glas. Der Knoblauch wird dabei kräftiger."
+     },
+     {
+      "q": "Sind sie vegan?",
+      "a": "Gazpacho ja. Salmorejo auch, ohne Ei und Schinken."
+     }
+    ],
+    "name": "Gazpacho und Salmorejo",
+    "title": "Gazpacho und Salmorejo: der Unterschied und 2 Rezepte",
+    "description": "Gazpacho trinkt man, Salmorejo löffelt man. Was in beide gehört, ihre Verwandten aus Antequera und Córdoba und zwei Rezepte mit Mengen."
+   }
+  }
+ },
+ "spanish-tapas": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Kent Wang from London, United Kingdom",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Lizarran_(49574903498).jpg",
+   "alt": {
+    "en": "Plate of Spanish pintxos on bread, held with wooden sticks",
+    "ar": "طبق من البينتشوس الإسبانية على خبز ومثبتة بأعواد خشبية",
+    "fr": "Assiette de pintxos espagnols sur du pain, piqués de bâtonnets en bois",
+    "es": "Plato de pintxos sobre pan, sujetos con palillos",
+    "de": "Teller mit spanischen Pintxos auf Brot, mit Holzspießen"
+   }
+  },
+  "sources": [
+   {
+    "name": "The Local: where tapas are free",
+    "url": "https://www.thelocal.es/20220811/where-can-you-get-free-tapas-in-spain/"
+   },
+   {
+    "name": "Spain.info: best tapas areas",
+    "url": "https://www.spain.info/en/discover-spain/foodie-spain-best-areas-districts-tapas/"
+   },
+   {
+    "name": "Lonely Planet: tapas and pintxos",
+    "url": "https://www.lonelyplanet.com/articles/a-guide-to-tapas-in-spain"
+   },
+   {
+    "name": "Hosteltur: tapas streets",
+    "url": "https://www.hosteltur.com/176738_dia-mundial-de-la-tapa-las-mejores-calles-barrios-y-plazas-para-ir-de-tapeo-en-espana.html"
+   },
+   {
+    "name": "elDiario.es: Madrid brava sauce without tomato",
+    "url": "https://madridinforma.eldiario.es/?p=58043"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "A tapa is a small portion of food that goes with a drink. It can be olives, a slice of tortilla or a tiny stew. People usually have one or two in a bar, then walk to the next one.",
+     "The rules change with the city: in Granada the tapa is free, in San Sebastián you pay for each bite."
+    ],
+    "facts": [
+     [
+      "Free with a drink",
+      "Granada, Almería, Jaén, León"
+     ],
+     [
+      "You pay",
+      "Seville, Málaga, San Sebastián, Barcelona"
+     ],
+     [
+      "Sizes",
+      "Tapa: for one. Media ración: for two. Ración: to share"
+     ],
+     [
+      "Busy hours",
+      "About 13:30 to 15:30 and 20:30 to 23:00"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Where the tapa is free",
+      "p": [
+       "The custom has gone from much of Spain, but it lives on in eastern Andalusia, Castilla y León and parts of Galicia."
+      ],
+      "ul": [
+       "Granada: every drink brings a tapa that the bar chooses. Try the streets around the cathedral: Navas, San Mateo and Elvira.",
+       "Almería: also free, but you choose it from a list.",
+       "León: free in many bars of the old town."
+      ]
+     },
+     {
+      "h": "Where you pay, and it is worth it",
+      "p": [
+       "You choose what you want, and the kitchen puts more work into it."
+      ],
+      "ul": [
+       "San Sebastián: here they are called pintxos. Start with the gilda: olive, pickled pepper and anchovy on a stick.",
+       "Logroño: calle Laurel and the streets beside it have over 60 bars and restaurants, many known for one speciality.",
+       "Seville: the tourist office has a guide to bars by their best tapa."
+      ]
+     },
+     {
+      "h": "How to behave like a local",
+      "p": [
+       "Nobody expects you to have dinner in one place."
+      ],
+      "ul": [
+       "At the bar you order as you go and pay at the end.",
+       "In a pintxo bar, ask before you take food from the counter, and keep the sticks if they count them.",
+       "Without pork: tortilla, patatas bravas, gambas al ajillo, boquerones, berenjenas con miel. Ask: ¿Lleva jamón o chorizo?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Patatas bravas, Madrid style",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "The old Madrid sauce has paprika and stock, not tomato.",
+      "ingredients": [
+       "800 g potatoes, in 3 cm pieces",
+       "Oil for frying",
+       "3 tbsp olive oil",
+       "1 onion, chopped",
+       "2 garlic cloves",
+       "1 tsp sweet paprika",
+       "1 tsp hot paprika",
+       "1 tbsp flour",
+       "300 ml chicken or vegetable stock",
+       "1 tsp vinegar",
+       "Salt"
+      ],
+      "steps": [
+       "Soften the onion and the garlic in the olive oil over low heat for 12 minutes.",
+       "Stir in the flour for 1 minute, take the pan off the heat and add both paprikas, so that they do not burn.",
+       "Add the stock, simmer for 10 minutes, add the vinegar and blend.",
+       "Fry the potatoes in oil at 140 °C for 10 to 12 minutes, until soft. Take them out.",
+       "Heat the oil to 180 °C and fry them again for 3 to 4 minutes, until golden. Salt them and pour the sauce over."
+      ],
+      "tip": "In Catalonia they are often served with alioli as well."
+     },
+     {
+      "name": "Garlic prawns, gambas al ajillo",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "They arrive sizzling, so have the bread ready.",
+      "ingredients": [
+       "500 g raw peeled prawns, dried well",
+       "120 ml olive oil",
+       "6 garlic cloves, sliced",
+       "1 small dried chilli",
+       "Salt",
+       "Chopped parsley",
+       "Bread"
+      ],
+      "steps": [
+       "Warm the oil with the garlic and the chilli over low heat until the garlic starts to turn golden.",
+       "Turn the heat up, add the prawns and cook for 1 to 2 minutes on each side, until they are pink all the way through.",
+       "Salt, add the parsley and serve at once in the same pan."
+      ],
+      "tip": "Dry the prawns with paper: water makes the oil spit."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Where does the word come from?",
+      "a": "Tapa means lid. The usual story is that a slice of food covered the glass, but there is no proof."
+     },
+     {
+      "q": "How many make a dinner?",
+      "a": "Three or four paid tapas each, or two raciones between two people."
+     }
+    ],
+    "name": "Tapas",
+    "title": "Spanish tapas: where they are free, and 2 recipes",
+    "description": "How tapas work in Spain, the cities where they come free with a drink, what pintxos are, what to order, and recipes for patatas bravas and garlic prawns."
+   },
+   "ar": {
+    "intro": [
+     "التابا حصة صغيرة من الطعام ترافق المشروب: زيتون أو قطعة تورتيا أو طاجن صغير. يأكل الناس عادة واحدة أو اثنتين في مكان، ثم يمشون إلى المكان التالي.",
+     "وتتغير القاعدة من مدينة إلى أخرى: في غرناطة تأتي مجانا، وفي سان سيباستيان تدفع ثمن كل قطعة."
+    ],
+    "facts": [
+     [
+      "مجانا مع المشروب",
+      "غرناطة وألمرية وجيان وليون"
+     ],
+     [
+      "بمقابل",
+      "إشبيلية ومالقة وسان سيباستيان وبرشلونة"
+     ],
+     [
+      "الأحجام",
+      "تابا: لشخص. «ميديا راثيون»: لشخصين. «راثيون»: للمشاركة"
+     ],
+     [
+      "ساعات الذروة",
+      "من 13:30 إلى 15:30 ومن 20:30 إلى 23:00 تقريبا"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أين تكون مجانية",
+      "p": [
+       "اختفت هذه العادة من معظم إسبانيا، لكنها باقية في شرق الأندلس وقشتالة وليون وأجزاء من غاليسيا."
+      ],
+      "ul": [
+       "غرناطة: مع كل مشروب تابا يختارها المكان. جرب الشوارع حول الكاتدرائية: نافاس وسان ماتيو وإلبيرا.",
+       "ألمرية: مجانية أيضا، لكنك تختارها من قائمة.",
+       "ليون: مجانية في كثير من أماكن المدينة القديمة.",
+       "المشروب الغازي أو الماء أو العصير يكفي عادة للحصول عليها، ولا يشترط الكحول."
+      ]
+     },
+     {
+      "h": "أين تدفع ثمنها وتستحق",
+      "p": [
+       "تختار ما تريد، ويبذل المطبخ فيها جهدا أكبر."
+      ],
+      "ul": [
+       "سان سيباستيان: اسمها هنا «بينتشوس». ابدأ بـ«الخيلدا»: زيتونة وفلفل مخلل وأنشوجة في عود.",
+       "لوغرونيو: في شارع لاوريل والشوارع المجاورة أكثر من 60 مقهى ومطعما، وكثير منها مشهور بطبق واحد.",
+       "إشبيلية: لدى مكتب السياحة دليل للأماكن حسب أفضل تابا في كل منها."
+      ]
+     },
+     {
+      "h": "كيف تتصرف مثل أهل البلد",
+      "p": [
+       "لا ينتظر منك أحد أن تتعشى في مكان واحد."
+      ],
+      "ul": [
+       "تطلب عند الكونتوار واحدة بعد أخرى وتدفع في النهاية.",
+       "في أماكن البينتشوس اسأل قبل أن تأخذ من الكونتوار، واحتفظ بالأعواد إن كانوا يحسبون بها.",
+       "بلا لحم خنزير: التورتيا والبطاطس برافاس والجمبري بالثوم والأنشوجة بالخل والباذنجان بالعسل. اسأل: «ييبا خامون أو تشوريثو؟»، وهل تقلى في الزيت نفسه."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "بطاطس برافاس على طريقة مدريد",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "صلصة مدريد القديمة من البابريكا والمرق، لا من الطماطم.",
+      "ingredients": [
+       "800 غرام من البطاطس، قطع من 3 سنتيمترات",
+       "زيت للقلي",
+       "3 ملاعق كبيرة من زيت الزيتون",
+       "بصلة مفرومة",
+       "فصان من الثوم",
+       "ملعقة صغيرة من البابريكا الحلوة",
+       "ملعقة صغيرة من البابريكا الحارة",
+       "ملعقة كبيرة من الدقيق",
+       "300 مل من مرق الدجاج أو الخضر",
+       "ملعقة صغيرة من الخل",
+       "ملح"
+      ],
+      "steps": [
+       "لين البصل والثوم في زيت الزيتون على نار هادئة 12 دقيقة.",
+       "حرك الدقيق معهما دقيقة، ثم ارفع المقلاة عن النار وأضف نوعي البابريكا كي لا يحترقا.",
+       "أضف المرق واتركه على نار هادئة 10 دقائق، ثم أضف الخل واخلط الصلصة في الخلاط.",
+       "اقل البطاطس في زيت حرارته 140 درجة من 10 إلى 12 دقيقة حتى تلين. أخرجها.",
+       "ارفع حرارة الزيت إلى 180 درجة واقلها من جديد من 3 إلى 4 دقائق حتى تصير ذهبية. ملحها وصب الصلصة فوقها."
+      ],
+      "tip": "في كتالونيا تقدم غالبا مع صلصة الثوم «أليولي» أيضا."
+     },
+     {
+      "name": "جمبري بالثوم «غامباس آل أخييو»",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "يصل وهو يغلي، فجهز الخبز.",
+      "ingredients": [
+       "500 غرام من الجمبري النيئ المقشر، مجفف جيدا",
+       "120 مل من زيت الزيتون",
+       "6 فصوص ثوم، شرائح",
+       "قرن صغير من الفلفل الحار اليابس",
+       "ملح",
+       "بقدونس مفروم",
+       "خبز"
+      ],
+      "steps": [
+       "سخن الزيت مع الثوم والفلفل الحار على نار هادئة حتى يبدأ الثوم بالاصفرار.",
+       "ارفع النار وأضف الجمبري واطهه من دقيقة إلى دقيقتين من كل جهة حتى يصير ورديا كله.",
+       "ملحه وأضف البقدونس وقدمه فورا في المقلاة نفسها."
+      ],
+      "tip": "جفف الجمبري بالورق، فالماء يجعل الزيت يتطاير."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "من أين جاء الاسم؟",
+      "a": "«تابا» تعني الغطاء. والرواية الشائعة أن شريحة من الطعام كانت تغطي الكأس، لكن لا دليل عليها."
+     },
+     {
+      "q": "كم واحدة تكفي للعشاء؟",
+      "a": "ثلاث أو أربع مدفوعة لكل شخص، أو طبقا «راثيون» لشخصين."
+     }
+    ],
+    "name": "التاباس",
+    "title": "التاباس الإسبانية: أين تقدم مجانا؟ مع وصفتين",
+    "description": "كيف تعمل التاباس في إسبانيا، والمدن التي تقدمها مجانا مع المشروب، وما هي البينتشوس، وماذا تطلب، ووصفتا البطاطس «برافاس» والجمبري بالثوم."
+   },
+   "fr": {
+    "intro": [
+     "Une tapa est une petite portion qui accompagne une boisson : des olives, une part de tortilla, un mini-ragoût. On en prend en général une ou deux dans un bar, puis on marche jusqu'au suivant.",
+     "Les règles changent selon la ville : à Grenade la tapa est offerte, à Saint-Sébastien on paie chaque bouchée."
+    ],
+    "facts": [
+     [
+      "Offerte avec la boisson",
+      "Grenade, Almería, Jaén, León"
+     ],
+     [
+      "Payante",
+      "Séville, Malaga, Saint-Sébastien, Barcelone"
+     ],
+     [
+      "Tailles",
+      "Tapa : pour un. Media ración : pour deux. Ración : à partager"
+     ],
+     [
+      "Heures d'affluence",
+      "Environ 13 h 30 à 15 h 30 et 20 h 30 à 23 h"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Où la tapa est gratuite",
+      "p": [
+       "La coutume a disparu d'une grande partie de l'Espagne, mais elle tient bon en Andalousie orientale, en Castille-et-León et dans certains coins de Galice."
+      ],
+      "ul": [
+       "Grenade : chaque boisson apporte une tapa choisie par le bar. Essayez les rues autour de la cathédrale : Navas, San Mateo et Elvira.",
+       "Almería : offerte aussi, mais vous la choisissez sur une liste.",
+       "León : gratuite dans beaucoup de bars de la vieille ville."
+      ]
+     },
+     {
+      "h": "Où l'on paie, et cela vaut la peine",
+      "p": [
+       "Vous choisissez, et la cuisine y met plus de travail."
+      ],
+      "ul": [
+       "Saint-Sébastien : ici, on dit pintxos. Commencez par la gilda : olive, piment au vinaigre et anchois sur un pique.",
+       "Logroño : la calle Laurel et les rues voisines comptent plus de 60 bars et restaurants, dont beaucoup sont connus pour une seule spécialité.",
+       "Séville : l'office de tourisme a un guide des bars selon leur meilleure tapa."
+      ]
+     },
+     {
+      "h": "Faire comme les gens du pays",
+      "p": [
+       "Personne ne s'attend à ce que vous dîniez à un seul endroit."
+      ],
+      "ul": [
+       "Au comptoir, on commande au fur et à mesure et on paie à la fin.",
+       "Dans un bar à pintxos, demandez avant de vous servir, et gardez les piques si elles servent au calcul.",
+       "Sans porc : tortilla, patatas bravas, gambas al ajillo, boquerones, berenjenas con miel. Demandez : ¿Lleva jamón o chorizo?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Patatas bravas à la madrilène",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "La vieille sauce de Madrid est au paprika et au bouillon, pas à la tomate.",
+      "ingredients": [
+       "800 g de pommes de terre, en morceaux de 3 cm",
+       "Huile de friture",
+       "3 c. à soupe d'huile d'olive",
+       "1 oignon haché",
+       "2 gousses d'ail",
+       "1 c. à café de paprika doux",
+       "1 c. à café de paprika fort",
+       "1 c. à soupe de farine",
+       "300 ml de bouillon de volaille ou de légumes",
+       "1 c. à café de vinaigre",
+       "Sel"
+      ],
+      "steps": [
+       "Faites fondre l'oignon et l'ail dans l'huile d'olive à feu doux pendant 12 minutes.",
+       "Mélangez la farine 1 minute, retirez du feu et ajoutez les deux paprikas, pour qu'ils ne brûlent pas.",
+       "Versez le bouillon, laissez frémir 10 minutes, ajoutez le vinaigre et mixez.",
+       "Faites frire les pommes de terre à 140 °C pendant 10 à 12 minutes, jusqu'à ce qu'elles soient tendres. Sortez-les.",
+       "Montez l'huile à 180 °C et faites-les frire de nouveau 3 à 4 minutes, jusqu'à ce qu'elles soient dorées. Salez et nappez de sauce."
+      ],
+      "tip": "En Catalogne, on y ajoute souvent de l'aïoli."
+     },
+     {
+      "name": "Crevettes à l'ail, gambas al ajillo",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "Elles arrivent grésillantes, préparez le pain.",
+      "ingredients": [
+       "500 g de crevettes crues décortiquées, bien séchées",
+       "120 ml d'huile d'olive",
+       "6 gousses d'ail en lamelles",
+       "1 petit piment sec",
+       "Sel",
+       "Persil haché",
+       "Pain"
+      ],
+      "steps": [
+       "Chauffez l'huile avec l'ail et le piment à feu doux, jusqu'à ce que l'ail commence à blondir.",
+       "Montez le feu, ajoutez les crevettes et cuisez 1 à 2 minutes de chaque côté, jusqu'à ce qu'elles soient roses à cœur.",
+       "Salez, ajoutez le persil et servez aussitôt dans la poêle."
+      ],
+      "tip": "Séchez les crevettes avec du papier : l'eau fait gicler l'huile."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "D'où vient le mot ?",
+      "a": "Tapa veut dire couvercle. On raconte qu'une tranche couvrait le verre, mais rien ne le prouve."
+     },
+     {
+      "q": "Combien en faut-il pour dîner ?",
+      "a": "Trois ou quatre tapas payantes par personne, ou deux raciones pour deux."
+     }
+    ],
+    "name": "Tapas",
+    "title": "Tapas espagnoles : où sont-elles gratuites ? Et 2 recettes",
+    "description": "Comment marchent les tapas, les villes où elles sont offertes avec la boisson, les pintxos, que commander, et les recettes des bravas et des crevettes à l'ail."
+   },
+   "es": {
+    "intro": [
+     "La tapa es una ración pequeña que acompaña a la bebida: unas aceitunas, un trozo de tortilla, un guiso mínimo. Lo normal es tomar una o dos en un bar y seguir hacia el siguiente.",
+     "Las reglas cambian con la ciudad: en Granada la tapa es gratis y en San Sebastián se paga cada bocado."
+    ],
+    "facts": [
+     [
+      "Gratis con la bebida",
+      "Granada, Almería, Jaén, León"
+     ],
+     [
+      "De pago",
+      "Sevilla, Málaga, San Sebastián, Barcelona"
+     ],
+     [
+      "Tamaños",
+      "Tapa: para uno. Media ración: para dos. Ración: para compartir"
+     ],
+     [
+      "Horas punta",
+      "De 13:30 a 15:30 y de 20:30 a 23:00, más o menos"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Dónde la tapa es gratis",
+      "p": [
+       "La costumbre se ha perdido en buena parte de España, pero sigue viva en Andalucía oriental, Castilla y León y partes de Galicia."
+      ],
+      "ul": [
+       "Granada: cada bebida trae una tapa que elige el bar. Prueba las calles de alrededor de la catedral: Navas, San Mateo y Elvira.",
+       "Almería: también gratis, pero la eliges tú de una lista.",
+       "León: gratis en muchos bares del casco antiguo."
+      ]
+     },
+     {
+      "h": "Dónde se paga y merece la pena",
+      "p": [
+       "Eliges lo que quieres y la cocina se esmera más."
+      ],
+      "ul": [
+       "San Sebastián: aquí se llaman pintxos. Empieza por la gilda: aceituna, guindilla y anchoa en un palillo.",
+       "Logroño: la calle Laurel y las de al lado suman más de 60 bares y restaurantes, muchos famosos por una sola especialidad.",
+       "Sevilla: la oficina de turismo tiene una guía de bares según su mejor tapa."
+      ]
+     },
+     {
+      "h": "Cómo tapear como la gente de allí",
+      "p": [
+       "Nadie espera que cenes en un solo sitio."
+      ],
+      "ul": [
+       "En la barra se pide poco a poco y se paga al final.",
+       "En un bar de pintxos, pregunta antes de coger nada de la barra y guarda los palillos si cuentan con ellos.",
+       "Sin cerdo: tortilla, patatas bravas, gambas al ajillo, boquerones, berenjenas con miel. Pregunta: ¿Lleva jamón o chorizo?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Patatas bravas a la madrileña",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "La salsa antigua de Madrid lleva pimentón y caldo, no tomate.",
+      "ingredients": [
+       "800 g de patatas, en trozos de 3 cm",
+       "Aceite para freír",
+       "3 cucharadas de aceite de oliva",
+       "1 cebolla picada",
+       "2 dientes de ajo",
+       "1 cucharadita de pimentón dulce",
+       "1 cucharadita de pimentón picante",
+       "1 cucharada de harina",
+       "300 ml de caldo de pollo o de verduras",
+       "1 cucharadita de vinagre",
+       "Sal"
+      ],
+      "steps": [
+       "Pocha la cebolla y el ajo en el aceite de oliva a fuego suave 12 minutos.",
+       "Remueve la harina 1 minuto, aparta del fuego y añade los dos pimentones, para que no se quemen.",
+       "Añade el caldo, cuece a fuego suave 10 minutos, echa el vinagre y tritura.",
+       "Fríe las patatas a 140 °C de 10 a 12 minutos, hasta que estén tiernas. Sácalas.",
+       "Sube el aceite a 180 °C y fríelas otra vez de 3 a 4 minutos, hasta que se doren. Sálalas y echa la salsa por encima."
+      ],
+      "tip": "En Cataluña se sirven a menudo también con alioli."
+     },
+     {
+      "name": "Gambas al ajillo",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "Llegan chisporroteando, así que ten el pan listo.",
+      "ingredients": [
+       "500 g de gambas crudas peladas y bien secas",
+       "120 ml de aceite de oliva",
+       "6 dientes de ajo en láminas",
+       "1 guindilla seca pequeña",
+       "Sal",
+       "Perejil picado",
+       "Pan"
+      ],
+      "steps": [
+       "Calienta el aceite con el ajo y la guindilla a fuego suave hasta que el ajo empiece a dorarse.",
+       "Sube el fuego, añade las gambas y cocina de 1 a 2 minutos por cada lado, hasta que estén rosadas por dentro.",
+       "Sala, añade el perejil y sirve enseguida en la misma sartén."
+      ],
+      "tip": "Seca las gambas con papel: el agua hace saltar el aceite."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿De dónde viene el nombre?",
+      "a": "De tapar. Se cuenta que una loncha cubría el vaso, pero no hay pruebas."
+     },
+     {
+      "q": "¿Cuántas hacen falta para cenar?",
+      "a": "Tres o cuatro de pago por persona, o dos raciones para dos."
+     }
+    ],
+    "name": "Tapas",
+    "title": "Tapas en España: dónde son gratis y 2 recetas",
+    "description": "Cómo funcionan las tapas, en qué ciudades van gratis con la bebida, qué son los pintxos, qué pedir, y recetas de patatas bravas y gambas al ajillo."
+   },
+   "de": {
+    "intro": [
+     "Eine Tapa ist eine kleine Portion zum Getränk: Oliven, ein Stück Tortilla, ein winziger Eintopf. Man nimmt meist ein oder zwei in einer Bar und zieht dann weiter zur nächsten.",
+     "Die Regeln wechseln mit der Stadt: In Granada ist die Tapa gratis, in San Sebastián zahlst du jeden Happen."
+    ],
+    "facts": [
+     [
+      "Gratis zum Getränk",
+      "Granada, Almería, Jaén, León"
+     ],
+     [
+      "Kostet extra",
+      "Sevilla, Málaga, San Sebastián, Barcelona"
+     ],
+     [
+      "Größen",
+      "Tapa: für einen. Media ración: für zwei. Ración: zum Teilen"
+     ],
+     [
+      "Stoßzeiten",
+      "Etwa 13:30 bis 15:30 und 20:30 bis 23:00 Uhr"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Wo die Tapa gratis ist",
+      "p": [
+       "In großen Teilen Spaniens ist der Brauch verschwunden. Er lebt weiter im Osten Andalusiens, in Kastilien und León und in Teilen Galiciens."
+      ],
+      "ul": [
+       "Granada: Zu jedem Getränk kommt eine Tapa, die die Bar aussucht. Probier die Straßen um die Kathedrale: Navas, San Mateo und Elvira.",
+       "Almería: auch gratis, aber du wählst selbst von einer Liste.",
+       "León: gratis in vielen Bars der Altstadt."
+      ]
+     },
+     {
+      "h": "Wo du zahlst und es sich lohnt",
+      "p": [
+       "Du wählst aus, und die Küche gibt sich mehr Mühe."
+      ],
+      "ul": [
+       "San Sebastián: Hier heißen sie Pintxos. Fang mit der Gilda an: Olive, eingelegte Peperoni und Sardelle am Spieß.",
+       "Logroño: In der Calle Laurel und den Straßen daneben liegen über 60 Bars und Restaurants, viele bekannt für eine einzige Spezialität.",
+       "Sevilla: Das Tourismusbüro hat einen Führer zu Bars nach ihrer besten Tapa."
+      ]
+     },
+     {
+      "h": "So machen es die Einheimischen",
+      "p": [
+       "Niemand erwartet, dass du an einem Ort zu Abend isst."
+      ],
+      "ul": [
+       "An der Theke bestellst du nach und nach und zahlst am Ende.",
+       "In einer Pintxo-Bar fragst du, bevor du etwas von der Theke nimmst. Heb die Spieße auf, wenn danach abgerechnet wird.",
+       "Ohne Schwein: Tortilla, Patatas bravas, Gambas al ajillo, Boquerones, Berenjenas con miel. Frag: ¿Lleva jamón o chorizo?"
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Patatas bravas nach Madrider Art",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 45,
+      "intro": "Die alte Madrider Soße besteht aus Paprikapulver und Brühe, nicht aus Tomaten.",
+      "ingredients": [
+       "800 g Kartoffeln, in 3 cm großen Stücken",
+       "Öl zum Frittieren",
+       "3 EL Olivenöl",
+       "1 Zwiebel, gehackt",
+       "2 Knoblauchzehen",
+       "1 TL edelsüßes Paprikapulver",
+       "1 TL scharfes Paprikapulver",
+       "1 EL Mehl",
+       "300 ml Hühner- oder Gemüsebrühe",
+       "1 TL Essig",
+       "Salz"
+      ],
+      "steps": [
+       "Zwiebel und Knoblauch im Olivenöl bei kleiner Hitze 12 Minuten weich dünsten.",
+       "Das Mehl 1 Minute einrühren, vom Herd nehmen und beide Paprikapulver zugeben, damit sie nicht verbrennen.",
+       "Die Brühe angießen, 10 Minuten köcheln, den Essig zugeben und pürieren.",
+       "Die Kartoffeln bei 140 °C 10 bis 12 Minuten frittieren, bis sie weich sind. Herausnehmen.",
+       "Das Öl auf 180 °C erhitzen und sie noch einmal 3 bis 4 Minuten goldbraun frittieren. Salzen und die Soße darübergeben."
+      ],
+      "tip": "In Katalonien gibt es oft noch Alioli dazu."
+     },
+     {
+      "name": "Knoblauchgarnelen, Gambas al ajillo",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 5,
+      "intro": "Sie kommen brutzelnd auf den Tisch, also halte Brot bereit.",
+      "ingredients": [
+       "500 g rohe geschälte Garnelen, gut abgetrocknet",
+       "120 ml Olivenöl",
+       "6 Knoblauchzehen, in Scheiben",
+       "1 kleine getrocknete Chili",
+       "Salz",
+       "Gehackte Petersilie",
+       "Brot"
+      ],
+      "steps": [
+       "Das Öl mit Knoblauch und Chili bei kleiner Hitze erwärmen, bis der Knoblauch Farbe annimmt.",
+       "Die Hitze erhöhen, die Garnelen zugeben und 1 bis 2 Minuten je Seite braten, bis sie ganz durch rosa sind.",
+       "Salzen, Petersilie zugeben und sofort in derselben Pfanne servieren."
+      ],
+      "tip": "Trockne die Garnelen mit Papier: Wasser lässt das Öl spritzen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Woher kommt das Wort?",
+      "a": "Tapa heißt Deckel. Man erzählt, eine Scheibe habe das Glas abgedeckt, aber Belege gibt es nicht."
+     },
+     {
+      "q": "Wie viele ergeben ein Abendessen?",
+      "a": "Drei oder vier bezahlte Tapas pro Person oder zwei Raciones für zwei."
+     }
+    ],
+    "name": "Tapas",
+    "title": "Tapas in Spanien: wo sie gratis sind, und 2 Rezepte",
+    "description": "Wie Tapas funktionieren, in welchen Städten es sie gratis zum Getränk gibt, was Pintxos sind, was du bestellst, und Rezepte für Bravas und Gambas."
+   }
+  }
+ },
+ "cocido-madrileno": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Rubendene",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocido.jpg",
+   "alt": {
+    "en": "Plate of cocido with chickpeas, greens, potato, chicken, beef and chorizo",
+    "ar": "طبق كوسيدو بالحمص والخضر والبطاطس والدجاج ولحم البقر والنقانق",
+    "fr": "Assiette de cocido : pois chiches, légumes verts, pomme de terre, poulet, bœuf et chorizo",
+    "es": "Plato de cocido con garbanzos, verdura, patata, pollo, ternera y chorizo",
+    "de": "Teller Cocido mit Kichererbsen, Grünkohl, Kartoffel, Huhn, Rind und Chorizo"
+   }
+  },
+  "sources": [
+   {
+    "name": "Comunidad de Madrid: cocido as intangible heritage",
+    "url": "https://www.comunidad.madrid/cultura/patrimonio-cultural/cocido-madrileno-patrimonio-inmaterial"
+   },
+   {
+    "name": "Spain.info: cocido recipe",
+    "url": "https://www.spain.info/es/receta/cocido-madrilene/"
+   },
+   {
+    "name": "Directo al Paladar: cocido recipe",
+    "url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-de-cocido-madrileno/amp"
+   },
+   {
+    "name": "Libertad Digital: cocidos of Spain",
+    "url": "https://www.libertaddigital.com/fotos/cocidos-chic-1012575/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Cocido madrileño is a slow stew of chickpeas, meat, sausage and vegetables. It is one pot, but it reaches the table in parts: first the broth as a soup, then the chickpeas with the vegetables, then the meat.",
+     "Each serving is called a vuelco, from the gesture of tipping out the pot. In February 2026 the Madrid region protected the dish as intangible cultural heritage."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Chickpeas, beef shank, chicken or hen, bacon, chorizo, cabbage, carrot, potato"
+     ],
+     [
+      "Time",
+      "A night of soaking and about 3 and a half hours"
+     ],
+     [
+      "When",
+      "Lunch, in autumn and winter"
+     ],
+     [
+      "Ancestor",
+      "Olla podrida, a stew known since the 16th century"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The three rounds",
+      "p": [
+       "The order is part of the dish."
+      ],
+      "ul": [
+       "First: the broth with thin noodles.",
+       "Second: the chickpeas with potato, carrot and cabbage, often with a tomato or garlic sauce.",
+       "Third: the meat, the bacon and the sausages.",
+       "Some houses serve two rounds and others four."
+      ]
+     },
+     {
+      "h": "Its cousins around Spain",
+      "p": [
+       "Almost every region has a chickpea or bean pot."
+      ],
+      "ul": [
+       "Cocido maragato, around Astorga in León: the same idea in reverse order. Meat first, soup last.",
+       "Cocido montañés, in Cantabria: white beans and greens instead of chickpeas.",
+       "Escudella, in Catalonia: with a large meatball called pilota.",
+       "Within the Madrid region, Cenicientos adds wild thistles, and Chinchón and Valdemoro add river crab."
+      ]
+     },
+     {
+      "h": "Where to eat it in Madrid",
+      "p": [
+       "The region lists several historic houses that serve it."
+      ],
+      "ul": [
+       "Lhardy (1839), La Bola (1870), La Tasca Suprema (1890), Malacatín (1895).",
+       "Book ahead, go hungry, and leave the afternoon free.",
+       "Many places serve it only on certain days, so ring first.",
+       "It contains pork almost everywhere, even in the broth."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Cocido madrileño",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 210,
+      "intro": "For a pot of 7 to 8 litres.",
+      "ingredients": [
+       "400 g dried chickpeas, soaked for 12 hours in warm salted water",
+       "500 g beef shank in one piece",
+       "1 beef marrow bone",
+       "2 chicken legs",
+       "150 g cured bacon",
+       "2 chorizos",
+       "1 blood sausage, optional",
+       "3 carrots",
+       "3 potatoes",
+       "1/2 cabbage",
+       "120 g thin noodles",
+       "Salt"
+      ],
+      "steps": [
+       "Put the beef, the bone, the chicken and the bacon in the pot with 4 litres of cold water. Bring to the boil and take off the foam.",
+       "When the water is boiling, add the drained chickpeas in a net. Simmer gently, covered, for 2 hours and 15 minutes.",
+       "Add the carrots and the potatoes and cook for 30 to 40 minutes more, until the chickpeas are soft. Salt at the end.",
+       "Boil the cabbage, the chorizo and the blood sausage in a second pot for 30 minutes, so that the broth stays light.",
+       "Strain most of the broth into a clean pan, cook the noodles in it for 3 to 5 minutes and serve the soup.",
+       "Serve the chickpeas with the vegetables, and then the meat cut up on a dish."
+      ],
+      "tip": "Without pork: leave out the bacon and the sausages, add more beef and a spoonful of smoked paprika."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Why must chickpeas go into hot water?",
+      "a": "Cooks say that cold water hardens them. If you need more water, add it hot."
+     },
+     {
+      "q": "What do I do with the leftovers?",
+      "a": "Croquettes with the meat, and ropa vieja: the chickpeas and meat fried together."
+     }
+    ],
+    "name": "Cocido madrileño",
+    "title": "Cocido madrileño: the chickpea stew served in 3 rounds",
+    "description": "What goes into Madrid's chickpea stew, why it comes in three rounds, its cousins around Spain, historic places to try it, and a recipe for six."
+   },
+   "ar": {
+    "intro": [
+     "الكوسيدو طبق يطهى على مهل من الحمص واللحم والنقانق والخضر. قدره واحدة، لكنه يصل إلى المائدة على أجزاء: المرق حساء أولا، ثم الحمص مع الخضر، ثم اللحم.",
+     "تسمى كل مرحلة «بويلكو»، من حركة إمالة القدر. وفي فبراير 2026 حمته منطقة مدريد بوصفه تراثا ثقافيا غير مادي."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "حمص ولحم بقر ودجاج وشحم ونقانق وكرنب وجزر وبطاطس"
+     ],
+     [
+      "المدة",
+      "ليلة من النقع ونحو 3 ساعات ونصف"
+     ],
+     [
+      "وقته",
+      "الغداء في الخريف والشتاء"
+     ],
+     [
+      "أصله",
+      "«أويا بودريدا»، وهي طبخة معروفة منذ القرن 16"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "المراحل الثلاث",
+      "p": [
+       "الترتيب جزء من الطبق."
+      ],
+      "ul": [
+       "الأولى: المرق مع شعرية رقيقة.",
+       "الثانية: الحمص مع البطاطس والجزر والكرنب، وغالبا مع صلصة طماطم أو ثوم.",
+       "الثالثة: اللحم والشحم والنقانق.",
+       "تقدمه بعض المطاعم على مرحلتين وأخرى على أربع."
+      ]
+     },
+     {
+      "h": "أقاربه في إسبانيا",
+      "p": [
+       "لكل منطقة تقريبا قدر من الحمص أو الفاصوليا."
+      ],
+      "ul": [
+       "«الكوسيدو الماراغاتو» حول أستورغا في ليون: الفكرة نفسها بترتيب معكوس. اللحم أولا والحساء أخيرا.",
+       "«الكوسيدو المونتانييس» في كانتابريا: فاصوليا بيضاء وخضر ورقية بدل الحمص.",
+       "«إسكوديا» في كتالونيا: فيها كرة لحم كبيرة اسمها «بيلوتا».",
+       "وداخل منطقة مدريد تضيف بلدة ثينيثيينتوس شوكا بريا، وتضيف تشينتشون وبالديمورو سلطعون النهر."
+      ]
+     },
+     {
+      "h": "أين تأكله في مدريد",
+      "p": [
+       "تذكر حكومة المنطقة عدة بيوت تاريخية تقدمه."
+      ],
+      "ul": [
+       "لاردي (1839) ولا بولا (1870) ولا تاسكا سوبريما (1890) ومالاكاتين (1895).",
+       "احجز مسبقا، واذهب جائعا، واترك فترة ما بعد الظهر فارغة.",
+       "لا تقدمه مطاعم كثيرة إلا في أيام محددة، فاتصل أولا.",
+       "فيه لحم خنزير في كل مكان تقريبا، حتى في المرق. إن كنت لا تأكله فاطبخه في البيت بهذه الوصفة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كوسيدو بلا لحم خنزير",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 210,
+      "intro": "لقدر سعتها من 7 إلى 8 لترات.",
+      "ingredients": [
+       "400 غرام من الحمص اليابس منقوع 12 ساعة في ماء دافئ مملح",
+       "700 غرام من موزة البقر قطعة واحدة",
+       "عظم بقر فيه نخاع",
+       "فخذا دجاج",
+       "2 من نقانق البقر",
+       "ملعقة صغيرة من البابريكا المدخنة",
+       "3 جزرات",
+       "3 حبات بطاطس",
+       "نصف كرنبة",
+       "120 غراما من الشعرية الرقيقة",
+       "ملح"
+      ],
+      "steps": [
+       "ضع لحم البقر والعظم والدجاج في القدر مع 4 لترات من الماء البارد. أوصلها إلى الغليان وأزل الرغوة.",
+       "حين يغلي الماء أضف الحمص المصفى داخل شبكة. غط القدر واتركها على نار هادئة ساعتين وربعا.",
+       "أضف الجزر والبطاطس والبابريكا واطهها من 30 إلى 40 دقيقة أخرى حتى يلين الحمص. ملحها في النهاية.",
+       "اسلق الكرنب والنقانق في قدر ثانية 30 دقيقة كي يبقى المرق خفيفا.",
+       "صف معظم المرق في قدر نظيفة، واطه فيه الشعرية من 3 إلى 5 دقائق، وقدم الحساء.",
+       "قدم الحمص مع الخضر، ثم اللحم مقطعا في طبق."
+      ],
+      "tip": "في الوصفة المدريدية الأصلية شحم خنزير مملح ونقانق التشوريثو ونقانق الدم."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "لماذا يوضع الحمص في ماء ساخن؟",
+      "a": "يقول الطهاة إن الماء البارد يقسيه. وإذا احتجت إلى مزيد من الماء فأضفه ساخنا."
+     },
+     {
+      "q": "ماذا أفعل بالباقي؟",
+      "a": "كروكيت باللحم، أو «روبا بييخا»: يقلى الحمص واللحم معا."
+     }
+    ],
+    "name": "الكوسيدو المدريدي",
+    "title": "كوسيدو مدريد: طبق الحمص الذي يقدم على 3 مراحل",
+    "description": "مكونات طبق الحمص واللحم المدريدي، ولماذا يقدم على ثلاث مراحل، وأقاربه في إسبانيا، وأماكنه التاريخية، ووصفة لستة أشخاص بلا لحم خنزير."
+   },
+   "fr": {
+    "intro": [
+     "Le cocido madrilène est un pot-au-feu de pois chiches, viandes, charcuterie et légumes. Une seule marmite, mais servie en plusieurs fois : le bouillon en soupe, puis les pois chiches avec les légumes, puis les viandes.",
+     "Chaque service s'appelle un vuelco, du geste de verser la marmite. En février 2026, la région de Madrid a protégé le plat au titre du patrimoine culturel immatériel."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pois chiches, jarret de bœuf, poulet ou poule, lard, chorizo, chou, carotte, pomme de terre"
+     ],
+     [
+      "Temps",
+      "Une nuit de trempage et environ 3 h 30"
+     ],
+     [
+      "Quand",
+      "Au déjeuner, en automne et en hiver"
+     ],
+     [
+      "Ancêtre",
+      "L'olla podrida, un ragoût connu depuis le XVIe siècle"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les trois services",
+      "p": [
+       "L'ordre fait partie du plat."
+      ],
+      "ul": [
+       "Premier : le bouillon avec du vermicelle.",
+       "Deuxième : les pois chiches avec pomme de terre, carotte et chou, souvent avec une sauce à la tomate ou à l'ail.",
+       "Troisième : les viandes, le lard et les saucisses.",
+       "Certaines maisons le servent en deux fois, d'autres en quatre."
+      ]
+     },
+     {
+      "h": "Ses cousins en Espagne",
+      "p": [
+       "Presque chaque région a sa marmite de pois chiches ou de haricots."
+      ],
+      "ul": [
+       "Cocido maragato, autour d'Astorga, dans le León : la même idée à l'envers. La viande d'abord, la soupe à la fin.",
+       "Cocido montañés, en Cantabrie : haricots blancs et feuilles de chou vert au lieu des pois chiches.",
+       "Escudella, en Catalogne : avec une grosse boulette appelée pilota.",
+       "Dans la région de Madrid même, Cenicientos ajoute des chardons sauvages, Chinchón et Valdemoro de l'écrevisse."
+      ]
+     },
+     {
+      "h": "Où le manger à Madrid",
+      "p": [
+       "La région cite plusieurs maisons historiques qui le servent."
+      ],
+      "ul": [
+       "Lhardy (1839), La Bola (1870), La Tasca Suprema (1890), Malacatín (1895).",
+       "Réservez, venez affamé et gardez l'après-midi libre.",
+       "Beaucoup de restaurants ne le servent que certains jours : appelez avant.",
+       "Il contient du porc presque partout, même dans le bouillon."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Cocido madrilène",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 210,
+      "intro": "Pour une marmite de 7 à 8 litres.",
+      "ingredients": [
+       "400 g de pois chiches secs, trempés 12 heures dans de l'eau tiède salée",
+       "500 g de jarret de bœuf en un morceau",
+       "1 os à moelle de bœuf",
+       "2 cuisses de poulet",
+       "150 g de lard salé",
+       "2 chorizos",
+       "1 boudin noir, facultatif",
+       "3 carottes",
+       "3 pommes de terre",
+       "1/2 chou",
+       "120 g de vermicelle",
+       "Sel"
+      ],
+      "steps": [
+       "Mettez le bœuf, l'os, le poulet et le lard dans la marmite avec 4 litres d'eau froide. Portez à ébullition et écumez.",
+       "Quand l'eau bout, ajoutez les pois chiches égouttés dans un filet. Couvrez et laissez frémir 2 h 15.",
+       "Ajoutez les carottes et les pommes de terre et cuisez encore 30 à 40 minutes, jusqu'à ce que les pois chiches soient tendres. Salez à la fin.",
+       "Faites cuire le chou, le chorizo et le boudin dans une deuxième casserole 30 minutes, pour garder un bouillon léger.",
+       "Filtrez la plus grande partie du bouillon, faites-y cuire le vermicelle 3 à 5 minutes et servez la soupe.",
+       "Servez les pois chiches avec les légumes, puis les viandes découpées sur un plat."
+      ],
+      "tip": "Sans porc : retirez le lard et les saucisses, mettez plus de bœuf et une cuillère de paprika fumé."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Pourquoi mettre les pois chiches dans l'eau chaude ?",
+      "a": "Les cuisiniers disent que l'eau froide les durcit. S'il faut rajouter de l'eau, mettez-la chaude."
+     },
+     {
+      "q": "Que faire des restes ?",
+      "a": "Des croquettes avec la viande, ou la ropa vieja : pois chiches et viande poêlés ensemble."
+     }
+    ],
+    "name": "Cocido madrilène",
+    "title": "Cocido madrilène : le pot-au-feu de pois chiches",
+    "description": "Ce que contient le cocido de Madrid, pourquoi il arrive en trois services, ses cousins en Espagne, les adresses historiques et une recette pour six."
+   },
+   "es": {
+    "intro": [
+     "El cocido madrileño es un guiso lento de garbanzos, carnes, embutidos y verduras. Es una sola olla, pero llega a la mesa por partes: primero el caldo en sopa, luego los garbanzos con la verdura y al final las carnes.",
+     "Cada parte se llama vuelco, por el gesto de volcar el puchero. En febrero de 2026 la Comunidad de Madrid lo declaró Bien de Interés Cultural del patrimonio inmaterial."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Garbanzos, morcillo, pollo o gallina, tocino, chorizo, repollo, zanahoria y patata"
+     ],
+     [
+      "Tiempo",
+      "Una noche de remojo y unas 3 horas y media"
+     ],
+     [
+      "Cuándo",
+      "A mediodía, en otoño e invierno"
+     ],
+     [
+      "Antepasado",
+      "La olla podrida, citada desde el siglo XVI"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Los tres vuelcos",
+      "p": [
+       "El orden es parte del plato."
+      ],
+      "ul": [
+       "Primero: el caldo con fideos finos.",
+       "Segundo: los garbanzos con patata, zanahoria y repollo, a menudo con salsa de tomate o un refrito de ajo.",
+       "Tercero: las carnes, el tocino y los embutidos.",
+       "Hay casas que lo sirven en dos vuelcos y otras en cuatro."
+      ]
+     },
+     {
+      "h": "Sus parientes en España",
+      "p": [
+       "Casi cada región tiene su olla de garbanzos o de alubias."
+      ],
+      "ul": [
+       "Cocido maragato, en la zona de Astorga (León): lo mismo, al revés. Primero la carne y al final la sopa.",
+       "Cocido montañés, en Cantabria: alubias blancas y berza en lugar de garbanzos.",
+       "Escudella, en Cataluña: con una albóndiga grande, la pilota.",
+       "En la propia Comunidad de Madrid, en Cenicientos le ponen cardillos, y en Chinchón y Valdemoro, cangrejo de río."
+      ]
+     },
+     {
+      "h": "Dónde comerlo en Madrid",
+      "p": [
+       "La Comunidad cita varias casas históricas que lo sirven."
+      ],
+      "ul": [
+       "Lhardy (1839), La Bola (1870), La Tasca Suprema (1890), Malacatín (1895).",
+       "Reserva, ve con hambre y deja la tarde libre.",
+       "Muchos sitios solo lo ponen ciertos días, así que llama antes.",
+       "Lleva cerdo casi en todas partes, también en el caldo."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Cocido madrileño",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 210,
+      "intro": "Para una olla de 7 a 8 litros.",
+      "ingredients": [
+       "400 g de garbanzos secos, en remojo 12 horas en agua templada con sal",
+       "500 g de morcillo en una pieza",
+       "1 hueso de caña",
+       "2 muslos de pollo",
+       "150 g de tocino salado",
+       "2 chorizos",
+       "1 morcilla, opcional",
+       "3 zanahorias",
+       "3 patatas",
+       "1/2 repollo",
+       "120 g de fideos finos",
+       "Sal"
+      ],
+      "steps": [
+       "Pon el morcillo, el hueso, el pollo y el tocino en la olla con 4 litros de agua fría. Llévala a ebullición y quita la espuma.",
+       "Cuando hierva, añade los garbanzos escurridos en una malla. Cuece tapado a fuego suave 2 horas y cuarto.",
+       "Añade las zanahorias y las patatas y cuece de 30 a 40 minutos más, hasta que los garbanzos estén tiernos. Sala al final.",
+       "Cuece el repollo, el chorizo y la morcilla en otra olla 30 minutos, para que el caldo quede limpio.",
+       "Cuela casi todo el caldo, cuece en él los fideos de 3 a 5 minutos y sirve la sopa.",
+       "Sirve los garbanzos con la verdura y después las carnes troceadas en una fuente."
+      ],
+      "tip": "Sin cerdo: quita el tocino y los embutidos, pon más morcillo y una cucharadita de pimentón ahumado."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Por qué los garbanzos van en agua caliente?",
+      "a": "Los cocineros dicen que con agua fría se encallan. Si hace falta más agua, añádela caliente."
+     },
+     {
+      "q": "¿Qué hago con las sobras?",
+      "a": "Croquetas con la carne, o ropa vieja: garbanzos y carne salteados juntos."
+     }
+    ],
+    "name": "Cocido madrileño",
+    "title": "Cocido madrileño: los tres vuelcos, paso a paso",
+    "description": "Qué lleva el cocido madrileño, por qué se sirve en tres vuelcos, sus parientes en España, casas históricas donde probarlo y receta para seis."
+   },
+   "de": {
+    "intro": [
+     "Cocido madrileño ist ein langsam gekochter Eintopf aus Kichererbsen, Fleisch, Wurst und Gemüse. Es ist ein Topf, aber er kommt in Teilen auf den Tisch: erst die Brühe als Suppe, dann die Kichererbsen mit dem Gemüse, dann das Fleisch.",
+     "Jeder Gang heißt Vuelco, nach dem Auskippen des Topfes. Im Februar 2026 stellte die Region Madrid das Gericht als immaterielles Kulturerbe unter Schutz."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Kichererbsen, Rinderhaxe, Huhn, Speck, Chorizo, Kohl, Karotte, Kartoffel"
+     ],
+     [
+      "Zeit",
+      "Eine Nacht einweichen und rund dreieinhalb Stunden"
+     ],
+     [
+      "Wann",
+      "Mittags, im Herbst und Winter"
+     ],
+     [
+      "Vorfahr",
+      "Olla podrida, ein Eintopf, der seit dem 16. Jahrhundert belegt ist"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die drei Gänge",
+      "p": [
+       "Die Reihenfolge gehört zum Gericht."
+      ],
+      "ul": [
+       "Erstens: die Brühe mit feinen Nudeln.",
+       "Zweitens: die Kichererbsen mit Kartoffel, Karotte und Kohl, oft mit Tomaten- oder Knoblauchsoße.",
+       "Drittens: Fleisch, Speck und Würste.",
+       "Manche Lokale servieren zwei Gänge, andere vier."
+      ]
+     },
+     {
+      "h": "Seine Verwandten in Spanien",
+      "p": [
+       "Fast jede Region hat ihren Topf mit Kichererbsen oder Bohnen."
+      ],
+      "ul": [
+       "Cocido maragato, um Astorga in León: dieselbe Idee umgekehrt. Erst das Fleisch, zuletzt die Suppe.",
+       "Cocido montañés in Kantabrien: weiße Bohnen und Blattkohl statt Kichererbsen.",
+       "Escudella in Katalonien: mit einem großen Fleischkloß namens Pilota.",
+       "In der Region Madrid selbst nimmt man in Cenicientos wilde Disteln dazu, in Chinchón und Valdemoro Flusskrebse."
+      ]
+     },
+     {
+      "h": "Wo du ihn in Madrid isst",
+      "p": [
+       "Die Region nennt mehrere historische Häuser, die ihn servieren."
+      ],
+      "ul": [
+       "Lhardy (1839), La Bola (1870), La Tasca Suprema (1890), Malacatín (1895).",
+       "Reservier, komm hungrig und halte dir den Nachmittag frei.",
+       "Viele Lokale bieten ihn nur an bestimmten Tagen an. Ruf vorher an.",
+       "Er enthält fast überall Schweinefleisch, auch in der Brühe."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Cocido madrileño",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 210,
+      "intro": "Für einen Topf von 7 bis 8 Litern.",
+      "ingredients": [
+       "400 g getrocknete Kichererbsen, 12 Stunden in warmem Salzwasser eingeweicht",
+       "500 g Rinderhaxe am Stück",
+       "1 Rindermarkknochen",
+       "2 Hähnchenschenkel",
+       "150 g gepökelter Speck",
+       "2 Chorizos",
+       "1 Blutwurst, nach Wunsch",
+       "3 Karotten",
+       "3 Kartoffeln",
+       "1/2 Weißkohl",
+       "120 g Fadennudeln",
+       "Salz"
+      ],
+      "steps": [
+       "Rind, Knochen, Huhn und Speck mit 4 Litern kaltem Wasser aufsetzen, aufkochen und abschäumen.",
+       "Wenn das Wasser kocht, die abgetropften Kichererbsen in einem Netz zugeben. Zugedeckt 2 Stunden und 15 Minuten leise köcheln.",
+       "Karotten und Kartoffeln zugeben und weitere 30 bis 40 Minuten garen, bis die Kichererbsen weich sind. Erst am Ende salzen.",
+       "Kohl, Chorizo und Blutwurst in einem zweiten Topf 30 Minuten kochen, damit die Brühe leicht bleibt.",
+       "Den größten Teil der Brühe abseihen, die Nudeln darin 3 bis 5 Minuten kochen und die Suppe servieren.",
+       "Die Kichererbsen mit dem Gemüse servieren, danach das geschnittene Fleisch auf einer Platte."
+      ],
+      "tip": "Ohne Schwein: Speck und Würste weglassen, mehr Rind und einen Löffel geräuchertes Paprikapulver nehmen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Warum kommen Kichererbsen in heißes Wasser?",
+      "a": "Köche sagen, kaltes Wasser mache sie hart. Fehlt Wasser, gieß heißes nach."
+     },
+     {
+      "q": "Was mache ich mit den Resten?",
+      "a": "Kroketten aus dem Fleisch oder Ropa vieja: Kichererbsen und Fleisch zusammen gebraten."
+     }
+    ],
+    "name": "Cocido madrileño",
+    "title": "Cocido madrileño: Madrids Kichererbseneintopf",
+    "description": "Was in Madrids Kichererbseneintopf gehört, warum er in drei Gängen kommt, seine Verwandten in Spanien, historische Lokale und ein Rezept für sechs."
+   }
+  }
+ },
+ "pulpo-a-la-gallega": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "José Antonio Gil Martínez from Vigo, Spain",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Festa_da_Istoria_2011_(6089203513).jpg",
+   "alt": {
+    "en": "Galician octopus with paprika on a wooden plate, with bread and wine",
+    "ar": "أخطبوط غاليسي بالبابريكا على طبق خشبي ومعه الخبز",
+    "fr": "Poulpe à la galicienne au paprika sur une assiette en bois, avec du pain",
+    "es": "Pulpo a la gallega con pimentón en plato de madera, con pan",
+    "de": "Galicischer Oktopus mit Paprikapulver auf einem Holzteller, dazu Brot"
+   }
+  },
+  "sources": [
+   {
+    "name": "ESdiario: 13 facts about pulpo á feira",
+    "url": "https://www.esdiario.com/chismografo/recetas/240619/136965/13-curiosidades-para-saberlo-todo-sobre-el-pulpo-a-feira.html"
+   },
+   {
+    "name": "Directo al Paladar: why the inland pulpo",
+    "url": "https://directoalpaladar.com/turismo-gastronomico/que-pulpo-a-feira-mejor-interior-galicia-que-costa"
+   },
+   {
+    "name": "El Español: cooking times",
+    "url": "https://www.elespanol.com/como/hacer-pulpo-gallega-trucos-quede-perfecto-receta-tradicional/524698734_0.html"
+   },
+   {
+    "name": "Mundo-R: Festa do Pulpo",
+    "url": "https://blog.mundo-r.com/es/festa-do-pulpo-o-carballino/"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Octopus boiled until tender, cut with scissors, and dressed with coarse salt, paprika and olive oil on a wooden plate. In Galicia it is called polbo á feira, fair-style octopus, because it was sold at cattle fairs.",
+     "Its best-known town, O Carballiño, is not on the coast but inland, in the province of Ourense."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Octopus, coarse salt, paprika, olive oil"
+     ],
+     [
+      "Cooking",
+      "About 30 minutes for 2 kg, and 20 minutes of rest"
+     ],
+     [
+      "Eaten with",
+      "Bread, and potatoes if you like"
+     ],
+     [
+      "Festival",
+      "O Carballiño, second Sunday of August"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Why inland",
+      "p": [
+       "Dried octopus travelled well, so it could be sold far from the sea."
+      ],
+      "ul": [
+       "One story starts at the monastery of Oseira, which received octopus from coastal villages as a tax.",
+       "Muleteers from the Maragatería, in León, brought the paprika and the olive oil that Galicia did not have.",
+       "Before that trade, the recipe could not have tasted as it does today."
+      ]
+     },
+     {
+      "h": "With or without potatoes",
+      "p": [
+       "The traditional plate comes without them."
+      ],
+      "ul": [
+       "Polbo á feira: octopus only.",
+       "With cachelos: boiled potatoes underneath, added later and now common.",
+       "On a menu outside Galicia, pulpo a la gallega nearly always has potatoes."
+      ]
+     },
+     {
+      "h": "How the pulpeiras do it",
+      "p": [
+       "The women who cook at the fairs are called pulpeiras. The order matters."
+      ],
+      "ul": [
+       "Salt first, then paprika, sweet with a little hot, and oil last.",
+       "The wooden plate is dipped for a moment in hot water to keep it warm.",
+       "They dip the octopus three times before boiling it. It is a custom, and no study shows that it works.",
+       "It is cut with scissors into pieces about 1 cm thick."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pulpo a la gallega",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 70,
+      "intro": "With frozen octopus, which is easier to get tender.",
+      "ingredients": [
+       "1 octopus of about 2 kg, cleaned and frozen",
+       "700 g potatoes",
+       "Coarse sea salt",
+       "1 tsp sweet paprika",
+       "1 pinch of hot paprika",
+       "5 tbsp extra virgin olive oil"
+      ],
+      "steps": [
+       "Thaw the octopus in the fridge for 24 to 36 hours. Freezing breaks the fibres, so you do not need to beat it.",
+       "Boil plenty of water without salt. Hold the octopus by the head, dip it three times, then leave it in.",
+       "Simmer for 30 minutes. Prick the thickest part of a leg: the skewer should go in easily. If not, give it 5 minutes more.",
+       "Turn off the heat and leave it in the water for 20 minutes. Take it out.",
+       "Boil the potatoes, peeled and in thick slices, in the same water for 20 minutes.",
+       "Put the potatoes on the plate, cut the octopus over them, add coarse salt, then both paprikas, then the oil. Serve warm."
+      ],
+      "tip": "A larger octopus needs more time and a smaller one about the same: trust the skewer, not the clock."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is it spicy?",
+      "a": "Hardly. Ask for pimentón dulce if you want none at all."
+     },
+     {
+      "q": "Can I buy it already cooked?",
+      "a": "Yes, vacuum-packed in Spanish supermarkets. Warm it for 5 minutes in hot water and dress it."
+     }
+    ],
+    "name": "Pulpo a la gallega",
+    "title": "Pulpo a la gallega: Galician octopus, and how to cook it",
+    "description": "How Galicia cooks octopus, why the best is said to be inland, with or without potatoes, the August festival, and a recipe with clear timing."
+   },
+   "ar": {
+    "intro": [
+     "أخطبوط يسلق حتى يلين ويقص بالمقص، ثم يتبل بالملح الخشن والبابريكا وزيت الزيتون على طبق من الخشب. اسمه في غاليسيا «بولبو آ فييرا»، أي أخطبوط السوق، لأنه كان يباع في أسواق الماشية.",
+     "وأشهر بلدة به، أو كاربايينيو، ليست على الساحل بل في الداخل، في إقليم أورينسي."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "أخطبوط وملح خشن وبابريكا وزيت زيتون"
+     ],
+     [
+      "الطهي",
+      "نحو 30 دقيقة لوزن 2 كيلوغرام، و20 دقيقة من الراحة"
+     ],
+     [
+      "يؤكل مع",
+      "الخبز، والبطاطس إن أردت"
+     ],
+     [
+      "المهرجان",
+      "أو كاربايينيو، الأحد الثاني من أغسطس"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "لماذا في الداخل؟",
+      "p": [
+       "الأخطبوط المجفف يتحمل السفر، فكان يباع بعيدا عن البحر."
+      ],
+      "ul": [
+       "تبدأ إحدى الروايات من دير أوسيرا، الذي كان يتلقى الأخطبوط ضريبة من قرى الساحل.",
+       "جلب المكارون من ماراغاتيريا في ليون البابريكا وزيت الزيتون، ولم يكونا متوفرين في غاليسيا.",
+       "قبل هذه التجارة لم يكن ممكنا أن يكون للطبق طعمه الحالي."
+      ]
+     },
+     {
+      "h": "بالبطاطس أم بدونها",
+      "p": [
+       "الطبق التقليدي يقدم بلا بطاطس."
+      ],
+      "ul": [
+       "«بولبو آ فييرا»: أخطبوط فقط.",
+       "مع «كاتشيلوس»: بطاطس مسلوقة تحته، أضيفت لاحقا وصارت شائعة.",
+       "خارج غاليسيا يأتي «بولبو آ لا غاييغا» مع البطاطس دائما تقريبا."
+      ]
+     },
+     {
+      "h": "كيف تحضره البولبييراس",
+      "p": [
+       "النساء اللواتي يطبخنه في الأسواق يسمين «بولبييراس». والترتيب مهم."
+      ],
+      "ul": [
+       "الملح أولا، ثم البابريكا الحلوة مع قليل من الحارة، والزيت أخيرا.",
+       "يغمس الطبق الخشبي لحظة في الماء الساخن ليبقى دافئا.",
+       "يغمسن الأخطبوط ثلاث مرات قبل سلقه. هذه عادة، ولا تثبت أي دراسة فائدتها.",
+       "يقص بالمقص قطعا سمكها نحو 1 سنتيمتر."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "الأخطبوط الغاليسي",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 70,
+      "intro": "بالأخطبوط المجمد، لأنه يلين أسهل.",
+      "ingredients": [
+       "أخطبوط وزنه نحو 2 كيلوغرام، منظف ومجمد",
+       "700 غرام من البطاطس",
+       "ملح بحري خشن",
+       "ملعقة صغيرة من البابريكا الحلوة",
+       "رشة من البابريكا الحارة",
+       "5 ملاعق كبيرة من زيت الزيتون البكر الممتاز"
+      ],
+      "steps": [
+       "أذب التجميد في الثلاجة من 24 إلى 36 ساعة. التجميد يكسر الألياف فلا تحتاج إلى ضربه.",
+       "اغل ماء كثيرا بلا ملح. أمسك الأخطبوط من رأسه واغمسه ثلاث مرات ثم اتركه في الماء.",
+       "اتركه على نار هادئة 30 دقيقة. اغرز عودا في أثخن جزء من الذراع: يجب أن يدخل بسهولة. إن لم يدخل فزده 5 دقائق.",
+       "أطفئ النار واتركه في الماء 20 دقيقة ثم أخرجه.",
+       "اسلق البطاطس مقشرة ومقطعة شرائح سميكة في الماء نفسه 20 دقيقة.",
+       "ضع البطاطس في الطبق وقص الأخطبوط فوقها، ثم الملح الخشن، ثم البابريكا، ثم الزيت. قدمه دافئا."
+      ],
+      "tip": "الأخطبوط الأكبر يحتاج إلى وقت أطول. ثق بالعود لا بالساعة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل هو حار؟",
+      "a": "بالكاد. اطلبه «بيمنتون دولثي» إن لم ترد أي حرارة."
+     },
+     {
+      "q": "هل يباع مطبوخا؟",
+      "a": "نعم، في أكياس مفرغة من الهواء في المتاجر الإسبانية. سخنه 5 دقائق في ماء ساخن ثم تبله."
+     }
+    ],
+    "name": "الأخطبوط الغاليسي",
+    "title": "الأخطبوط الغاليسي: كيف يطهى ليصير طريا",
+    "description": "كيف تطبخ غاليسيا الأخطبوط، ولماذا يقال إن أفضله بعيد عن البحر، بالبطاطس أو بدونها، ومهرجان أغسطس، ووصفة بتوقيت واضح."
+   },
+   "fr": {
+    "intro": [
+     "Du poulpe bouilli jusqu'à ce qu'il soit tendre, coupé aux ciseaux, puis assaisonné de gros sel, de paprika et d'huile d'olive sur une assiette en bois. En Galice, on dit polbo á feira, le poulpe de foire, car il se vendait aux foires aux bestiaux.",
+     "Sa ville la plus connue, O Carballiño, n'est pas sur la côte mais à l'intérieur, dans la province d'Ourense."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Poulpe, gros sel, paprika, huile d'olive"
+     ],
+     [
+      "Cuisson",
+      "Environ 30 minutes pour 2 kg, et 20 minutes de repos"
+     ],
+     [
+      "Avec",
+      "Du pain, et des pommes de terre si vous voulez"
+     ],
+     [
+      "Fête",
+      "O Carballiño, deuxième dimanche d'août"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Pourquoi à l'intérieur des terres",
+      "p": [
+       "Le poulpe séché voyageait bien : on pouvait le vendre loin de la mer."
+      ],
+      "ul": [
+       "Un récit part du monastère d'Oseira, qui recevait du poulpe des villages côtiers en guise d'impôt.",
+       "Les muletiers de la Maragatería, dans le León, apportaient le paprika et l'huile d'olive qui manquaient en Galice.",
+       "Avant ce commerce, la recette ne pouvait pas avoir le goût qu'on lui connaît."
+      ]
+     },
+     {
+      "h": "Avec ou sans pommes de terre",
+      "p": [
+       "L'assiette traditionnelle n'en a pas."
+      ],
+      "ul": [
+       "Polbo á feira : du poulpe, rien d'autre.",
+       "Avec cachelos : des pommes de terre bouillies dessous, ajoutées plus tard et courantes aujourd'hui.",
+       "Hors de Galice, le pulpo a la gallega en contient presque toujours."
+      ]
+     },
+     {
+      "h": "Le geste des pulpeiras",
+      "p": [
+       "Les femmes qui le cuisent dans les foires s'appellent pulpeiras. L'ordre compte."
+      ],
+      "ul": [
+       "Le sel d'abord, puis le paprika, doux avec un peu de fort, et l'huile en dernier.",
+       "L'assiette en bois est plongée un instant dans l'eau chaude pour rester tiède.",
+       "Elles trempent le poulpe trois fois avant de le cuire. C'est une coutume, aucune étude ne montre qu'elle serve.",
+       "On le coupe aux ciseaux en morceaux d'environ 1 cm."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Poulpe à la galicienne",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 70,
+      "intro": "Avec du poulpe congelé, plus facile à attendrir.",
+      "ingredients": [
+       "1 poulpe d'environ 2 kg, nettoyé et congelé",
+       "700 g de pommes de terre",
+       "Gros sel de mer",
+       "1 c. à café de paprika doux",
+       "1 pincée de paprika fort",
+       "5 c. à soupe d'huile d'olive vierge extra"
+      ],
+      "steps": [
+       "Décongelez le poulpe au réfrigérateur pendant 24 à 36 heures. Le froid casse les fibres, inutile de le battre.",
+       "Faites bouillir beaucoup d'eau sans sel. Tenez le poulpe par la tête, plongez-le trois fois, puis laissez-le dans l'eau.",
+       "Laissez frémir 30 minutes. Piquez la partie la plus épaisse d'un bras : la pointe doit entrer facilement. Sinon, 5 minutes de plus.",
+       "Éteignez et laissez-le dans l'eau 20 minutes. Sortez-le.",
+       "Faites cuire les pommes de terre épluchées, en tranches épaisses, dans la même eau 20 minutes.",
+       "Disposez les pommes de terre, coupez le poulpe dessus, ajoutez le gros sel, les deux paprikas, puis l'huile. Servez tiède."
+      ],
+      "tip": "Un poulpe plus gros demande plus de temps : fiez-vous à la pointe, pas à la montre."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Est-ce piquant ?",
+      "a": "À peine. Demandez pimentón dulce si vous n'en voulez pas du tout."
+     },
+     {
+      "q": "S'achète-t-il déjà cuit ?",
+      "a": "Oui, sous vide dans les supermarchés espagnols. Réchauffez-le 5 minutes dans l'eau chaude et assaisonnez."
+     }
+    ],
+    "name": "Poulpe à la galicienne",
+    "title": "Poulpe à la galicienne : cuisson tendre et recette",
+    "description": "Comment la Galice cuit le poulpe, pourquoi le meilleur serait loin de la mer, avec ou sans pommes de terre, la fête d'août et une recette minutée."
+   },
+   "es": {
+    "intro": [
+     "Pulpo cocido hasta que está tierno, cortado con tijeras y aliñado con sal gorda, pimentón y aceite de oliva en plato de madera. En Galicia se llama polbo á feira porque se vendía en las ferias de ganado.",
+     "Su pueblo más famoso, O Carballiño, no está en la costa sino en el interior, en la provincia de Ourense."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pulpo, sal gorda, pimentón y aceite de oliva"
+     ],
+     [
+      "Cocción",
+      "Unos 30 minutos para 2 kg y 20 de reposo"
+     ],
+     [
+      "Se come con",
+      "Pan, y cachelos si quieres"
+     ],
+     [
+      "Fiesta",
+      "O Carballiño, segundo domingo de agosto"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Por qué en el interior",
+      "p": [
+       "El pulpo seco aguantaba el viaje y se podía vender lejos del mar."
+      ],
+      "ul": [
+       "Una de las historias empieza en el monasterio de Oseira, que recibía pulpo de pueblos de la costa como tributo.",
+       "Los arrieros maragatos, de León, llevaban el pimentón y el aceite de oliva que faltaban en Galicia.",
+       "Antes de ese comercio, la receta no podía saber como sabe hoy."
+      ]
+     },
+     {
+      "h": "Con cachelos o sin ellos",
+      "p": [
+       "El plato tradicional no lleva patata."
+      ],
+      "ul": [
+       "Polbo á feira: solo pulpo.",
+       "Con cachelos: patata cocida debajo, un añadido posterior que hoy es habitual.",
+       "Fuera de Galicia, el pulpo a la gallega lleva patata casi siempre."
+      ]
+     },
+     {
+      "h": "Cómo lo hacen las pulpeiras",
+      "p": [
+       "Así se llama a las mujeres que lo cuecen en las ferias. El orden importa."
+      ],
+      "ul": [
+       "Primero la sal, luego el pimentón, dulce con un poco de picante, y el aceite al final.",
+       "El plato de madera se pasa un momento por agua caliente para que no se enfríe.",
+       "Asustan el pulpo tres veces antes de cocerlo. Es costumbre, y no hay estudio que demuestre que sirva.",
+       "Se corta con tijeras en trozos de 1 cm, más o menos."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pulpo a la gallega",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 70,
+      "intro": "Con pulpo congelado, que sale tierno con más facilidad.",
+      "ingredients": [
+       "1 pulpo de unos 2 kg, limpio y congelado",
+       "700 g de patatas",
+       "Sal gorda",
+       "1 cucharadita de pimentón dulce",
+       "1 pizca de pimentón picante",
+       "5 cucharadas de aceite de oliva virgen extra"
+      ],
+      "steps": [
+       "Descongela el pulpo en la nevera de 24 a 36 horas. El frío rompe las fibras, así que no hace falta golpearlo.",
+       "Pon a hervir mucha agua sin sal. Coge el pulpo por la cabeza, mételo y sácalo tres veces y déjalo dentro.",
+       "Cuece a fuego suave 30 minutos. Pincha la parte más gruesa de una pata: la brocheta debe entrar sin esfuerzo. Si no, 5 minutos más.",
+       "Apaga el fuego y déjalo en el agua 20 minutos. Sácalo.",
+       "Cuece las patatas, peladas y en rodajas gruesas, en la misma agua 20 minutos.",
+       "Pon las patatas en el plato, corta el pulpo encima y añade la sal gorda, los dos pimentones y el aceite. Sírvelo templado."
+      ],
+      "tip": "Un pulpo más grande necesita más tiempo: fíate de la brocheta, no del reloj."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Pica?",
+      "a": "Apenas. Pídelo con pimentón dulce si no quieres nada de picante."
+     },
+     {
+      "q": "¿Se puede comprar cocido?",
+      "a": "Sí, envasado al vacío en los supermercados. Caliéntalo 5 minutos en agua caliente y aliña."
+     }
+    ],
+    "name": "Pulpo a la gallega",
+    "title": "Pulpo a la gallega: cómo cocerlo para que quede tierno",
+    "description": "Cómo se cuece el pulpo en Galicia, por qué dicen que el mejor está en el interior, con o sin cachelos, la fiesta de agosto y receta con tiempos."
+   },
+   "de": {
+    "intro": [
+     "Oktopus, der weich gekocht, mit der Schere geschnitten und auf einem Holzteller mit grobem Salz, Paprikapulver und Olivenöl angemacht wird. In Galicien heißt er polbo á feira, Oktopus vom Markt, weil man ihn auf Viehmärkten verkaufte.",
+     "Sein bekanntester Ort, O Carballiño, liegt nicht am Meer, sondern im Landesinneren, in der Provinz Ourense."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Oktopus, grobes Salz, Paprikapulver, Olivenöl"
+     ],
+     [
+      "Garzeit",
+      "Etwa 30 Minuten für 2 kg, dazu 20 Minuten Ruhe"
+     ],
+     [
+      "Dazu",
+      "Brot, und nach Wunsch Kartoffeln"
+     ],
+     [
+      "Fest",
+      "O Carballiño, zweiter Sonntag im August"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Warum im Landesinneren",
+      "p": [
+       "Getrockneter Oktopus ließ sich gut transportieren und fern vom Meer verkaufen."
+      ],
+      "ul": [
+       "Eine Geschichte beginnt im Kloster Oseira, das Oktopus aus Küstendörfern als Abgabe bekam.",
+       "Maultiertreiber aus der Maragatería in León brachten Paprikapulver und Olivenöl, die in Galicien fehlten.",
+       "Vor diesem Handel konnte das Gericht nicht so schmecken wie heute."
+      ]
+     },
+     {
+      "h": "Mit oder ohne Kartoffeln",
+      "p": [
+       "Der traditionelle Teller kommt ohne."
+      ],
+      "ul": [
+       "Polbo á feira: nur Oktopus.",
+       "Mit Cachelos: gekochte Kartoffeln darunter, später dazugekommen und heute üblich.",
+       "Außerhalb Galiciens hat Pulpo a la gallega fast immer Kartoffeln."
+      ]
+     },
+     {
+      "h": "So machen es die Pulpeiras",
+      "p": [
+       "So heißen die Frauen, die ihn auf den Märkten kochen. Die Reihenfolge zählt."
+      ],
+      "ul": [
+       "Zuerst Salz, dann Paprikapulver, mild mit etwas scharfem, und zuletzt das Öl.",
+       "Der Holzteller wird kurz in heißes Wasser getaucht, damit er warm bleibt.",
+       "Sie tauchen den Oktopus vor dem Kochen dreimal ein. Das ist Brauch, eine Studie dazu gibt es nicht.",
+       "Geschnitten wird mit der Schere, etwa 1 cm dick."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Pulpo a la gallega",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 70,
+      "intro": "Mit gefrorenem Oktopus, der leichter zart wird.",
+      "ingredients": [
+       "1 Oktopus von etwa 2 kg, geputzt und gefroren",
+       "700 g Kartoffeln",
+       "Grobes Meersalz",
+       "1 TL edelsüßes Paprikapulver",
+       "1 Prise scharfes Paprikapulver",
+       "5 EL natives Olivenöl extra"
+      ],
+      "steps": [
+       "Den Oktopus 24 bis 36 Stunden im Kühlschrank auftauen. Das Einfrieren bricht die Fasern, Klopfen ist nicht nötig.",
+       "Reichlich Wasser ohne Salz aufkochen. Den Oktopus am Kopf halten, dreimal eintauchen und dann darin lassen.",
+       "30 Minuten leise köcheln. In die dickste Stelle eines Arms stechen: Der Spieß soll leicht hineingehen. Sonst 5 Minuten länger.",
+       "Herd ausschalten und 20 Minuten im Wasser lassen. Herausnehmen.",
+       "Die geschälten Kartoffeln in dicken Scheiben im selben Wasser 20 Minuten kochen.",
+       "Kartoffeln auf den Teller legen, den Oktopus darüberschneiden, grobes Salz, beide Paprikapulver und zuletzt das Öl darübergeben. Warm servieren."
+      ],
+      "tip": "Ein größerer Oktopus braucht länger: Verlass dich auf den Spieß, nicht auf die Uhr."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist das scharf?",
+      "a": "Kaum. Bestell ihn mit pimentón dulce, wenn du gar keine Schärfe willst."
+     },
+     {
+      "q": "Gibt es ihn fertig gekocht?",
+      "a": "Ja, vakuumverpackt in spanischen Supermärkten. 5 Minuten in heißem Wasser wärmen und anmachen."
+     }
+    ],
+    "name": "Pulpo a la gallega",
+    "title": "Pulpo a la gallega: so wird Oktopus zart",
+    "description": "Wie Galicien Oktopus kocht, warum der beste im Landesinneren sein soll, mit oder ohne Kartoffeln, das Fest im August und ein Rezept mit Zeiten."
+   }
+  }
+ },
+ "fabada-asturiana": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Juan J. Martínez from Valencia, España",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabada_en_cazuela_de_barro.jpg",
+   "alt": {
+    "en": "Clay dish of Asturian fabada with white beans, chorizo and black pudding",
+    "ar": "إناء فخاري من الفابادا الأستورية بالفاصوليا البيضاء والنقانق",
+    "fr": "Plat en terre de fabada asturienne aux haricots blancs, chorizo et boudin",
+    "es": "Cazuela de barro con fabada asturiana: fabes, chorizo y morcilla",
+    "de": "Tonschale mit asturischer Fabada aus weißen Bohnen, Chorizo und Blutwurst"
+   }
+  },
+  "sources": [
+   {
+    "name": "Turismo Asturias: fabada and IGP Faba Asturiana",
+    "url": "https://www.turismoasturias.es/es/gastronomia/fabada"
+   },
+   {
+    "name": "Asturias.com: fabada recipe",
+    "url": "https://asturias.com/receta-fabada-asturiana/"
+   },
+   {
+    "name": "Público: fabada recipe",
+    "url": "https://www.publico.es/culturas/recetas/receta-fabada-asturiana.html"
+   },
+   {
+    "name": "¡Hola!: tips from Casa Gerardo",
+    "url": "https://www.hola.com/cocina/recetas/20200331164533/fabada-asturiana"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Fabada is the great winter dish of Asturias, in the green north of Spain: large white beans simmered for hours with chorizo, blood sausage and cured pork until the liquid turns thick and orange.",
+     "The beans are called fabes. They are big and flat, with a skin so thin that you hardly notice it."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Fabes, chorizo, morcilla, cured pork shoulder, bacon"
+     ],
+     [
+      "Time",
+      "A night of soaking and about 3 hours"
+     ],
+     [
+      "When",
+      "Lunch. It is heavy, so not before a long walk"
+     ],
+     [
+      "Drink",
+      "Asturian cider, poured from a height"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Beans and compango",
+      "p": [
+       "A fabada has only two parts, and both matter."
+      ],
+      "ul": [
+       "Fabes: since 1990 the label IGP Faba Asturiana has protected the beans grown in Asturias, because cheaper imported ones were taking their place.",
+       "Compango: the meats that go with the beans. The word comes from the Latin for companion.",
+       "The smoked Asturian morcilla gives most of the taste.",
+       "They are served apart: the beans in a bowl, the compango on a dish in the middle."
+      ]
+     },
+     {
+      "h": "How to tell a good one",
+      "p": [
+       "Villaviciosa holds a yearly contest for the best fabada, and its juries look at clear things."
+      ],
+      "ul": [
+       "The beans are whole and creamy, with no loose skins.",
+       "The sauce is thick by itself, without flour.",
+       "Too much saffron, a strong taste of chicken stock or too much heat lose points."
+      ]
+     },
+     {
+      "h": "Other dishes with the same beans",
+      "p": [
+       "If you do not eat pork, ask for one of these, and check the stock."
+      ],
+      "ul": [
+       "Fabes con almejas: beans with clams, lighter and from the coast.",
+       "Pote asturiano: a different stew, with greens, potato and some beans. It usually has pork."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Fabada asturiana",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 180,
+      "intro": "Better the next day, like most stews.",
+      "ingredients": [
+       "500 g dried fabes or other large white beans",
+       "2 smoked chorizos",
+       "2 smoked morcillas",
+       "200 g cured pork shoulder (lacón)",
+       "150 g cured bacon",
+       "1/2 onion in one piece",
+       "2 tbsp olive oil",
+       "1 pinch of saffron",
+       "Salt at the end, if needed"
+      ],
+      "steps": [
+       "Soak the beans in plenty of cold water for 12 hours. Soak the pork shoulder and the bacon in another bowl.",
+       "Put the drained beans, the onion and the oil in a wide pot. Cover with cold water, 3 cm above the beans. Boil for 10 minutes and take off the foam.",
+       "Put the meats in, under the beans if you can. Lower the heat until it barely moves.",
+       "After 1 hour, pour in a glass of cold water to stop the boil. Do it once or twice more. This keeps the skins whole.",
+       "Add the saffron. Cook for about 3 hours in all, until a bean melts in the mouth. Shake the pot and do not stir with a spoon.",
+       "Mash a few beans into the sauce if it is thin. Rest for 30 minutes, cut up the meats and serve."
+      ],
+      "tip": "Old beans and hard water lengthen the cooking. Use bottled water if your tap water is hard."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I make it without pork?",
+      "a": "Yes: use beef chorizo, smoked paprika and a piece of smoked turkey. It is no longer a true fabada, but it is good."
+     },
+     {
+      "q": "Does tinned fabada count?",
+      "a": "In Spain many people keep a tin at home. It is a fair idea of the dish, not more."
+     }
+    ],
+    "name": "Fabada asturiana",
+    "title": "Fabada asturiana: the bean stew of Asturias, with recipe",
+    "description": "What makes a real Asturian fabada, what compango is, how to keep the beans whole, how to choose a good one, and a recipe for four."
+   },
+   "ar": {
+    "intro": [
+     "الفابادا هي طبق الشتاء الأول في أستورياس، في شمال إسبانيا الأخضر: فاصوليا بيضاء كبيرة تطهى ساعات على نار هادئة حتى يصير مرقها كثيفا وبرتقاليا.",
+     "تسمى هذه الفاصوليا «فابيس». حبتها كبيرة ومسطحة، وقشرتها رقيقة لا تكاد تحس. والوصفة الأصلية كلها بلحم الخنزير، لذلك نقدم هنا وصفة من دونه."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "فاصوليا «فابيس» ونقانق تشوريثو ونقانق الدم وكتف خنزير مملح وشحم"
+     ],
+     [
+      "المدة",
+      "ليلة من النقع ونحو 3 ساعات"
+     ],
+     [
+      "وقتها",
+      "الغداء. وهي ثقيلة"
+     ],
+     [
+      "موطنها",
+      "أستورياس، في شمال إسبانيا"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "الفاصوليا و«الكومبانغو»",
+      "p": [
+       "في الفابادا جزآن فقط، وكلاهما مهم."
+      ],
+      "ul": [
+       "الفاصوليا: منذ 1990 تحمي علامة «فابا أستوريانا» ما يزرع في أستورياس، لأن الفاصوليا المستوردة الأرخص كانت تأخذ مكانها.",
+       "«الكومبانغو»: اللحوم التي ترافق الفاصوليا. وأصل الكلمة لاتيني يعني الرفيق.",
+       "تعطي النقانق المدخنة معظم الطعم.",
+       "يقدمان منفصلين: الفاصوليا في وعاء، واللحوم في طبق وسط المائدة."
+      ]
+     },
+     {
+      "h": "كيف تعرف الجيدة",
+      "p": [
+       "تنظم بلدة بيابيثيوسا مسابقة سنوية لأفضل فابادا، ولجنتها تنظر إلى أمور واضحة."
+      ],
+      "ul": [
+       "الفاصوليا سليمة وكريمية بلا قشور طافية.",
+       "المرق كثيف من نفسه بلا دقيق.",
+       "تخسر النقاط بسبب كثرة الزعفران، أو طعم مرق الدجاج القوي، أو الحرارة الزائدة."
+      ]
+     },
+     {
+      "h": "أطباق أخرى بالفاصوليا نفسها",
+      "p": [
+       "إن كنت لا تأكل لحم الخنزير فاطلب الأول، واسأل عن المرق."
+      ],
+      "ul": [
+       "«فابيس كون ألميخاس»: فاصوليا بالمحار، أخف ومن الساحل.",
+       "«بوتي أستوريانو»: طبق مختلف بالخضر الورقية والبطاطس وقليل من الفاصوليا. وفيه لحم خنزير عادة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "فاصوليا على طريقة الفابادا، بلا لحم خنزير",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 180,
+      "intro": "أطيب في اليوم التالي، مثل معظم الأطباق البطيئة.",
+      "ingredients": [
+       "500 غرام من الفاصوليا البيضاء الكبيرة اليابسة",
+       "2 من نقانق البقر الحارة أو المدخنة",
+       "300 غرام من لحم البقر القابل للطهي البطيء",
+       "200 غرام من الديك الرومي المدخن قطعة واحدة",
+       "نصف بصلة قطعة واحدة",
+       "ملعقتان كبيرتان من زيت الزيتون",
+       "ملعقة صغيرة من البابريكا المدخنة",
+       "رشة من الزعفران",
+       "ملح في النهاية عند الحاجة"
+      ],
+      "steps": [
+       "انقع الفاصوليا في ماء بارد كثير 12 ساعة.",
+       "ضع الفاصوليا المصفاة والبصل والزيت في قدر واسعة. غطها بماء بارد يعلوها بـ 3 سنتيمترات. اغلها 10 دقائق وأزل الرغوة.",
+       "أضف لحم البقر والبابريكا. خفف النار حتى لا يكاد الماء يتحرك.",
+       "بعد ساعة صب كأسا من الماء البارد لتوقف الغليان. كرر ذلك مرة أو مرتين. هذا يبقي القشور سليمة.",
+       "بعد ساعتين أضف النقانق والديك الرومي والزعفران. اطهها نحو 3 ساعات في المجموع حتى تذوب الحبة في الفم. هز القدر ولا تحرك بالملعقة.",
+       "اهرس بضع حبات في المرق إن كان خفيفا. اتركها 30 دقيقة، ثم قطع اللحم وقدمها."
+      ],
+      "tip": "الفاصوليا القديمة والماء العسر يطيلان الطهي. استعمل ماء معبأ إن كان ماء الصنبور عسرا."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل توجد فابادا بلا خنزير في المطاعم؟",
+      "a": "نادرا. اسأل دائما، لأن المرق نفسه يطبخ مع اللحم."
+     },
+     {
+      "q": "هل يمكن تجميدها؟",
+      "a": "نعم، لكن الفاصوليا تتفتت قليلا عند التسخين. سخنها على نار هادئة."
+     }
+    ],
+    "name": "الفابادا الأستورية",
+    "title": "الفابادا: طبق الفاصوليا الأشهر في أستورياس ووصفته",
+    "description": "ما الذي يميز الفابادا الأستورية، وكيف تبقى الفاصوليا سليمة، وكيف تعرف الجيدة، ووصفة لأربعة أشخاص بلحم البقر والديك الرومي بدل الخنزير."
+   },
+   "fr": {
+    "intro": [
+     "La fabada est le grand plat d'hiver des Asturies, dans le nord vert de l'Espagne : de gros haricots blancs mijotés des heures avec chorizo, boudin et porc salé, jusqu'à ce que le jus devienne épais et orangé.",
+     "Ces haricots s'appellent fabes. Ils sont grands et plats, avec une peau si fine qu'on la sent à peine."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Fabes, chorizo, boudin fumé, épaule de porc salée, lard"
+     ],
+     [
+      "Temps",
+      "Une nuit de trempage et environ 3 heures"
+     ],
+     [
+      "Quand",
+      "Au déjeuner. C'est copieux"
+     ],
+     [
+      "Boisson",
+      "Le cidre asturien, versé de haut"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les haricots et le compango",
+      "p": [
+       "Une fabada n'a que deux éléments, et les deux comptent."
+      ],
+      "ul": [
+       "Fabes : depuis 1990, le label IGP Faba Asturiana protège les haricots cultivés dans les Asturies, que des haricots importés moins chers remplaçaient.",
+       "Compango : les viandes qui accompagnent les haricots. Le mot vient du latin et veut dire compagnon.",
+       "Le boudin fumé asturien donne l'essentiel du goût.",
+       "On les sert à part : les haricots en soupière, le compango sur un plat au milieu."
+      ]
+     },
+     {
+      "h": "Reconnaître une bonne fabada",
+      "p": [
+       "Villaviciosa organise chaque année un concours de la meilleure fabada, et son jury regarde des choses précises."
+      ],
+      "ul": [
+       "Les haricots sont entiers et fondants, sans peaux qui flottent.",
+       "La sauce est liée d'elle-même, sans farine.",
+       "Trop de safran, un goût marqué de bouillon de poule ou trop de piquant font perdre des points."
+      ]
+     },
+     {
+      "h": "D'autres plats avec ces haricots",
+      "p": [
+       "Si vous ne mangez pas de porc, demandez le premier et renseignez-vous sur le bouillon."
+      ],
+      "ul": [
+       "Fabes con almejas : haricots aux palourdes, plus légers, de la côte.",
+       "Pote asturiano : un autre ragoût, avec chou vert, pommes de terre et quelques haricots. Il contient en général du porc."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Fabada asturienne",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 180,
+      "intro": "Meilleure le lendemain, comme la plupart des ragoûts.",
+      "ingredients": [
+       "500 g de fabes secs ou d'autres gros haricots blancs",
+       "2 chorizos fumés",
+       "2 boudins noirs fumés",
+       "200 g d'épaule de porc salée (lacón)",
+       "150 g de lard salé",
+       "1/2 oignon entier",
+       "2 c. à soupe d'huile d'olive",
+       "1 pincée de safran",
+       "Sel à la fin, si besoin"
+      ],
+      "steps": [
+       "Faites tremper les haricots 12 heures dans beaucoup d'eau froide. Faites tremper l'épaule et le lard dans un autre récipient.",
+       "Mettez les haricots égouttés, l'oignon et l'huile dans une cocotte large. Couvrez d'eau froide, 3 cm au-dessus. Faites bouillir 10 minutes et écumez.",
+       "Ajoutez les viandes, sous les haricots si possible. Baissez le feu jusqu'à un très léger frémissement.",
+       "Au bout de 1 heure, versez un verre d'eau froide pour arrêter l'ébullition. Recommencez une ou deux fois. Les peaux restent entières.",
+       "Ajoutez le safran. Comptez environ 3 heures en tout, jusqu'à ce qu'un haricot fonde en bouche. Secouez la cocotte, ne remuez pas à la cuillère.",
+       "Écrasez quelques haricots dans la sauce si elle est claire. Laissez reposer 30 minutes, coupez les viandes et servez."
+      ],
+      "tip": "De vieux haricots et une eau calcaire rallongent la cuisson. Prenez de l'eau en bouteille si la vôtre est dure."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on la faire sans porc ?",
+      "a": "Oui : chorizo de bœuf, paprika fumé et un morceau de dinde fumée. Ce n'est plus une vraie fabada, mais c'est bon."
+     },
+     {
+      "q": "Et la fabada en boîte ?",
+      "a": "Beaucoup d'Espagnols en gardent une chez eux. Elle donne une idée du plat, pas plus."
+     }
+    ],
+    "name": "Fabada asturienne",
+    "title": "Fabada asturienne : haricots, compango et recette",
+    "description": "Ce qui fait une vraie fabada des Asturies, ce qu'est le compango, comment garder les haricots entiers, reconnaître une bonne fabada, et la recette."
+   },
+   "es": {
+    "intro": [
+     "La fabada es el gran plato de invierno de Asturias: fabes cocidas durante horas con chorizo, morcilla, lacón y panceta, hasta que el caldo queda trabado y anaranjado.",
+     "La faba es una alubia grande y plana, de piel tan fina que casi no se nota."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Fabes, chorizo, morcilla, lacón y panceta"
+     ],
+     [
+      "Tiempo",
+      "Una noche de remojo y unas 3 horas"
+     ],
+     [
+      "Cuándo",
+      "A mediodía. Es contundente"
+     ],
+     [
+      "Bebida",
+      "Sidra asturiana, escanciada"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Las fabes y el compango",
+      "p": [
+       "Una fabada solo tiene dos partes, y las dos cuentan."
+      ],
+      "ul": [
+       "Fabes: desde 1990 la IGP Faba Asturiana protege las que se cultivan en Asturias, porque las importadas les estaban quitando el sitio.",
+       "Compango: las carnes que las acompañan. La palabra viene del latín y significa compañero.",
+       "La morcilla asturiana, ahumada, da buena parte del sabor.",
+       "Se sirven por separado: las fabes en la sopera y el compango en una fuente al centro."
+      ]
+     },
+     {
+      "h": "Cómo reconocer una buena",
+      "p": [
+       "Villaviciosa celebra cada año un concurso de la mejor fabada y el jurado mira cosas concretas."
+      ],
+      "ul": [
+       "Las fabes están enteras y mantecosas, sin pellejos sueltos.",
+       "El caldo está trabado por sí solo, sin harina.",
+       "Restan puntos el exceso de azafrán, el caldo de gallina demasiado presente y el picante."
+      ]
+     },
+     {
+      "h": "Otros platos con fabes",
+      "p": [
+       "Si no comes cerdo, pide el primero y pregunta por el caldo."
+      ],
+      "ul": [
+       "Fabes con almejas: más ligeras, de la costa.",
+       "Pote asturiano: otro guiso, con berza, patata y algunas fabes. Suele llevar cerdo."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Fabada asturiana",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 180,
+      "intro": "Mejor de un día para otro, como casi todos los guisos.",
+      "ingredients": [
+       "500 g de fabes secas u otra alubia blanca grande",
+       "2 chorizos ahumados",
+       "2 morcillas asturianas",
+       "200 g de lacón curado",
+       "150 g de panceta curada",
+       "1/2 cebolla entera",
+       "2 cucharadas de aceite de oliva",
+       "1 pellizco de azafrán",
+       "Sal al final, si hace falta"
+      ],
+      "steps": [
+       "Pon las fabes en remojo en abundante agua fría 12 horas. En otro recipiente, remoja el lacón y la panceta.",
+       "Pon las fabes escurridas, la cebolla y el aceite en una cazuela ancha. Cubre con agua fría, 3 cm por encima. Hierve 10 minutos y quita la espuma.",
+       "Añade las carnes, debajo de las fabes si puedes. Baja el fuego hasta que apenas se mueva.",
+       "A la hora, echa un vaso de agua fría para cortar el hervor. Repítelo una o dos veces. Así no se abren las pieles.",
+       "Añade el azafrán. Cuenta unas 3 horas en total, hasta que la faba se deshaga en la boca. Mueve la cazuela por las asas, sin cuchara.",
+       "Si el caldo está claro, aplasta unas fabes. Deja reposar 30 minutos, corta las carnes y sirve."
+      ],
+      "tip": "Las fabes viejas y el agua dura alargan la cocción. Usa agua mineral si la de tu grifo es dura."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede hacer sin cerdo?",
+      "a": "Sí: chorizo de ternera, pimentón ahumado y un trozo de pavo ahumado. Ya no es una fabada auténtica, pero está buena."
+     },
+     {
+      "q": "¿Y la fabada de lata?",
+      "a": "Mucha gente tiene una en casa. Da una idea del plato, nada más."
+     }
+    ],
+    "name": "Fabada asturiana",
+    "title": "Fabada asturiana: fabes, compango y receta",
+    "description": "Qué hace auténtica a una fabada, qué es el compango, cómo lograr que las fabes no se rompan, cómo reconocer una buena y receta para cuatro."
+   },
+   "de": {
+    "intro": [
+     "Fabada ist das große Wintergericht Asturiens im grünen Norden Spaniens: dicke weiße Bohnen, die stundenlang mit Chorizo, Blutwurst und gepökeltem Schwein ziehen, bis die Soße dick und orange wird.",
+     "Die Bohnen heißen Fabes. Sie sind groß und flach und haben eine so dünne Haut, dass man sie kaum merkt."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Fabes, Chorizo, geräucherte Blutwurst, gepökelte Schweineschulter, Speck"
+     ],
+     [
+      "Zeit",
+      "Eine Nacht einweichen und rund 3 Stunden"
+     ],
+     [
+      "Wann",
+      "Mittags. Sie macht sehr satt"
+     ],
+     [
+      "Getränk",
+      "Asturischer Cidre, aus großer Höhe eingeschenkt"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Bohnen und Compango",
+      "p": [
+       "Eine Fabada hat nur zwei Teile, und beide zählen."
+      ],
+      "ul": [
+       "Fabes: Seit 1990 schützt das Siegel IGP Faba Asturiana die in Asturien angebauten Bohnen, weil billigere Importe sie verdrängten.",
+       "Compango: das Fleisch zu den Bohnen. Das Wort kommt aus dem Lateinischen und bedeutet Begleiter.",
+       "Die geräucherte asturische Morcilla gibt den meisten Geschmack.",
+       "Serviert wird getrennt: die Bohnen in der Schüssel, das Compango auf einer Platte in der Mitte."
+      ]
+     },
+     {
+      "h": "Woran du eine gute erkennst",
+      "p": [
+       "Villaviciosa veranstaltet jedes Jahr einen Wettbewerb um die beste Fabada, und die Jury achtet auf klare Dinge."
+      ],
+      "ul": [
+       "Die Bohnen sind ganz und cremig, ohne lose Häute.",
+       "Die Soße ist von selbst sämig, ohne Mehl.",
+       "Zu viel Safran, starker Hühnerbrühegeschmack oder zu viel Schärfe kosten Punkte."
+      ]
+     },
+     {
+      "h": "Andere Gerichte mit diesen Bohnen",
+      "p": [
+       "Wenn du kein Schwein isst, bestell das erste und frag nach der Brühe."
+      ],
+      "ul": [
+       "Fabes con almejas: Bohnen mit Venusmuscheln, leichter und von der Küste.",
+       "Pote asturiano: ein anderer Eintopf mit Blattkohl, Kartoffeln und einigen Bohnen. Meist mit Schwein."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Fabada asturiana",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 180,
+      "intro": "Am nächsten Tag besser, wie die meisten Eintöpfe.",
+      "ingredients": [
+       "500 g getrocknete Fabes oder andere große weiße Bohnen",
+       "2 geräucherte Chorizos",
+       "2 geräucherte Blutwürste",
+       "200 g gepökelte Schweineschulter (Lacón)",
+       "150 g gepökelter Bauchspeck",
+       "1/2 Zwiebel am Stück",
+       "2 EL Olivenöl",
+       "1 Prise Safran",
+       "Salz am Ende, falls nötig"
+      ],
+      "steps": [
+       "Die Bohnen 12 Stunden in reichlich kaltem Wasser einweichen. Schulter und Speck in einer zweiten Schüssel wässern.",
+       "Abgetropfte Bohnen, Zwiebel und Öl in einen weiten Topf geben. Mit kaltem Wasser 3 cm hoch bedecken. 10 Minuten kochen und abschäumen.",
+       "Das Fleisch zugeben, möglichst unter die Bohnen. Die Hitze senken, bis sich das Wasser kaum bewegt.",
+       "Nach 1 Stunde ein Glas kaltes Wasser zugießen, damit es aufhört zu kochen. Ein- oder zweimal wiederholen. So bleiben die Häute ganz.",
+       "Den Safran zugeben. Insgesamt rund 3 Stunden garen, bis eine Bohne auf der Zunge zergeht. Den Topf rütteln, nicht mit dem Löffel rühren.",
+       "Ist die Soße dünn, ein paar Bohnen darin zerdrücken. 30 Minuten ruhen lassen, das Fleisch schneiden und servieren."
+      ],
+      "tip": "Alte Bohnen und hartes Wasser verlängern die Garzeit. Nimm bei hartem Leitungswasser stilles Mineralwasser."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Geht sie ohne Schwein?",
+      "a": "Ja: mit Rinderchorizo, geräuchertem Paprikapulver und einem Stück geräucherter Pute. Eine echte Fabada ist das nicht mehr, aber sie schmeckt."
+     },
+     {
+      "q": "Und Fabada aus der Dose?",
+      "a": "Viele Spanier haben eine zu Hause. Sie gibt eine Vorstellung vom Gericht, mehr nicht."
+     }
+    ],
+    "name": "Fabada asturiana",
+    "title": "Fabada asturiana: Bohneneintopf aus Asturien, Rezept",
+    "description": "Was eine echte asturische Fabada ausmacht, was Compango ist, wie die Bohnen ganz bleiben, woran man eine gute erkennt, und ein Rezept für vier."
+   }
+  }
+ },
+ "churros-con-chocolate": {
+  "country": "spain",
+  "checked": "2026-12-19",
+  "photo": {
+   "author": "Manuel from Valdemoro, Spain",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Y_hoy_churros_y_porras_(14310772255).jpg",
+   "alt": {
+    "en": "Spanish churros in loops next to thicker porras",
+    "ar": "تشوروس إسبانية على شكل حلقات بجانب البوراس الأثخن",
+    "fr": "Churros espagnols en boucles à côté de porras plus épaisses",
+    "es": "Churros de lazo junto a porras, más gruesas",
+    "de": "Spanische Churros in Schlaufen neben dickeren Porras"
+   }
+  },
+  "sources": [
+   {
+    "name": "esMadrid: the San Ginés recipe",
+    "url": "https://www.esmadrid.com/churros-con-chocolate-receta-san-gines-madrid"
+   },
+   {
+    "name": "Directo al Paladar: churros and porras",
+    "url": "https://www.directoalpaladar.com/cultura-gastronomica/churros-vs-porras-que-se-diferencian-realmente-grandes-reyes-masa-frita"
+   },
+   {
+    "name": "The Gourmet Journal: the first churro shops",
+    "url": "https://www.thegourmetjournal.com/?p=30133"
+   },
+   {
+    "name": "Giallozafferano: frying safely",
+    "url": "https://giallozafferano.com/recipes/Churros.html"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "A churro is flour, water and salt, pushed through a star-shaped nozzle and fried. No egg, no butter, no filling. In Spain it is breakfast or a late-night snack, dipped in hot chocolate so thick that it is almost a sauce.",
+     "The sweet kind rolled in cinnamon that is sold in America is another thing. In Madrid you get them plain, with sugar on the side at most."
+    ],
+    "facts": [
+     [
+      "Dough",
+      "Flour, boiling water, salt"
+     ],
+     [
+      "With",
+      "Thick hot chocolate, or coffee with milk"
+     ],
+     [
+      "When",
+      "Breakfast, late afternoon, after a night out"
+     ],
+     [
+      "Famous place",
+      "Chocolatería San Ginés, Madrid, since 1894"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Churro or porra",
+      "p": [
+       "Both come from the same pan, but the dough is different."
+      ],
+      "ul": [
+       "Churro: thin, ridged and crisp, often tied in a loop. No raising agent.",
+       "Porra: thicker, longer and spongy. The dough is wetter, has a little bicarbonate and rests before frying.",
+       "In a Madrid churrería people often order some of each."
+      ]
+     },
+     {
+      "h": "The name changes with the town",
+      "p": [
+       "Ask for churros and you will be understood, but you may get something else."
+      ],
+      "ul": [
+       "Tejeringos and calentitos are names you hear in Andalusia.",
+       "In places that use only the word churro, what arrives is often thick and spongy, like a porra.",
+       "In Andalusia and Murcia churros are cut straight. In much of Spain they come in loops."
+      ]
+     },
+     {
+      "h": "How to fry them safely",
+      "p": [
+       "Churros can burst in hot oil when steam is trapped inside. Read this before you start."
+      ],
+      "ul": [
+       "Always use a star nozzle. The ridges let the steam out. A round nozzle is dangerous.",
+       "Press the dough firmly into the bag, so that no air stays inside.",
+       "Keep the oil at 180 to 190 °C, with the pan no more than half full.",
+       "Keep your face away and children out of the kitchen. If they start to burst, turn off the heat and step back.",
+       "If the oil catches fire, put the lid on and turn off the heat. Never use water."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Churros",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 15,
+      "intro": "Makes about 20 short churros.",
+      "ingredients": [
+       "250 g plain wheat flour",
+       "250 ml water",
+       "1/2 tsp salt",
+       "1 litre of sunflower oil for frying",
+       "Sugar, to serve"
+      ],
+      "steps": [
+       "Sift the flour into a large bowl with the salt. Boil the water.",
+       "Pour the boiling water over the flour all at once and stir hard with a wooden spoon until there are no dry parts. The dough is thick and sticky.",
+       "Leave it for 5 minutes, then press it into a churro press or a strong piping bag with a star nozzle of about 1 cm.",
+       "Pipe strips of 10 to 12 cm onto baking paper. Check that the ridges are clear and that there are no cracks or bubbles.",
+       "Heat the oil to 185 °C. Fry 4 or 5 at a time for 3 to 4 minutes, turning them once, until golden.",
+       "Drain on paper and eat at once."
+      ],
+      "tip": "A thin cloth or plastic bag can split when you press: use a press if you have one."
+     },
+     {
+      "name": "Thick hot chocolate",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "For dipping, not for drinking.",
+      "ingredients": [
+       "500 ml whole milk",
+       "150 g dark chocolate, 60 to 70% cocoa, chopped",
+       "1 tbsp cornflour",
+       "1 to 2 tbsp sugar",
+       "1 pinch of salt"
+      ],
+      "steps": [
+       "Mix the cornflour with 4 tablespoons of the cold milk.",
+       "Heat the rest of the milk until it steams. Take it off the heat and melt the chocolate in it.",
+       "Add the cornflour mixture, the sugar and the salt. Stir over low heat for 4 to 5 minutes, until it coats the spoon."
+      ],
+      "tip": "It thickens as it cools. Add a little milk to loosen it."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Are churros vegan?",
+      "a": "The dough is. The chocolate usually has milk, so ask."
+     },
+     {
+      "q": "Can I fry them the next day?",
+      "a": "Better to freeze the raw strips and let them thaw fully before frying. Ice in hot oil makes it spit."
+     }
+    ],
+    "name": "Churros with chocolate",
+    "title": "Churros with chocolate: churros or porras, and a recipe",
+    "description": "The difference between churros and porras, what they are called from town to town, when Spaniards eat them, and a recipe with the rules for safe frying."
+   },
+   "ar": {
+    "intro": [
+     "التشورو دقيق وماء وملح يمر من فوهة على شكل نجمة ثم يقلى. لا بيض ولا زبدة ولا حشوة. وهو في إسبانيا فطور أو وجبة آخر الليل، يغمس في شوكولاتة ساخنة كثيفة تكاد تكون صلصة.",
+     "أما النوع الحلو المغطى بالقرفة الذي يباع في أمريكا فشيء آخر. في مدريد يقدم بلا إضافات، ومعه السكر جانبا على الأكثر."
+    ],
+    "facts": [
+     [
+      "العجين",
+      "دقيق وماء مغلي وملح"
+     ],
+     [
+      "يؤكل مع",
+      "شوكولاتة ساخنة كثيفة أو قهوة بالحليب"
+     ],
+     [
+      "وقته",
+      "الفطور أو آخر العصر أو بعد السهر"
+     ],
+     [
+      "أشهر مكان",
+      "«تشوكولاتيريا سان خينيس» في مدريد، منذ 1894"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "تشورو أم بورا؟",
+      "p": [
+       "كلاهما من المقلاة نفسها، لكن العجين مختلف."
+      ],
+      "ul": [
+       "التشورو: رفيع ومضلع ومقرمش، وغالبا على شكل حلقة. بلا خميرة.",
+       "البورا: أثخن وأطول وإسفنجية. عجينها أكثر ماء وفيه قليل من بيكربونات الصوديوم ويرتاح قبل القلي.",
+       "في مدريد يطلب الناس كثيرا من النوعين معا."
+      ]
+     },
+     {
+      "h": "الاسم يتغير مع المدينة",
+      "p": [
+       "اطلب تشوروس وسيفهمونك، لكن قد يصلك شيء مختلف."
+      ],
+      "ul": [
+       "«تيخيرينغوس» و«كالينتيتوس» اسمان تسمعهما في الأندلس.",
+       "حيث لا تستعمل إلا كلمة تشورو، يكون ما يصلك غالبا ثخينا وإسفنجيا مثل البورا.",
+       "في الأندلس ومرسية يقطع مستقيما، وفي معظم إسبانيا يأتي على شكل حلقات."
+      ]
+     },
+     {
+      "h": "كيف تقليها بأمان",
+      "p": [
+       "قد تنفجر التشوروس في الزيت الساخن إذا احتبس البخار داخلها. اقرأ هذا قبل أن تبدأ."
+      ],
+      "ul": [
+       "استعمل دائما فوهة نجمية، فالأضلاع تخرج البخار. الفوهة المستديرة خطيرة.",
+       "اضغط العجين جيدا في الكيس كي لا يبقى فيه هواء.",
+       "أبق الزيت بين 180 و190 درجة، ولا تملأ القدر أكثر من نصفها.",
+       "أبعد وجهك وأبعد الأطفال عن المطبخ. إذا بدأت تنفجر فأطفئ النار وابتعد.",
+       "إذا اشتعل الزيت فضع الغطاء وأطفئ النار. لا تستعمل الماء أبدا."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "تشوروس",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 15,
+      "intro": "تعطي نحو 20 قطعة قصيرة.",
+      "ingredients": [
+       "250 غراما من دقيق القمح العادي",
+       "250 مل من الماء",
+       "نصف ملعقة صغيرة من الملح",
+       "لتر من زيت دوار الشمس للقلي",
+       "سكر للتقديم"
+      ],
+      "steps": [
+       "انخل الدقيق مع الملح في وعاء كبير. اغل الماء.",
+       "صب الماء المغلي على الدقيق مرة واحدة، وحرك بقوة بملعقة خشبية حتى لا يبقى دقيق جاف. يكون العجين كثيفا ولزجا.",
+       "اتركه 5 دقائق، ثم اضغطه في آلة التشوروس أو في كيس متين بفوهة نجمية عرضها نحو 1 سنتيمتر.",
+       "شكل أصابع طولها من 10 إلى 12 سنتيمترا على ورق الخبز. تأكد أن الأضلاع واضحة وأنه لا توجد شقوق ولا فقاعات.",
+       "سخن الزيت إلى 185 درجة. اقل 4 أو 5 قطع كل مرة من 3 إلى 4 دقائق، واقلبها مرة واحدة حتى تصير ذهبية.",
+       "صفها على ورق وكلها فورا."
+      ],
+      "tip": "قد يتمزق الكيس الرقيق عند الضغط، فاستعمل الآلة إن كانت عندك."
+     },
+     {
+      "name": "شوكولاتة ساخنة كثيفة",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "للغمس لا للشرب.",
+      "ingredients": [
+       "500 مل من الحليب الكامل الدسم",
+       "150 غراما من الشوكولاتة الداكنة، 60 إلى 70% كاكاو، مقطعة",
+       "ملعقة كبيرة من نشا الذرة",
+       "ملعقة إلى ملعقتين كبيرتين من السكر",
+       "رشة ملح"
+      ],
+      "steps": [
+       "اخلط النشا مع 4 ملاعق كبيرة من الحليب البارد.",
+       "سخن باقي الحليب حتى يتصاعد البخار. ارفعه عن النار وأذب فيه الشوكولاتة.",
+       "أضف خليط النشا والسكر والملح. حرك على نار هادئة من 4 إلى 5 دقائق حتى تغلف الشوكولاتة الملعقة."
+      ],
+      "tip": "تزداد كثافتها حين تبرد. أضف قليلا من الحليب لتخفيفها."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل التشوروس نباتية؟",
+      "a": "العجين نعم. لكن الشوكولاتة فيها حليب عادة، فاسأل."
+     },
+     {
+      "q": "هل أستطيع قليها في اليوم التالي؟",
+      "a": "الأفضل تجميد القطع النيئة ثم إذابتها تماما قبل القلي، فالثلج في الزيت الساخن يجعله يتطاير."
+     }
+    ],
+    "name": "التشوروس بالشوكولاتة",
+    "title": "التشوروس بالشوكولاتة: الفرق عن البوراس ووصفة آمنة",
+    "description": "الفرق بين التشوروس والبوراس، وأسماؤها من مدينة إلى أخرى، ومتى يأكلها الإسبان، ووصفة مع قواعد القلي الآمن حتى لا تنفجر في الزيت."
+   },
+   "fr": {
+    "intro": [
+     "Un churro, c'est de la farine, de l'eau et du sel, poussés à travers une douille en étoile puis frits. Ni œuf, ni beurre, ni garniture. En Espagne, on le mange au petit déjeuner ou tard dans la nuit, trempé dans un chocolat si épais qu'il ressemble à une sauce.",
+     "Le churro sucré à la cannelle vendu en Amérique est autre chose. À Madrid, on les sert nature, avec du sucre à part tout au plus."
+    ],
+    "facts": [
+     [
+      "Pâte",
+      "Farine, eau bouillante, sel"
+     ],
+     [
+      "Avec",
+      "Chocolat chaud épais ou café au lait"
+     ],
+     [
+      "Quand",
+      "Au petit déjeuner, au goûter, après une nuit dehors"
+     ],
+     [
+      "Adresse célèbre",
+      "Chocolatería San Ginés, Madrid, depuis 1894"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Churro ou porra",
+      "p": [
+       "Ils sortent de la même friteuse, mais la pâte diffère."
+      ],
+      "ul": [
+       "Churro : fin, strié et croustillant, souvent noué en boucle. Sans levure.",
+       "Porra : plus épaisse, plus longue et moelleuse. Sa pâte, plus humide, contient un peu de bicarbonate et repose avant la friture.",
+       "À Madrid, on commande souvent un peu des deux."
+      ]
+     },
+     {
+      "h": "Le nom change avec la ville",
+      "p": [
+       "Demandez des churros et l'on vous comprendra, mais il peut arriver autre chose."
+      ],
+      "ul": [
+       "Tejeringos et calentitos s'entendent en Andalousie.",
+       "Là où l'on n'emploie que le mot churro, ce qui arrive est souvent épais et moelleux, comme une porra.",
+       "En Andalousie et à Murcie, on les coupe droits. Dans une grande partie de l'Espagne, ils sont en boucle."
+      ]
+     },
+     {
+      "h": "Les frire sans danger",
+      "p": [
+       "Un churro peut éclater dans l'huile chaude si la vapeur reste prisonnière. Lisez ceci avant de commencer."
+      ],
+      "ul": [
+       "Prenez toujours une douille en étoile : les stries laissent sortir la vapeur. Une douille ronde est dangereuse.",
+       "Tassez bien la pâte dans la poche pour chasser l'air.",
+       "Gardez l'huile entre 180 et 190 °C, dans une casserole remplie à moitié au plus.",
+       "Éloignez votre visage et tenez les enfants hors de la cuisine. S'ils commencent à éclater, coupez le feu et reculez.",
+       "Si l'huile prend feu, posez le couvercle et coupez le feu. Jamais d'eau."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Churros",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 15,
+      "intro": "Pour environ 20 churros courts.",
+      "ingredients": [
+       "250 g de farine de blé ordinaire",
+       "250 ml d'eau",
+       "1/2 c. à café de sel",
+       "1 litre d'huile de tournesol pour la friture",
+       "Sucre, pour servir"
+      ],
+      "steps": [
+       "Tamisez la farine avec le sel dans un grand saladier. Faites bouillir l'eau.",
+       "Versez l'eau bouillante d'un coup sur la farine et remuez fort à la cuillère en bois jusqu'à ce qu'il n'y ait plus de farine sèche. La pâte est épaisse et collante.",
+       "Laissez-la 5 minutes, puis tassez-la dans une presse à churros ou une poche solide à douille étoilée d'environ 1 cm.",
+       "Formez des bâtons de 10 à 12 cm sur du papier cuisson. Vérifiez que les stries sont nettes, sans fissures ni bulles.",
+       "Chauffez l'huile à 185 °C. Faites frire 4 ou 5 churros à la fois, 3 à 4 minutes, en les retournant une fois, jusqu'à ce qu'ils soient dorés.",
+       "Égouttez sur du papier et mangez aussitôt."
+      ],
+      "tip": "Une poche trop fine peut se déchirer quand on appuie : prenez une presse si vous en avez une."
+     },
+     {
+      "name": "Chocolat chaud épais",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "Pour tremper, pas pour boire.",
+      "ingredients": [
+       "500 ml de lait entier",
+       "150 g de chocolat noir, 60 à 70 % de cacao, haché",
+       "1 c. à soupe de fécule de maïs",
+       "1 à 2 c. à soupe de sucre",
+       "1 pincée de sel"
+      ],
+      "steps": [
+       "Délayez la fécule dans 4 cuillères à soupe de lait froid.",
+       "Chauffez le reste du lait jusqu'à ce qu'il fume. Hors du feu, faites-y fondre le chocolat.",
+       "Ajoutez la fécule délayée, le sucre et le sel. Remuez à feu doux 4 à 5 minutes, jusqu'à ce que le chocolat nappe la cuillère."
+      ],
+      "tip": "Il épaissit en refroidissant. Un peu de lait le détend."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Les churros sont-ils végétaliens ?",
+      "a": "La pâte, oui. Le chocolat contient souvent du lait : demandez."
+     },
+     {
+      "q": "Peut-on les frire le lendemain ?",
+      "a": "Mieux vaut congeler les bâtons crus et les décongeler complètement avant la friture. La glace fait gicler l'huile chaude."
+     }
+    ],
+    "name": "Churros au chocolat",
+    "title": "Churros au chocolat : churros ou porras, et la recette",
+    "description": "La différence entre churros et porras, leurs noms d'une ville à l'autre, l'heure à laquelle on les mange, et une recette avec les règles de friture sûre."
+   },
+   "es": {
+    "intro": [
+     "Un churro es harina, agua y sal que pasan por una boquilla de estrella y se fríen. Sin huevo, sin mantequilla y sin relleno. Se desayuna o se toma de madrugada, mojado en un chocolate a la taza tan espeso que parece una salsa.",
+     "El dulce rebozado en canela que se vende en América es otra cosa. En Madrid se sirven solos y, como mucho, con azúcar aparte."
+    ],
+    "facts": [
+     [
+      "Masa",
+      "Harina, agua hirviendo y sal"
+     ],
+     [
+      "Con qué",
+      "Chocolate a la taza o café con leche"
+     ],
+     [
+      "Cuándo",
+      "Desayuno, merienda o al volver de noche"
+     ],
+     [
+      "Sitio famoso",
+      "Chocolatería San Ginés, Madrid, desde 1894"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Churro o porra",
+      "p": [
+       "Salen de la misma sartén, pero la masa es distinta."
+      ],
+      "ul": [
+       "Churro: fino, estriado y crujiente, a menudo en forma de lazo. Sin levadura.",
+       "Porra: más gruesa, larga y esponjosa. La masa lleva más agua y algo de bicarbonato, y reposa antes de freírse.",
+       "En las churrerías de Madrid es normal pedir de las dos."
+      ]
+     },
+     {
+      "h": "El nombre cambia con la ciudad",
+      "p": [
+       "Si pides churros te entenderán, pero puede llegar otra cosa."
+      ],
+      "ul": [
+       "Tejeringos y calentitos son nombres que se oyen en Andalucía.",
+       "Donde solo se usa la palabra churro, lo que llega suele ser grueso y esponjoso, como una porra.",
+       "En Andalucía y Murcia se cortan rectos. En buena parte de España van en lazo."
+      ]
+     },
+     {
+      "h": "Cómo freírlos sin peligro",
+      "p": [
+       "Un churro puede reventar en el aceite si el vapor se queda dentro. Lee esto antes de empezar."
+      ],
+      "ul": [
+       "Usa siempre una boquilla de estrella: las estrías dejan salir el vapor. La boquilla redonda es peligrosa.",
+       "Aprieta bien la masa en la churrera para que no quede aire.",
+       "Mantén el aceite entre 180 y 190 °C, con el cazo lleno hasta la mitad como mucho.",
+       "Aparta la cara y no dejes entrar a los niños en la cocina. Si empiezan a reventar, apaga el fuego y aléjate.",
+       "Si el aceite se prende, pon la tapa y apaga el fuego. Nunca eches agua."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Churros",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 15,
+      "intro": "Salen unos 20 churros cortos.",
+      "ingredients": [
+       "250 g de harina de trigo común",
+       "250 ml de agua",
+       "1/2 cucharadita de sal",
+       "1 litro de aceite de girasol para freír",
+       "Azúcar, para servir"
+      ],
+      "steps": [
+       "Tamiza la harina con la sal en un bol grande. Pon a hervir el agua.",
+       "Echa el agua hirviendo de golpe sobre la harina y remueve con fuerza con una cuchara de madera hasta que no quede harina seca. La masa es espesa y pegajosa.",
+       "Déjala 5 minutos y apriétala en una churrera o en una manga resistente con boquilla de estrella de 1 cm.",
+       "Forma tiras de 10 a 12 cm sobre papel de horno. Comprueba que las estrías están marcadas y que no hay grietas ni burbujas.",
+       "Calienta el aceite a 185 °C. Fríe de 4 en 4 o de 5 en 5, de 3 a 4 minutos, dándoles una vuelta, hasta que se doren.",
+       "Escurre sobre papel y cómelos enseguida."
+      ],
+      "tip": "Una manga fina puede romperse al apretar: usa churrera si tienes."
+     },
+     {
+      "name": "Chocolate a la taza",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "Para mojar, no para beber.",
+      "ingredients": [
+       "500 ml de leche entera",
+       "150 g de chocolate negro, 60 a 70 % de cacao, troceado",
+       "1 cucharada de maicena",
+       "1 a 2 cucharadas de azúcar",
+       "1 pizca de sal"
+      ],
+      "steps": [
+       "Disuelve la maicena en 4 cucharadas de la leche fría.",
+       "Calienta el resto de la leche hasta que humee. Apártala y derrite en ella el chocolate.",
+       "Añade la maicena disuelta, el azúcar y la sal. Remueve a fuego suave de 4 a 5 minutos, hasta que cubra la cuchara."
+      ],
+      "tip": "Al enfriarse espesa. Aclara con un poco de leche."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Los churros son veganos?",
+      "a": "La masa sí. El chocolate suele llevar leche, así que pregunta."
+     },
+     {
+      "q": "¿Puedo freírlos al día siguiente?",
+      "a": "Mejor congela las tiras crudas y descongélalas del todo antes de freír. El hielo hace saltar el aceite caliente."
+     }
+    ],
+    "name": "Churros con chocolate",
+    "title": "Churros con chocolate: churro o porra, y la receta",
+    "description": "En qué se diferencian churros y porras, cómo se llaman en cada ciudad, cuándo se comen, y una receta con las normas para freírlos sin peligro."
+   },
+   "de": {
+    "intro": [
+     "Ein Churro besteht aus Mehl, Wasser und Salz, durch eine Sterntülle gepresst und frittiert. Kein Ei, keine Butter, keine Füllung. In Spanien isst man ihn zum Frühstück oder spät in der Nacht, getunkt in Schokolade, die so dick ist wie eine Soße.",
+     "Die süße Art mit Zimt, die in Amerika verkauft wird, ist etwas anderes. In Madrid kommen Churros pur, höchstens mit Zucker extra."
+    ],
+    "facts": [
+     [
+      "Teig",
+      "Mehl, kochendes Wasser, Salz"
+     ],
+     [
+      "Dazu",
+      "Dicke heiße Schokolade oder Milchkaffee"
+     ],
+     [
+      "Wann",
+      "Frühstück, später Nachmittag, nach dem Ausgehen"
+     ],
+     [
+      "Bekannter Ort",
+      "Chocolatería San Ginés, Madrid, seit 1894"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Churro oder Porra",
+      "p": [
+       "Beide kommen aus demselben Topf, aber der Teig ist verschieden."
+      ],
+      "ul": [
+       "Churro: dünn, gerillt und knusprig, oft als Schlaufe. Ohne Triebmittel.",
+       "Porra: dicker, länger und luftig. Der Teig ist feuchter, enthält etwas Natron und ruht vor dem Frittieren.",
+       "In Madrid bestellt man oft von beidem etwas."
+      ]
+     },
+     {
+      "h": "Der Name wechselt mit der Stadt",
+      "p": [
+       "Mit dem Wort Churros versteht man dich, aber es kann etwas anderes kommen."
+      ],
+      "ul": [
+       "Tejeringos und Calentitos hörst du in Andalusien.",
+       "Wo man nur das Wort Churro benutzt, ist das Gebäck oft dick und luftig wie eine Porra.",
+       "In Andalusien und Murcia schneidet man sie gerade. In weiten Teilen Spaniens kommen sie als Schlaufe."
+      ]
+     },
+     {
+      "h": "Sicher frittieren",
+      "p": [
+       "Churros können im heißen Öl platzen, wenn Dampf eingeschlossen ist. Lies das, bevor du anfängst."
+      ],
+      "ul": [
+       "Nimm immer eine Sterntülle. Durch die Rillen entweicht der Dampf. Eine runde Tülle ist gefährlich.",
+       "Drück den Teig fest in den Beutel, damit keine Luft darin bleibt.",
+       "Halte das Öl bei 180 bis 190 °C und füll den Topf höchstens zur Hälfte.",
+       "Geh mit dem Gesicht weg und halte Kinder aus der Küche. Wenn sie platzen, Herd ausschalten und zurücktreten.",
+       "Brennt das Öl, leg den Deckel auf und schalte den Herd aus. Nie Wasser nehmen."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Churros",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 15,
+      "intro": "Ergibt etwa 20 kurze Churros.",
+      "ingredients": [
+       "250 g Weizenmehl Type 405 oder 550",
+       "250 ml Wasser",
+       "1/2 TL Salz",
+       "1 Liter Sonnenblumenöl zum Frittieren",
+       "Zucker zum Servieren"
+      ],
+      "steps": [
+       "Das Mehl mit dem Salz in eine große Schüssel sieben. Das Wasser aufkochen.",
+       "Das kochende Wasser auf einmal über das Mehl gießen und mit einem Holzlöffel kräftig rühren, bis kein trockenes Mehl mehr da ist. Der Teig ist fest und klebrig.",
+       "5 Minuten stehen lassen, dann fest in eine Churrera oder einen stabilen Spritzbeutel mit Sterntülle von etwa 1 cm drücken.",
+       "Streifen von 10 bis 12 cm auf Backpapier spritzen. Die Rillen müssen deutlich sein, ohne Risse und Blasen.",
+       "Das Öl auf 185 °C erhitzen. Je 4 oder 5 Stück 3 bis 4 Minuten frittieren, einmal wenden, bis sie goldbraun sind.",
+       "Auf Papier abtropfen lassen und sofort essen."
+      ],
+      "tip": "Ein dünner Beutel kann beim Drücken reißen: Nimm eine Presse, wenn du eine hast."
+     },
+     {
+      "name": "Dicke heiße Schokolade",
+      "serves": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "intro": "Zum Tunken, nicht zum Trinken.",
+      "ingredients": [
+       "500 ml Vollmilch",
+       "150 g Zartbitterschokolade, 60 bis 70 % Kakao, gehackt",
+       "1 EL Speisestärke",
+       "1 bis 2 EL Zucker",
+       "1 Prise Salz"
+      ],
+      "steps": [
+       "Die Stärke in 4 EL kalter Milch anrühren.",
+       "Die übrige Milch erhitzen, bis sie dampft. Vom Herd nehmen und die Schokolade darin schmelzen.",
+       "Angerührte Stärke, Zucker und Salz zugeben. Bei kleiner Hitze 4 bis 5 Minuten rühren, bis die Schokolade den Löffel überzieht."
+      ],
+      "tip": "Beim Abkühlen wird sie dicker. Etwas Milch macht sie wieder flüssiger."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Sind Churros vegan?",
+      "a": "Der Teig ja. Die Schokolade enthält meist Milch, also frag nach."
+     },
+     {
+      "q": "Kann ich sie am nächsten Tag frittieren?",
+      "a": "Besser die rohen Streifen einfrieren und vor dem Frittieren ganz auftauen lassen. Eis lässt heißes Öl spritzen."
+     }
+    ],
+    "name": "Churros mit Schokolade",
+    "title": "Churros mit Schokolade: Churro oder Porra, mit Rezept",
+    "description": "Was Churros von Porras trennt, wie sie von Stadt zu Stadt heißen, wann Spanier sie essen, und ein Rezept mit Regeln für sicheres Frittieren."
+   }
+  }
  }
 }

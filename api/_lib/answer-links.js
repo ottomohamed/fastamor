@@ -3,8 +3,16 @@
 // and every address is built here from patterns that were opened and checked.
 import { tiqetsPage, goCityPage, bagsPage, scooterPage } from './partner-pages.js';
 import { rightsCase } from './passenger-rights.js';
-// Titles of our pages on Moroccan dishes (api/_data/food.json).
+// Titles of our pages on dishes (api/_data/food.json).
 const DISHES = {
+  "paella-valenciana": {"en": "Paella valenciana: what goes in it, and the recipe", "ar": "باييا فالنسيا: مكوناتها الأصلية ووصفتها بالمقادير", "fr": "Paella valencienne : les vrais ingrédients et la recette", "es": "Paella valenciana: qué lleva y receta con cantidades", "de": "Paella valenciana: Zutaten und Rezept mit Mengen"},
+  "tortilla-espanola": {"en": "Spanish tortilla: with or without onion, and the recipe", "ar": "التورتيا الإسبانية: بالبصل أم بدونه؟ مع الوصفة", "fr": "Tortilla espagnole : avec ou sans oignon, et la recette", "es": "Tortilla de patatas: con o sin cebolla, y receta", "de": "Spanische Tortilla: mit oder ohne Zwiebel, mit Rezept"},
+  "gazpacho-salmorejo": {"en": "Gazpacho and salmorejo: the difference, and 2 recipes", "ar": "الغاسباتشو والسالموريخو: الفرق بينهما ووصفتان", "fr": "Gazpacho et salmorejo : la différence et 2 recettes", "es": "Gazpacho y salmorejo: en qué se diferencian y 2 recetas", "de": "Gazpacho und Salmorejo: der Unterschied und 2 Rezepte"},
+  "spanish-tapas": {"en": "Spanish tapas: where they are free, and 2 recipes", "ar": "التاباس الإسبانية: أين تقدم مجانا؟ مع وصفتين", "fr": "Tapas espagnoles : où sont-elles gratuites ? Et 2 recettes", "es": "Tapas en España: dónde son gratis y 2 recetas", "de": "Tapas in Spanien: wo sie gratis sind, und 2 Rezepte"},
+  "cocido-madrileno": {"en": "Cocido madrileño: the chickpea stew served in 3 rounds", "ar": "كوسيدو مدريد: طبق الحمص الذي يقدم على 3 مراحل", "fr": "Cocido madrilène : le pot-au-feu de pois chiches", "es": "Cocido madrileño: los tres vuelcos, paso a paso", "de": "Cocido madrileño: Madrids Kichererbseneintopf"},
+  "pulpo-a-la-gallega": {"en": "Pulpo a la gallega: Galician octopus, and how to cook it", "ar": "الأخطبوط الغاليسي: كيف يطهى ليصير طريا", "fr": "Poulpe à la galicienne : cuisson tendre et recette", "es": "Pulpo a la gallega: cómo cocerlo para que quede tierno", "de": "Pulpo a la gallega: so wird Oktopus zart"},
+  "fabada-asturiana": {"en": "Fabada asturiana: the bean stew of Asturias, with recipe", "ar": "الفابادا: طبق الفاصوليا الأشهر في أستورياس ووصفته", "fr": "Fabada asturienne : haricots, compango et recette", "es": "Fabada asturiana: fabes, compango y receta", "de": "Fabada asturiana: Bohneneintopf aus Asturien, Rezept"},
+  "churros-con-chocolate": {"en": "Churros with chocolate: churros or porras, and a recipe", "ar": "التشوروس بالشوكولاتة: الفرق عن البوراس ووصفة آمنة", "fr": "Churros au chocolat : churros ou porras, et la recette", "es": "Churros con chocolate: churro o porra, y la receta", "de": "Churros mit Schokolade: Churro oder Porra, mit Rezept"},
   "moroccan-harira": {
     "en": "Harira: the Moroccan soup, city by city, and 2 recipes",
     "ar": "الحريرة المغربية: اختلافها بين المدن ووصفتان",
