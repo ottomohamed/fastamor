@@ -55,6 +55,10 @@ const nav = (p, lang, all, country) => `<nav><a href="${urlFor('/', lang)}">Fast
 const CSS = `<style>.fd img{display:block;width:100%;height:auto;border-radius:16px}.fd figure{margin:0 0 18px}.fd figcaption{font-size:12px;color:#6b7280;margin-top:6px}
 .fd .rc{background:#fff;border:1px solid #E1E4F0;border-radius:16px;padding:18px;margin:0 0 18px}.fd .rc h3{margin:0 0 6px;font-size:19px}.fd .rc h4{margin:14px 0 6px;font-size:15px}.fd .rc ol{padding-inline-start:22px;margin:0}.fd .rc li{margin:0 0 6px}
 .fd blockquote{margin:0 0 14px;padding:12px 16px;background:#fff;border-radius:12px;border:1px solid #E1E4F0}.fd blockquote p{margin:0 0 6px}.fd .jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+/* Eight dishes per cuisine: four columns, then two, then one. */
+.rp.fh{max-width:1240px}.fh .cards{display:grid;gap:20px;margin:22px 0 0}.fh .card{display:flex;flex-direction:column;background:#fff;border:1px solid #E1E4F0;border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;transition:border-color .18s}
+.fh .card:hover{border-color:#3550C8}.fh .card img{border-radius:0;aspect-ratio:16/10;object-fit:cover}.fh .card figure{margin:0}.fh .card h2,.fh .card h3{font-size:17px;line-height:1.45;margin:14px 16px 6px;font-weight:800}.fh .card p{font-size:14.5px;margin:0 16px 16px;color:#4A5578}
+@media(min-width:600px){.fh .cards{grid-template-columns:1fr 1fr}}@media(min-width:1040px){.fh .cards{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:760px){.fd .two{display:grid;grid-template-columns:1fr 1.5fr;gap:24px}}</style>`;
 const articleLink = (c, lang) => CUISINES[c].article ? `<a href="${urlFor(`/article/${CUISINES[c].article}`, lang)}">${CUISINES[c][lang].cuisine}</a>` : '';
 const slugId = i => `recipe-${i + 1}`;
@@ -103,11 +107,12 @@ export async function foodHub(lang, country = null) {
   const all = await getFood(), t = T[lang], list = cuisinePages(all);
   const one = country || (list.length ? null : countries(all)[0]);
   const h = one ? CUISINES[one][lang] : WORLD[lang], p = country ? `/food/${country}` : '/food', url = SITE + urlFor(p, lang);
-  const card = ([s, d], tag) => `<a href="${urlFor(`/food/${s}`, lang)}" style="display:block;max-width:560px;color:inherit;text-decoration:none"><figure><img src="/food/${s}.jpg" alt="${esc(d.photo.alt[lang])}" width="1200" height="674" loading="lazy"></figure><${tag} style="margin-top:0">${esc(d.content[lang].title)}</${tag}><p>${esc(d.content[lang].description)}</p></a>`;
+  const card = ([s, d], tag, i) => `<a class="card" href="${urlFor(`/food/${s}`, lang)}"><figure><img src="/food/${s}.jpg" alt="${esc(d.photo.alt[lang])}" width="1200" height="674"${i < 4 ? '' : ' loading="lazy"'}></figure><${tag}>${esc(d.content[lang].title)}</${tag}><p>${esc(d.content[lang].description)}</p></a>`;
+  const cards = (c, tag) => `<div class="cards">${of(c).map((x, i) => card(x, tag, i)).join('')}</div>`;
   const of = c => Object.entries(all).filter(([, d]) => d.country === c);
   const more = (one ? [articleLink(one, lang), ...list.filter(c => c !== one).map(c => `<a href="${urlFor(`/food/${c}`, lang)}">${CUISINES[c][lang].hub}</a>`)] : list.map(c => articleLink(c, lang))).join('');
-  const body = `${CSS}<div class="rp fd">${nav(p, lang, all, one)}<h1>${h.hubTitle}</h1><p>${h.hubDesc}</p>` +
-    (one ? of(one).map(x => card(x, 'h2')).join('') : list.map(c => `<h2><a href="${urlFor(`/food/${c}`, lang)}">${CUISINES[c][lang].hub}</a></h2>${of(c).map(x => card(x, 'h3')).join('')}`).join('')) +
+  const body = `${CSS}<div class="rp fd fh">${nav(p, lang, all, one)}<h1>${h.hubTitle}</h1><p>${h.hubDesc}</p>` +
+    (one ? cards(one, 'h2') : list.map(c => `<h2><a href="${urlFor(`/food/${c}`, lang)}">${CUISINES[c][lang].hub}</a></h2>${cards(c, 'h3')}`).join('')) +
     (more ? `<h2>${t.more}</h2><div class="grid">${more}</div>` : '') + `</div>`;
   const ready = country ? of(country).length >= 3 : hubReady(all);
   return { lang, title: `${h.hubTitle} | Fastamor`, description: h.hubDesc, url, alternates: alternates(p), body, robots: ready ? '' : 'noindex, follow' };
