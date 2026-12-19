@@ -28,7 +28,7 @@ const DISHES = {
   },
   "moroccan-rfissa": {
     "en": "Rfissa: Moroccan chicken with lentils, and 2 recipes",
-    "ar": "الرفيسة المغربية بالدجاج والعدس: ووصفتان",
+    "ar": "الرفيسة المغربية بالدجاج والعدس، مع وصفتين",
     "fr": "Rfissa marocaine au poulet et lentilles : 2 recettes",
     "es": "Rfissa marroquí de pollo y lentejas: 2 recetas",
     "de": "Rfissa: marokkanisches Huhn mit Linsen, 2 Rezepte"
@@ -42,7 +42,7 @@ const DISHES = {
   },
   "moroccan-mint-tea-sweets": {
     "en": "Moroccan mint tea and sweets: how to make them",
-    "ar": "أتاي بالنعناع والحلويات المغربية: ووصفتان",
+    "ar": "أتاي بالنعناع والحلويات المغربية، مع وصفتين",
     "fr": "Thé à la menthe marocain et pâtisseries : 2 recettes",
     "es": "Té marroquí con menta y dulces: cómo se hacen",
     "de": "Marokkanischer Minztee und Gebäck: 2 Rezepte"
