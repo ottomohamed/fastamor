@@ -229,5 +229,11 @@
     "api/render.js": {
       "includeFiles": "api/_data/**"
     }
-  }
+  },
+  "crons": [
+    {
+      "path": "/api/indexnow",
+      "schedule": "30 18 * * *"
+    }
+  ]
 }
