@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import { Plane, Building2, Ship, Car, Smartphone, Ticket, ArrowUp, Maximize2, RotateCcw, Mic, Square, Volume2, VolumeX, KeyRound } from 'lucide-react';
+import { Plane, Building2, Ship, Car, Smartphone, Ticket, ArrowUp, Maximize2, RotateCcw, Mic, Square, Volume2, VolumeX, KeyRound, Headphones, X } from 'lucide-react';
 import { localizedPath, isLang } from '@/lib/i18n-url';
 import { useVoice } from '@/hooks/use-voice';
+import { SPEECH_LANGS } from '@/lib/speech-langs';
 import { useFastamorChat, detectService } from '@/hooks/use-fastamor-chat';
 import { trackClick, aff, sid } from '@/lib/tracking';
 import { money, shortDay } from '@/lib/ui-text';
@@ -99,6 +100,14 @@ const TABS = [
 const ZELLIGE =
   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.2'%3E%3Cpath d='M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z'/%3E%3Crect x='17' y='17' width='30' height='30' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E\")";
 
+const TALK: Record<L, { open: string; hint: string; end: string; lang: string; any: string; think: string; say: string; idle: string; noVoice: string; failed: string }> = {
+  en: { open: 'Voice conversation', hint: 'Speak and hear the answer, in your language', end: 'End', lang: 'I speak', any: 'Any language', think: 'One moment…', say: 'Answering. Tap to interrupt', idle: 'Tap to speak', noVoice: 'This device has no voice for this language, so the answer is in writing.', failed: 'The microphone stopped. Tap to try again.' },
+  ar: { open: 'محادثة صوتية', hint: 'تكلم واسمع الجواب بلغتك', end: 'إنهاء', lang: 'أتكلم', any: 'أي لغة', think: 'لحظة من فضلك…', say: 'أجيبك الآن. اضغط للمقاطعة', idle: 'اضغط وتكلم', noVoice: 'لا يوجد في جهازك صوت لهذه اللغة، لذلك الجواب مكتوب.', failed: 'توقف الميكروفون. اضغط للمحاولة مرة أخرى.' },
+  fr: { open: 'Conversation vocale', hint: 'Parlez et écoutez la réponse, dans votre langue', end: 'Terminer', lang: 'Je parle', any: 'Toutes les langues', think: 'Un instant…', say: 'Je réponds. Touchez pour interrompre', idle: 'Touchez pour parler', noVoice: 'Cet appareil n’a pas de voix pour cette langue : la réponse est écrite.', failed: 'Le micro s’est arrêté. Touchez pour réessayer.' },
+  es: { open: 'Conversación por voz', hint: 'Habla y escucha la respuesta, en tu idioma', end: 'Terminar', lang: 'Hablo', any: 'Cualquier idioma', think: 'Un momento…', say: 'Te respondo. Toca para interrumpir', idle: 'Toca para hablar', noVoice: 'Este dispositivo no tiene voz para este idioma, así que la respuesta va por escrito.', failed: 'El micrófono se ha parado. Toca para volver a intentarlo.' },
+  de: { open: 'Sprachgespräch', hint: 'Sprich und hör die Antwort, in deiner Sprache', end: 'Beenden', lang: 'Ich spreche', any: 'Jede Sprache', think: 'Einen Moment…', say: 'Ich antworte. Tippe zum Unterbrechen', idle: 'Tippen und sprechen', noVoice: 'Dieses Gerät hat keine Stimme für diese Sprache. Die Antwort steht oben.', failed: 'Das Mikrofon hat gestoppt. Tippe, um es noch einmal zu versuchen.' },
+};
+
 export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (svc?: string) => void }) {
   const l = (['en', 'ar', 'fr', 'es', 'de'].includes(lang) ? lang : 'en') as L;
   const c = COPY[l];
@@ -106,20 +115,36 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
   const [service, setService] = useState<string>('flight');
   const [input, setInput] = useState('');
   const [pending, setPending] = useState<string | null>(null);
-  const { messages, isTyping, showSearchAnim, dynamicLinks, flightResults, tripDest, sendMessage, clearChat } = useFastamorChat(service, l);
+  const { messages, isTyping, showSearchAnim, dynamicLinks, flightResults, tripDest, answer, sendMessage, clearChat } = useFastamorChat(service, l);
   const scrollRef = useRef<HTMLDivElement>(null);
   const stubRef = useRef<HTMLElement>(null);
   const [voiceReplies, setVoiceReplies] = useState(false);
-  const voice = useVoice(l, text => { setVoiceReplies(true); submit(text); });
-  const spokenUpTo = useRef(0);
-
-  // Read new assistant replies aloud when voice replies are on.
+  const t = TALK[l];
+  // Voice conversation: listen, answer aloud, listen again, until the visitor ends it.
+  const [talk, setTalk] = useState(false);
+  const talking = useRef(false);
+  const silences = useRef(0);
+  const voice = useVoice(l,
+    text => { silences.current = 0; if (!talking.current) setVoiceReplies(true); submit(text); },
+    () => { if (talking.current && ++silences.current < 2) setTimeout(() => talking.current && now.current.start(), 250); });
+  const now = useRef(voice);
+  now.current = voice;
+  const setTalking = (on: boolean) => {
+    talking.current = on; silences.current = 0; setTalk(on);
+    if (on) { voice.unlock(); voice.start(); } else voice.cancel();
+  };
+  const orb = () => {
+    silences.current = 0;
+    if (voice.listening) voice.stop();
+    else if (voice.speaking) voice.stopSpeaking(); // listening starts again by itself
+    else if (!isTyping && !voice.working) voice.start();
+  };
   useEffect(() => {
-    if (!voiceReplies || !voice.canSpeak) { spokenUpTo.current = messages.length; return; }
-    const fresh = messages.slice(spokenUpTo.current).filter(m => m.role === 'assistant');
-    spokenUpTo.current = messages.length;
-    if (fresh.length) voice.speak(fresh.map(m => m.content).join('. '));
-  }, [messages, voiceReplies]);
+    if (!answer || !(talking.current || voiceReplies)) return;
+    now.current.speak(answer.text, answer.lang).then(ok => {
+      if (talking.current) setTimeout(() => { if (talking.current) now.current.start(); }, ok ? 350 : 4000);
+    });
+  }, [answer]);
 
   const inputRef = useRef<HTMLTextAreaElement>(null);
 
@@ -225,7 +250,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                   </button>
                 )}
                 {started && (
-                  <button onClick={() => clearChat()} className="icon-btn" aria-label={c.reset} title={c.reset}>
+                  <button onClick={() => { voice.cancel(); if (talk) setTalking(false); clearChat(); }} className="icon-btn" aria-label={c.reset} title={c.reset}>
                     <RotateCcw size={16} />
                   </button>
                 )}
@@ -265,6 +290,28 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               )}
             </div>
 
+            {talk ? (
+              <div className="flex items-center gap-4 px-5 pb-4 pt-2">
+                <button type="button" onClick={orb} aria-label={voice.listening ? c.micStop : voice.speaking ? t.say : t.idle}
+                  className={`shrink-0 grid place-items-center w-[72px] h-[72px] rounded-full text-white transition-colors ${voice.listening ? 'bg-[#3550C8] fa-listening' : voice.speaking ? 'bg-[#14204A] fa-listening' : 'bg-[#3550C8]'}`}>
+                  {voice.speaking ? <Headphones size={30} aria-hidden /> : voice.listening ? <Square size={22} fill="currentColor" aria-hidden /> : <Mic size={30} aria-hidden />}
+                </button>
+                <div className="flex-1 min-w-0">
+                  <p role="status" className="font-extrabold text-[17px] leading-snug line-clamp-2" dir="auto">
+                    {voice.listening ? voice.interim || c.listening : voice.speaking ? t.say : isTyping || voice.working ? t.think : t.idle}
+                  </p>
+                  {voice.anyLanguage ? <p className="text-sm text-[#14204A]/70 mt-1">{t.any}</p> : (
+                    <label className="mt-1.5 flex items-center gap-2 text-sm text-[#14204A]/70"><span className="sr-only sm:not-sr-only">{t.lang}</span>
+                      <select value={voice.speechLang} onChange={e => { voice.setSpeechLang(e.target.value); voice.cancel(); }}
+                        className="min-w-0 w-full max-w-[210px] h-10 rounded-xl border border-[#D9DDEA] bg-white px-2 text-[16px] font-bold text-[#14204A]">
+                        {SPEECH_LANGS.map(([code, name]) => <option key={code} value={code}>{name}</option>)}
+                      </select>
+                    </label>
+                  )}
+                </div>
+                <button type="button" onClick={() => setTalking(false)} className="btn btn-quiet shrink-0 !px-3.5"><X size={17} aria-hidden /> <span className="sr-only sm:not-sr-only">{t.end}</span></button>
+              </div>
+            ) : (<>
             <form onSubmit={e => { e.preventDefault(); submit(input); }} className="flex items-end gap-2 px-4 pb-4 pt-1">
               <label className="sr-only" htmlFor="fa-q">{c.placeholder}</label>
               <textarea id="fa-q" ref={inputRef} rows={1} value={voice.listening ? voice.interim : input} readOnly={voice.listening}
@@ -273,7 +320,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                 placeholder={voice.listening ? c.listening : c.placeholder}
                 className="flex-1 min-w-0 resize-none rounded-2xl placeholder-shown:whitespace-nowrap placeholder-shown:overflow-hidden placeholder-shown:text-ellipsis bg-[#F1F2F8] px-4 py-3.5 text-[16px] font-semibold placeholder:text-[#14204A]/60 focus:outline-none" />
               {voice.canListen && (
-                <button type="button" onClick={() => (voice.listening ? voice.stop() : voice.start())} disabled={isTyping}
+                <button type="button" onClick={() => { if (voice.listening) voice.stop(); else { voice.unlock(); voice.start(); } }} disabled={isTyping || voice.working}
                   aria-pressed={voice.listening} aria-label={voice.listening ? c.micStop : c.mic} title={voice.listening ? c.micStop : c.mic}
                   className={`fa-mic shrink-0 grid place-items-center w-[52px] h-[52px] rounded-[14px] transition-colors disabled:opacity-50 ${voice.listening ? 'bg-[#3550C8] text-white fa-listening' : 'bg-[#EAEEFD] text-[#3550C8] hover:bg-[#DCE3FB]'}`}>
                   {voice.listening ? <Square size={18} fill="currentColor" aria-hidden /> : <Mic size={21} aria-hidden />}
@@ -284,9 +331,17 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
                 <ArrowUp size={20} strokeWidth={2.4} aria-hidden /> <span className="hidden sm:inline">{c.send}</span><span className="sr-only sm:hidden">{c.send}</span>
               </button>
             </form>
-            {voice.error && (
+            {voice.canListen && (
+              <button type="button" onClick={() => setTalking(true)} disabled={isTyping}
+                className="mx-4 mb-4 flex items-center gap-3 rounded-2xl border border-[#D9DDEA] px-4 py-2.5 text-start hover:border-[#3550C8] transition-colors disabled:opacity-50">
+                <Headphones size={22} className="shrink-0 text-[#3550C8]" aria-hidden />
+                <span className="min-w-0"><span className="block font-extrabold text-[15px]">{t.open}</span><span className="block text-sm text-[#14204A]/70">{t.hint}</span></span>
+              </button>
+            )}
+            </>)}
+            {voice.error && !(talk && voice.error === 'nospeech' && voice.listening) && (
               <p role="status" className="px-5 pb-3 -mt-1 text-sm font-semibold text-[#B4441B]">
-                {voice.error === 'denied' ? c.micDenied : c.noSpeech}
+                {voice.error === 'denied' ? c.micDenied : voice.error === 'novoice' ? t.noVoice : voice.error === 'failed' ? t.failed : c.noSpeech}
               </p>
             )}
           </div>

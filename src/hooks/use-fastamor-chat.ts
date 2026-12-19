@@ -8,6 +8,8 @@ import { cityCode, knownCity } from '@/lib/cities';
 import { groundSearch, tripFromTag, landNotice, replyLang, askCities, complete } from '@/lib/ground';
 
 export type Message = { role: 'user' | 'assistant'; content: string; };
+/** The finished reply to the last question, with its language, for reading it aloud. */
+export type Answer = { id: number; text: string; lang: string };
 export type AffiliateLink = { name: string; desc: string; url: string; icon: string; };
 /** name: as the user wrote it (for display); city: English city name (for partner searches). */
 export type TripDest = { name: string; city: string; checkin?: string };
@@ -39,6 +41,8 @@ export function useFastamorChat(service: string, lang: string) {
   // Destination of the current trip, used by the trip kit (hotel, eSIM, transfer, tours).
   const [tripDest, setTripDest] = useState<TripDest | null>(null);
   const messagesRef = useRef<Message[]>([]);
+  const [answer, setAnswer] = useState<Answer | null>(null);
+  const toldRef = useRef('');
 
   const searchFlights = async (origin: string, destination: string, date: string) => {
     try {
@@ -54,8 +58,16 @@ export function useFastamorChat(service: string, lang: string) {
     }
   };
 
-  const sendMessage = useCallback(async (content: string) => {
-    if (!content.trim() || isTyping) return;
+  const ask = useCallback(async (content: string) => {
+    toldRef.current = '';
+    // Ready-made sentences exist in five languages; the assistant translates them into any other.
+    const tell = async (text: string) => {
+      if (!text || !toldRef.current || toldRef.current in CHAT) return text;
+      try {
+        const r = await fetch('/api/claude', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ translate: { text, to: toldRef.current } }) });
+        return (r.ok && (await r.json()).text) || text;
+      } catch { return text; }
+    };
 
     const newMsg: Message = { role: "user", content };
     const updatedHistory = [...messagesRef.current, newMsg];
@@ -77,6 +89,9 @@ export function useFastamorChat(service: string, lang: string) {
 
       if (!response.ok) throw new Error(`assistant ${response.status}`);
       const data = await response.json();
+      const told: string = typeof data.lang === 'string' ? data.lang : '';
+      toldRef.current = told;
+      const langOf = (tag: unknown) => (told in CHAT ? told : told ? (lang in CHAT ? lang : 'en') : replyLang(content, tag, lang));
       const fullText: string = data.content?.[0]?.text || "";
       const searchMatch = fullText.match(/<search>([\s\S]*?)<\/search>/);
       const linksMatch = fullText.match(/<links>([\s\S]*?)<\/links>/);
@@ -94,7 +109,7 @@ export function useFastamorChat(service: string, lang: string) {
         try {
           const searchData = JSON.parse(searchMatch[1].trim());
           // The answer follows the language of the question, on any page.
-          const said = replyLang(content, searchData.lang, lang);
+          const said = langOf(searchData.lang);
           const noLand = searchData.type === "bus" || searchData.type === "train" ? "" : landNotice(content, searchData.no_land, said);
 
           if (searchData.type === "ferry" && searchData.from && searchData.to) {
@@ -106,7 +121,7 @@ export function useFastamorChat(service: string, lang: string) {
             if (f.dest) setTripDest(f.dest);
             setHasResults(true);
             trackSearch();
-            messagesRef.current = [...updatedHistory, { role: "assistant", content: noLand + f.message }];
+            messagesRef.current = [...updatedHistory, { role: "assistant", content: await tell(noLand + f.message) }];
             setMessages([...messagesRef.current]);
             return;
           }
@@ -119,7 +134,7 @@ export function useFastamorChat(service: string, lang: string) {
             setDynamicLinks(g.links);
             setHasResults(true);
             trackSearch();
-            messagesRef.current = [...updatedHistory, { role: "assistant", content: g.message }];
+            messagesRef.current = [...updatedHistory, { role: "assistant", content: await tell(g.message) }];
             setMessages([...messagesRef.current]);
             return;
           }
@@ -164,7 +179,7 @@ export function useFastamorChat(service: string, lang: string) {
                 const base = day && exact.length ? exact : flights;
                 const from = money(Math.round(Math.min(...base.map((f: FlightResult) => f.price))), flights[0].currency, said);
                 const confirmMsg = noLand + (!day ? talk.found(from) : exact.length ? talk.onDay(day, from) + (exact.length < flights.length ? ` ${talk.direct}` : "") : talk.near(day, from));
-                messagesRef.current = [...updatedHistory, { role: "assistant", content: confirmMsg }];
+                messagesRef.current = [...updatedHistory, { role: "assistant", content: await tell(confirmMsg) }];
                 setMessages([...messagesRef.current]);
               } else {
                 const searchUrl = fallbackUrl || `https://www.aviasales.com/search/${searchData.origin}${searchData.destination}1?marker=709105`;
@@ -172,7 +187,7 @@ export function useFastamorChat(service: string, lang: string) {
                 setDynamicLinks([{ name: "Aviasales", desc: `${searchData.origin} → ${searchData.destination}`, url: searchUrl, icon: "flight" }]);
                 setHasResults(true);
                 const noMsg = said === "ar" ? "اطّلع على الأسعار الحالية لهذه الرحلة مباشرة على Aviasales." : said === "fr" ? "Voyez les prix actuels de ce trajet directement sur Aviasales." : said === "es" ? "Consulta los precios actuales de este trayecto directamente en Aviasales." : said === "de" ? "Aktuelle Preise für diese Strecke siehst du direkt bei Aviasales." : "See live prices for this route on Aviasales.";
-                messagesRef.current = [...updatedHistory, { role: "assistant", content: noLand + noMsg }];
+                messagesRef.current = [...updatedHistory, { role: "assistant", content: await tell(noLand + noMsg) }];
                 setMessages([...messagesRef.current]);
               }
               return;
@@ -181,7 +196,7 @@ export function useFastamorChat(service: string, lang: string) {
         } catch (e) { console.error("Parse error:", e); }
         // A tag we could not use and no sentence with it: never leave the question unanswered.
         if (!cleanText) {
-          messagesRef.current = [...updatedHistory, { role: "assistant", content: askCities(replyLang(content, "", lang)) }];
+          messagesRef.current = [...updatedHistory, { role: "assistant", content: await tell(askCities(langOf(""))) }];
           setMessages([...messagesRef.current]);
         }
       }
@@ -191,7 +206,7 @@ export function useFastamorChat(service: string, lang: string) {
       if (shown.length) {
         // Buttons alone are no answer: always say what they open.
         if (!cleanText && !searchMatch) {
-          messagesRef.current = [...updatedHistory, { role: "assistant", content: linkIntro(shown[0].icon, replyLang(content, "", lang)) }];
+          messagesRef.current = [...updatedHistory, { role: "assistant", content: await tell(linkIntro(shown[0].icon, langOf(""))) }];
           setMessages([...messagesRef.current]);
         }
         setFlightResults([]);
@@ -209,7 +224,16 @@ export function useFastamorChat(service: string, lang: string) {
       messagesRef.current = [...messagesRef.current, { role: "assistant", content: errMsg }];
       setMessages([...messagesRef.current]);
     }
-  }, [isTyping, service, lang]);
+  }, [service, lang]);
+
+  const busy = useRef(false);
+  const sendMessage = useCallback(async (content: string) => {
+    if (!content.trim() || busy.current) return;
+    busy.current = true;
+    try { await ask(content); } finally { busy.current = false; }
+    const last = messagesRef.current[messagesRef.current.length - 1];
+    if (last?.role === 'assistant') setAnswer(a => ({ id: (a?.id || 0) + 1, text: last.content, lang: toldRef.current || replyLang(last.content, '', lang) }));
+  }, [ask, lang]);
 
   const clearChat = useCallback((greeting?: string) => {
     const initial: Message[] = greeting ? [{ role: "assistant", content: greeting }] : [];
@@ -221,7 +245,7 @@ export function useFastamorChat(service: string, lang: string) {
     setTripDest(null);
   }, []);
 
-  return { messages, isTyping, showSearchAnim, hasResults, dynamicLinks, flightResults, tripDest, sendMessage, clearChat };
+  return { messages, isTyping, showSearchAnim, hasResults, dynamicLinks, flightResults, tripDest, answer, sendMessage, clearChat };
 }
 
 export function detectService(text: string): string {

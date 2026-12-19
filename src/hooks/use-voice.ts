@@ -1,23 +1,17 @@
-// Voice input (speech-to-text) and spoken replies (text-to-speech) using the
-// browser's built-in Web Speech API. The engine is isolated here so it can later
-// be swapped for a server-side speech service without touching the UI.
+// Voice for the assistant. Two engines behind one interface:
+// - the browser's own speech (free; must be told the language; voices depend on the device);
+// - /api/voice, when it has credit: recognises any language by itself and has a voice for each.
+// Listening uses the server when it is ready; speaking uses the device's voice when there is
+// one for the language, else the server.
 import { useCallback, useEffect, useRef, useState } from 'react';
-
-const RECOGNITION_LANG: Record<string, string> = { ar: 'ar-MA', fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE' };
-// Voices to try, most preferred first, per language.
-const VOICE_LANGS: Record<string, string[]> = {
-  ar: ['ar-MA', 'ar-SA', 'ar-EG', 'ar'],
-  fr: ['fr-FR', 'fr-CA', 'fr'],
-  en: ['en-GB', 'en-US', 'en'],
-  es: ['es-ES', 'es-MX', 'es-US', 'es'],
-  de: ['de-DE', 'de-AT', 'de'],
-};
+import { startLang, keepLang } from '@/lib/speech-langs';
 
 type SR = {
   lang: string; interimResults: boolean; continuous: boolean; maxAlternatives: number;
   start(): void; stop(): void; abort(): void;
   onresult: ((e: any) => void) | null; onend: (() => void) | null; onerror: ((e: any) => void) | null;
 };
+export type VoiceError = 'denied' | 'nospeech' | 'novoice' | 'failed' | null;
 
 function getRecognitionCtor(): (new () => SR) | null {
   if (typeof window === 'undefined') return null;
@@ -25,138 +19,202 @@ function getRecognitionCtor(): (new () => SR) | null {
   return w.SpeechRecognition || w.webkitSpeechRecognition || null;
 }
 
-/** Language of a reply: Arabic script wins, otherwise the page language. */
-export function detectTextLang(text: string, fallback: string): string {
-  if (/[؀-ۿ]/.test(text)) return 'ar';
-  return fallback;
-}
+// Voices to try first, per language.
+const PREFER: Record<string, string[]> = { ar: ['ar-ma', 'ar-sa', 'ar-eg'], fr: ['fr-fr'], en: ['en-gb', 'en-us'], es: ['es-es'], de: ['de-de'], pt: ['pt-pt', 'pt-br'], zh: ['zh-cn'] };
+const norm = (x: string) => x.toLowerCase().replace('_', '-');
 
 /** Remove things that sound bad when read aloud. */
 function speakable(text: string): string {
-  return text
-    .replace(/https?:\/\/\S+/g, '')
-    .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '')
-    .replace(/[*_#`>|]/g, '')
-    .replace(/→|←/g, ', ')
-    .replace(/\s+/g, ' ')
-    .trim();
+  return text.replace(/https?:\/\/\S+/g, '').replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '').replace(/[*_#`>|]/g, '').replace(/→|←/g, ', ').replace(/\s+/g, ' ').trim();
 }
+/** Short pieces: Chrome stops its online voices after about 15 seconds. */
+const pieces = (t: string) => (t.match(/[^.!?؟。！？\n]+[.!?؟。！？]*\s*/g) || [t]).reduce<string[]>((a, s) => { const l = a.length - 1; if (l >= 0 && (a[l] + s).length < 140) a[l] += s; else a.push(s); return a; }, []);
 
-export function useVoice(lang: string, onFinal: (text: string) => void) {
+let cloudCheck: Promise<boolean> | null = null;
+const askCloud = () => (cloudCheck ||= fetch('/api/voice').then(r => r.json()).then(j => !!j.ready).catch(() => false));
+
+// A silent clip, played on the visitor's tap: iPhones only allow later sound after that.
+const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+
+export function useVoice(page: string, onFinal: (text: string) => void, onSilence?: () => void) {
   const Ctor = getRecognitionCtor();
-  const canListen = !!Ctor;
-  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  const hasSynth = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  const canRecord = typeof window !== 'undefined' && !!(window as any).MediaRecorder && !!navigator.mediaDevices?.getUserMedia;
 
+  const [cloud, setCloud] = useState(false);
   const [listening, setListening] = useState(false);
+  const [working, setWorking] = useState(false);
   const [interim, setInterim] = useState('');
   const [speaking, setSpeaking] = useState(false);
-  const [error, setError] = useState<'denied' | 'nospeech' | null>(null);
-  const recRef = useRef<SR | null>(null);
-  const finalRef = useRef('');
-  const onFinalRef = useRef(onFinal);
-  onFinalRef.current = onFinal;
+  const [error, setError] = useState<VoiceError>(null);
+  const [speechLang, choose] = useState(() => (typeof window === 'undefined' ? 'en-US' : startLang(page)));
+  const recRef = useRef<{ stop(): void; abort(): void } | null>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const endSpeech = useRef<(() => void) | null>(null);
+  const cb = useRef({ onFinal, onSilence });
+  cb.current = { onFinal, onSilence };
+
+  const setSpeechLang = useCallback((code: string) => { choose(code); keepLang(code); }, []);
+
+  useEffect(() => { let on = true; askCloud().then(v => on && setCloud(v)); return () => { on = false; }; }, []);
 
   // Some browsers load voices asynchronously.
-  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const voices = useRef<SpeechSynthesisVoice[]>([]);
   useEffect(() => {
-    if (!canSpeak) return;
-    const load = () => setVoices(window.speechSynthesis.getVoices());
+    if (!hasSynth) return;
+    const load = () => { voices.current = window.speechSynthesis.getVoices(); };
     load();
     window.speechSynthesis.addEventListener?.('voiceschanged', load);
     return () => window.speechSynthesis.removeEventListener?.('voiceschanged', load);
-  }, [canSpeak]);
+  }, [hasSynth]);
 
-  // Only speak when the device has a voice for the language; reading Arabic with
-  // e.g. a Spanish voice produces gibberish. (Many desktop systems lack Arabic voices.)
-  const voiceFor = useCallback(
-    (l: string) => {
-      const prefs = VOICE_LANGS[l] || [l];
-      const norm = (x: string) => x.toLowerCase().replace('_', '-');
-      return (
-        prefs.map(p => voices.find(v => norm(v.lang) === p.toLowerCase())).find(Boolean) ||
-        voices.find(v => norm(v.lang).startsWith(l)) ||
-        null
-      );
-    },
-    [voices]
-  );
-  const hasVoice = canSpeak && !!voiceFor(lang);
+  // Only a voice of the same language: Arabic read by a Spanish voice is gibberish.
+  const voiceFor = (l: string) => {
+    const own = voices.current.filter(v => norm(v.lang).split('-')[0] === l);
+    return (PREFER[l] || []).map(p => own.find(v => norm(v.lang) === p)).find(Boolean) || own[0] || null;
+  };
 
   const stopSpeaking = useCallback(() => {
-    if (canSpeak) window.speechSynthesis.cancel();
-    setSpeaking(false);
-  }, [canSpeak]);
+    if (hasSynth) window.speechSynthesis.cancel();
+    audioRef.current?.pause();
+    endSpeech.current?.();
+  }, [hasSynth]);
 
-  const start = useCallback(() => {
-    if (!Ctor || listening) return;
-    stopSpeaking();
-    setError(null);
-    finalRef.current = '';
-    setInterim('');
+  /** Call inside the visitor's tap, so that answers may make sound later (iPhone). */
+  const unlock = useCallback(() => {
+    if (hasSynth) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; window.speechSynthesis.speak(u); }
+    const a = (audioRef.current ||= new Audio());
+    a.src = SILENCE; a.play().catch(() => {});
+  }, [hasSynth]);
+
+  const heard = (text: string) => { setInterim(''); if (text) cb.current.onFinal(text); else cb.current.onSilence?.(); };
+
+  const startBrowser = () => {
+    if (!Ctor) return;
     const rec = new Ctor();
-    rec.lang = RECOGNITION_LANG[lang] || 'en-US';
+    let final = '', dead = false;
+    rec.lang = speechLang;
     rec.interimResults = true;
     rec.continuous = false;
     rec.maxAlternatives = 1;
     rec.onresult = (e: any) => {
-      let fin = '';
       let tmp = '';
-      for (let i = e.resultIndex; i < e.results.length; i++) {
-        const r = e.results[i];
-        if (r.isFinal) fin += r[0].transcript;
-        else tmp += r[0].transcript;
-      }
-      if (fin) finalRef.current += fin;
-      setInterim((finalRef.current + ' ' + tmp).trim());
+      for (let i = e.resultIndex; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) final += r[0].transcript; else tmp += r[0].transcript; }
+      setInterim(`${final} ${tmp}`.trim());
     };
     rec.onerror = (e: any) => {
-      if (e?.error === 'not-allowed' || e?.error === 'service-not-allowed') setError('denied');
+      if (e?.error === 'not-allowed' || e?.error === 'service-not-allowed') { dead = true; setError('denied'); }
       else if (e?.error === 'no-speech') setError('nospeech');
+      else if (e?.error !== 'aborted') { dead = true; setError('failed'); }
     };
-    rec.onend = () => {
-      setListening(false);
-      const text = finalRef.current.trim();
-      setInterim('');
-      if (text) onFinalRef.current(text);
+    rec.onend = () => { if (recRef.current !== handle) return; recRef.current = null; setListening(false); if (!dead || final) heard(final.trim()); };
+    const handle = { stop: () => rec.stop(), abort: () => { recRef.current = null; setListening(false); setInterim(''); rec.abort(); } };
+    recRef.current = handle;
+    try { rec.start(); setListening(true); } catch { recRef.current = null; setListening(false); setError('failed'); }
+  };
+
+  // Records until the visitor pauses, then lets the server write it down.
+  const startCloud = async () => {
+    let gone = false, stopNow = () => { gone = true; };
+    const handle = { stop: () => stopNow(), abort: () => { gone = true; recRef.current = null; setListening(false); stopNow(); } };
+    recRef.current = handle;
+    setListening(true);
+    let stream: MediaStream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); }
+    catch { if (recRef.current === handle) { recRef.current = null; setListening(false); setError('denied'); } return; }
+    const type = ['audio/webm', 'audio/mp4', 'audio/ogg'].find(t => MediaRecorder.isTypeSupported(t)) || '';
+    const rec = new MediaRecorder(stream, { ...(type ? { mimeType: type } : {}), audioBitsPerSecond: 32000 });
+    const chunks: Blob[] = [];
+    const Ctx = window.AudioContext || (window as any).webkitAudioContext;
+    const ctx = new Ctx(), an = ctx.createAnalyser(), buf = new Uint8Array(1024);
+    an.fftSize = 1024;
+    ctx.createMediaStreamSource(stream).connect(an);
+    const t0 = Date.now();
+    let spoke = 0, last = t0, floor = 0.02;
+    const timer = setInterval(() => {
+      an.getByteTimeDomainData(buf);
+      const level = Math.sqrt(buf.reduce((a, v) => a + ((v - 128) / 128) ** 2, 0) / buf.length), now = Date.now();
+      if (now - t0 < 300) floor = Math.max(0.012, Math.min(0.05, level * 2));
+      else if (level > floor) { spoke += 60; last = now; }
+      if ((spoke > 180 && now - last > 1300) || (spoke <= 180 && now - t0 > 8000) || now - t0 > 45000) stopNow();
+    }, 60);
+    rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+    rec.onstop = async () => {
+      clearInterval(timer); stream.getTracks().forEach(t => t.stop()); ctx.close().catch(() => {});
+      if (gone || recRef.current !== handle) return;
+      recRef.current = null; setListening(false);
+      if (spoke <= 180) { setError('nospeech'); return heard(''); }
+      setWorking(true);
+      try {
+        const blob = new Blob(chunks, { type: (rec.mimeType || type || 'audio/webm').split(';')[0] });
+        const data = await new Promise<string>((ok, no) => { const f = new FileReader(); f.onload = () => ok(String(f.result).split(',')[1] || ''); f.onerror = no; f.readAsDataURL(blob); });
+        const r = await fetch('/api/voice', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ audio: data, mediaType: blob.type }) });
+        if (!r.ok) { if (r.status === 503) setCloud(false); throw new Error(String(r.status)); }
+        const { text } = await r.json();
+        setWorking(false);
+        if (!text) setError('nospeech');
+        heard(text || '');
+      } catch { setWorking(false); setError('failed'); }
     };
-    recRef.current = rec;
-    try {
-      rec.start();
-      setListening(true);
-    } catch {
-      setListening(false);
-    }
-  }, [Ctor, lang, listening, stopSpeaking]);
+    stopNow = () => { if (rec.state !== 'inactive') rec.stop(); };
+    if (gone || recRef.current !== handle) { clearInterval(timer); stream.getTracks().forEach(t => t.stop()); ctx.close().catch(() => {}); return; }
+    rec.start(250);
+  };
 
-  const stop = useCallback(() => {
-    recRef.current?.stop();
-  }, []);
+  const start = useCallback(() => {
+    if (recRef.current) return;
+    stopSpeaking();
+    setError(null); setInterim('');
+    if (cloud && canRecord) startCloud(); else startBrowser();
+  }, [cloud, canRecord, speechLang, stopSpeaking]);
 
-  const speak = useCallback(
-    (text: string, textLang?: string) => {
-      if (!canSpeak) return;
-      const clean = speakable(text);
-      if (!clean) return;
-      const l = textLang || detectTextLang(clean, lang);
-      const voice = voiceFor(l);
-      if (!voice) return;
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(clean);
-      u.lang = voice.lang;
-      u.voice = voice;
-      u.rate = 1;
-      u.onstart = () => setSpeaking(true);
-      u.onend = () => setSpeaking(false);
-      u.onerror = () => setSpeaking(false);
-      window.speechSynthesis.speak(u);
-    },
-    [canSpeak, lang, voiceFor]
-  );
+  const stop = useCallback(() => { recRef.current?.stop(); }, []);
+  const cancel = useCallback(() => { recRef.current?.abort(); stopSpeaking(); setInterim(''); setWorking(false); }, [stopSpeaking]);
 
-  useEffect(() => () => {
-    recRef.current?.abort();
-    if (canSpeak) window.speechSynthesis.cancel();
-  }, [canSpeak]);
+  /** Reads the text aloud. Resolves when it has finished or was stopped; false = no voice. */
+  const speak = useCallback(async (text: string, lang: string): Promise<boolean> => {
+    const clean = speakable(text), l = lang.slice(0, 2).toLowerCase();
+    if (!clean) return true;
+    stopSpeaking();
+    setError(null);
+    const voice = hasSynth ? voiceFor(l) : null;
+    if (!voice && !cloud) { setError('novoice'); return false; }
+    setSpeaking(true);
+    const ok = await new Promise<boolean>(async resolve => {
+      let guard = 0;
+      const done = (v: boolean) => { window.clearTimeout(guard); if (endSpeech.current === stopped) endSpeech.current = null; resolve(v); };
+      const stopped = () => done(true);
+      endSpeech.current = stopped;
+      // Some browsers never report the end of speech.
+      guard = window.setTimeout(() => { if (hasSynth) window.speechSynthesis.cancel(); done(true); }, 8000 + clean.length * 130);
+      if (voice) {
+        const parts = pieces(clean);
+        parts.forEach((p, i) => {
+          const u = new SpeechSynthesisUtterance(p);
+          u.lang = voice.lang; u.voice = voice;
+          if (i === parts.length - 1) u.onend = () => done(true);
+          u.onerror = () => done(true);
+          window.speechSynthesis.speak(u);
+        });
+        return;
+      }
+      try {
+        const r = await fetch('/api/voice', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: clean, lang: l }) });
+        if (!r.ok) throw new Error();
+        const j = await r.json();
+        if (endSpeech.current !== stopped) return; // stopped while loading
+        const a = (audioRef.current ||= new Audio());
+        a.src = `data:${j.mediaType};base64,${j.audio}`;
+        a.onended = () => done(true); a.onerror = () => done(false);
+        await a.play();
+      } catch { done(false); }
+    });
+    setSpeaking(false);
+    if (!ok) setError('novoice');
+    return ok;
+  }, [cloud, hasSynth, stopSpeaking]);
 
-  return { canListen, canSpeak: hasVoice, listening, interim, speaking, error, start, stop, speak, stopSpeaking };
+  useEffect(() => () => { recRef.current?.abort(); if (hasSynth) window.speechSynthesis.cancel(); audioRef.current?.pause(); }, [hasSynth]);
+
+  return { canListen: !!Ctor || (cloud && canRecord), anyLanguage: cloud && canRecord, canSpeak: hasSynth || cloud, listening, working, interim, speaking, error, speechLang, setSpeechLang, unlock, start, stop, cancel, speak, stopSpeaking };
 }

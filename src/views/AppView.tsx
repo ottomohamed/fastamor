@@ -9,7 +9,7 @@ import { TripKit } from '@/components/TripKit';
 import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
 import { useFastamorChat, detectService } from '@/hooks/use-fastamor-chat';
 import type { FlightResult } from '@/hooks/use-fastamor-chat';
-import { useSpeech } from '@/hooks/use-speech';
+import { useVoice } from '@/hooks/use-voice';
 
 interface AppViewProps {
   onClose: () => void;
@@ -125,18 +125,17 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
   const t = I18N[lang as keyof typeof I18N] || I18N.en;
   const isRtl = lang === 'ar';
 
-  const { messages, isTyping, showSearchAnim, hasResults, dynamicLinks, flightResults, tripDest, sendMessage, clearChat } = useFastamorChat(activeSvc || 'flight', lang);
-  const { isListening, supported, listen, speak, cancelSpeech } = useSpeech(lang);
+  const { messages, isTyping, showSearchAnim, hasResults, dynamicLinks, flightResults, tripDest, answer, sendMessage, clearChat } = useFastamorChat(activeSvc || 'flight', lang);
+  const voice = useVoice(lang, text => {
+    if (!activeSvc) handleServiceSelect(detectService(text));
+    sendMessage(text);
+  });
+  const isListening = voice.listening, supported = voice.canListen, cancelSpeech = voice.cancel;
   const { search: autoSearch, clear: autoClear } = useAutocomplete(lang);
 
   useEffect(() => { if (initialService) handleServiceSelect(initialService); }, [initialService]);
   useEffect(() => { chatEndRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [messages, isTyping, flightResults]);
-  useEffect(() => {
-    if (voiceMode && messages.length > 0) {
-      const last = messages[messages.length - 1];
-      if (last.role === 'assistant' && last.content) speak(last.content);
-    }
-  }, [messages, voiceMode]);
+  useEffect(() => { if (voiceMode && answer) voice.speak(answer.text, answer.lang); }, [answer]);
 
   const handleServiceSelect = (svc: string) => {
     setActiveSvc(svc);
@@ -160,10 +159,7 @@ export function AppView({ onClose, initialService, lang, setLang }: AppViewProps
   const handleMic = () => {
     if (!supported) return;
     setVoiceMode(true);
-    listen((text) => {
-      if (!activeSvc) handleServiceSelect(detectService(text));
-      sendMessage(text);
-    });
+    if (voice.listening) voice.stop(); else { voice.unlock(); voice.start(); }
   };
 
   const handleInputChange = (val: string) => {
