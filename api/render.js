@@ -219,10 +219,12 @@ async function articlePage(slug, lang) {
   };
 }
 
-// "More travel guides": followable links to recent articles in the same language,
-// so every article passes crawlers on to others (fixes "Discovered, not indexed").
-async function relatedHtml(lang, exclude, n = 8) {
-  const arts = (await listArticles(lang, 40)).filter(x => x.slug !== exclude).slice(0, n);
+// "More travel guides": followable links to other articles in the same language (fixes "Discovered, not indexed").
+// On an article: the newest ones plus the next ones in the list, going round to the start, so no article is left without links.
+async function relatedHtml(lang, exclude, n = 10) {
+  const all = await listArticles(lang, 500), at = all.findIndex(x => x.slug === exclude);
+  const next = at < 0 ? [] : [...all.slice(at + 1), ...all.slice(0, at)].slice(0, 6);
+  const arts = [...new Set([...next, ...all.filter(x => x.slug !== exclude)])].slice(0, n);
   if (!arts.length) return '';
   return `<aside><h2>${UI[lang].latest}</h2><ul>${arts.map(x => `<li><a href="${urlFor(`/article/${esc(x.slug)}`, lang)}">${esc(x[`title_${lang}`])}</a></li>`).join('')}</ul></aside>`;
 }
