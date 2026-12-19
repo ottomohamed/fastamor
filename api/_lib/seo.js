@@ -50,6 +50,14 @@ const DISHES = [{
     fr: 'Tajine marocain : types, villes et 4 recettes', es: 'Tajín marroquí: tipos, ciudades y 4 recetas',
     de: 'Marokkanische Tajine: Arten, Städte, 4 Rezepte',
   },
+}, {
+  path: '/food/moroccan-couscous',
+  heading: /<h3[^>]*>\s*(?:<[^>]+>)*\s*(?:le |el |der )?(?:couscous|cuscús|الكسكس)\s*</i,
+  label: {
+    en: 'Moroccan couscous: kinds, cities and 4 recipes', ar: 'الكسكس المغربي: أنواعه واختلافه بين المدن و4 وصفات',
+    fr: 'Couscous marocain : types, villes et 4 recettes', es: 'Cuscús marroquí: tipos, ciudades y 4 recetas',
+    de: 'Marokkanischer Couscous: Arten, Städte, 4 Rezepte',
+  },
 }];
 function linkDishes(body, lang) {
   for (const d of DISHES) {
