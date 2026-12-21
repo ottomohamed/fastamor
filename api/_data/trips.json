@@ -13334,5 +13334,427 @@
     }
    ]
   }
+ },
+ "bus-badajoz-merida": {
+  "mode": "bus",
+  "from": {
+   "en": "Badajoz",
+   "ar": "باداخوس",
+   "fr": "Badajoz",
+   "es": "Badajoz",
+   "de": "Badajoz"
+  },
+  "to": {
+   "en": "Merida",
+   "ar": "ماريدا",
+   "fr": "Mérida",
+   "es": "Mérida",
+   "de": "Mérida"
+  },
+  "links": [
+   {
+    "name": "ALSA",
+    "url": "https://www.alsa.es/",
+    "note": {
+     "en": "Official ALSA tickets",
+     "ar": "تذاكر ALSA الرسمية",
+     "fr": "Billets officiels ALSA",
+     "es": "Billetes oficiales de ALSA",
+     "de": "Offizielle ALSA-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "ALSA official ticket search, Badajoz – Mérida trips of 13 January 2027",
+    "url": "https://www.alsa.es/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Badajoz to Merida bus: 11 ALSA buses a day, times and prices",
+    "description": "ALSA runs 11 buses a day from Badajoz to Merida and 9 back, in about 50 min to 1 h 50, from about 4.95 €. All times.",
+    "intro": [
+     "ALSA runs 11 buses a day from Badajoz to Merida and 9 from Merida to Badajoz. Some are direct, others stop in villages on the way, so journey times vary.",
+     "From Badajoz: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25. From Merida: 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14. We read these times on the official ALSA ticket search for for Wednesday 13 January 2027; weekends and holidays usually have fewer buses, so check the day you travel."
+    ],
+    "facts": [
+     [
+      "Company",
+      "ALSA"
+     ],
+     [
+      "Badajoz → Merida",
+      "11 buses a day: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25"
+     ],
+     [
+      "Merida → Badajoz",
+      "9 buses a day: 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14"
+     ],
+     [
+      "Journey time",
+      "About 50 min to 1 h 50"
+     ],
+     [
+      "Fare",
+      "About 4.95 – 6.45 € one way"
+     ],
+     [
+      "Stations",
+      "Badajoz bus station, Calle José Rebollo López; Mérida bus station"
+     ]
+    ],
+    "tips": [
+     "Weekend and holiday timetables have fewer buses.",
+     "Buy on the official site or at the station; drivers may also sell tickets.",
+     "The faster buses are the direct ones."
+    ],
+    "faq": [
+     {
+      "q": "How many buses go from Badajoz to Merida?",
+      "a": "11 a day with ALSA on weekdays: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 50 min to 1 h 50."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 4.95 – 6.45 € one way."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة باداخوس ماريدا: 11 رحلات ALSA في اليوم، المواعيد والأسعار",
+    "description": "تسير ALSA 11 حافلات يوميا من باداخوس إلى ماريدا و9 في الاتجاه المعاكس، في حوالي 50 دقيقة إلى ساعة و50 دقيقة، والثمن من حوالي 4.95 يورو.",
+    "intro": [
+     "تسير شركة ALSA 11 حافلات في اليوم من باداخوس إلى ماريدا، و9 من ماريدا إلى باداخوس. بعضها مباشر وبعضها يتوقف في القرى على الطريق، لذلك تختلف مدة الرحلة.",
+     "من باداخوس: 08:30 ← 09:30، 09:15 ← 10:10، 09:30 ← 11:20، 10:35 ← 11:25، 11:30 ← 12:30، 12:00 ← 13:00، 13:00 ← 14:50، 13:30 ← 14:45، 15:00 ← 15:50، 17:00 ← 18:00، 19:15 ← 20:25. ومن ماريدا: 06:35 ← 07:35، 08:10 ← 09:00، 08:45 ← 10:15، 09:40 ← 10:30، 10:30 ← 11:40، 13:00 ← 14:05، 18:30 ← 19:30، 19:25 ← 20:15، 22:10 ← 23:14. قرأنا هذه المواعيد في موقع حجز ALSA الرسمي ليوم الأربعاء 13 يناير 2027؛ في نهاية الأسبوع والأعياد تكون الحافلات أقل عادة، فتأكد من يوم سفرك."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "ALSA"
+     ],
+     [
+      "باداخوس ← ماريدا",
+      "11 حافلات يوميا: 08:30 ← 09:30، 09:15 ← 10:10، 09:30 ← 11:20، 10:35 ← 11:25، 11:30 ← 12:30، 12:00 ← 13:00، 13:00 ← 14:50، 13:30 ← 14:45، 15:00 ← 15:50، 17:00 ← 18:00، 19:15 ← 20:25"
+     ],
+     [
+      "ماريدا ← باداخوس",
+      "9 حافلات يوميا: 06:35 ← 07:35، 08:10 ← 09:00، 08:45 ← 10:15، 09:40 ← 10:30، 10:30 ← 11:40، 13:00 ← 14:05، 18:30 ← 19:30، 19:25 ← 20:15، 22:10 ← 23:14"
+     ],
+     [
+      "مدة الرحلة",
+      "حوالي 50 دقيقة إلى ساعة و50 دقيقة"
+     ],
+     [
+      "الثمن",
+      "حوالي 4.95 – 6.45 يورو ذهابا"
+     ],
+     [
+      "المحطات",
+      "محطة حافلات باداخوس، شارع خوسيه ريبويو لوبيث؛ محطة حافلات ماريدا"
+     ]
+    ],
+    "tips": [
+     "في نهاية الأسبوع والأعياد عدد الحافلات أقل.",
+     "اشتر التذكرة من الموقع الرسمي أو من المحطة، وقد يبيعها السائق أيضا.",
+     "الحافلات المباشرة هي الأسرع."
+    ],
+    "faq": [
+     {
+      "q": "كم حافلة من باداخوس إلى ماريدا؟",
+      "a": "11 حافلات يوميا مع ALSA في أيام الأسبوع: 08:30 ← 09:30، 09:15 ← 10:10، 09:30 ← 11:20، 10:35 ← 11:25، 11:30 ← 12:30، 12:00 ← 13:00، 13:00 ← 14:50، 13:30 ← 14:45، 15:00 ← 15:50، 17:00 ← 18:00، 19:15 ← 20:25."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 50 دقيقة إلى ساعة و50 دقيقة."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 4.95 – 6.45 يورو ذهابا."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Badajoz Mérida : 11 bus ALSA par jour, horaires et prix",
+    "description": "ALSA assure 11 bus par jour de Badajoz à Mérida et 9 au retour, en 50 min à 1 h 50 environ, dès 4.95 € environ.",
+    "intro": [
+     "ALSA assure 11 bus par jour de Badajoz à Mérida et 9 de Mérida à Badajoz. Certains sont directs, d’autres desservent les villages, d’où des durées variables.",
+     "Depuis Badajoz : 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25. Depuis Mérida : 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14. Horaires relevés sur le site officiel de ALSA pour le mercredi 13 janvier 2027 ; le week-end et les jours fériés il y a souvent moins de bus."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "ALSA"
+     ],
+     [
+      "Badajoz → Mérida",
+      "11 bus par jour : 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25"
+     ],
+     [
+      "Mérida → Badajoz",
+      "9 bus par jour : 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14"
+     ],
+     [
+      "Durée",
+      "Environ 50 min à 1 h 50"
+     ],
+     [
+      "Prix",
+      "Environ 4.95 – 6.45 € l’aller"
+     ],
+     [
+      "Gares",
+      "gare routière de Badajoz, calle José Rebollo López ; gare routière de Mérida"
+     ]
+    ],
+    "tips": [
+     "Moins de bus le week-end et les jours fériés.",
+     "Billets sur le site officiel ou en gare.",
+     "Les bus directs sont les plus rapides."
+    ],
+    "faq": [
+     {
+      "q": "Combien de bus Badajoz Mérida par jour ?",
+      "a": "11 en semaine avec ALSA : 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 50 min à 1 h 50."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 4.95 – 6.45 € l’aller."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Badajoz Mérida: 11 autobuses de ALSA al día, horarios y precios",
+    "description": "ALSA tiene 11 autobuses al día de Badajoz a Mérida y 9 de vuelta, en unos 50 min a 1 h 50, desde unos 4.95 €.",
+    "intro": [
+     "ALSA tiene 11 autobuses al día de Badajoz a Mérida y 9 de Mérida a Badajoz. Algunos son directos y otros paran en pueblos, por eso la duración cambia.",
+     "Desde Badajoz: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25. Desde Mérida: 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14. Horarios tomados de la web oficial de ALSA para el miércoles 13 de enero de 2027; los fines de semana y festivos suele haber menos autobuses."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "ALSA"
+     ],
+     [
+      "Badajoz → Mérida",
+      "11 autobuses al día: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25"
+     ],
+     [
+      "Mérida → Badajoz",
+      "9 autobuses al día: 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14"
+     ],
+     [
+      "Duración",
+      "Unos 50 min a 1 h 50"
+     ],
+     [
+      "Precio",
+      "Unos 4.95 – 6.45 € solo ida"
+     ],
+     [
+      "Estaciones",
+      "estación de autobuses de Badajoz, calle José Rebollo López; estación de autobuses de Mérida"
+     ]
+    ],
+    "tips": [
+     "Menos autobuses en fines de semana y festivos.",
+     "Billetes en la web oficial o en la estación.",
+     "Los directos son los más rápidos."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuántos autobuses hay de Badajoz a Mérida?",
+      "a": "11 al día laborable con ALSA: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unos 50 min a 1 h 50."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 4.95 – 6.45 € solo ida."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Badajoz Mérida: 11 ALSA-Busse am Tag, Zeiten und Preise",
+    "description": "ALSA fährt 11-mal täglich von Badajoz nach Mérida und 9-mal zurück, in etwa 50 Min. bis 1 Std. 50, ab etwa 4.95 €.",
+    "intro": [
+     "ALSA fährt 11-mal täglich von Badajoz nach Mérida und 9-mal von Mérida nach Badajoz. Manche Busse fahren direkt, andere halten in Dörfern, daher schwankt die Fahrzeit.",
+     "Ab Badajoz: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25. Ab Mérida: 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14. Zeiten von der offiziellen ALSA-Buchungsseite für Mittwoch, 13. Januar 2027; am Wochenende und an Feiertagen fahren meist weniger Busse."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "ALSA"
+     ],
+     [
+      "Badajoz → Mérida",
+      "11 Busse täglich: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25"
+     ],
+     [
+      "Mérida → Badajoz",
+      "9 Busse täglich: 06:35 → 07:35, 08:10 → 09:00, 08:45 → 10:15, 09:40 → 10:30, 10:30 → 11:40, 13:00 → 14:05, 18:30 → 19:30, 19:25 → 20:15, 22:10 → 23:14"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 50 Min. bis 1 Std. 50"
+     ],
+     [
+      "Preis",
+      "Etwa 4.95 – 6.45 € einfach"
+     ],
+     [
+      "Busbahnhöfe",
+      "Busbahnhof Badajoz, Calle José Rebollo López; Busbahnhof Mérida"
+     ]
+    ],
+    "tips": [
+     "Am Wochenende und an Feiertagen weniger Busse.",
+     "Tickets auf der offiziellen Seite oder am Busbahnhof.",
+     "Direktbusse sind am schnellsten."
+    ],
+    "faq": [
+     {
+      "q": "Wie viele Busse fahren von Badajoz nach Mérida?",
+      "a": "11 an Werktagen mit ALSA: 08:30 → 09:30, 09:15 → 10:10, 09:30 → 11:20, 10:35 → 11:25, 11:30 → 12:30, 12:00 → 13:00, 13:00 → 14:50, 13:30 → 14:45, 15:00 → 15:50, 17:00 → 18:00, 19:15 → 20:25."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 50 Min. bis 1 Std. 50."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 4.95 – 6.45 € einfach."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "ALSA",
+     "rows": [
+      [
+       "08:30",
+       "09:30",
+       []
+      ],
+      [
+       "09:15",
+       "10:10",
+       []
+      ],
+      [
+       "09:30",
+       "11:20",
+       []
+      ],
+      [
+       "10:35",
+       "11:25",
+       []
+      ],
+      [
+       "11:30",
+       "12:30",
+       []
+      ],
+      [
+       "12:00",
+       "13:00",
+       []
+      ],
+      [
+       "13:00",
+       "14:50",
+       []
+      ],
+      [
+       "13:30",
+       "14:45",
+       []
+      ],
+      [
+       "15:00",
+       "15:50",
+       []
+      ],
+      [
+       "17:00",
+       "18:00",
+       []
+      ],
+      [
+       "19:15",
+       "20:25",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ALSA",
+     "rows": [
+      [
+       "06:35",
+       "07:35",
+       []
+      ],
+      [
+       "08:10",
+       "09:00",
+       []
+      ],
+      [
+       "08:45",
+       "10:15",
+       []
+      ],
+      [
+       "09:40",
+       "10:30",
+       []
+      ],
+      [
+       "10:30",
+       "11:40",
+       []
+      ],
+      [
+       "13:00",
+       "14:05",
+       []
+      ],
+      [
+       "18:30",
+       "19:30",
+       []
+      ],
+      [
+       "19:25",
+       "20:15",
+       []
+      ],
+      [
+       "22:10",
+       "23:14",
+       []
+      ]
+     ]
+    }
+   ]
+  }
  }
 }

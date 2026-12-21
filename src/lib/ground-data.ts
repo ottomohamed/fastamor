@@ -19,6 +19,8 @@ Tarifa|طريفة
 Bilbao|بلباو||||بيلباو,بلباوو,bilbo
 Cadiz|قادس|Cadix|Cádiz|Cádiz|cádiz
 Huelva|ولبة||||هويلفا
+Badajoz|باداخوس||||بطليوس
+Merida|ماريدا|Mérida|Mérida|Mérida|ميريدا,mérida
 Vigo|فيغو
 #PT
 Lisbon|لشبونة|Lisbonne|Lisboa|Lissabon
