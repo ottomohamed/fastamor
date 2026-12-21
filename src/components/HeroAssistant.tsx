@@ -125,13 +125,13 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
   const talking = useRef(false);
   const silences = useRef(0);
   const voice = useVoice(l,
-    text => { silences.current = 0; if (!talking.current) setVoiceReplies(true); submit(text); },
+    text => { silences.current = 0; if (!talking.current) setVoiceReplies(true); now.current.warmVoice(l); submit(text); },
     () => { if (talking.current && ++silences.current < 2) setTimeout(() => talking.current && now.current.start(), 250); });
   const now = useRef(voice);
   now.current = voice;
   const setTalking = (on: boolean) => {
     talking.current = on; silences.current = 0; setTalk(on);
-    if (on) { voice.unlock(); voice.start(); } else voice.cancel();
+    if (on) { voice.unlock(); voice.warmVoice(l); voice.start(); } else voice.cancel();
   };
   const orb = () => {
     silences.current = 0;
@@ -243,7 +243,7 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
               </div>
               <div className="flex items-center gap-1 shrink-0">
                 {voice.canSpeak && (
-                  <button onClick={() => { if (voiceReplies) voice.stopSpeaking(); setVoiceReplies(v => !v); }}
+                  <button onClick={() => { if (voiceReplies) voice.stopSpeaking(); else { voice.unlock(); voice.warmVoice(l); } setVoiceReplies(v => !v); }}
                     className={`icon-btn ${voiceReplies ? '!text-brand bg-[#EAEEFD]' : ''}`}
                     aria-pressed={voiceReplies} aria-label={voiceReplies ? c.voiceOff : c.voiceOn} title={voiceReplies ? c.voiceOff : c.voiceOn}>
                     {voiceReplies ? <Volume2 size={16} /> : <VolumeX size={16} />}

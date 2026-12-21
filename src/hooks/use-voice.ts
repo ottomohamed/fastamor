@@ -34,6 +34,8 @@ let cloudCheck: Promise<boolean> | null = null;
 const askCloud = () => (cloudCheck ||= fetch('/api/voice').then(r => r.json()).then(j => !!j.ready).catch(() => false));
 
 // A silent clip, played on the visitor's tap: iPhones only allow later sound after that.
+import { piperCan, piperSay, piperWarm } from '@/lib/piper-voice';
+
 const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 
 export function useVoice(page: string, onFinal: (text: string) => void, onSilence?: () => void) {
@@ -178,7 +180,8 @@ export function useVoice(page: string, onFinal: (text: string) => void, onSilenc
     stopSpeaking();
     setError(null);
     const voice = hasSynth ? voiceFor(l) : null;
-    if (!voice && !cloud) { setError('novoice'); return false; }
+    const free = !voice && !cloud && piperCan(l);
+    if (!voice && !cloud && !free) { setError('novoice'); return false; }
     setSpeaking(true);
     const ok = await new Promise<boolean>(async resolve => {
       let guard = 0;
@@ -199,12 +202,21 @@ export function useVoice(page: string, onFinal: (text: string) => void, onSilenc
         return;
       }
       try {
-        const r = await fetch('/api/voice', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: clean, lang: l }) });
-        if (!r.ok) throw new Error();
-        const j = await r.json();
+        let src: string;
+        if (free) {
+          window.clearTimeout(guard); // the first time, the voice is downloaded first
+          const wav = await piperSay(clean, l);
+          guard = window.setTimeout(() => done(true), 15000 + clean.length * 150);
+          src = URL.createObjectURL(wav);
+        } else {
+          const r = await fetch('/api/voice', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: clean, lang: l }) });
+          if (!r.ok) throw new Error();
+          const j = await r.json();
+          src = `data:${j.mediaType};base64,${j.audio}`;
+        }
         if (endSpeech.current !== stopped) return; // stopped while loading
         const a = (audioRef.current ||= new Audio());
-        a.src = `data:${j.mediaType};base64,${j.audio}`;
+        a.src = src;
         a.onended = () => done(true); a.onerror = () => done(false);
         await a.play();
       } catch { done(false); }
@@ -216,5 +228,5 @@ export function useVoice(page: string, onFinal: (text: string) => void, onSilenc
 
   useEffect(() => () => { recRef.current?.abort(); if (hasSynth) window.speechSynthesis.cancel(); audioRef.current?.pause(); }, [hasSynth]);
 
-  return { canListen: !!Ctor || (cloud && canRecord), anyLanguage: cloud && canRecord, canSpeak: hasSynth || cloud, listening, working, interim, speaking, error, speechLang, setSpeechLang, unlock, start, stop, cancel, speak, stopSpeaking };
+  return { canListen: !!Ctor || (cloud && canRecord), anyLanguage: cloud && canRecord, canSpeak: hasSynth || cloud || piperCan('en'), listening, working, interim, speaking, error, speechLang, setSpeechLang, unlock, start, stop, cancel, speak, stopSpeaking, warmVoice: (lang: string) => { const l = lang.slice(0, 2).toLowerCase(); if (!(hasSynth && voiceFor(l)) && !cloud) piperWarm(l); } };
 }
