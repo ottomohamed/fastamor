@@ -16,7 +16,7 @@ Cordoba|قرطبة|Cordoue|Córdoba|Córdoba
 Toledo|طليطلة|Tolède
 Algeciras|الجزيرة الخضراء|Algésiras|||الخزيرات,algesiras
 Tarifa|طريفة
-Bilbao|بلباو
+Bilbao|بلباو||||بيلباو,بلباوو,bilbo
 Vigo|فيغو
 #PT
 Lisbon|لشبونة|Lisbonne|Lisboa|Lissabon

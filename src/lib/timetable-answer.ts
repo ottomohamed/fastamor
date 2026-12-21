@@ -26,7 +26,7 @@ const SAY: Record<L, {
 };
 const SHOP: Record<string, string> = {
   CTM: 'https://www.ctm.ma/', Supratours: 'https://www.supratours.ma/', ONCF: 'https://www.oncf-voyages.ma/',
-  Avanza: 'https://www.avanzabus.com/', ALSA: 'https://www.alsa.com/', Comes: 'https://www.tgcomes.es/', Socibus: 'https://www.socibus.es/',
+  Avanza: 'https://www.avanzabus.com/', ALSA: 'https://www.alsa.com/', Comes: 'https://www.tgcomes.es/', Socibus: 'https://socibusventas.es/es/es',
 };
 
 /** Clock time where the route is, as "HH:MM", today's date there and the weekday (0 = Sunday). */
@@ -65,7 +65,14 @@ export function timetableAnswer(aEn: string, bEn: string, from: string, to: stri
   // Arabic without brackets: Latin names inside brackets jump around in right-to-left text.
   const shown = next.slice(0, 3).map(x => (l === 'ar' ? `${x.d} مع ${x.op}، ${say.arr} ${at(x.a)}` : `${x.d} (${x.op}, ${say.arr} ${at(x.a)})`));
   const sep = l === 'ar' ? '؛ ' : ', ';
-  const message = [say.head(from, to, n, r.mode), `${later ? say.first : say.next}: ${shown.join(sep)}.`, say.check].join(' ');
+  const ONE: Record<L, string> = {
+    en: `From ${from} to ${to} there is one direct ${r.mode === 'train' ? 'train' : 'bus'} a day.`,
+    ar: `من ${from} إلى ${to} ${r.mode === 'train' ? 'قطار مباشر واحد' : 'حافلة مباشرة واحدة'} في اليوم.`,
+    fr: `De ${from} à ${to}, il y a un seul ${r.mode === 'train' ? 'train' : 'bus'} direct par jour.`,
+    es: `De ${from} a ${to} hay un solo ${r.mode === 'train' ? 'tren' : 'autobús'} directo al día.`,
+    de: `Von ${from} nach ${to} fährt ein direkter ${r.mode === 'train' ? 'Zug' : 'Bus'} am Tag.`,
+  };
+  const message = [n === 1 ? ONE[l] : say.head(from, to, n, r.mode), n === 1 ? `${shown[0]}.` : `${later ? say.first : say.next}: ${shown.join(sep)}.`, say.check].join(' ');
   const ops = [...new Set(r.groups.filter(g => g.dir === dir).map(g => g.op))];
   const route = `${from} – ${to}`;
   return {

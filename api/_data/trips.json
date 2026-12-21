@@ -9682,5 +9682,350 @@
     }
    ]
   }
+ },
+ "bus-algeciras-bilbao": {
+  "mode": "bus",
+  "from": {
+   "en": "Algeciras",
+   "ar": "الجزيرة الخضراء",
+   "fr": "Algésiras",
+   "es": "Algeciras",
+   "de": "Algeciras"
+  },
+  "to": {
+   "en": "Bilbao",
+   "ar": "بلباو",
+   "fr": "Bilbao",
+   "es": "Bilbao",
+   "de": "Bilbao"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, trips of 11 and 16 Jan 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Irún - Algeciras)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Algeciras to Bilbao bus: the one direct bus a day",
+    "description": "One direct Socibus bus a day between Algeciras and Bilbao: 17:00 from Algeciras, 9:30 in Bilbao the next morning. 16 h 30, about 77 €. Times, stations and tips.",
+    "intro": [
+     "One direct bus a day links Algeciras and Bilbao. It is run by Socibus (Secorbus) on its Irún – Algeciras line and travels overnight, so you sleep on the way.",
+     "From Algeciras it leaves at 17:00 and reaches Bilbao at 9:30 the next morning. From Bilbao it leaves at 21:00 and reaches Algeciras at 14:15 the next day. We checked the official Socibus ticket search for weekdays and weekends in January 2027: same times every day."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus), Irún – Algeciras line"
+     ],
+     [
+      "Algeciras → Bilbao",
+      "17:00 → 9:30 next day, 16 h 30"
+     ],
+     [
+      "Bilbao → Algeciras",
+      "21:00 → 14:15 next day, 17 h 15"
+     ],
+     [
+      "Days",
+      "Every day (checked for January 2027)"
+     ],
+     [
+      "Fare",
+      "About 77 € one way (January 2027)"
+     ],
+     [
+      "Stations",
+      "Algeciras bus station, Calle San Bernardo 11; Bilbao Termibus, Calle Gurtubay 1"
+     ]
+    ],
+    "tips": [
+     "This bus fills up in summer and before Eid, when many families travel to and from the ferries: book early on the official site.",
+     "From the ferry, walk to Algeciras bus station in Calle San Bernardo, a few minutes from the port.",
+     "Bring food and a warm layer for the night.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "Is there a direct bus from Algeciras to Bilbao?",
+      "a": "Yes, one a day with Socibus: 17:00 from Algeciras, 9:30 in Bilbao the next morning."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 16 h 30 towards Bilbao and 17 h 15 towards Algeciras."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 77 € one way in January 2027."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة الجزيرة الخضراء بلباو: الحافلة المباشرة الوحيدة في اليوم",
+    "description": "حافلة مباشرة واحدة في اليوم بين الجزيرة الخضراء وبلباو مع سوسيبوس: تنطلق 17:00 من الجزيرة الخضراء وتصل بلباو 9:30 صباح اليوم الموالي. 16 ساعة ونصف، حوالي 77 يورو.",
+    "intro": [
+     "تربط حافلة مباشرة واحدة في اليوم بين الجزيرة الخضراء وبلباو. تسيرها شركة سوسيبوس (سيكوربوس) على خطها إيرون – الجزيرة الخضراء، وتسافر ليلا فتنام في الطريق.",
+     "من الجزيرة الخضراء تنطلق على الساعة 17:00 وتصل بلباو 9:30 صباح اليوم الموالي. ومن بلباو تنطلق 21:00 وتصل الجزيرة الخضراء 14:15 في اليوم الموالي. تحققنا من موقع حجز سوسيبوس الرسمي لأيام الأسبوع ونهاية الأسبوع في يناير 2027: نفس المواعيد كل يوم."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)، خط إيرون – الجزيرة الخضراء"
+     ],
+     [
+      "الجزيرة الخضراء ← بلباو",
+      "17:00 ← 9:30 اليوم الموالي، 16 ساعة ونصف"
+     ],
+     [
+      "بلباو ← الجزيرة الخضراء",
+      "21:00 ← 14:15 اليوم الموالي، 17 ساعة و15 دقيقة"
+     ],
+     [
+      "الأيام",
+      "كل يوم (تحققنا لشهر يناير 2027)"
+     ],
+     [
+      "الثمن",
+      "حوالي 77 يورو ذهابا (يناير 2027)"
+     ],
+     [
+      "المحطات",
+      "محطة حافلات الجزيرة الخضراء، شارع سان برناردو 11؛ محطة تيرميبوس في بلباو، شارع غورتوباي 1"
+     ]
+    ],
+    "tips": [
+     "هذه الحافلة تمتلئ في الصيف وقبل العيد حين تسافر عائلات كثيرة من وإلى البواخر، فاحجز مبكرا من الموقع الرسمي.",
+     "عند النزول من الباخرة، امش إلى محطة حافلات الجزيرة الخضراء في شارع سان برناردو، على بعد دقائق من الميناء.",
+     "خذ معك الأكل وملابس دافئة لليل.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "هل توجد حافلة مباشرة من الجزيرة الخضراء إلى بلباو؟",
+      "a": "نعم، واحدة في اليوم مع سوسيبوس: تنطلق 17:00 من الجزيرة الخضراء وتصل بلباو 9:30 صباح اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 16 ساعة ونصف نحو بلباو، و17 ساعة و15 دقيقة نحو الجزيرة الخضراء."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 77 يورو ذهابا في يناير 2027."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Algésiras Bilbao : le seul bus direct de la journée",
+    "description": "Un bus direct Socibus par jour entre Algésiras et Bilbao : 17 h au départ d’Algésiras, 9 h 30 à Bilbao le lendemain. 16 h 30, environ 77 €.",
+    "intro": [
+     "Un seul bus direct par jour relie Algésiras et Bilbao. Il est exploité par Socibus (Secorbus) sur sa ligne Irún – Algésiras et roule de nuit.",
+     "Départ d’Algésiras à 17 h, arrivée à Bilbao à 9 h 30 le lendemain. Départ de Bilbao à 21 h, arrivée à Algésiras à 14 h 15 le lendemain. Nous avons vérifié sur le site officiel de Socibus, en semaine et le week-end de janvier 2027 : mêmes horaires chaque jour."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus), ligne Irún – Algésiras"
+     ],
+     [
+      "Algésiras → Bilbao",
+      "17 h → 9 h 30 le lendemain, 16 h 30"
+     ],
+     [
+      "Bilbao → Algésiras",
+      "21 h → 14 h 15 le lendemain, 17 h 15"
+     ],
+     [
+      "Jours",
+      "Tous les jours (vérifié pour janvier 2027)"
+     ],
+     [
+      "Prix",
+      "Environ 77 € l’aller (janvier 2027)"
+     ],
+     [
+      "Gares",
+      "Gare routière d’Algésiras, calle San Bernardo 11 ; Termibus de Bilbao, calle Gurtubay 1"
+     ]
+    ],
+    "tips": [
+     "Ce bus se remplit en été et avant l’Aïd : réservez tôt sur le site officiel.",
+     "Depuis le ferry, la gare routière d’Algésiras est à quelques minutes à pied.",
+     "Prévoyez de quoi manger et une petite laine pour la nuit.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Y a-t-il un bus direct Algésiras Bilbao ?",
+      "a": "Oui, un par jour avec Socibus : 17 h d’Algésiras, 9 h 30 à Bilbao le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 16 h 30 vers Bilbao et 17 h 15 vers Algésiras."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 77 € l’aller en janvier 2027."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Algeciras Bilbao: el único autobús directo del día",
+    "description": "Un autobús directo de Socibus al día entre Algeciras y Bilbao: 17:00 desde Algeciras, 9:30 en Bilbao a la mañana siguiente. 16 h 30, unos 77 €.",
+    "intro": [
+     "Un solo autobús directo al día une Algeciras y Bilbao. Lo opera Socibus (Secorbus) en su línea Irún – Algeciras y viaja de noche.",
+     "Sale de Algeciras a las 17:00 y llega a Bilbao a las 9:30 del día siguiente. Sale de Bilbao a las 21:00 y llega a Algeciras a las 14:15 del día siguiente. Lo comprobamos en la web oficial de Socibus, entre semana y en fin de semana de enero de 2027: mismo horario todos los días."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus), línea Irún – Algeciras"
+     ],
+     [
+      "Algeciras → Bilbao",
+      "17:00 → 9:30 del día siguiente, 16 h 30"
+     ],
+     [
+      "Bilbao → Algeciras",
+      "21:00 → 14:15 del día siguiente, 17 h 15"
+     ],
+     [
+      "Días",
+      "Todos los días (comprobado para enero de 2027)"
+     ],
+     [
+      "Precio",
+      "Unos 77 € solo ida (enero de 2027)"
+     ],
+     [
+      "Estaciones",
+      "Estación de autobuses de Algeciras, calle San Bernardo 11; Termibus de Bilbao, calle Gurtubay 1"
+     ]
+    ],
+    "tips": [
+     "En verano y antes del Aid se llena: reserva pronto en la web oficial.",
+     "Desde el ferry, la estación de autobuses de Algeciras está a pocos minutos a pie.",
+     "Lleva comida y algo de abrigo para la noche.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Hay autobús directo de Algeciras a Bilbao?",
+      "a": "Sí, uno al día con Socibus: 17:00 desde Algeciras, 9:30 en Bilbao a la mañana siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 16 h 30 hacia Bilbao y 17 h 15 hacia Algeciras."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 77 € solo ida en enero de 2027."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Algeciras Bilbao: der einzige Direktbus am Tag",
+    "description": "Ein Socibus-Direktbus am Tag zwischen Algeciras und Bilbao: 17:00 ab Algeciras, 9:30 in Bilbao am nächsten Morgen. 16,5 Stunden, etwa 77 €.",
+    "intro": [
+     "Nur ein Direktbus am Tag verbindet Algeciras und Bilbao. Er wird von Socibus (Secorbus) auf der Linie Irún – Algeciras betrieben und fährt über Nacht.",
+     "Abfahrt in Algeciras um 17:00, Ankunft in Bilbao um 9:30 am nächsten Morgen. Abfahrt in Bilbao um 21:00, Ankunft in Algeciras um 14:15 am nächsten Tag. Wir haben es auf der offiziellen Socibus-Seite für Werktage und Wochenenden im Januar 2027 geprüft: jeden Tag dieselben Zeiten."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus), Linie Irún – Algeciras"
+     ],
+     [
+      "Algeciras → Bilbao",
+      "17:00 → 9:30 am Folgetag, 16 Std. 30"
+     ],
+     [
+      "Bilbao → Algeciras",
+      "21:00 → 14:15 am Folgetag, 17 Std. 15"
+     ],
+     [
+      "Tage",
+      "Täglich (geprüft für Januar 2027)"
+     ],
+     [
+      "Preis",
+      "Etwa 77 € einfach (Januar 2027)"
+     ],
+     [
+      "Busbahnhöfe",
+      "Algeciras, Calle San Bernardo 11; Bilbao Termibus, Calle Gurtubay 1"
+     ]
+    ],
+    "tips": [
+     "Im Sommer und vor dem Opferfest ist der Bus voll: Buche früh auf der offiziellen Seite.",
+     "Von der Fähre sind es nur wenige Gehminuten zum Busbahnhof Algeciras.",
+     "Nimm Essen und eine Jacke für die Nacht mit.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Gibt es einen Direktbus von Algeciras nach Bilbao?",
+      "a": "Ja, einen am Tag mit Socibus: 17:00 ab Algeciras, 9:30 in Bilbao am nächsten Morgen."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 16,5 Stunden nach Bilbao und 17 Std. 15 nach Algeciras."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 77 € einfach im Januar 2027."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "17:00",
+       "09:30+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "21:00",
+       "14:15+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  }
 }
