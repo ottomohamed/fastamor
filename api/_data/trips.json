@@ -10027,5 +10027,1385 @@
     }
    ]
   }
+ },
+ "bus-bilbao-seville": {
+  "mode": "bus",
+  "from": {
+   "en": "Bilbao",
+   "ar": "بلباو",
+   "fr": "Bilbao",
+   "es": "Bilbao",
+   "de": "Bilbao"
+  },
+  "to": {
+   "en": "Seville",
+   "ar": "إشبيلية",
+   "fr": "Séville",
+   "es": "Sevilla",
+   "de": "Sevilla"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Bilbao – Sevilla trips of December 2026 and January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Bilbao - Sevilla, Málaga, Córdoba, Cádiz)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Bilbao to Seville bus: the direct night bus",
+    "description": "One direct Socibus bus a night between Bilbao and Seville: 21:00 from Bilbao, 10:10 in Seville the next morning. Back 20:15 from Seville, 9:30 in Bilbao. About 60 €.",
+    "intro": [
+     "One direct bus a day links Bilbao and Seville. It is run by Socibus (Secorbus) on its Bilbao – Andalusia line and travels overnight, so you sleep on the way.",
+     "From Bilbao it leaves at 21:00 and reaches Seville at 10:10 the next morning. From Seville it leaves at 20:15 and reaches Bilbao at 9:30 the next morning. We checked these times on the official Socibus ticket search for dates in December 2026 and January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Seville",
+      "21:00 → 10:10 next day, 13 h 10"
+     ],
+     [
+      "Seville → Bilbao",
+      "20:15 → 9:30 next day, 13 h 15"
+     ],
+     [
+      "Days",
+      "Every day (checked December 2026 and January 2027)"
+     ],
+     [
+      "Fare",
+      "About 60 € one way, plus a 3 € booking fee online"
+     ],
+     [
+      "Stations",
+      "Bilbao Termibus, Calle Gurtubay 1; Plaza de Armas bus station"
+     ]
+    ],
+    "tips": [
+     "Book early in summer, at Christmas and on long weekends.",
+     "Bring food and a warm layer for the night.",
+     "Bilbao Termibus is next to the San Mamés metro and tram stop.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "Is there a direct bus from Bilbao to Seville?",
+      "a": "Yes, one a day with Socibus: 21:00 from Bilbao, 10:10 in Seville the next morning."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 13 h 10 towards Seville and 13 h 15 towards Bilbao."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 60 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة بلباو إشبيلية: الحافلة الليلية المباشرة",
+    "description": "حافلة مباشرة واحدة كل ليلة بين بلباو وإشبيلية مع سوسيبوس: تنطلق 21:00 من بلباو وتصل إشبيلية 10:10 صباحا. والعودة 20:15 من إشبيلية والوصول إلى بلباو 9:30. حوالي 60 يورو.",
+    "intro": [
+     "تربط حافلة مباشرة واحدة في اليوم بين بلباو وإشبيلية. تسيرها شركة سوسيبوس (سيكوربوس) على خطها بين بلباو والأندلس، وتسافر ليلا فتنام في الطريق.",
+     "من بلباو تنطلق على الساعة 21:00 وتصل إشبيلية على 10:10 صباح اليوم الموالي. ومن إشبيلية تنطلق 20:15 وتصل بلباو 9:30 صباح اليوم الموالي. تحققنا من هذه المواعيد في موقع حجز سوسيبوس الرسمي لأيام من دجنبر 2026 ويناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "بلباو ← إشبيلية",
+      "21:00 ← 10:10 اليوم الموالي، 13 ساعة و10 دقائق"
+     ],
+     [
+      "إشبيلية ← بلباو",
+      "20:15 ← 9:30 اليوم الموالي، 13 ساعة و15 دقيقة"
+     ],
+     [
+      "الأيام",
+      "كل يوم (تحققنا في دجنبر 2026 ويناير 2027)"
+     ],
+     [
+      "الثمن",
+      "حوالي 60 يورو ذهابا، و3 يورو مصاريف الحجز عبر الإنترنت"
+     ],
+     [
+      "المحطات",
+      "محطة تيرميبوس في بلباو، شارع غورتوباي 1؛ محطة حافلات بلاثا دي أرماس"
+     ]
+    ],
+    "tips": [
+     "احجز مبكرا في الصيف وأيام الأعياد والعطل الطويلة.",
+     "خذ معك الأكل وملابس دافئة لليل.",
+     "محطة تيرميبوس في بلباو بجانب محطة الميترو والترام سان ماميس.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "هل توجد حافلة مباشرة من بلباو إلى إشبيلية؟",
+      "a": "نعم، واحدة في اليوم مع سوسيبوس: تنطلق 21:00 من بلباو وتصل إشبيلية 10:10 صباح اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 13 ساعة و10 دقائق نحو إشبيلية، و13 ساعة و15 دقيقة نحو بلباو."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 60 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Bilbao Séville : le bus direct de nuit",
+    "description": "Un bus direct Socibus par nuit entre Bilbao et Séville : 21 h au départ de Bilbao, 10 h 10 à Séville le lendemain. Retour 20 h 15 de Séville, 9 h 30 à Bilbao. Environ 60 €.",
+    "intro": [
+     "Un seul bus direct par jour relie Bilbao et Séville. Il est exploité par Socibus (Secorbus) sur sa ligne Bilbao – Andalousie et roule de nuit.",
+     "Départ de Bilbao à 21 h, arrivée à Séville à 10 h 10 le lendemain. Départ de Séville à 20 h 15, arrivée à Bilbao à 9 h 30 le lendemain. Horaires vérifiés sur le site officiel de Socibus pour des dates de décembre 2026 et janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Séville",
+      "21 h → 10 h 10 le lendemain, 13 h 10"
+     ],
+     [
+      "Séville → Bilbao",
+      "20 h 15 → 9 h 30 le lendemain, 13 h 15"
+     ],
+     [
+      "Jours",
+      "Tous les jours (vérifié en décembre 2026 et janvier 2027)"
+     ],
+     [
+      "Prix",
+      "Environ 60 € l’aller, plus 3 € de frais en ligne"
+     ],
+     [
+      "Gares",
+      "Termibus de Bilbao, calle Gurtubay 1 ; gare routière Plaza de Armas"
+     ]
+    ],
+    "tips": [
+     "Réservez tôt en été, à Noël et lors des ponts.",
+     "Prévoyez de quoi manger et une petite laine pour la nuit.",
+     "Le Termibus de Bilbao est à côté de l’arrêt de métro et de tram San Mamés.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Y a-t-il un bus direct Bilbao Séville ?",
+      "a": "Oui, un par jour avec Socibus : 21 h de Bilbao, 10 h 10 à Séville le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 13 h 10 vers Séville et 13 h 15 vers Bilbao."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 60 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Bilbao Sevilla: el autobús directo de noche",
+    "description": "Un autobús directo de Socibus cada noche entre Bilbao y Sevilla: 21:00 desde Bilbao, 10:10 en Sevilla a la mañana siguiente. Vuelta 20:15 desde Sevilla, 9:30 en Bilbao. Unos 60 €.",
+    "intro": [
+     "Un solo autobús directo al día une Bilbao y Sevilla. Lo opera Socibus (Secorbus) en su línea Bilbao – Andalucía y viaja de noche.",
+     "Sale de Bilbao a las 21:00 y llega a Sevilla a las 10:10 del día siguiente. Sale de Sevilla a las 20:15 y llega a Bilbao a las 9:30 del día siguiente. Horarios comprobados en la web oficial de Socibus para fechas de diciembre de 2026 y enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Sevilla",
+      "21:00 → 10:10 del día siguiente, 13 h 10"
+     ],
+     [
+      "Sevilla → Bilbao",
+      "20:15 → 9:30 del día siguiente, 13 h 15"
+     ],
+     [
+      "Días",
+      "Todos los días (comprobado en diciembre de 2026 y enero de 2027)"
+     ],
+     [
+      "Precio",
+      "Unos 60 € solo ida, más 3 € de gastos de gestión en línea"
+     ],
+     [
+      "Estaciones",
+      "Termibus de Bilbao, calle Gurtubay 1; estación de autobuses Plaza de Armas"
+     ]
+    ],
+    "tips": [
+     "Reserva pronto en verano, Navidad y puentes.",
+     "Lleva comida y algo de abrigo para la noche.",
+     "El Termibus de Bilbao está junto a la parada de metro y tranvía San Mamés.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Hay autobús directo de Bilbao a Sevilla?",
+      "a": "Sí, uno al día con Socibus: 21:00 desde Bilbao, 10:10 en Sevilla a la mañana siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 13 h 10 hacia Sevilla y 13 h 15 hacia Bilbao."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 60 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Bilbao Sevilla: der direkte Nachtbus",
+    "description": "Ein Socibus-Direktbus pro Nacht zwischen Bilbao und Sevilla: 21:00 ab Bilbao, 10:10 in Sevilla am nächsten Morgen. Zurück 20:15 ab Sevilla, 9:30 in Bilbao. Etwa 60 €.",
+    "intro": [
+     "Nur ein Direktbus am Tag verbindet Bilbao und Sevilla. Er wird von Socibus (Secorbus) auf der Linie Bilbao – Andalusien betrieben und fährt über Nacht.",
+     "Abfahrt in Bilbao um 21:00, Ankunft in Sevilla um 10:10 am nächsten Morgen. Abfahrt in Sevilla um 20:15, Ankunft in Bilbao um 9:30 am nächsten Morgen. Wir haben die Zeiten auf der offiziellen Socibus-Seite für Termine im Dezember 2026 und Januar 2027 geprüft."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Sevilla",
+      "21:00 → 10:10 am Folgetag, 13 Std. 10"
+     ],
+     [
+      "Sevilla → Bilbao",
+      "20:15 → 9:30 am Folgetag, 13 Std. 15"
+     ],
+     [
+      "Tage",
+      "Täglich (geprüft im Dezember 2026 und Januar 2027)"
+     ],
+     [
+      "Preis",
+      "Etwa 60 € einfach, plus 3 € Buchungsgebühr online"
+     ],
+     [
+      "Busbahnhöfe",
+      "Bilbao Termibus, Calle Gurtubay 1; Busbahnhof Plaza de Armas"
+     ]
+    ],
+    "tips": [
+     "Im Sommer, an Weihnachten und an langen Wochenenden früh buchen.",
+     "Nimm Essen und eine Jacke für die Nacht mit.",
+     "Der Termibus in Bilbao liegt an der Metro- und Tramhaltestelle San Mamés.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Gibt es einen Direktbus von Bilbao nach Sevilla?",
+      "a": "Ja, einen am Tag mit Socibus: 21:00 ab Bilbao, 10:10 in Sevilla am nächsten Morgen."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 13 Std. 10 nach Sevilla und 13 Std. 15 nach Bilbao."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 60 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "21:00",
+       "10:10+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "20:15",
+       "09:30+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-bilbao-malaga": {
+  "mode": "bus",
+  "from": {
+   "en": "Bilbao",
+   "ar": "بلباو",
+   "fr": "Bilbao",
+   "es": "Bilbao",
+   "de": "Bilbao"
+  },
+  "to": {
+   "en": "Malaga",
+   "ar": "مالقة",
+   "fr": "Malaga",
+   "es": "Málaga",
+   "de": "Málaga"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Bilbao – Málaga trips of December 2026 and January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Bilbao - Sevilla, Málaga, Córdoba, Cádiz)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Bilbao to Malaga bus: the direct night bus",
+    "description": "One direct Socibus bus a night between Bilbao and Malaga: 21:00 from Bilbao, 10:45 in Malaga the next morning. Back 20:15 from Malaga, 9:30 in Bilbao. About 61 €.",
+    "intro": [
+     "One direct bus a day links Bilbao and Malaga. It is run by Socibus (Secorbus) on its Bilbao – Andalusia line and travels overnight, so you sleep on the way.",
+     "From Bilbao it leaves at 21:00 and reaches Malaga at 10:45 the next morning. From Malaga it leaves at 20:15 and reaches Bilbao at 9:30 the next morning. We checked these times on the official Socibus ticket search for dates in December 2026 and January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Malaga",
+      "21:00 → 10:45 next day, 13 h 45"
+     ],
+     [
+      "Malaga → Bilbao",
+      "20:15 → 9:30 next day, 13 h 15"
+     ],
+     [
+      "Days",
+      "Every day (checked December 2026 and January 2027)"
+     ],
+     [
+      "Fare",
+      "About 61 € one way, plus a 3 € booking fee online"
+     ],
+     [
+      "Stations",
+      "Bilbao Termibus, Calle Gurtubay 1; Málaga bus station, Paseo de los Tilos"
+     ]
+    ],
+    "tips": [
+     "Book early in summer, at Christmas and on long weekends.",
+     "Bring food and a warm layer for the night.",
+     "Bilbao Termibus is next to the San Mamés metro and tram stop.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "Is there a direct bus from Bilbao to Malaga?",
+      "a": "Yes, one a day with Socibus: 21:00 from Bilbao, 10:45 in Malaga the next morning."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 13 h 45 towards Malaga and 13 h 15 towards Bilbao."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 61 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة بلباو مالقة: الحافلة الليلية المباشرة",
+    "description": "حافلة مباشرة واحدة كل ليلة بين بلباو ومالقة مع سوسيبوس: تنطلق 21:00 من بلباو وتصل مالقة 10:45 صباحا. والعودة 20:15 من مالقة والوصول إلى بلباو 9:30. حوالي 61 يورو.",
+    "intro": [
+     "تربط حافلة مباشرة واحدة في اليوم بين بلباو ومالقة. تسيرها شركة سوسيبوس (سيكوربوس) على خطها بين بلباو والأندلس، وتسافر ليلا فتنام في الطريق.",
+     "من بلباو تنطلق على الساعة 21:00 وتصل مالقة على 10:45 صباح اليوم الموالي. ومن مالقة تنطلق 20:15 وتصل بلباو 9:30 صباح اليوم الموالي. تحققنا من هذه المواعيد في موقع حجز سوسيبوس الرسمي لأيام من دجنبر 2026 ويناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "بلباو ← مالقة",
+      "21:00 ← 10:45 اليوم الموالي، 13 ساعة و45 دقيقة"
+     ],
+     [
+      "مالقة ← بلباو",
+      "20:15 ← 9:30 اليوم الموالي، 13 ساعة و15 دقيقة"
+     ],
+     [
+      "الأيام",
+      "كل يوم (تحققنا في دجنبر 2026 ويناير 2027)"
+     ],
+     [
+      "الثمن",
+      "حوالي 61 يورو ذهابا، و3 يورو مصاريف الحجز عبر الإنترنت"
+     ],
+     [
+      "المحطات",
+      "محطة تيرميبوس في بلباو، شارع غورتوباي 1؛ محطة حافلات مالقة، باسيو دي لوس تيلوس"
+     ]
+    ],
+    "tips": [
+     "احجز مبكرا في الصيف وأيام الأعياد والعطل الطويلة.",
+     "خذ معك الأكل وملابس دافئة لليل.",
+     "محطة تيرميبوس في بلباو بجانب محطة الميترو والترام سان ماميس.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "هل توجد حافلة مباشرة من بلباو إلى مالقة؟",
+      "a": "نعم، واحدة في اليوم مع سوسيبوس: تنطلق 21:00 من بلباو وتصل مالقة 10:45 صباح اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 13 ساعة و45 دقيقة نحو مالقة، و13 ساعة و15 دقيقة نحو بلباو."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 61 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Bilbao Malaga : le bus direct de nuit",
+    "description": "Un bus direct Socibus par nuit entre Bilbao et Malaga : 21 h au départ de Bilbao, 10 h 45 à Malaga le lendemain. Retour 20 h 15 de Malaga, 9 h 30 à Bilbao. Environ 61 €.",
+    "intro": [
+     "Un seul bus direct par jour relie Bilbao et Malaga. Il est exploité par Socibus (Secorbus) sur sa ligne Bilbao – Andalousie et roule de nuit.",
+     "Départ de Bilbao à 21 h, arrivée à Malaga à 10 h 45 le lendemain. Départ de Malaga à 20 h 15, arrivée à Bilbao à 9 h 30 le lendemain. Horaires vérifiés sur le site officiel de Socibus pour des dates de décembre 2026 et janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Malaga",
+      "21 h → 10 h 45 le lendemain, 13 h 45"
+     ],
+     [
+      "Malaga → Bilbao",
+      "20 h 15 → 9 h 30 le lendemain, 13 h 15"
+     ],
+     [
+      "Jours",
+      "Tous les jours (vérifié en décembre 2026 et janvier 2027)"
+     ],
+     [
+      "Prix",
+      "Environ 61 € l’aller, plus 3 € de frais en ligne"
+     ],
+     [
+      "Gares",
+      "Termibus de Bilbao, calle Gurtubay 1 ; gare routière de Malaga, Paseo de los Tilos"
+     ]
+    ],
+    "tips": [
+     "Réservez tôt en été, à Noël et lors des ponts.",
+     "Prévoyez de quoi manger et une petite laine pour la nuit.",
+     "Le Termibus de Bilbao est à côté de l’arrêt de métro et de tram San Mamés.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Y a-t-il un bus direct Bilbao Malaga ?",
+      "a": "Oui, un par jour avec Socibus : 21 h de Bilbao, 10 h 45 à Malaga le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 13 h 45 vers Malaga et 13 h 15 vers Bilbao."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 61 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Bilbao Málaga: el autobús directo de noche",
+    "description": "Un autobús directo de Socibus cada noche entre Bilbao y Málaga: 21:00 desde Bilbao, 10:45 en Málaga a la mañana siguiente. Vuelta 20:15 desde Málaga, 9:30 en Bilbao. Unos 61 €.",
+    "intro": [
+     "Un solo autobús directo al día une Bilbao y Málaga. Lo opera Socibus (Secorbus) en su línea Bilbao – Andalucía y viaja de noche.",
+     "Sale de Bilbao a las 21:00 y llega a Málaga a las 10:45 del día siguiente. Sale de Málaga a las 20:15 y llega a Bilbao a las 9:30 del día siguiente. Horarios comprobados en la web oficial de Socibus para fechas de diciembre de 2026 y enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Málaga",
+      "21:00 → 10:45 del día siguiente, 13 h 45"
+     ],
+     [
+      "Málaga → Bilbao",
+      "20:15 → 9:30 del día siguiente, 13 h 15"
+     ],
+     [
+      "Días",
+      "Todos los días (comprobado en diciembre de 2026 y enero de 2027)"
+     ],
+     [
+      "Precio",
+      "Unos 61 € solo ida, más 3 € de gastos de gestión en línea"
+     ],
+     [
+      "Estaciones",
+      "Termibus de Bilbao, calle Gurtubay 1; estación de autobuses de Málaga, Paseo de los Tilos"
+     ]
+    ],
+    "tips": [
+     "Reserva pronto en verano, Navidad y puentes.",
+     "Lleva comida y algo de abrigo para la noche.",
+     "El Termibus de Bilbao está junto a la parada de metro y tranvía San Mamés.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Hay autobús directo de Bilbao a Málaga?",
+      "a": "Sí, uno al día con Socibus: 21:00 desde Bilbao, 10:45 en Málaga a la mañana siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 13 h 45 hacia Málaga y 13 h 15 hacia Bilbao."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 61 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Bilbao Málaga: der direkte Nachtbus",
+    "description": "Ein Socibus-Direktbus pro Nacht zwischen Bilbao und Málaga: 21:00 ab Bilbao, 10:45 in Málaga am nächsten Morgen. Zurück 20:15 ab Málaga, 9:30 in Bilbao. Etwa 61 €.",
+    "intro": [
+     "Nur ein Direktbus am Tag verbindet Bilbao und Málaga. Er wird von Socibus (Secorbus) auf der Linie Bilbao – Andalusien betrieben und fährt über Nacht.",
+     "Abfahrt in Bilbao um 21:00, Ankunft in Málaga um 10:45 am nächsten Morgen. Abfahrt in Málaga um 20:15, Ankunft in Bilbao um 9:30 am nächsten Morgen. Wir haben die Zeiten auf der offiziellen Socibus-Seite für Termine im Dezember 2026 und Januar 2027 geprüft."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Málaga",
+      "21:00 → 10:45 am Folgetag, 13 Std. 45"
+     ],
+     [
+      "Málaga → Bilbao",
+      "20:15 → 9:30 am Folgetag, 13 Std. 15"
+     ],
+     [
+      "Tage",
+      "Täglich (geprüft im Dezember 2026 und Januar 2027)"
+     ],
+     [
+      "Preis",
+      "Etwa 61 € einfach, plus 3 € Buchungsgebühr online"
+     ],
+     [
+      "Busbahnhöfe",
+      "Bilbao Termibus, Calle Gurtubay 1; Busbahnhof Málaga, Paseo de los Tilos"
+     ]
+    ],
+    "tips": [
+     "Im Sommer, an Weihnachten und an langen Wochenenden früh buchen.",
+     "Nimm Essen und eine Jacke für die Nacht mit.",
+     "Der Termibus in Bilbao liegt an der Metro- und Tramhaltestelle San Mamés.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Gibt es einen Direktbus von Bilbao nach Málaga?",
+      "a": "Ja, einen am Tag mit Socibus: 21:00 ab Bilbao, 10:45 in Málaga am nächsten Morgen."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 13 Std. 45 nach Málaga und 13 Std. 15 nach Bilbao."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 61 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "21:00",
+       "10:45+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "20:15",
+       "09:30+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-bilbao-cordoba": {
+  "mode": "bus",
+  "from": {
+   "en": "Bilbao",
+   "ar": "بلباو",
+   "fr": "Bilbao",
+   "es": "Bilbao",
+   "de": "Bilbao"
+  },
+  "to": {
+   "en": "Cordoba",
+   "ar": "قرطبة",
+   "fr": "Cordoue",
+   "es": "Córdoba",
+   "de": "Córdoba"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Bilbao – Córdoba trips of December 2026 and January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Bilbao - Sevilla, Málaga, Córdoba, Cádiz)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Bilbao to Cordoba bus: the direct night bus",
+    "description": "One direct Socibus bus a night between Bilbao and Cordoba: 21:00 from Bilbao, 8:20 in Cordoba the next morning. Back 22:15 from Cordoba, 9:30 in Bilbao. About 51 €.",
+    "intro": [
+     "One direct bus a day links Bilbao and Cordoba. It is run by Socibus (Secorbus) on its Bilbao – Andalusia line and travels overnight, so you sleep on the way.",
+     "From Bilbao it leaves at 21:00 and reaches Cordoba at 8:20 the next morning. From Cordoba it leaves at 22:15 and reaches Bilbao at 9:30 the next morning. We checked these times on the official Socibus ticket search for dates in December 2026 and January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Cordoba",
+      "21:00 → 8:20 next day, 11 h 20"
+     ],
+     [
+      "Cordoba → Bilbao",
+      "22:15 → 9:30 next day, 11 h 15"
+     ],
+     [
+      "Days",
+      "Every day (checked December 2026 and January 2027)"
+     ],
+     [
+      "Fare",
+      "About 51 € one way, plus a 3 € booking fee online"
+     ],
+     [
+      "Stations",
+      "Bilbao Termibus, Calle Gurtubay 1; Córdoba bus station, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "Book early in summer, at Christmas and on long weekends.",
+     "Bring food and a warm layer for the night.",
+     "Bilbao Termibus is next to the San Mamés metro and tram stop.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "Is there a direct bus from Bilbao to Cordoba?",
+      "a": "Yes, one a day with Socibus: 21:00 from Bilbao, 8:20 in Cordoba the next morning."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 11 h 20 towards Cordoba and 11 h 15 towards Bilbao."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 51 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة بلباو قرطبة: الحافلة الليلية المباشرة",
+    "description": "حافلة مباشرة واحدة كل ليلة بين بلباو وقرطبة مع سوسيبوس: تنطلق 21:00 من بلباو وتصل قرطبة 8:20 صباحا. والعودة 22:15 من قرطبة والوصول إلى بلباو 9:30. حوالي 51 يورو.",
+    "intro": [
+     "تربط حافلة مباشرة واحدة في اليوم بين بلباو وقرطبة. تسيرها شركة سوسيبوس (سيكوربوس) على خطها بين بلباو والأندلس، وتسافر ليلا فتنام في الطريق.",
+     "من بلباو تنطلق على الساعة 21:00 وتصل قرطبة على 8:20 صباح اليوم الموالي. ومن قرطبة تنطلق 22:15 وتصل بلباو 9:30 صباح اليوم الموالي. تحققنا من هذه المواعيد في موقع حجز سوسيبوس الرسمي لأيام من دجنبر 2026 ويناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "بلباو ← قرطبة",
+      "21:00 ← 8:20 اليوم الموالي، 11 ساعة و20 دقيقة"
+     ],
+     [
+      "قرطبة ← بلباو",
+      "22:15 ← 9:30 اليوم الموالي، 11 ساعة و15 دقيقة"
+     ],
+     [
+      "الأيام",
+      "كل يوم (تحققنا في دجنبر 2026 ويناير 2027)"
+     ],
+     [
+      "الثمن",
+      "حوالي 51 يورو ذهابا، و3 يورو مصاريف الحجز عبر الإنترنت"
+     ],
+     [
+      "المحطات",
+      "محطة تيرميبوس في بلباو، شارع غورتوباي 1؛ محطة حافلات قرطبة، غلورييتا دي لاس تريس كولتوراس"
+     ]
+    ],
+    "tips": [
+     "احجز مبكرا في الصيف وأيام الأعياد والعطل الطويلة.",
+     "خذ معك الأكل وملابس دافئة لليل.",
+     "محطة تيرميبوس في بلباو بجانب محطة الميترو والترام سان ماميس.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "هل توجد حافلة مباشرة من بلباو إلى قرطبة؟",
+      "a": "نعم، واحدة في اليوم مع سوسيبوس: تنطلق 21:00 من بلباو وتصل قرطبة 8:20 صباح اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 11 ساعة و20 دقيقة نحو قرطبة، و11 ساعة و15 دقيقة نحو بلباو."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 51 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Bilbao Cordoue : le bus direct de nuit",
+    "description": "Un bus direct Socibus par nuit entre Bilbao et Cordoue : 21 h au départ de Bilbao, 8 h 20 à Cordoue le lendemain. Retour 22 h 15 de Cordoue, 9 h 30 à Bilbao. Environ 51 €.",
+    "intro": [
+     "Un seul bus direct par jour relie Bilbao et Cordoue. Il est exploité par Socibus (Secorbus) sur sa ligne Bilbao – Andalousie et roule de nuit.",
+     "Départ de Bilbao à 21 h, arrivée à Cordoue à 8 h 20 le lendemain. Départ de Cordoue à 22 h 15, arrivée à Bilbao à 9 h 30 le lendemain. Horaires vérifiés sur le site officiel de Socibus pour des dates de décembre 2026 et janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Cordoue",
+      "21 h → 8 h 20 le lendemain, 11 h 20"
+     ],
+     [
+      "Cordoue → Bilbao",
+      "22 h 15 → 9 h 30 le lendemain, 11 h 15"
+     ],
+     [
+      "Jours",
+      "Tous les jours (vérifié en décembre 2026 et janvier 2027)"
+     ],
+     [
+      "Prix",
+      "Environ 51 € l’aller, plus 3 € de frais en ligne"
+     ],
+     [
+      "Gares",
+      "Termibus de Bilbao, calle Gurtubay 1 ; gare routière de Cordoue, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "Réservez tôt en été, à Noël et lors des ponts.",
+     "Prévoyez de quoi manger et une petite laine pour la nuit.",
+     "Le Termibus de Bilbao est à côté de l’arrêt de métro et de tram San Mamés.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Y a-t-il un bus direct Bilbao Cordoue ?",
+      "a": "Oui, un par jour avec Socibus : 21 h de Bilbao, 8 h 20 à Cordoue le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 11 h 20 vers Cordoue et 11 h 15 vers Bilbao."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 51 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Bilbao Córdoba: el autobús directo de noche",
+    "description": "Un autobús directo de Socibus cada noche entre Bilbao y Córdoba: 21:00 desde Bilbao, 8:20 en Córdoba a la mañana siguiente. Vuelta 22:15 desde Córdoba, 9:30 en Bilbao. Unos 51 €.",
+    "intro": [
+     "Un solo autobús directo al día une Bilbao y Córdoba. Lo opera Socibus (Secorbus) en su línea Bilbao – Andalucía y viaja de noche.",
+     "Sale de Bilbao a las 21:00 y llega a Córdoba a las 8:20 del día siguiente. Sale de Córdoba a las 22:15 y llega a Bilbao a las 9:30 del día siguiente. Horarios comprobados en la web oficial de Socibus para fechas de diciembre de 2026 y enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Córdoba",
+      "21:00 → 8:20 del día siguiente, 11 h 20"
+     ],
+     [
+      "Córdoba → Bilbao",
+      "22:15 → 9:30 del día siguiente, 11 h 15"
+     ],
+     [
+      "Días",
+      "Todos los días (comprobado en diciembre de 2026 y enero de 2027)"
+     ],
+     [
+      "Precio",
+      "Unos 51 € solo ida, más 3 € de gastos de gestión en línea"
+     ],
+     [
+      "Estaciones",
+      "Termibus de Bilbao, calle Gurtubay 1; estación de autobuses de Córdoba, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "Reserva pronto en verano, Navidad y puentes.",
+     "Lleva comida y algo de abrigo para la noche.",
+     "El Termibus de Bilbao está junto a la parada de metro y tranvía San Mamés.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Hay autobús directo de Bilbao a Córdoba?",
+      "a": "Sí, uno al día con Socibus: 21:00 desde Bilbao, 8:20 en Córdoba a la mañana siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 11 h 20 hacia Córdoba y 11 h 15 hacia Bilbao."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 51 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Bilbao Córdoba: der direkte Nachtbus",
+    "description": "Ein Socibus-Direktbus pro Nacht zwischen Bilbao und Córdoba: 21:00 ab Bilbao, 8:20 in Córdoba am nächsten Morgen. Zurück 22:15 ab Córdoba, 9:30 in Bilbao. Etwa 51 €.",
+    "intro": [
+     "Nur ein Direktbus am Tag verbindet Bilbao und Córdoba. Er wird von Socibus (Secorbus) auf der Linie Bilbao – Andalusien betrieben und fährt über Nacht.",
+     "Abfahrt in Bilbao um 21:00, Ankunft in Córdoba um 8:20 am nächsten Morgen. Abfahrt in Córdoba um 22:15, Ankunft in Bilbao um 9:30 am nächsten Morgen. Wir haben die Zeiten auf der offiziellen Socibus-Seite für Termine im Dezember 2026 und Januar 2027 geprüft."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Córdoba",
+      "21:00 → 8:20 am Folgetag, 11 Std. 20"
+     ],
+     [
+      "Córdoba → Bilbao",
+      "22:15 → 9:30 am Folgetag, 11 Std. 15"
+     ],
+     [
+      "Tage",
+      "Täglich (geprüft im Dezember 2026 und Januar 2027)"
+     ],
+     [
+      "Preis",
+      "Etwa 51 € einfach, plus 3 € Buchungsgebühr online"
+     ],
+     [
+      "Busbahnhöfe",
+      "Bilbao Termibus, Calle Gurtubay 1; Busbahnhof Córdoba, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "Im Sommer, an Weihnachten und an langen Wochenenden früh buchen.",
+     "Nimm Essen und eine Jacke für die Nacht mit.",
+     "Der Termibus in Bilbao liegt an der Metro- und Tramhaltestelle San Mamés.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Gibt es einen Direktbus von Bilbao nach Córdoba?",
+      "a": "Ja, einen am Tag mit Socibus: 21:00 ab Bilbao, 8:20 in Córdoba am nächsten Morgen."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 11 Std. 20 nach Córdoba und 11 Std. 15 nach Bilbao."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 51 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "21:00",
+       "08:20+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "22:15",
+       "09:30+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-bilbao-cadiz": {
+  "mode": "bus",
+  "from": {
+   "en": "Bilbao",
+   "ar": "بلباو",
+   "fr": "Bilbao",
+   "es": "Bilbao",
+   "de": "Bilbao"
+  },
+  "to": {
+   "en": "Cadiz",
+   "ar": "قادس",
+   "fr": "Cadix",
+   "es": "Cádiz",
+   "de": "Cádiz"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Bilbao – Cádiz trips of December 2026 and January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Bilbao - Sevilla, Málaga, Córdoba, Cádiz)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Bilbao to Cadiz bus: the direct night bus",
+    "description": "One direct Socibus bus a night between Bilbao and Cadiz: 21:00 from Bilbao, 12:05 in Cadiz the next morning. Back 18:10 from Cadiz, 9:30 in Bilbao. About 69 €.",
+    "intro": [
+     "One direct bus a day links Bilbao and Cadiz. It is run by Socibus (Secorbus) on its Bilbao – Andalusia line and travels overnight, so you sleep on the way.",
+     "From Bilbao it leaves at 21:00 and reaches Cadiz at 12:05 the next morning. From Cadiz it leaves at 18:10 and reaches Bilbao at 9:30 the next morning. We checked these times on the official Socibus ticket search for dates in December 2026 and January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Cadiz",
+      "21:00 → 12:05 next day, 15 h 05"
+     ],
+     [
+      "Cadiz → Bilbao",
+      "18:10 → 9:30 next day, 15 h 20"
+     ],
+     [
+      "Days",
+      "Every day (checked December 2026 and January 2027)"
+     ],
+     [
+      "Fare",
+      "About 69 € one way, plus a 3 € booking fee online"
+     ],
+     [
+      "Stations",
+      "Bilbao Termibus, Calle Gurtubay 1; Cádiz bus station, Avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "Book early in summer, at Christmas and on long weekends.",
+     "Bring food and a warm layer for the night.",
+     "Bilbao Termibus is next to the San Mamés metro and tram stop.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "Is there a direct bus from Bilbao to Cadiz?",
+      "a": "Yes, one a day with Socibus: 21:00 from Bilbao, 12:05 in Cadiz the next morning."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 15 h 05 towards Cadiz and 15 h 20 towards Bilbao."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 69 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة بلباو قادس: الحافلة الليلية المباشرة",
+    "description": "حافلة مباشرة واحدة كل ليلة بين بلباو وقادس مع سوسيبوس: تنطلق 21:00 من بلباو وتصل قادس 12:05 صباحا. والعودة 18:10 من قادس والوصول إلى بلباو 9:30. حوالي 69 يورو.",
+    "intro": [
+     "تربط حافلة مباشرة واحدة في اليوم بين بلباو وقادس. تسيرها شركة سوسيبوس (سيكوربوس) على خطها بين بلباو والأندلس، وتسافر ليلا فتنام في الطريق.",
+     "من بلباو تنطلق على الساعة 21:00 وتصل قادس على 12:05 صباح اليوم الموالي. ومن قادس تنطلق 18:10 وتصل بلباو 9:30 صباح اليوم الموالي. تحققنا من هذه المواعيد في موقع حجز سوسيبوس الرسمي لأيام من دجنبر 2026 ويناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "بلباو ← قادس",
+      "21:00 ← 12:05 اليوم الموالي، 15 ساعة و5 دقائق"
+     ],
+     [
+      "قادس ← بلباو",
+      "18:10 ← 9:30 اليوم الموالي، 15 ساعة و20 دقيقة"
+     ],
+     [
+      "الأيام",
+      "كل يوم (تحققنا في دجنبر 2026 ويناير 2027)"
+     ],
+     [
+      "الثمن",
+      "حوالي 69 يورو ذهابا، و3 يورو مصاريف الحجز عبر الإنترنت"
+     ],
+     [
+      "المحطات",
+      "محطة تيرميبوس في بلباو، شارع غورتوباي 1؛ محطة حافلات قادس، شارع أستييروس"
+     ]
+    ],
+    "tips": [
+     "احجز مبكرا في الصيف وأيام الأعياد والعطل الطويلة.",
+     "خذ معك الأكل وملابس دافئة لليل.",
+     "محطة تيرميبوس في بلباو بجانب محطة الميترو والترام سان ماميس.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "هل توجد حافلة مباشرة من بلباو إلى قادس؟",
+      "a": "نعم، واحدة في اليوم مع سوسيبوس: تنطلق 21:00 من بلباو وتصل قادس 12:05 صباح اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 15 ساعة و5 دقائق نحو قادس، و15 ساعة و20 دقيقة نحو بلباو."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 69 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Bilbao Cadix : le bus direct de nuit",
+    "description": "Un bus direct Socibus par nuit entre Bilbao et Cadix : 21 h au départ de Bilbao, 12 h 05 à Cadix le lendemain. Retour 18 h 10 de Cadix, 9 h 30 à Bilbao. Environ 69 €.",
+    "intro": [
+     "Un seul bus direct par jour relie Bilbao et Cadix. Il est exploité par Socibus (Secorbus) sur sa ligne Bilbao – Andalousie et roule de nuit.",
+     "Départ de Bilbao à 21 h, arrivée à Cadix à 12 h 05 le lendemain. Départ de Cadix à 18 h 10, arrivée à Bilbao à 9 h 30 le lendemain. Horaires vérifiés sur le site officiel de Socibus pour des dates de décembre 2026 et janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Cadix",
+      "21 h → 12 h 05 le lendemain, 15 h 05"
+     ],
+     [
+      "Cadix → Bilbao",
+      "18 h 10 → 9 h 30 le lendemain, 15 h 20"
+     ],
+     [
+      "Jours",
+      "Tous les jours (vérifié en décembre 2026 et janvier 2027)"
+     ],
+     [
+      "Prix",
+      "Environ 69 € l’aller, plus 3 € de frais en ligne"
+     ],
+     [
+      "Gares",
+      "Termibus de Bilbao, calle Gurtubay 1 ; gare routière de Cadix, avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "Réservez tôt en été, à Noël et lors des ponts.",
+     "Prévoyez de quoi manger et une petite laine pour la nuit.",
+     "Le Termibus de Bilbao est à côté de l’arrêt de métro et de tram San Mamés.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Y a-t-il un bus direct Bilbao Cadix ?",
+      "a": "Oui, un par jour avec Socibus : 21 h de Bilbao, 12 h 05 à Cadix le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 15 h 05 vers Cadix et 15 h 20 vers Bilbao."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 69 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Bilbao Cádiz: el autobús directo de noche",
+    "description": "Un autobús directo de Socibus cada noche entre Bilbao y Cádiz: 21:00 desde Bilbao, 12:05 en Cádiz a la mañana siguiente. Vuelta 18:10 desde Cádiz, 9:30 en Bilbao. Unos 69 €.",
+    "intro": [
+     "Un solo autobús directo al día une Bilbao y Cádiz. Lo opera Socibus (Secorbus) en su línea Bilbao – Andalucía y viaja de noche.",
+     "Sale de Bilbao a las 21:00 y llega a Cádiz a las 12:05 del día siguiente. Sale de Cádiz a las 18:10 y llega a Bilbao a las 9:30 del día siguiente. Horarios comprobados en la web oficial de Socibus para fechas de diciembre de 2026 y enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Cádiz",
+      "21:00 → 12:05 del día siguiente, 15 h 05"
+     ],
+     [
+      "Cádiz → Bilbao",
+      "18:10 → 9:30 del día siguiente, 15 h 20"
+     ],
+     [
+      "Días",
+      "Todos los días (comprobado en diciembre de 2026 y enero de 2027)"
+     ],
+     [
+      "Precio",
+      "Unos 69 € solo ida, más 3 € de gastos de gestión en línea"
+     ],
+     [
+      "Estaciones",
+      "Termibus de Bilbao, calle Gurtubay 1; estación de autobuses de Cádiz, avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "Reserva pronto en verano, Navidad y puentes.",
+     "Lleva comida y algo de abrigo para la noche.",
+     "El Termibus de Bilbao está junto a la parada de metro y tranvía San Mamés.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Hay autobús directo de Bilbao a Cádiz?",
+      "a": "Sí, uno al día con Socibus: 21:00 desde Bilbao, 12:05 en Cádiz a la mañana siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 15 h 05 hacia Cádiz y 15 h 20 hacia Bilbao."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 69 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Bilbao Cádiz: der direkte Nachtbus",
+    "description": "Ein Socibus-Direktbus pro Nacht zwischen Bilbao und Cádiz: 21:00 ab Bilbao, 12:05 in Cádiz am nächsten Morgen. Zurück 18:10 ab Cádiz, 9:30 in Bilbao. Etwa 69 €.",
+    "intro": [
+     "Nur ein Direktbus am Tag verbindet Bilbao und Cádiz. Er wird von Socibus (Secorbus) auf der Linie Bilbao – Andalusien betrieben und fährt über Nacht.",
+     "Abfahrt in Bilbao um 21:00, Ankunft in Cádiz um 12:05 am nächsten Morgen. Abfahrt in Cádiz um 18:10, Ankunft in Bilbao um 9:30 am nächsten Morgen. Wir haben die Zeiten auf der offiziellen Socibus-Seite für Termine im Dezember 2026 und Januar 2027 geprüft."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Bilbao → Cádiz",
+      "21:00 → 12:05 am Folgetag, 15 Std. 05"
+     ],
+     [
+      "Cádiz → Bilbao",
+      "18:10 → 9:30 am Folgetag, 15 Std. 20"
+     ],
+     [
+      "Tage",
+      "Täglich (geprüft im Dezember 2026 und Januar 2027)"
+     ],
+     [
+      "Preis",
+      "Etwa 69 € einfach, plus 3 € Buchungsgebühr online"
+     ],
+     [
+      "Busbahnhöfe",
+      "Bilbao Termibus, Calle Gurtubay 1; Busbahnhof Cádiz, Avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "Im Sommer, an Weihnachten und an langen Wochenenden früh buchen.",
+     "Nimm Essen und eine Jacke für die Nacht mit.",
+     "Der Termibus in Bilbao liegt an der Metro- und Tramhaltestelle San Mamés.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Gibt es einen Direktbus von Bilbao nach Cádiz?",
+      "a": "Ja, einen am Tag mit Socibus: 21:00 ab Bilbao, 12:05 in Cádiz am nächsten Morgen."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 15 Std. 05 nach Cádiz und 15 Std. 20 nach Bilbao."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 69 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "21:00",
+       "12:05+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "18:10",
+       "09:30+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  }
 }
