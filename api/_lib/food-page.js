@@ -137,7 +137,8 @@ export async function foodHub(lang, country = null) {
     (one ? cards(one, 'h2') : list.map(c => `<h2><a href="${urlFor(`/food/${c}`, lang)}">${CUISINES[c][lang].hub}</a></h2>${cards(c, 'h3')}`).join('')) +
     (more ? `<h2>${t.more}</h2><div class="grid">${more}</div>` : '') + `</div>`;
   const ready = country ? of(country).length >= 3 : hubReady(all);
-  return { lang, title: `${h.hubTitle} | Fastamor`, description: h.hubDesc, url, alternates: alternates(p), body, robots: ready ? '' : 'noindex, follow' };
+  const first = one ? of(one)[0] : Object.entries(all)[0]; // the first dish photo, for link previews
+  return { lang, title: `${h.hubTitle} | Fastamor`, description: h.hubDesc, url, alternates: alternates(p), body, robots: ready ? '' : 'noindex, follow', ...(first ? { image: `${SITE}/food/${first[0]}.jpg` } : {}) };
 }
 /** Cuisine pages with enough dishes for search engines. */
 export const readyCuisines = all => cuisinePages(all).filter(c => Object.values(all).filter(d => d.country === c).length >= 3);
