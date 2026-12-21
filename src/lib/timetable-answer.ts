@@ -49,8 +49,10 @@ export function timetableAnswer(aEn: string, bEn: string, from: string, to: stri
   const now = moroccoNow();
   const later = !!date && date > now.day;
   const next = later ? rows : [...rows.filter(x => x.d >= now.time), ...rows.filter(x => x.d < now.time)];
-  const shown = next.slice(0, 3).map(x => `${x.d} (${x.op}${l === 'ar' ? '، ' : ', '}${say.arr} ${x.a.endsWith('+1') ? `${x.a.slice(0, -2)} ${say.nextDay}` : x.a})`);
-  const sep = l === 'ar' ? '، ' : ', ';
+  const at = (a: string) => (a.endsWith('+1') ? `${a.slice(0, -2)} ${say.nextDay}` : a);
+  // Arabic without brackets: Latin names inside brackets jump around in right-to-left text.
+  const shown = next.slice(0, 3).map(x => (l === 'ar' ? `${x.d} مع ${x.op}، ${say.arr} ${at(x.a)}` : `${x.d} (${x.op}, ${say.arr} ${at(x.a)})`));
+  const sep = l === 'ar' ? '؛ ' : ', ';
   const message = [say.head(from, to, n, r.mode), `${later ? say.first : say.next}: ${shown.join(sep)}.`, say.check].join(' ');
   const ops = [...new Set(r.groups.filter(g => g.dir === dir).map(g => g.op))];
   const route = `${from} – ${to}`;
