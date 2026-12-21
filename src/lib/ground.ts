@@ -168,9 +168,11 @@ export function groundSearch(trip: GroundTrip, lang: string, today = new Date().
   };
   const from = shown(trip.from, a), to = shown(trip.to, b);
   // A route with our own timetable: answer with the next departures and keep the traveller here.
-  const tt = a && b ? timetableAnswer(a.names.en, b.names.en, from, to, l, /^\d{4}-\d{2}-\d{2}$/.test(trip.date || '') ? trip.date : '') : null;
-  if (tt) return tt;
+  // When a fast train runs and no mode was asked, the train answer comes first; our bus timetable stays one link away.
   const info = a && b ? ROUTES.get(pair(a.names.en, b.names.en)) : undefined;
+  const want = trip.mode || (info?.train && info.train !== 'none' ? 'train' : '');
+  const tt = a && b ? timetableAnswer(a.names.en, b.names.en, from, to, l, /^\d{4}-\d{2}-\d{2}$/.test(trip.date || '') ? trip.date : '', want) : null;
+  if (tt) return tt;
 
   const train = !info ? '' : info.train === 'none' ? (trip.mode === 'bus' ? '' : say.noTrain)
     : info.train ? (info.train.min ? say.train(time(info.train.min, l) + (info.train.change ? ` ${say.change}` : ''), list(info.train.by, l)) : say.trainRuns(list(info.train.by, l)))

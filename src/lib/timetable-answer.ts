@@ -40,10 +40,10 @@ function localNow(tz = 'Africa/Casablanca', now = new Date()) {
 const runs = (code: string | undefined, wd: number) => !code || (code === 'lv' ? wd >= 1 && wd <= 5 : code === 'ls' ? wd >= 1 : code === 'sdf' ? wd === 0 || wd === 6 : true);
 
 /** Answer from our timetable, or null when we have none for these two cities (English names). */
-export function timetableAnswer(aEn: string, bEn: string, from: string, to: string, lang: string, date = '') {
+export function timetableAnswer(aEn: string, bEn: string, from: string, to: string, lang: string, date = '', mode = '') {
   const l = (lang in SAY ? lang : 'en') as L, say = SAY[l];
   const hit = Object.entries(ROUTES).find(([, r]) => (r.from === aEn && r.to === bEn) || (r.from === bEn && r.to === aEn));
-  if (!hit) return null;
+  if (!hit || (mode && hit[1].mode !== mode)) return null;
   const [slug, r] = hit, dir = r.from === aEn ? 'go' : 'back';
   // One bus that calls at two stops of a city is listed twice: keep its first boarding.
   const by = r.dedupe?.[dir] || '', seen = new Set<string>();

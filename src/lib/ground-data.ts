@@ -18,6 +18,7 @@ Algeciras|الجزيرة الخضراء|Algésiras|||الخزيرات,algesiras
 Tarifa|طريفة
 Bilbao|بلباو||||بيلباو,بلباوو,bilbo
 Cadiz|قادس|Cadix|Cádiz|Cádiz|cádiz
+Huelva|ولبة||||هويلفا
 Vigo|فيغو
 #PT
 Lisbon|لشبونة|Lisbonne|Lisboa|Lissabon

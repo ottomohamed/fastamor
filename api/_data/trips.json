@@ -11407,5 +11407,1559 @@
     }
    ]
   }
+ },
+ "bus-madrid-seville": {
+  "mode": "bus",
+  "from": {
+   "en": "Madrid",
+   "ar": "مدريد",
+   "fr": "Madrid",
+   "es": "Madrid",
+   "de": "Madrid"
+  },
+  "to": {
+   "en": "Seville",
+   "ar": "إشبيلية",
+   "fr": "Séville",
+   "es": "Sevilla",
+   "de": "Sevilla"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Madrid – Sevilla trips of 13 and 16 January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Madrid - Sevilla, Córdoba, Cádiz, Huelva)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Madrid to Seville bus: 4 Socibus buses a day, times and prices",
+    "description": "Socibus runs 4 direct buses a day from Madrid to Seville and 4 back, by day and overnight. About 6 h 10 to 7 h 15, from about 28 €. All times.",
+    "intro": [
+     "Socibus (Secorbus) runs 4 direct buses a day from Madrid Estación Sur to Seville, and 4 from Seville to Madrid, by day and overnight. The high-speed train is much faster (about 2 h 40), but the bus is usually cheaper.",
+     "From Madrid: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 next day, 23:59 → 06:20 next day. From Seville: 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 next day. We read these times on the official Socibus ticket search for a Wednesday and a Saturday in January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Seville",
+      "4 buses a day: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 next day, 23:59 → 06:20 next day"
+     ],
+     [
+      "Seville → Madrid",
+      "4 buses a day: 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 next day"
+     ],
+     [
+      "Journey time",
+      "About 6 h 10 to 7 h 15"
+     ],
+     [
+      "Fare",
+      "About 28 to 37 € one way depending on the bus, plus a 3 € booking fee online (January 2027)"
+     ],
+     [
+      "Stations",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Plaza de Armas bus station"
+     ]
+    ],
+    "tips": [
+     "Other companies (such as ALSA or FlixBus) may run this route too; this page lists Socibus only.",
+     "Madrid Estación Sur is above the Méndez Álvaro metro (line 6) and Cercanías station.",
+     "The night buses save a hotel night: bring a warm layer.",
+     "Fares change with the bus and the date: compare on the official site.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "How many buses go from Madrid to Seville?",
+      "a": "4 direct Socibus buses a day: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 next day, 23:59 → 06:20 next day."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 6 h 10 to 7 h 15, depending on the bus."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 28 to 37 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مدريد إشبيلية: 4 رحلات سوسيبوس في اليوم، المواعيد والأسعار",
+    "description": "تسير سوسيبوس 4 حافلات مباشرة يوميا من مدريد إلى إشبيلية و4 في الاتجاه المعاكس، نهارا وليلا. المدة حوالي 6 ساعات و10 دقائق إلى 7 ساعات و15 دقيقة، والثمن من حوالي 28 يورو.",
+    "intro": [
+     "تسير شركة سوسيبوس (سيكوربوس) 4 حافلات مباشرة في اليوم من محطة مدريد الجنوبية (Estación Sur) إلى إشبيلية، و4 من إشبيلية إلى مدريد، نهارا وليلا. القطار السريع أسرع بكثير (حوالي ساعتان و40 دقيقة)، لكن الحافلة أرخص عادة.",
+     "من مدريد: 11:00 ← 17:15، 15:00 ← 21:30، 22:00 ← 04:30 اليوم الموالي، 23:59 ← 06:20 اليوم الموالي. ومن إشبيلية: 00:45 ← 08:00، 11:15 ← 18:30، 15:30 ← 21:40، 23:30 ← 05:50 اليوم الموالي. قرأنا هذه المواعيد في موقع حجز سوسيبوس الرسمي ليوم أربعاء ويوم سبت من يناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "مدريد ← إشبيلية",
+      "4 حافلات يوميا: 11:00 ← 17:15، 15:00 ← 21:30، 22:00 ← 04:30 اليوم الموالي، 23:59 ← 06:20 اليوم الموالي"
+     ],
+     [
+      "إشبيلية ← مدريد",
+      "4 حافلات يوميا: 00:45 ← 08:00، 11:15 ← 18:30، 15:30 ← 21:40، 23:30 ← 05:50 اليوم الموالي"
+     ],
+     [
+      "مدة الرحلة",
+      "حوالي 6 ساعات و10 دقائق إلى 7 ساعات و15 دقيقة"
+     ],
+     [
+      "الثمن",
+      "حوالي 28 إلى 37 يورو ذهابا حسب الحافلة، و3 يورو مصاريف الحجز عبر الإنترنت (يناير 2027)"
+     ],
+     [
+      "المحطات",
+      "محطة مدريد الجنوبية، شارع مينديث ألفارو 83؛ محطة حافلات بلاثا دي أرماس"
+     ]
+    ],
+    "tips": [
+     "قد تسير شركات أخرى (مثل ALSA أو FlixBus) على هذا الخط أيضا؛ هذه الصفحة تعرض حافلات سوسيبوس فقط.",
+     "محطة مدريد الجنوبية فوق محطة الميترو مينديث ألفارو (الخط 6) وقطار الضواحي.",
+     "الحافلات الليلية توفر عليك ليلة في الفندق، فخذ معك ملابس دافئة.",
+     "الأسعار تختلف حسب الحافلة والتاريخ، فقارن في الموقع الرسمي.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "كم حافلة من مدريد إلى إشبيلية؟",
+      "a": "4 حافلات مباشرة يوميا مع سوسيبوس: 11:00 ← 17:15، 15:00 ← 21:30، 22:00 ← 04:30 اليوم الموالي، 23:59 ← 06:20 اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 6 ساعات و10 دقائق إلى 7 ساعات و15 دقيقة حسب الحافلة."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 28 إلى 37 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Madrid Séville : 4 bus Socibus par jour, horaires et prix",
+    "description": "Socibus assure 4 bus directs par jour de Madrid à Séville et 4 au retour, de jour et de nuit. Environ 6 h 10 à 7 h 15, à partir d’environ 28 €.",
+    "intro": [
+     "Socibus (Secorbus) assure 4 bus directs par jour de la gare routière Estación Sur de Madrid vers Séville, et 4 de Séville vers Madrid, de jour et de nuit. Le train à grande vitesse est bien plus rapide (environ 2 h 40), mais le bus est souvent moins cher.",
+     "Depuis Madrid : 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 le lendemain, 23:59 → 06:20 le lendemain. Depuis Séville : 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 le lendemain. Horaires relevés sur le site officiel de Socibus pour un mercredi et un samedi de janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Séville",
+      "4 bus par jour : 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 le lendemain, 23:59 → 06:20 le lendemain"
+     ],
+     [
+      "Séville → Madrid",
+      "4 bus par jour : 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 le lendemain"
+     ],
+     [
+      "Durée",
+      "Environ 6 h 10 à 7 h 15"
+     ],
+     [
+      "Prix",
+      "Environ 28 à 37 € l’aller selon le bus, plus 3 € de frais en ligne (janvier 2027)"
+     ],
+     [
+      "Gares",
+      "Madrid Estación Sur, calle Méndez Álvaro 83 ; gare routière Plaza de Armas"
+     ]
+    ],
+    "tips": [
+     "D’autres compagnies (comme ALSA ou FlixBus) peuvent aussi desservir ce trajet ; cette page ne liste que Socibus.",
+     "La gare Estación Sur est au-dessus du métro Méndez Álvaro (ligne 6) et de la gare de Cercanías.",
+     "Les bus de nuit évitent une nuit d’hôtel : prévoyez une petite laine.",
+     "Les prix varient selon le bus et la date : comparez sur le site officiel.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Combien de bus Madrid Séville par jour ?",
+      "a": "4 bus directs Socibus : 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 le lendemain, 23:59 → 06:20 le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 6 h 10 à 7 h 15 selon le bus."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 28 à 37 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Madrid Sevilla: 4 autobuses de Socibus al día, horarios y precios",
+    "description": "Socibus tiene 4 autobuses directos al día de Madrid a Sevilla y 4 de vuelta, de día y de noche. Unas 6 h 10 a 7 h 15, desde unos 28 €.",
+    "intro": [
+     "Socibus (Secorbus) tiene 4 autobuses directos al día desde la Estación Sur de Madrid a Sevilla, y 4 de Sevilla a Madrid, de día y de noche. El tren de alta velocidad es mucho más rápido (unas 2 h 40), pero el autobús suele ser más barato.",
+     "Desde Madrid: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 del día siguiente, 23:59 → 06:20 del día siguiente. Desde Sevilla: 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 del día siguiente. Horarios tomados de la web oficial de Socibus para un miércoles y un sábado de enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Sevilla",
+      "4 autobuses al día: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 del día siguiente, 23:59 → 06:20 del día siguiente"
+     ],
+     [
+      "Sevilla → Madrid",
+      "4 autobuses al día: 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 del día siguiente"
+     ],
+     [
+      "Duración",
+      "Unas 6 h 10 a 7 h 15"
+     ],
+     [
+      "Precio",
+      "Unos 28 a 37 € solo ida según el autobús, más 3 € de gastos de gestión en línea (enero de 2027)"
+     ],
+     [
+      "Estaciones",
+      "Estación Sur de Madrid, calle Méndez Álvaro 83; estación de autobuses Plaza de Armas"
+     ]
+    ],
+    "tips": [
+     "Otras compañías (como ALSA o FlixBus) pueden cubrir también esta ruta; esta página solo recoge Socibus.",
+     "La Estación Sur está encima del metro Méndez Álvaro (línea 6) y de Cercanías.",
+     "Los autobuses nocturnos te ahorran una noche de hotel: lleva algo de abrigo.",
+     "El precio cambia según el autobús y la fecha: compara en la web oficial.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuántos autobuses hay de Madrid a Sevilla?",
+      "a": "4 autobuses directos de Socibus al día: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 del día siguiente, 23:59 → 06:20 del día siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 6 h 10 a 7 h 15 según el autobús."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 28 a 37 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Madrid Sevilla: 4 Socibus-Busse am Tag, Zeiten und Preise",
+    "description": "Socibus fährt 4-mal täglich direkt von Madrid nach Sevilla und 4-mal zurück, tags und nachts. Etwa 6 Std. 10 bis 7 Std. 15, ab etwa 28 €.",
+    "intro": [
+     "Socibus (Secorbus) fährt 4-mal täglich direkt vom Busbahnhof Estación Sur in Madrid nach Sevilla und 4-mal von Sevilla nach Madrid, tags und nachts. Der Hochgeschwindigkeitszug ist viel schneller (etwa 2 Std. 40), der Bus aber meist günstiger.",
+     "Ab Madrid: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 am Folgetag, 23:59 → 06:20 am Folgetag. Ab Sevilla: 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 am Folgetag. Die Zeiten stammen von der offiziellen Socibus-Buchungsseite für einen Mittwoch und einen Samstag im Januar 2027."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Sevilla",
+      "4 Busse täglich: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 am Folgetag, 23:59 → 06:20 am Folgetag"
+     ],
+     [
+      "Sevilla → Madrid",
+      "4 Busse täglich: 00:45 → 08:00, 11:15 → 18:30, 15:30 → 21:40, 23:30 → 05:50 am Folgetag"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 6 Std. 10 bis 7 Std. 15"
+     ],
+     [
+      "Preis",
+      "Etwa 28 bis 37 € einfach je nach Bus, plus 3 € Buchungsgebühr online (Januar 2027)"
+     ],
+     [
+      "Busbahnhöfe",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Busbahnhof Plaza de Armas"
+     ]
+    ],
+    "tips": [
+     "Auch andere Firmen (etwa ALSA oder FlixBus) können diese Strecke fahren; diese Seite zeigt nur Socibus.",
+     "Die Estación Sur liegt über der Metrostation Méndez Álvaro (Linie 6) und dem Cercanías-Bahnhof.",
+     "Nachtbusse sparen eine Hotelnacht: Nimm eine Jacke mit.",
+     "Die Preise hängen von Bus und Datum ab: Vergleiche auf der offiziellen Seite.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Wie viele Busse fahren von Madrid nach Sevilla?",
+      "a": "4 Socibus-Direktbusse am Tag: 11:00 → 17:15, 15:00 → 21:30, 22:00 → 04:30 am Folgetag, 23:59 → 06:20 am Folgetag."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 6 Std. 10 bis 7 Std. 15, je nach Bus."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 28 bis 37 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "11:00",
+       "17:15",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "15:00",
+       "21:30",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "22:00",
+       "04:30+1",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "23:59",
+       "06:20+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "00:45",
+       "08:00",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "11:15",
+       "18:30",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "15:30",
+       "21:40",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "23:30",
+       "05:50+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-madrid-cordoba": {
+  "mode": "bus",
+  "from": {
+   "en": "Madrid",
+   "ar": "مدريد",
+   "fr": "Madrid",
+   "es": "Madrid",
+   "de": "Madrid"
+  },
+  "to": {
+   "en": "Cordoba",
+   "ar": "قرطبة",
+   "fr": "Cordoue",
+   "es": "Córdoba",
+   "de": "Córdoba"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Madrid – Córdoba trips of 13 and 16 January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Madrid - Sevilla, Córdoba, Cádiz, Huelva)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Madrid to Cordoba bus: 4 Socibus buses a day, times and prices",
+    "description": "Socibus runs 4 direct buses a day from Madrid to Cordoba and 4 back, by day and overnight. About 4 h 15 to 5 h 15, from about 21 €. All times.",
+    "intro": [
+     "Socibus (Secorbus) runs 4 direct buses a day from Madrid Estación Sur to Cordoba, and 4 from Cordoba to Madrid, by day and overnight. The high-speed train is much faster (about 1 h 45), but the bus is usually cheaper.",
+     "From Madrid: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 next day. From Cordoba: 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00. We read these times on the official Socibus ticket search for a Wednesday and a Saturday in January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Cordoba",
+      "4 buses a day: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 next day"
+     ],
+     [
+      "Cordoba → Madrid",
+      "4 buses a day: 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00"
+     ],
+     [
+      "Journey time",
+      "About 4 h 15 to 5 h 15"
+     ],
+     [
+      "Fare",
+      "About 21 to 30 € one way depending on the bus, plus a 3 € booking fee online (January 2027)"
+     ],
+     [
+      "Stations",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Córdoba bus station, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "Other companies (such as ALSA or FlixBus) may run this route too; this page lists Socibus only.",
+     "Madrid Estación Sur is above the Méndez Álvaro metro (line 6) and Cercanías station.",
+     "The night buses save a hotel night: bring a warm layer.",
+     "Fares change with the bus and the date: compare on the official site.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "How many buses go from Madrid to Cordoba?",
+      "a": "4 direct Socibus buses a day: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 next day."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 4 h 15 to 5 h 15, depending on the bus."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 21 to 30 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مدريد قرطبة: 4 رحلات سوسيبوس في اليوم، المواعيد والأسعار",
+    "description": "تسير سوسيبوس 4 حافلات مباشرة يوميا من مدريد إلى قرطبة و4 في الاتجاه المعاكس، نهارا وليلا. المدة حوالي 4 ساعات و15 دقيقة إلى 5 ساعات و15 دقيقة، والثمن من حوالي 21 يورو.",
+    "intro": [
+     "تسير شركة سوسيبوس (سيكوربوس) 4 حافلات مباشرة في اليوم من محطة مدريد الجنوبية (Estación Sur) إلى قرطبة، و4 من قرطبة إلى مدريد، نهارا وليلا. القطار السريع أسرع بكثير (حوالي ساعة و45 دقيقة)، لكن الحافلة أرخص عادة.",
+     "من مدريد: 09:00 ← 13:50، 11:00 ← 15:50، 15:00 ← 19:15، 22:00 ← 02:45 اليوم الموالي. ومن قرطبة: 01:00 ← 05:50، 09:00 ← 13:50، 13:00 ← 18:15، 17:10 ← 22:00. قرأنا هذه المواعيد في موقع حجز سوسيبوس الرسمي ليوم أربعاء ويوم سبت من يناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "مدريد ← قرطبة",
+      "4 حافلات يوميا: 09:00 ← 13:50، 11:00 ← 15:50، 15:00 ← 19:15، 22:00 ← 02:45 اليوم الموالي"
+     ],
+     [
+      "قرطبة ← مدريد",
+      "4 حافلات يوميا: 01:00 ← 05:50، 09:00 ← 13:50، 13:00 ← 18:15، 17:10 ← 22:00"
+     ],
+     [
+      "مدة الرحلة",
+      "حوالي 4 ساعات و15 دقيقة إلى 5 ساعات و15 دقيقة"
+     ],
+     [
+      "الثمن",
+      "حوالي 21 إلى 30 يورو ذهابا حسب الحافلة، و3 يورو مصاريف الحجز عبر الإنترنت (يناير 2027)"
+     ],
+     [
+      "المحطات",
+      "محطة مدريد الجنوبية، شارع مينديث ألفارو 83؛ محطة حافلات قرطبة، غلورييتا دي لاس تريس كولتوراس"
+     ]
+    ],
+    "tips": [
+     "قد تسير شركات أخرى (مثل ALSA أو FlixBus) على هذا الخط أيضا؛ هذه الصفحة تعرض حافلات سوسيبوس فقط.",
+     "محطة مدريد الجنوبية فوق محطة الميترو مينديث ألفارو (الخط 6) وقطار الضواحي.",
+     "الحافلات الليلية توفر عليك ليلة في الفندق، فخذ معك ملابس دافئة.",
+     "الأسعار تختلف حسب الحافلة والتاريخ، فقارن في الموقع الرسمي.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "كم حافلة من مدريد إلى قرطبة؟",
+      "a": "4 حافلات مباشرة يوميا مع سوسيبوس: 09:00 ← 13:50، 11:00 ← 15:50، 15:00 ← 19:15، 22:00 ← 02:45 اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 4 ساعات و15 دقيقة إلى 5 ساعات و15 دقيقة حسب الحافلة."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 21 إلى 30 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Madrid Cordoue : 4 bus Socibus par jour, horaires et prix",
+    "description": "Socibus assure 4 bus directs par jour de Madrid à Cordoue et 4 au retour, de jour et de nuit. Environ 4 h 15 à 5 h 15, à partir d’environ 21 €.",
+    "intro": [
+     "Socibus (Secorbus) assure 4 bus directs par jour de la gare routière Estación Sur de Madrid vers Cordoue, et 4 de Cordoue vers Madrid, de jour et de nuit. Le train à grande vitesse est bien plus rapide (environ 1 h 45), mais le bus est souvent moins cher.",
+     "Depuis Madrid : 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 le lendemain. Depuis Cordoue : 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00. Horaires relevés sur le site officiel de Socibus pour un mercredi et un samedi de janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Cordoue",
+      "4 bus par jour : 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 le lendemain"
+     ],
+     [
+      "Cordoue → Madrid",
+      "4 bus par jour : 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00"
+     ],
+     [
+      "Durée",
+      "Environ 4 h 15 à 5 h 15"
+     ],
+     [
+      "Prix",
+      "Environ 21 à 30 € l’aller selon le bus, plus 3 € de frais en ligne (janvier 2027)"
+     ],
+     [
+      "Gares",
+      "Madrid Estación Sur, calle Méndez Álvaro 83 ; gare routière de Cordoue, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "D’autres compagnies (comme ALSA ou FlixBus) peuvent aussi desservir ce trajet ; cette page ne liste que Socibus.",
+     "La gare Estación Sur est au-dessus du métro Méndez Álvaro (ligne 6) et de la gare de Cercanías.",
+     "Les bus de nuit évitent une nuit d’hôtel : prévoyez une petite laine.",
+     "Les prix varient selon le bus et la date : comparez sur le site officiel.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Combien de bus Madrid Cordoue par jour ?",
+      "a": "4 bus directs Socibus : 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 4 h 15 à 5 h 15 selon le bus."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 21 à 30 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Madrid Córdoba: 4 autobuses de Socibus al día, horarios y precios",
+    "description": "Socibus tiene 4 autobuses directos al día de Madrid a Córdoba y 4 de vuelta, de día y de noche. Unas 4 h 15 a 5 h 15, desde unos 21 €.",
+    "intro": [
+     "Socibus (Secorbus) tiene 4 autobuses directos al día desde la Estación Sur de Madrid a Córdoba, y 4 de Córdoba a Madrid, de día y de noche. El tren de alta velocidad es mucho más rápido (unas 1 h 45), pero el autobús suele ser más barato.",
+     "Desde Madrid: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 del día siguiente. Desde Córdoba: 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00. Horarios tomados de la web oficial de Socibus para un miércoles y un sábado de enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Córdoba",
+      "4 autobuses al día: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 del día siguiente"
+     ],
+     [
+      "Córdoba → Madrid",
+      "4 autobuses al día: 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00"
+     ],
+     [
+      "Duración",
+      "Unas 4 h 15 a 5 h 15"
+     ],
+     [
+      "Precio",
+      "Unos 21 a 30 € solo ida según el autobús, más 3 € de gastos de gestión en línea (enero de 2027)"
+     ],
+     [
+      "Estaciones",
+      "Estación Sur de Madrid, calle Méndez Álvaro 83; estación de autobuses de Córdoba, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "Otras compañías (como ALSA o FlixBus) pueden cubrir también esta ruta; esta página solo recoge Socibus.",
+     "La Estación Sur está encima del metro Méndez Álvaro (línea 6) y de Cercanías.",
+     "Los autobuses nocturnos te ahorran una noche de hotel: lleva algo de abrigo.",
+     "El precio cambia según el autobús y la fecha: compara en la web oficial.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuántos autobuses hay de Madrid a Córdoba?",
+      "a": "4 autobuses directos de Socibus al día: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 del día siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 4 h 15 a 5 h 15 según el autobús."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 21 a 30 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Madrid Córdoba: 4 Socibus-Busse am Tag, Zeiten und Preise",
+    "description": "Socibus fährt 4-mal täglich direkt von Madrid nach Córdoba und 4-mal zurück, tags und nachts. Etwa 4 Std. 15 bis 5 Std. 15, ab etwa 21 €.",
+    "intro": [
+     "Socibus (Secorbus) fährt 4-mal täglich direkt vom Busbahnhof Estación Sur in Madrid nach Córdoba und 4-mal von Córdoba nach Madrid, tags und nachts. Der Hochgeschwindigkeitszug ist viel schneller (etwa 1 Std. 45), der Bus aber meist günstiger.",
+     "Ab Madrid: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 am Folgetag. Ab Córdoba: 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00. Die Zeiten stammen von der offiziellen Socibus-Buchungsseite für einen Mittwoch und einen Samstag im Januar 2027."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Córdoba",
+      "4 Busse täglich: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 am Folgetag"
+     ],
+     [
+      "Córdoba → Madrid",
+      "4 Busse täglich: 01:00 → 05:50, 09:00 → 13:50, 13:00 → 18:15, 17:10 → 22:00"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 4 Std. 15 bis 5 Std. 15"
+     ],
+     [
+      "Preis",
+      "Etwa 21 bis 30 € einfach je nach Bus, plus 3 € Buchungsgebühr online (Januar 2027)"
+     ],
+     [
+      "Busbahnhöfe",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Busbahnhof Córdoba, Glorieta de las Tres Culturas"
+     ]
+    ],
+    "tips": [
+     "Auch andere Firmen (etwa ALSA oder FlixBus) können diese Strecke fahren; diese Seite zeigt nur Socibus.",
+     "Die Estación Sur liegt über der Metrostation Méndez Álvaro (Linie 6) und dem Cercanías-Bahnhof.",
+     "Nachtbusse sparen eine Hotelnacht: Nimm eine Jacke mit.",
+     "Die Preise hängen von Bus und Datum ab: Vergleiche auf der offiziellen Seite.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Wie viele Busse fahren von Madrid nach Córdoba?",
+      "a": "4 Socibus-Direktbusse am Tag: 09:00 → 13:50, 11:00 → 15:50, 15:00 → 19:15, 22:00 → 02:45 am Folgetag."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 4 Std. 15 bis 5 Std. 15, je nach Bus."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 21 bis 30 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "09:00",
+       "13:50",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "11:00",
+       "15:50",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "15:00",
+       "19:15",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "22:00",
+       "02:45+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "01:00",
+       "05:50",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "09:00",
+       "13:50",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "13:00",
+       "18:15",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "17:10",
+       "22:00",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-madrid-cadiz": {
+  "mode": "bus",
+  "from": {
+   "en": "Madrid",
+   "ar": "مدريد",
+   "fr": "Madrid",
+   "es": "Madrid",
+   "de": "Madrid"
+  },
+  "to": {
+   "en": "Cadiz",
+   "ar": "قادس",
+   "fr": "Cadix",
+   "es": "Cádiz",
+   "de": "Cádiz"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Madrid – Cádiz trips of 13 and 16 January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Madrid - Sevilla, Córdoba, Cádiz, Huelva)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Madrid to Cadiz bus: 4 Socibus buses a day, times and prices",
+    "description": "Socibus runs 4 direct buses a day from Madrid to Cadiz and 4 back, by day and overnight. About 7 h 40 to 8 h 55, from about 34 €. All times.",
+    "intro": [
+     "Socibus (Secorbus) runs 4 direct buses a day from Madrid Estación Sur to Cadiz, and 4 from Cadiz to Madrid, by day and overnight.",
+     "From Madrid: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 next day, 23:59 → 07:55 next day. From Cadiz: 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 next day, 22:50 → 07:25 next day. We read these times on the official Socibus ticket search for a Wednesday and a Saturday in January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Cadiz",
+      "4 buses a day: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 next day, 23:59 → 07:55 next day"
+     ],
+     [
+      "Cadiz → Madrid",
+      "4 buses a day: 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 next day, 22:50 → 07:25 next day"
+     ],
+     [
+      "Journey time",
+      "About 7 h 40 to 8 h 55"
+     ],
+     [
+      "Fare",
+      "About 34 to 43 € one way depending on the bus, plus a 3 € booking fee online (January 2027)"
+     ],
+     [
+      "Stations",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Cádiz bus station, Avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "Other companies (such as ALSA or FlixBus) may run this route too; this page lists Socibus only.",
+     "Madrid Estación Sur is above the Méndez Álvaro metro (line 6) and Cercanías station.",
+     "The night buses save a hotel night: bring a warm layer.",
+     "Fares change with the bus and the date: compare on the official site.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "How many buses go from Madrid to Cadiz?",
+      "a": "4 direct Socibus buses a day: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 next day, 23:59 → 07:55 next day."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 7 h 40 to 8 h 55, depending on the bus."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 34 to 43 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مدريد قادس: 4 رحلات سوسيبوس في اليوم، المواعيد والأسعار",
+    "description": "تسير سوسيبوس 4 حافلات مباشرة يوميا من مدريد إلى قادس و4 في الاتجاه المعاكس، نهارا وليلا. المدة حوالي 7 ساعات و40 دقيقة إلى 8 ساعات و55 دقيقة، والثمن من حوالي 34 يورو.",
+    "intro": [
+     "تسير شركة سوسيبوس (سيكوربوس) 4 حافلات مباشرة في اليوم من محطة مدريد الجنوبية (Estación Sur) إلى قادس، و4 من قادس إلى مدريد، نهارا وليلا.",
+     "من مدريد: 11:00 ← 19:20، 15:00 ← 23:15، 22:00 ← 05:40 اليوم الموالي، 23:59 ← 07:55 اليوم الموالي. ومن قادس: 09:20 ← 18:15، 13:45 ← 22:30، 21:25 ← 05:50 اليوم الموالي، 22:50 ← 07:25 اليوم الموالي. قرأنا هذه المواعيد في موقع حجز سوسيبوس الرسمي ليوم أربعاء ويوم سبت من يناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "مدريد ← قادس",
+      "4 حافلات يوميا: 11:00 ← 19:20، 15:00 ← 23:15، 22:00 ← 05:40 اليوم الموالي، 23:59 ← 07:55 اليوم الموالي"
+     ],
+     [
+      "قادس ← مدريد",
+      "4 حافلات يوميا: 09:20 ← 18:15، 13:45 ← 22:30، 21:25 ← 05:50 اليوم الموالي، 22:50 ← 07:25 اليوم الموالي"
+     ],
+     [
+      "مدة الرحلة",
+      "حوالي 7 ساعات و40 دقيقة إلى 8 ساعات و55 دقيقة"
+     ],
+     [
+      "الثمن",
+      "حوالي 34 إلى 43 يورو ذهابا حسب الحافلة، و3 يورو مصاريف الحجز عبر الإنترنت (يناير 2027)"
+     ],
+     [
+      "المحطات",
+      "محطة مدريد الجنوبية، شارع مينديث ألفارو 83؛ محطة حافلات قادس، شارع أستييروس"
+     ]
+    ],
+    "tips": [
+     "قد تسير شركات أخرى (مثل ALSA أو FlixBus) على هذا الخط أيضا؛ هذه الصفحة تعرض حافلات سوسيبوس فقط.",
+     "محطة مدريد الجنوبية فوق محطة الميترو مينديث ألفارو (الخط 6) وقطار الضواحي.",
+     "الحافلات الليلية توفر عليك ليلة في الفندق، فخذ معك ملابس دافئة.",
+     "الأسعار تختلف حسب الحافلة والتاريخ، فقارن في الموقع الرسمي.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "كم حافلة من مدريد إلى قادس؟",
+      "a": "4 حافلات مباشرة يوميا مع سوسيبوس: 11:00 ← 19:20، 15:00 ← 23:15، 22:00 ← 05:40 اليوم الموالي، 23:59 ← 07:55 اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 7 ساعات و40 دقيقة إلى 8 ساعات و55 دقيقة حسب الحافلة."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 34 إلى 43 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Madrid Cadix : 4 bus Socibus par jour, horaires et prix",
+    "description": "Socibus assure 4 bus directs par jour de Madrid à Cadix et 4 au retour, de jour et de nuit. Environ 7 h 40 à 8 h 55, à partir d’environ 34 €.",
+    "intro": [
+     "Socibus (Secorbus) assure 4 bus directs par jour de la gare routière Estación Sur de Madrid vers Cadix, et 4 de Cadix vers Madrid, de jour et de nuit.",
+     "Depuis Madrid : 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 le lendemain, 23:59 → 07:55 le lendemain. Depuis Cadix : 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 le lendemain, 22:50 → 07:25 le lendemain. Horaires relevés sur le site officiel de Socibus pour un mercredi et un samedi de janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Cadix",
+      "4 bus par jour : 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 le lendemain, 23:59 → 07:55 le lendemain"
+     ],
+     [
+      "Cadix → Madrid",
+      "4 bus par jour : 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 le lendemain, 22:50 → 07:25 le lendemain"
+     ],
+     [
+      "Durée",
+      "Environ 7 h 40 à 8 h 55"
+     ],
+     [
+      "Prix",
+      "Environ 34 à 43 € l’aller selon le bus, plus 3 € de frais en ligne (janvier 2027)"
+     ],
+     [
+      "Gares",
+      "Madrid Estación Sur, calle Méndez Álvaro 83 ; gare routière de Cadix, avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "D’autres compagnies (comme ALSA ou FlixBus) peuvent aussi desservir ce trajet ; cette page ne liste que Socibus.",
+     "La gare Estación Sur est au-dessus du métro Méndez Álvaro (ligne 6) et de la gare de Cercanías.",
+     "Les bus de nuit évitent une nuit d’hôtel : prévoyez une petite laine.",
+     "Les prix varient selon le bus et la date : comparez sur le site officiel.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Combien de bus Madrid Cadix par jour ?",
+      "a": "4 bus directs Socibus : 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 le lendemain, 23:59 → 07:55 le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 7 h 40 à 8 h 55 selon le bus."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 34 à 43 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Madrid Cádiz: 4 autobuses de Socibus al día, horarios y precios",
+    "description": "Socibus tiene 4 autobuses directos al día de Madrid a Cádiz y 4 de vuelta, de día y de noche. Unas 7 h 40 a 8 h 55, desde unos 34 €.",
+    "intro": [
+     "Socibus (Secorbus) tiene 4 autobuses directos al día desde la Estación Sur de Madrid a Cádiz, y 4 de Cádiz a Madrid, de día y de noche.",
+     "Desde Madrid: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 del día siguiente, 23:59 → 07:55 del día siguiente. Desde Cádiz: 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 del día siguiente, 22:50 → 07:25 del día siguiente. Horarios tomados de la web oficial de Socibus para un miércoles y un sábado de enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Cádiz",
+      "4 autobuses al día: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 del día siguiente, 23:59 → 07:55 del día siguiente"
+     ],
+     [
+      "Cádiz → Madrid",
+      "4 autobuses al día: 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 del día siguiente, 22:50 → 07:25 del día siguiente"
+     ],
+     [
+      "Duración",
+      "Unas 7 h 40 a 8 h 55"
+     ],
+     [
+      "Precio",
+      "Unos 34 a 43 € solo ida según el autobús, más 3 € de gastos de gestión en línea (enero de 2027)"
+     ],
+     [
+      "Estaciones",
+      "Estación Sur de Madrid, calle Méndez Álvaro 83; estación de autobuses de Cádiz, avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "Otras compañías (como ALSA o FlixBus) pueden cubrir también esta ruta; esta página solo recoge Socibus.",
+     "La Estación Sur está encima del metro Méndez Álvaro (línea 6) y de Cercanías.",
+     "Los autobuses nocturnos te ahorran una noche de hotel: lleva algo de abrigo.",
+     "El precio cambia según el autobús y la fecha: compara en la web oficial.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuántos autobuses hay de Madrid a Cádiz?",
+      "a": "4 autobuses directos de Socibus al día: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 del día siguiente, 23:59 → 07:55 del día siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 7 h 40 a 8 h 55 según el autobús."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 34 a 43 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Madrid Cádiz: 4 Socibus-Busse am Tag, Zeiten und Preise",
+    "description": "Socibus fährt 4-mal täglich direkt von Madrid nach Cádiz und 4-mal zurück, tags und nachts. Etwa 7 Std. 40 bis 8 Std. 55, ab etwa 34 €.",
+    "intro": [
+     "Socibus (Secorbus) fährt 4-mal täglich direkt vom Busbahnhof Estación Sur in Madrid nach Cádiz und 4-mal von Cádiz nach Madrid, tags und nachts.",
+     "Ab Madrid: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 am Folgetag, 23:59 → 07:55 am Folgetag. Ab Cádiz: 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 am Folgetag, 22:50 → 07:25 am Folgetag. Die Zeiten stammen von der offiziellen Socibus-Buchungsseite für einen Mittwoch und einen Samstag im Januar 2027."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Cádiz",
+      "4 Busse täglich: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 am Folgetag, 23:59 → 07:55 am Folgetag"
+     ],
+     [
+      "Cádiz → Madrid",
+      "4 Busse täglich: 09:20 → 18:15, 13:45 → 22:30, 21:25 → 05:50 am Folgetag, 22:50 → 07:25 am Folgetag"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 7 Std. 40 bis 8 Std. 55"
+     ],
+     [
+      "Preis",
+      "Etwa 34 bis 43 € einfach je nach Bus, plus 3 € Buchungsgebühr online (Januar 2027)"
+     ],
+     [
+      "Busbahnhöfe",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Busbahnhof Cádiz, Avenida de los Astilleros"
+     ]
+    ],
+    "tips": [
+     "Auch andere Firmen (etwa ALSA oder FlixBus) können diese Strecke fahren; diese Seite zeigt nur Socibus.",
+     "Die Estación Sur liegt über der Metrostation Méndez Álvaro (Linie 6) und dem Cercanías-Bahnhof.",
+     "Nachtbusse sparen eine Hotelnacht: Nimm eine Jacke mit.",
+     "Die Preise hängen von Bus und Datum ab: Vergleiche auf der offiziellen Seite.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Wie viele Busse fahren von Madrid nach Cádiz?",
+      "a": "4 Socibus-Direktbusse am Tag: 11:00 → 19:20, 15:00 → 23:15, 22:00 → 05:40 am Folgetag, 23:59 → 07:55 am Folgetag."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 7 Std. 40 bis 8 Std. 55, je nach Bus."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 34 bis 43 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "11:00",
+       "19:20",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "15:00",
+       "23:15",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "22:00",
+       "05:40+1",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "23:59",
+       "07:55+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "09:20",
+       "18:15",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "13:45",
+       "22:30",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "21:25",
+       "05:50+1",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "22:50",
+       "07:25+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-madrid-huelva": {
+  "mode": "bus",
+  "from": {
+   "en": "Madrid",
+   "ar": "مدريد",
+   "fr": "Madrid",
+   "es": "Madrid",
+   "de": "Madrid"
+  },
+  "to": {
+   "en": "Huelva",
+   "ar": "ولبة",
+   "fr": "Huelva",
+   "es": "Huelva",
+   "de": "Huelva"
+  },
+  "links": [
+   {
+    "name": "Socibus",
+    "url": "https://socibusventas.es/es/es",
+    "note": {
+     "en": "Official Socibus / Secorbus tickets",
+     "ar": "تذاكر سوسيبوس الرسمية",
+     "fr": "Billets officiels Socibus / Secorbus",
+     "es": "Billetes oficiales de Socibus / Secorbus",
+     "de": "Offizielle Socibus/Secorbus-Tickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Socibus official ticket search, Madrid – Huelva trips of 13 and 16 January 2027",
+    "url": "https://compra.socibus.es/online"
+   },
+   {
+    "name": "Socibus: routes (Madrid - Sevilla, Córdoba, Cádiz, Huelva)",
+    "url": "https://socibusventas.es/es/es"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Madrid to Huelva bus: 3 Socibus buses a day, times and prices",
+    "description": "Socibus runs 3 direct buses a day from Madrid to Huelva and 3 back, by day and overnight. About 7 h 26 to 8 h 30, from about 33 €. All times.",
+    "intro": [
+     "Socibus (Secorbus) runs 3 direct buses a day from Madrid Estación Sur to Huelva, and 3 from Huelva to Madrid, by day and overnight.",
+     "From Madrid: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 next day. From Huelva: 14:15 → 22:30, 22:15 → 05:50 next day, 23:30 → 08:00 next day. We read these times on the official Socibus ticket search for a Wednesday and a Saturday in January 2027."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Huelva",
+      "3 buses a day: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 next day"
+     ],
+     [
+      "Huelva → Madrid",
+      "3 buses a day: 14:15 → 22:30, 22:15 → 05:50 next day, 23:30 → 08:00 next day"
+     ],
+     [
+      "Journey time",
+      "About 7 h 26 to 8 h 30"
+     ],
+     [
+      "Fare",
+      "About 33 to 42 € one way depending on the bus, plus a 3 € booking fee online (January 2027)"
+     ],
+     [
+      "Stations",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Huelva bus station, Calle Doctor Rubio"
+     ]
+    ],
+    "tips": [
+     "Other companies (such as ALSA or FlixBus) may run this route too; this page lists Socibus only.",
+     "Madrid Estación Sur is above the Méndez Álvaro metro (line 6) and Cercanías station.",
+     "The night buses save a hotel night: bring a warm layer.",
+     "Fares change with the bus and the date: compare on the official site.",
+     "Socibus asks passengers who need an adapted seat to phone before buying."
+    ],
+    "faq": [
+     {
+      "q": "How many buses go from Madrid to Huelva?",
+      "a": "3 direct Socibus buses a day: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 next day."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 7 h 26 to 8 h 30, depending on the bus."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 33 to 42 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مدريد ولبة: 3 رحلات سوسيبوس في اليوم، المواعيد والأسعار",
+    "description": "تسير سوسيبوس 3 حافلات مباشرة يوميا من مدريد إلى ولبة و3 في الاتجاه المعاكس، نهارا وليلا. المدة حوالي 7 ساعات و26 دقيقة إلى 8 ساعات و30 دقيقة، والثمن من حوالي 33 يورو.",
+    "intro": [
+     "تسير شركة سوسيبوس (سيكوربوس) 3 حافلات مباشرة في اليوم من محطة مدريد الجنوبية (Estación Sur) إلى ولبة، و3 من ولبة إلى مدريد، نهارا وليلا.",
+     "من مدريد: 11:00 ← 18:40، 15:00 ← 22:40، 23:59 ← 07:25 اليوم الموالي. ومن ولبة: 14:15 ← 22:30، 22:15 ← 05:50 اليوم الموالي، 23:30 ← 08:00 اليوم الموالي. قرأنا هذه المواعيد في موقع حجز سوسيبوس الرسمي ليوم أربعاء ويوم سبت من يناير 2027."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "سوسيبوس (سيكوربوس)"
+     ],
+     [
+      "مدريد ← ولبة",
+      "3 حافلات يوميا: 11:00 ← 18:40، 15:00 ← 22:40، 23:59 ← 07:25 اليوم الموالي"
+     ],
+     [
+      "ولبة ← مدريد",
+      "3 حافلات يوميا: 14:15 ← 22:30، 22:15 ← 05:50 اليوم الموالي، 23:30 ← 08:00 اليوم الموالي"
+     ],
+     [
+      "مدة الرحلة",
+      "حوالي 7 ساعات و26 دقيقة إلى 8 ساعات و30 دقيقة"
+     ],
+     [
+      "الثمن",
+      "حوالي 33 إلى 42 يورو ذهابا حسب الحافلة، و3 يورو مصاريف الحجز عبر الإنترنت (يناير 2027)"
+     ],
+     [
+      "المحطات",
+      "محطة مدريد الجنوبية، شارع مينديث ألفارو 83؛ محطة حافلات ولبة، شارع دوكتور روبيو"
+     ]
+    ],
+    "tips": [
+     "قد تسير شركات أخرى (مثل ALSA أو FlixBus) على هذا الخط أيضا؛ هذه الصفحة تعرض حافلات سوسيبوس فقط.",
+     "محطة مدريد الجنوبية فوق محطة الميترو مينديث ألفارو (الخط 6) وقطار الضواحي.",
+     "الحافلات الليلية توفر عليك ليلة في الفندق، فخذ معك ملابس دافئة.",
+     "الأسعار تختلف حسب الحافلة والتاريخ، فقارن في الموقع الرسمي.",
+     "تطلب سوسيبوس ممن يحتاج مقعدا مخصصا لذوي الإعاقة أن يتصل قبل الشراء."
+    ],
+    "faq": [
+     {
+      "q": "كم حافلة من مدريد إلى ولبة؟",
+      "a": "3 حافلات مباشرة يوميا مع سوسيبوس: 11:00 ← 18:40، 15:00 ← 22:40، 23:59 ← 07:25 اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 7 ساعات و26 دقيقة إلى 8 ساعات و30 دقيقة حسب الحافلة."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 33 إلى 42 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Madrid Huelva : 3 bus Socibus par jour, horaires et prix",
+    "description": "Socibus assure 3 bus directs par jour de Madrid à Huelva et 3 au retour, de jour et de nuit. Environ 7 h 26 à 8 h 30, à partir d’environ 33 €.",
+    "intro": [
+     "Socibus (Secorbus) assure 3 bus directs par jour de la gare routière Estación Sur de Madrid vers Huelva, et 3 de Huelva vers Madrid, de jour et de nuit.",
+     "Depuis Madrid : 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 le lendemain. Depuis Huelva : 14:15 → 22:30, 22:15 → 05:50 le lendemain, 23:30 → 08:00 le lendemain. Horaires relevés sur le site officiel de Socibus pour un mercredi et un samedi de janvier 2027."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Huelva",
+      "3 bus par jour : 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 le lendemain"
+     ],
+     [
+      "Huelva → Madrid",
+      "3 bus par jour : 14:15 → 22:30, 22:15 → 05:50 le lendemain, 23:30 → 08:00 le lendemain"
+     ],
+     [
+      "Durée",
+      "Environ 7 h 26 à 8 h 30"
+     ],
+     [
+      "Prix",
+      "Environ 33 à 42 € l’aller selon le bus, plus 3 € de frais en ligne (janvier 2027)"
+     ],
+     [
+      "Gares",
+      "Madrid Estación Sur, calle Méndez Álvaro 83 ; gare routière de Huelva, calle Doctor Rubio"
+     ]
+    ],
+    "tips": [
+     "D’autres compagnies (comme ALSA ou FlixBus) peuvent aussi desservir ce trajet ; cette page ne liste que Socibus.",
+     "La gare Estación Sur est au-dessus du métro Méndez Álvaro (ligne 6) et de la gare de Cercanías.",
+     "Les bus de nuit évitent une nuit d’hôtel : prévoyez une petite laine.",
+     "Les prix varient selon le bus et la date : comparez sur le site officiel.",
+     "Socibus demande d’appeler avant d’acheter si vous avez besoin d’une place adaptée."
+    ],
+    "faq": [
+     {
+      "q": "Combien de bus Madrid Huelva par jour ?",
+      "a": "3 bus directs Socibus : 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 7 h 26 à 8 h 30 selon le bus."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 33 à 42 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Madrid Huelva: 3 autobuses de Socibus al día, horarios y precios",
+    "description": "Socibus tiene 3 autobuses directos al día de Madrid a Huelva y 3 de vuelta, de día y de noche. Unas 7 h 26 a 8 h 30, desde unos 33 €.",
+    "intro": [
+     "Socibus (Secorbus) tiene 3 autobuses directos al día desde la Estación Sur de Madrid a Huelva, y 3 de Huelva a Madrid, de día y de noche.",
+     "Desde Madrid: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 del día siguiente. Desde Huelva: 14:15 → 22:30, 22:15 → 05:50 del día siguiente, 23:30 → 08:00 del día siguiente. Horarios tomados de la web oficial de Socibus para un miércoles y un sábado de enero de 2027."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Huelva",
+      "3 autobuses al día: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 del día siguiente"
+     ],
+     [
+      "Huelva → Madrid",
+      "3 autobuses al día: 14:15 → 22:30, 22:15 → 05:50 del día siguiente, 23:30 → 08:00 del día siguiente"
+     ],
+     [
+      "Duración",
+      "Unas 7 h 26 a 8 h 30"
+     ],
+     [
+      "Precio",
+      "Unos 33 a 42 € solo ida según el autobús, más 3 € de gastos de gestión en línea (enero de 2027)"
+     ],
+     [
+      "Estaciones",
+      "Estación Sur de Madrid, calle Méndez Álvaro 83; estación de autobuses de Huelva, calle Doctor Rubio"
+     ]
+    ],
+    "tips": [
+     "Otras compañías (como ALSA o FlixBus) pueden cubrir también esta ruta; esta página solo recoge Socibus.",
+     "La Estación Sur está encima del metro Méndez Álvaro (línea 6) y de Cercanías.",
+     "Los autobuses nocturnos te ahorran una noche de hotel: lleva algo de abrigo.",
+     "El precio cambia según el autobús y la fecha: compara en la web oficial.",
+     "Socibus pide llamar antes de comprar si necesitas plaza adaptada."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuántos autobuses hay de Madrid a Huelva?",
+      "a": "3 autobuses directos de Socibus al día: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 del día siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 7 h 26 a 8 h 30 según el autobús."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 33 a 42 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Madrid Huelva: 3 Socibus-Busse am Tag, Zeiten und Preise",
+    "description": "Socibus fährt 3-mal täglich direkt von Madrid nach Huelva und 3-mal zurück, tags und nachts. Etwa 7 Std. 26 bis 8 Std. 30, ab etwa 33 €.",
+    "intro": [
+     "Socibus (Secorbus) fährt 3-mal täglich direkt vom Busbahnhof Estación Sur in Madrid nach Huelva und 3-mal von Huelva nach Madrid, tags und nachts.",
+     "Ab Madrid: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 am Folgetag. Ab Huelva: 14:15 → 22:30, 22:15 → 05:50 am Folgetag, 23:30 → 08:00 am Folgetag. Die Zeiten stammen von der offiziellen Socibus-Buchungsseite für einen Mittwoch und einen Samstag im Januar 2027."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Socibus (Secorbus)"
+     ],
+     [
+      "Madrid → Huelva",
+      "3 Busse täglich: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 am Folgetag"
+     ],
+     [
+      "Huelva → Madrid",
+      "3 Busse täglich: 14:15 → 22:30, 22:15 → 05:50 am Folgetag, 23:30 → 08:00 am Folgetag"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 7 Std. 26 bis 8 Std. 30"
+     ],
+     [
+      "Preis",
+      "Etwa 33 bis 42 € einfach je nach Bus, plus 3 € Buchungsgebühr online (Januar 2027)"
+     ],
+     [
+      "Busbahnhöfe",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Busbahnhof Huelva, Calle Doctor Rubio"
+     ]
+    ],
+    "tips": [
+     "Auch andere Firmen (etwa ALSA oder FlixBus) können diese Strecke fahren; diese Seite zeigt nur Socibus.",
+     "Die Estación Sur liegt über der Metrostation Méndez Álvaro (Linie 6) und dem Cercanías-Bahnhof.",
+     "Nachtbusse sparen eine Hotelnacht: Nimm eine Jacke mit.",
+     "Die Preise hängen von Bus und Datum ab: Vergleiche auf der offiziellen Seite.",
+     "Wer einen barrierefreien Platz braucht, soll laut Socibus vor dem Kauf anrufen."
+    ],
+    "faq": [
+     {
+      "q": "Wie viele Busse fahren von Madrid nach Huelva?",
+      "a": "3 Socibus-Direktbusse am Tag: 11:00 → 18:40, 15:00 → 22:40, 23:59 → 07:25 am Folgetag."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 7 Std. 26 bis 8 Std. 30, je nach Bus."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 33 bis 42 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "11:00",
+       "18:40",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "15:00",
+       "22:40",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "23:59",
+       "07:25+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "14:15",
+       "22:30",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "22:15",
+       "05:50+1",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "23:30",
+       "08:00+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  }
 }
