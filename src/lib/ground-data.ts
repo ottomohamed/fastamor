@@ -234,7 +234,7 @@ Al Hoceima|الحسيمة||Alhucemas||hoceima`;
 export const ROUTE_LIST = `
 Madrid-Seville|160 Renfe,Ouigo,Iryo|380 Socibus,FlixBus|andalusia
 Madrid-Cordoba|105 Renfe,Ouigo,Iryo||andalusia
-Madrid-Malaga|180 Renfe,Ouigo,Iryo|390 ALSA,Interbus|andalusia
+Madrid-Malaga|180 Renfe,Ouigo,Iryo|390 Interbus|andalusia
 Madrid-Granada|205 Renfe|270 ALSA|andalusia
 Madrid-Barcelona|180 Renfe,Ouigo,Iryo|510 ALSA,FlixBus
 Madrid-Valencia|115 Renfe,Ouigo,Iryo|255 Avanza
