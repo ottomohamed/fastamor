@@ -26,7 +26,7 @@ const SAY: Record<L, {
 };
 const SHOP: Record<string, string> = {
   CTM: 'https://www.ctm.ma/', Supratours: 'https://www.supratours.ma/', ONCF: 'https://www.oncf-voyages.ma/',
-  Avanza: 'https://www.avanzabus.com/', ALSA: 'https://www.alsa.com/', Comes: 'https://www.tgcomes.es/', Socibus: 'https://socibusventas.es/es/es',
+  Avanza: 'https://www.avanzabus.com/', ALSA: 'https://www.alsa.com/', Comes: 'https://www.tgcomes.es/', Socibus: 'https://socibusventas.es/es/es', Interbus: 'https://grupointerbus.com/',
 };
 
 /** Clock time where the route is, as "HH:MM", today's date there and the weekday (0 = Sunday). */

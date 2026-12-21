@@ -12961,5 +12961,378 @@
     }
    ]
   }
+ },
+ "bus-madrid-malaga": {
+  "mode": "bus",
+  "from": {
+   "en": "Madrid",
+   "ar": "مدريد",
+   "fr": "Madrid",
+   "es": "Madrid",
+   "de": "Madrid"
+  },
+  "to": {
+   "en": "Malaga",
+   "ar": "مالقة",
+   "fr": "Malaga",
+   "es": "Málaga",
+   "de": "Málaga"
+  },
+  "links": [
+   {
+    "name": "Interbus",
+    "url": "https://grupointerbus.com/",
+    "note": {
+     "en": "Official Interbus (Grupo Interbus) site",
+     "ar": "موقع إنتربوس الرسمي",
+     "fr": "Site officiel d’Interbus",
+     "es": "Web oficial de Interbus",
+     "de": "Offizielle Interbus-Seite"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Movelia ticket search (linked from alsa.es), Madrid – Málaga trips of 13 January 2027",
+    "url": "https://www.movelia.es/"
+   },
+   {
+    "name": "Interbus: history of the Madrid – Málaga – Algeciras concession (VAC-098)",
+    "url": "https://www.interbus.es/documents/20143/53245/Carta+Daibus.pdf"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Madrid to Malaga bus: 3 direct Interbus buses a day",
+    "description": "Interbus runs 3 direct buses a day from Madrid Estación Sur to Málaga and 3 back, in about 6 h 30 to 7 h 15, from about 20 €. All times.",
+    "intro": [
+     "The direct buses between Madrid and Málaga are run by Interbus (formerly Daibus) on its Madrid – Málaga – Algeciras line. ALSA only offers this trip with a change. The high-speed train is much faster (about 3 hours) and often costs about the same, so compare both.",
+     "From Madrid: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 next day. From Málaga: 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 next day. We read these times for a Wednesday in January 2027 on Movelia, the ticket platform that alsa.es sends this search to; check the day you travel."
+    ],
+    "facts": [
+     [
+      "Company",
+      "Interbus (Grupo Interbus)"
+     ],
+     [
+      "Madrid → Málaga",
+      "3 buses a day: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 next day"
+     ],
+     [
+      "Málaga → Madrid",
+      "3 buses a day: 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 next day"
+     ],
+     [
+      "Journey time",
+      "About 6 h 30 by day, 7 h 15 overnight"
+     ],
+     [
+      "Fare",
+      "About 20 € one way (January 2027)"
+     ],
+     [
+      "Stations",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Málaga bus station"
+     ]
+    ],
+    "tips": [
+     "Other companies run this route only with a change of bus.",
+     "The night bus saves a hotel night: bring a warm layer.",
+     "Madrid Estación Sur is above the Méndez Álvaro metro (line 6) and Cercanías station.",
+     "The Málaga bus station is next to the María Zambrano train station."
+    ],
+    "faq": [
+     {
+      "q": "How many direct buses go from Madrid to Málaga?",
+      "a": "3 a day with Interbus: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 next day."
+     },
+     {
+      "q": "How long does it take?",
+      "a": "About 6 h 30 by day and 7 h 15 overnight."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "About 20 € one way (January 2027)."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مدريد مالقة: 3 رحلات مباشرة مع إنتربوس في اليوم",
+    "description": "تسير إنتربوس 3 حافلات مباشرة يوميا من محطة مدريد الجنوبية إلى مالقة و3 في الاتجاه المعاكس، في حوالي 6 ساعات ونصف إلى 7 ساعات وربع، بحوالي 20 يورو.",
+    "intro": [
+     "الحافلات المباشرة بين مدريد ومالقة تسيرها شركة إنتربوس (كان اسمها دايبوس) على خطها مدريد – مالقة – الجزيرة الخضراء. أما ALSA فلا تعرض هذه الرحلة إلا مع تغيير الحافلة. القطار السريع أسرع بكثير (حوالي 3 ساعات) وثمنه قريب أحيانا، فقارن بينهما.",
+     "من مدريد: 09:00 ← 15:30، 16:00 ← 22:30، 23:30 ← 06:45 اليوم الموالي. ومن مالقة: 11:35 ← 18:05، 16:15 ← 22:45، 23:45 ← 07:00 اليوم الموالي. قرأنا هذه المواعيد ليوم أربعاء من يناير 2027 في Movelia، منصة التذاكر التي يحيل إليها موقع ALSA لهذا البحث؛ تأكد من يوم سفرك."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "إنتربوس (Grupo Interbus)"
+     ],
+     [
+      "مدريد ← مالقة",
+      "3 حافلات يوميا: 09:00 ← 15:30، 16:00 ← 22:30، 23:30 ← 06:45 اليوم الموالي"
+     ],
+     [
+      "مالقة ← مدريد",
+      "3 حافلات يوميا: 11:35 ← 18:05، 16:15 ← 22:45، 23:45 ← 07:00 اليوم الموالي"
+     ],
+     [
+      "مدة الرحلة",
+      "حوالي 6 ساعات ونصف نهارا، و7 ساعات وربع ليلا"
+     ],
+     [
+      "الثمن",
+      "حوالي 20 يورو ذهابا (يناير 2027)"
+     ],
+     [
+      "المحطات",
+      "محطة مدريد الجنوبية، شارع مينديث ألفارو 83؛ محطة حافلات مالقة"
+     ]
+    ],
+    "tips": [
+     "الشركات الأخرى لا تسير على هذا الخط إلا مع تغيير الحافلة.",
+     "الحافلة الليلية توفر عليك ليلة في الفندق، فخذ ملابس دافئة.",
+     "محطة مدريد الجنوبية فوق محطة الميترو مينديث ألفارو (الخط 6) وقطار الضواحي.",
+     "محطة حافلات مالقة بجانب محطة القطار ماريا ثامبرانو."
+    ],
+    "faq": [
+     {
+      "q": "كم حافلة مباشرة من مدريد إلى مالقة؟",
+      "a": "3 حافلات يوميا مع إنتربوس: 09:00 ← 15:30، 16:00 ← 22:30، 23:30 ← 06:45 اليوم الموالي."
+     },
+     {
+      "q": "كم تستغرق الرحلة؟",
+      "a": "حوالي 6 ساعات ونصف نهارا و7 ساعات وربع ليلا."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "حوالي 20 يورو ذهابا (يناير 2027)."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Madrid Malaga : 3 bus directs Interbus par jour",
+    "description": "Interbus assure 3 bus directs par jour de Madrid Estación Sur à Malaga et 3 au retour, en 6 h 30 à 7 h 15 environ, dès 20 € environ.",
+    "intro": [
+     "Les bus directs entre Madrid et Malaga sont exploités par Interbus (ex-Daibus) sur sa ligne Madrid – Malaga – Algésiras. ALSA ne propose ce trajet qu’avec une correspondance. Le train à grande vitesse est bien plus rapide (environ 3 h) et souvent à prix proche : comparez.",
+     "Depuis Madrid : 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 le lendemain. Depuis Malaga : 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 le lendemain. Horaires relevés pour un mercredi de janvier 2027 sur Movelia, la plateforme vers laquelle alsa.es renvoie cette recherche ; vérifiez votre jour de voyage."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "Interbus (Grupo Interbus)"
+     ],
+     [
+      "Madrid → Malaga",
+      "3 bus par jour : 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 le lendemain"
+     ],
+     [
+      "Malaga → Madrid",
+      "3 bus par jour : 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 le lendemain"
+     ],
+     [
+      "Durée",
+      "Environ 6 h 30 de jour, 7 h 15 de nuit"
+     ],
+     [
+      "Prix",
+      "Environ 20 € l’aller (janvier 2027)"
+     ],
+     [
+      "Gares",
+      "Madrid Estación Sur, calle Méndez Álvaro 83 ; gare routière de Malaga"
+     ]
+    ],
+    "tips": [
+     "Les autres compagnies ne font ce trajet qu’avec un changement.",
+     "Le bus de nuit évite une nuit d’hôtel : prévoyez une petite laine.",
+     "La gare Estación Sur est au-dessus du métro Méndez Álvaro (ligne 6).",
+     "La gare routière de Malaga est à côté de la gare María Zambrano."
+    ],
+    "faq": [
+     {
+      "q": "Combien de bus directs Madrid Malaga ?",
+      "a": "3 par jour avec Interbus : 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 le lendemain."
+     },
+     {
+      "q": "Combien de temps dure le trajet ?",
+      "a": "Environ 6 h 30 de jour et 7 h 15 de nuit."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 20 € l’aller (janvier 2027)."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Madrid Málaga: 3 autobuses directos de Interbus al día",
+    "description": "Interbus tiene 3 autobuses directos al día de la Estación Sur de Madrid a Málaga y 3 de vuelta, en unas 6 h 30 a 7 h 15, desde unos 20 €.",
+    "intro": [
+     "Los autobuses directos entre Madrid y Málaga los opera Interbus (antes Daibus) en su línea Madrid – Málaga – Algeciras. ALSA solo ofrece este viaje con transbordo. El tren de alta velocidad es mucho más rápido (unas 3 horas) y a menudo cuesta parecido: compara.",
+     "Desde Madrid: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 del día siguiente. Desde Málaga: 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 del día siguiente. Horarios vistos para un miércoles de enero de 2027 en Movelia, la plataforma a la que alsa.es envía esta búsqueda; compruébalo para tu día."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "Interbus (Grupo Interbus)"
+     ],
+     [
+      "Madrid → Málaga",
+      "3 autobuses al día: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 del día siguiente"
+     ],
+     [
+      "Málaga → Madrid",
+      "3 autobuses al día: 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 del día siguiente"
+     ],
+     [
+      "Duración",
+      "Unas 6 h 30 de día y 7 h 15 de noche"
+     ],
+     [
+      "Precio",
+      "Unos 20 € solo ida (enero de 2027)"
+     ],
+     [
+      "Estaciones",
+      "Estación Sur de Madrid, calle Méndez Álvaro 83; estación de autobuses de Málaga"
+     ]
+    ],
+    "tips": [
+     "Las demás compañías solo hacen este viaje con transbordo.",
+     "El autobús nocturno te ahorra una noche de hotel: lleva abrigo.",
+     "La Estación Sur está encima del metro Méndez Álvaro (línea 6).",
+     "La estación de autobuses de Málaga está junto a la estación María Zambrano."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuántos autobuses directos hay de Madrid a Málaga?",
+      "a": "3 al día con Interbus: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 del día siguiente."
+     },
+     {
+      "q": "¿Cuánto tarda?",
+      "a": "Unas 6 h 30 de día y 7 h 15 de noche."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 20 € solo ida (enero de 2027)."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Madrid Málaga: 3 Interbus-Direktbusse am Tag",
+    "description": "Interbus fährt 3-mal täglich direkt vom Busbahnhof Estación Sur in Madrid nach Málaga und 3-mal zurück, in etwa 6,5 bis 7,25 Stunden, ab etwa 20 €.",
+    "intro": [
+     "Die Direktbusse zwischen Madrid und Málaga betreibt Interbus (früher Daibus) auf der Linie Madrid – Málaga – Algeciras. ALSA bietet die Strecke nur mit Umstieg an. Der Hochgeschwindigkeitszug ist viel schneller (etwa 3 Stunden) und oft ähnlich teuer: Vergleiche beides.",
+     "Ab Madrid: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 am Folgetag. Ab Málaga: 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 am Folgetag. Zeiten für einen Mittwoch im Januar 2027 auf Movelia, der Ticketplattform, an die alsa.es diese Suche weiterleitet; prüfe deinen Reisetag."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "Interbus (Grupo Interbus)"
+     ],
+     [
+      "Madrid → Málaga",
+      "3 Busse täglich: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 am Folgetag"
+     ],
+     [
+      "Málaga → Madrid",
+      "3 Busse täglich: 11:35 → 18:05, 16:15 → 22:45, 23:45 → 07:00 am Folgetag"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 6 Std. 30 tagsüber, 7 Std. 15 nachts"
+     ],
+     [
+      "Preis",
+      "Etwa 20 € einfach (Januar 2027)"
+     ],
+     [
+      "Busbahnhöfe",
+      "Madrid Estación Sur, Calle Méndez Álvaro 83; Busbahnhof Málaga"
+     ]
+    ],
+    "tips": [
+     "Andere Firmen fahren diese Strecke nur mit Umstieg.",
+     "Der Nachtbus spart eine Hotelnacht: Nimm eine Jacke mit.",
+     "Die Estación Sur liegt über der Metro Méndez Álvaro (Linie 6).",
+     "Der Busbahnhof Málaga liegt neben dem Bahnhof María Zambrano."
+    ],
+    "faq": [
+     {
+      "q": "Wie viele Direktbusse fahren von Madrid nach Málaga?",
+      "a": "3 am Tag mit Interbus: 09:00 → 15:30, 16:00 → 22:30, 23:30 → 06:45 am Folgetag."
+     },
+     {
+      "q": "Wie lange dauert die Fahrt?",
+      "a": "Etwa 6,5 Stunden tagsüber und 7,25 Stunden nachts."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Etwa 20 € einfach (Januar 2027)."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Interbus",
+     "rows": [
+      [
+       "09:00",
+       "15:30",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "16:00",
+       "22:30",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "23:30",
+       "06:45+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Interbus",
+     "rows": [
+      [
+       "11:35",
+       "18:05",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "16:15",
+       "22:45",
+       [
+        "direct"
+       ]
+      ],
+      [
+       "23:45",
+       "07:00+1",
+       [
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  }
 }
