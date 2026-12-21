@@ -99,20 +99,29 @@ export function useVoice(page: string, onFinal: (text: string) => void, onSilenc
     rec.interimResults = true;
     rec.continuous = false;
     rec.maxAlternatives = 1;
+    // Some browsers keep listening long after the visitor has finished: stop after a pause.
+    const t0 = Date.now();
+    let changed = 0, said = '';
+    const quiet = window.setInterval(() => {
+      const now = Date.now();
+      if ((said && now - changed > 1500) || (!said && now - t0 > 7000) || now - t0 > 40000) { window.clearInterval(quiet); try { rec.stop(); } catch { /* already stopped */ } }
+    }, 200);
     rec.onresult = (e: any) => {
       let tmp = '';
       for (let i = e.resultIndex; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) final += r[0].transcript; else tmp += r[0].transcript; }
-      setInterim(`${final} ${tmp}`.trim());
+      const now = `${final} ${tmp}`.trim();
+      if (now !== said) { said = now; changed = Date.now(); }
+      setInterim(now);
     };
     rec.onerror = (e: any) => {
       if (e?.error === 'not-allowed' || e?.error === 'service-not-allowed') { dead = true; setError('denied'); }
       else if (e?.error === 'no-speech') setError('nospeech');
       else if (e?.error !== 'aborted') { dead = true; setError('failed'); }
     };
-    rec.onend = () => { if (recRef.current !== handle) return; recRef.current = null; setListening(false); if (!dead || final) heard(final.trim()); };
-    const handle = { stop: () => rec.stop(), abort: () => { recRef.current = null; setListening(false); setInterim(''); rec.abort(); } };
+    rec.onend = () => { window.clearInterval(quiet); if (recRef.current !== handle) return; recRef.current = null; setListening(false); if (!dead || final) heard(final.trim()); };
+    const handle = { stop: () => rec.stop(), abort: () => { window.clearInterval(quiet); recRef.current = null; setListening(false); setInterim(''); rec.abort(); } };
     recRef.current = handle;
-    try { rec.start(); setListening(true); } catch { recRef.current = null; setListening(false); setError('failed'); }
+    try { rec.start(); setListening(true); } catch { window.clearInterval(quiet); recRef.current = null; setListening(false); setError('failed'); }
   };
 
   // Records until the visitor pauses, then lets the server write it down.
@@ -138,7 +147,7 @@ export function useVoice(page: string, onFinal: (text: string) => void, onSilenc
       const level = Math.sqrt(buf.reduce((a, v) => a + ((v - 128) / 128) ** 2, 0) / buf.length), now = Date.now();
       if (now - t0 < 300) floor = Math.max(0.012, Math.min(0.05, level * 2));
       else if (level > floor) { spoke += 60; last = now; }
-      if ((spoke > 180 && now - last > 1300) || (spoke <= 180 && now - t0 > 8000) || now - t0 > 45000) stopNow();
+      if ((spoke > 180 && now - last > 1300) || (spoke <= 180 && now - t0 > 7000) || now - t0 > 40000) stopNow();
     }, 60);
     rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
     rec.onstop = async () => {

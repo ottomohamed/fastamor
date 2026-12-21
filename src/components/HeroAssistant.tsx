@@ -126,13 +126,15 @@ export function HeroAssistant({ lang, onOpenApp }: { lang: string; onOpenApp: (s
   const silences = useRef(0);
   const voice = useVoice(l,
     text => { silences.current = 0; if (!talking.current) setVoiceReplies(true); now.current.warmVoice(l); submit(text); },
-    () => { if (talking.current && ++silences.current < 2) setTimeout(() => talking.current && now.current.start(), 250); });
+    () => { if (talking.current) endTalk.current(); }); // the visitor said nothing: the conversation ends by itself
+  const endTalk = useRef(() => {});
   const now = useRef(voice);
   now.current = voice;
   const setTalking = (on: boolean) => {
     talking.current = on; silences.current = 0; setTalk(on);
     if (on) { voice.unlock(); voice.warmVoice(l); voice.start(); } else voice.cancel();
   };
+  endTalk.current = () => { talking.current = false; silences.current = 0; setTalk(false); };
   const orb = () => {
     silences.current = 0;
     if (voice.listening) voice.stop();
