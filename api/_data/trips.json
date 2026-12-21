@@ -8543,5 +8543,1144 @@
     }
    ]
   }
+ },
+ "bus-malaga-algeciras": {
+  "mode": "bus",
+  "from": {
+   "en": "Malaga",
+   "ar": "مالقة",
+   "fr": "Malaga",
+   "es": "Málaga",
+   "de": "Málaga"
+  },
+  "to": {
+   "en": "Algeciras",
+   "ar": "الجزيرة الخضراء",
+   "fr": "Algésiras",
+   "es": "Algeciras",
+   "de": "Algeciras"
+  },
+  "links": [
+   {
+    "name": "Avanza",
+    "url": "https://www.avanzabus.com/",
+    "note": {
+     "en": "Official Avanza bus tickets",
+     "ar": "تذاكر حافلات أفانزا الرسمية",
+     "fr": "Billets officiels des bus Avanza",
+     "es": "Billetes oficiales de Avanza",
+     "de": "Offizielle Avanza-Bustickets"
+    }
+   },
+   {
+    "name": "Comes",
+    "url": "https://www.tgcomes.es/",
+    "note": {
+     "en": "Transportes Comes, official site",
+     "ar": "الموقع الرسمي لشركة كوميس",
+     "fr": "Site officiel de Transportes Comes",
+     "es": "Web oficial de Transportes Comes",
+     "de": "Offizielle Seite von Transportes Comes"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Avanza long-distance timetable from 1 Nov 2026 (PDF)",
+    "url": "https://malaga.avanzagrupo.com/archivos/files/Horarios%20LR/HorarioLR.pdf"
+   },
+   {
+    "name": "Avanza Málaga: PDF timetables",
+    "url": "https://malaga.avanzagrupo.com/en/routes-and-timetables/pdf-timetables"
+   },
+   {
+    "name": "Avanza Málaga: lines to Algeciras",
+    "url": "https://malaga.avanzagrupo.com/es/destinos/algeciras"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Malaga to Algeciras bus: full timetable to the ferry port",
+    "description": "All buses between Malaga and Algeciras: about 20 a day each way with Avanza, ALSA, Comes and Socibus, 1 h 45 to 4 h. Timetable from November 2026, stations and tips for the ferry to Tangier.",
+    "intro": [
+     "About 20 buses a day link Malaga bus station and Algeciras, the port for the ferries to Tanger Med and Ceuta. Most are Avanza buses along the Costa del Sol; a few long-distance ALSA, Comes and Socibus coaches stop on the way.",
+     "The quickest buses take about 1 h 45 to 2 h 30; buses that stop in every town take 3 to 4 hours. The full timetable for both directions is below, from the official Avanza timetable valid from 1 November 2026."
+    ],
+    "facts": [
+     [
+      "Companies",
+      "Avanza, with some ALSA, Comes and Socibus coaches"
+     ],
+     [
+      "Duration",
+      "About 1 h 45 to 4 h, most 2 to 3 h"
+     ],
+     [
+      "Buses",
+      "About 20 a day to Algeciras, 22 back to Malaga"
+     ],
+     [
+      "Station in Malaga",
+      "Malaga bus station, next to María Zambrano train station"
+     ],
+     [
+      "Station in Algeciras",
+      "Algeciras bus station, Calle San Bernardo, a short walk from the port"
+     ],
+     [
+      "Timetable",
+      "Avanza, valid from 1 November 2026"
+     ]
+    ],
+    "tips": [
+     "For a ferry, plan to reach Algeciras at least 2 hours before sailing: traffic on the coast can delay the bus.",
+     "Some buses start at Malaga airport: check the stop on your ticket.",
+     "In summer (Operation Marhaba) buses to Algeciras fill up: buy your ticket online a few days ahead."
+    ],
+    "faq": [
+     {
+      "q": "How long is the bus from Malaga to Algeciras?",
+      "a": "About 1 h 45 to 4 hours. Most buses take 2 to 3 hours."
+     },
+     {
+      "q": "How many buses a day?",
+      "a": "About 20 a day to Algeciras and 22 back to Malaga (timetable from November 2026)."
+     },
+     {
+      "q": "Is the bus station near the ferry port?",
+      "a": "Yes. Algeciras bus station is in Calle San Bernardo, a short walk from the port terminal."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة مالقة الجزيرة الخضراء: الجدول الكامل إلى ميناء البواخر",
+    "description": "كل الحافلات بين مالقة والجزيرة الخضراء: حوالي 20 رحلة في اليوم في كل اتجاه مع أفانزا وALSA وكوميس وسوسيبوس، من ساعة و45 دقيقة إلى 4 ساعات. الجدول من نونبر 2026 ونصائح لباخرة طنجة.",
+    "intro": [
+     "تربط حوالي 20 حافلة في اليوم بين محطة حافلات مالقة والجزيرة الخضراء، ميناء البواخر إلى طنجة المتوسط وسبتة. أغلبها حافلات أفانزا على طول الكوستا ديل سول، وبعضها حافلات بعيدة المدى لـALSA وكوميس وسوسيبوس تتوقف في الطريق.",
+     "أسرع الحافلات تستغرق حوالي ساعة و45 دقيقة إلى ساعتين ونصف، والتي تتوقف في كل البلدات من 3 إلى 4 ساعات. الجدول الكامل في الاتجاهين أسفله، من جدول أفانزا الرسمي الساري من 1 نونبر 2026."
+    ],
+    "facts": [
+     [
+      "الشركات",
+      "أفانزا، مع بعض حافلات ALSA وكوميس وسوسيبوس"
+     ],
+     [
+      "المدة",
+      "من ساعة و45 دقيقة إلى 4 ساعات، وأغلبها من ساعتين إلى 3 ساعات"
+     ],
+     [
+      "عدد الرحلات",
+      "حوالي 20 في اليوم إلى الجزيرة الخضراء و22 إلى مالقة"
+     ],
+     [
+      "المحطة في مالقة",
+      "محطة حافلات مالقة، بجانب محطة قطار ماريا ثامبرانو"
+     ],
+     [
+      "المحطة في الجزيرة الخضراء",
+      "محطة الحافلات، شارع سان برناردو، قريبة من الميناء مشيا"
+     ],
+     [
+      "الجدول",
+      "أفانزا، ساري من 1 نونبر 2026"
+     ]
+    ],
+    "tips": [
+     "إن كانت لديك باخرة، خطط للوصول إلى الجزيرة الخضراء قبل الإبحار بساعتين على الأقل، فحركة السير على الساحل قد تؤخر الحافلة.",
+     "بعض الحافلات تنطلق من مطار مالقة، فتأكد من المحطة في تذكرتك.",
+     "في الصيف (عملية مرحبا) تمتلئ الحافلات إلى الجزيرة الخضراء، فاشتر تذكرتك عبر الإنترنت قبل أيام."
+    ],
+    "faq": [
+     {
+      "q": "كم تستغرق الحافلة من مالقة إلى الجزيرة الخضراء؟",
+      "a": "من ساعة و45 دقيقة إلى 4 ساعات، وأغلب الحافلات من ساعتين إلى 3 ساعات."
+     },
+     {
+      "q": "كم حافلة في اليوم؟",
+      "a": "حوالي 20 إلى الجزيرة الخضراء و22 في اتجاه مالقة (جدول نونبر 2026)."
+     },
+     {
+      "q": "هل محطة الحافلات قريبة من الميناء؟",
+      "a": "نعم، محطة الجزيرة الخضراء في شارع سان برناردو، على مسافة قصيرة مشيا من محطة الميناء."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Malaga Algésiras : tous les horaires jusqu’au port",
+    "description": "Tous les bus entre Malaga et Algésiras : environ 20 par jour dans chaque sens avec Avanza, ALSA, Comes et Socibus, 1 h 45 à 4 h. Horaires de novembre 2026 et conseils pour le ferry de Tanger.",
+    "intro": [
+     "Environ 20 bus par jour relient la gare routière de Malaga à Algésiras, port des ferries vers Tanger Med et Ceuta. La plupart sont des bus Avanza qui longent la Costa del Sol ; quelques cars ALSA, Comes et Socibus s’arrêtent aussi en route.",
+     "Les plus rapides mettent 1 h 45 à 2 h 30 ; ceux qui desservent chaque ville, 3 à 4 heures. L’horaire complet dans les deux sens est ci-dessous, d’après l’horaire officiel Avanza valable dès le 1er novembre 2026."
+    ],
+    "facts": [
+     [
+      "Compagnies",
+      "Avanza, plus quelques cars ALSA, Comes et Socibus"
+     ],
+     [
+      "Durée",
+      "Environ 1 h 45 à 4 h, le plus souvent 2 à 3 h"
+     ],
+     [
+      "Bus",
+      "Environ 20 par jour vers Algésiras, 22 vers Malaga"
+     ],
+     [
+      "Gare à Malaga",
+      "Gare routière, à côté de la gare María Zambrano"
+     ],
+     [
+      "Gare à Algésiras",
+      "Gare routière, calle San Bernardo, à quelques minutes à pied du port"
+     ],
+     [
+      "Horaire",
+      "Avanza, valable dès le 1er novembre 2026"
+     ]
+    ],
+    "tips": [
+     "Pour un ferry, arrivez à Algésiras au moins 2 heures avant le départ : la circulation sur la côte peut retarder le bus.",
+     "Certains bus partent de l’aéroport de Malaga : vérifiez l’arrêt sur votre billet.",
+     "En été (opération Marhaba), les bus se remplissent : achetez en ligne quelques jours avant."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le bus Malaga Algésiras ?",
+      "a": "Environ 1 h 45 à 4 heures, le plus souvent 2 à 3 heures."
+     },
+     {
+      "q": "Combien de bus par jour ?",
+      "a": "Environ 20 vers Algésiras et 22 vers Malaga (horaire de novembre 2026)."
+     },
+     {
+      "q": "La gare routière est-elle près du port ?",
+      "a": "Oui, calle San Bernardo, à quelques minutes à pied du terminal maritime."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Málaga Algeciras: horario completo hasta el puerto",
+    "description": "Todos los autobuses entre Málaga y Algeciras: unos 20 al día en cada sentido con Avanza, ALSA, Comes y Socibus, de 1 h 45 a 4 h. Horario desde noviembre de 2026 y consejos para el ferry a Tánger.",
+    "intro": [
+     "Unos 20 autobuses al día unen la estación de autobuses de Málaga con Algeciras, el puerto de los ferris a Tánger Med y Ceuta. La mayoría son de Avanza por la Costa del Sol; algunos autocares de ALSA, Comes y Socibus también paran en el camino.",
+     "Los más rápidos tardan entre 1 h 45 y 2 h 30; los que paran en todos los pueblos, de 3 a 4 horas. Abajo tienes el horario completo en los dos sentidos, según el horario oficial de Avanza vigente desde el 1 de noviembre de 2026."
+    ],
+    "facts": [
+     [
+      "Compañías",
+      "Avanza, con algunos autocares de ALSA, Comes y Socibus"
+     ],
+     [
+      "Duración",
+      "De 1 h 45 a 4 h, casi siempre de 2 a 3 h"
+     ],
+     [
+      "Autobuses",
+      "Unos 20 al día a Algeciras y 22 a Málaga"
+     ],
+     [
+      "Estación en Málaga",
+      "Estación de autobuses, junto a la estación María Zambrano"
+     ],
+     [
+      "Estación en Algeciras",
+      "Estación de autobuses, calle San Bernardo, a pocos minutos a pie del puerto"
+     ],
+     [
+      "Horario",
+      "Avanza, vigente desde el 1 de noviembre de 2026"
+     ]
+    ],
+    "tips": [
+     "Si vas a coger un ferry, llega a Algeciras al menos 2 horas antes: el tráfico en la costa puede retrasar el autobús.",
+     "Algunos autobuses salen del aeropuerto de Málaga: mira la parada en tu billete.",
+     "En verano (Operación Paso del Estrecho) se llenan: compra el billete online con días de antelación."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el autobús de Málaga a Algeciras?",
+      "a": "De 1 h 45 a 4 horas; la mayoría, de 2 a 3 horas."
+     },
+     {
+      "q": "¿Cuántos autobuses hay al día?",
+      "a": "Unos 20 a Algeciras y 22 a Málaga (horario de noviembre de 2026)."
+     },
+     {
+      "q": "¿La estación está cerca del puerto?",
+      "a": "Sí, en la calle San Bernardo, a pocos minutos a pie de la terminal marítima."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Málaga Algeciras: ganzer Fahrplan bis zum Fährhafen",
+    "description": "Alle Busse zwischen Málaga und Algeciras: etwa 20 am Tag je Richtung mit Avanza, ALSA, Comes und Socibus, 1 Std. 45 bis 4 Std. Fahrplan ab November 2026 und Tipps für die Fähre nach Tanger.",
+    "intro": [
+     "Etwa 20 Busse am Tag verbinden den Busbahnhof Málaga mit Algeciras, dem Hafen der Fähren nach Tanger Med und Ceuta. Die meisten sind Avanza-Busse entlang der Costa del Sol, dazu einige Fernbusse von ALSA, Comes und Socibus.",
+     "Die schnellsten brauchen etwa 1 Std. 45 bis 2 Std. 30, Busse mit Halt in jedem Ort 3 bis 4 Stunden. Unten steht der vollständige Fahrplan für beide Richtungen, nach dem offiziellen Avanza-Fahrplan ab 1. November 2026."
+    ],
+    "facts": [
+     [
+      "Busfirmen",
+      "Avanza, dazu einige Busse von ALSA, Comes und Socibus"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 1 Std. 45 bis 4 Std., meist 2 bis 3 Std."
+     ],
+     [
+      "Busse",
+      "Etwa 20 am Tag nach Algeciras, 22 nach Málaga"
+     ],
+     [
+      "Busbahnhof Málaga",
+      "Neben dem Bahnhof María Zambrano"
+     ],
+     [
+      "Busbahnhof Algeciras",
+      "Calle San Bernardo, wenige Gehminuten vom Hafen"
+     ],
+     [
+      "Fahrplan",
+      "Avanza, gültig ab 1. November 2026"
+     ]
+    ],
+    "tips": [
+     "Für eine Fähre mindestens 2 Stunden vor Abfahrt in Algeciras sein: Verkehr an der Küste kann den Bus verspäten.",
+     "Manche Busse starten am Flughafen Málaga: Prüfe die Haltestelle auf dem Ticket.",
+     "Im Sommer (Operation Marhaba) sind die Busse voll: Kaufe das Ticket einige Tage vorher online."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Bus von Málaga nach Algeciras?",
+      "a": "Etwa 1 Std. 45 bis 4 Stunden, meist 2 bis 3 Stunden."
+     },
+     {
+      "q": "Wie viele Busse fahren am Tag?",
+      "a": "Etwa 20 nach Algeciras und 22 nach Málaga (Fahrplan ab November 2026)."
+     },
+     {
+      "q": "Ist der Busbahnhof nahe am Fährhafen?",
+      "a": "Ja, in der Calle San Bernardo, wenige Gehminuten vom Hafenterminal."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Avanza",
+     "rows": [
+      [
+       "06:30",
+       "09:30",
+       []
+      ],
+      [
+       "07:30",
+       "10:30",
+       [
+        "tocadiz"
+       ]
+      ],
+      [
+       "08:20",
+       "11:20",
+       []
+      ],
+      [
+       "09:50",
+       "12:20",
+       []
+      ],
+      [
+       "11:55",
+       "14:15",
+       []
+      ],
+      [
+       "13:00",
+       "16:00",
+       []
+      ],
+      [
+       "13:35",
+       "15:45",
+       []
+      ],
+      [
+       "14:15",
+       "18:15",
+       [
+        "coast"
+       ]
+      ],
+      [
+       "15:45",
+       "17:45",
+       [
+        "tocadiz"
+       ]
+      ],
+      [
+       "16:20",
+       "19:20",
+       []
+      ],
+      [
+       "17:30",
+       "20:45",
+       []
+      ],
+      [
+       "19:40",
+       "22:30",
+       []
+      ],
+      [
+       "20:45",
+       "23:00",
+       []
+      ],
+      [
+       "21:05",
+       "00:05+1",
+       []
+      ],
+      [
+       "22:45",
+       "00:45+1",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "go",
+     "op": "ALSA",
+     "rows": [
+      [
+       "11:00",
+       "12:45",
+       []
+      ],
+      [
+       "11:30",
+       "15:00",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "go",
+     "op": "Comes",
+     "rows": [
+      [
+       "13:15",
+       "15:15",
+       [
+        "tocadiz"
+       ]
+      ],
+      [
+       "20:00",
+       "22:00",
+       [
+        "tocadiz"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "go",
+     "op": "Socibus",
+     "rows": [
+      [
+       "10:45",
+       "13:30",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Avanza",
+     "rows": [
+      [
+       "06:30",
+       "08:45",
+       []
+      ],
+      [
+       "06:45",
+       "10:00",
+       []
+      ],
+      [
+       "07:00",
+       "09:10",
+       []
+      ],
+      [
+       "09:00",
+       "12:00",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "09:40",
+       "12:40",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "10:30",
+       "13:30",
+       []
+      ],
+      [
+       "11:00",
+       "14:15",
+       []
+      ],
+      [
+       "12:00",
+       "15:00",
+       []
+      ],
+      [
+       "13:00",
+       "16:00",
+       []
+      ],
+      [
+       "14:40",
+       "17:45",
+       []
+      ],
+      [
+       "16:10",
+       "18:05",
+       []
+      ],
+      [
+       "17:15",
+       "20:10",
+       []
+      ],
+      [
+       "17:45",
+       "19:30",
+       []
+      ],
+      [
+       "19:10",
+       "22:00",
+       []
+      ],
+      [
+       "20:15",
+       "23:45",
+       [
+        "coast"
+       ]
+      ],
+      [
+       "21:40",
+       "23:55",
+       []
+      ],
+      [
+       "22:45",
+       "00:45+1",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ALSA",
+     "rows": [
+      [
+       "13:45",
+       "15:30",
+       []
+      ],
+      [
+       "16:00",
+       "19:30",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Comes",
+     "rows": [
+      [
+       "09:30",
+       "12:00",
+       []
+      ],
+      [
+       "16:45",
+       "18:45",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Socibus",
+     "rows": [
+      [
+       "17:00",
+       "19:45",
+       []
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-algeciras-tarifa": {
+  "mode": "bus",
+  "from": {
+   "en": "Algeciras",
+   "ar": "الجزيرة الخضراء",
+   "fr": "Algésiras",
+   "es": "Algeciras",
+   "de": "Algeciras"
+  },
+  "to": {
+   "en": "Tarifa",
+   "ar": "طريفة",
+   "fr": "Tarifa",
+   "es": "Tarifa",
+   "de": "Tarifa"
+  },
+  "links": [
+   {
+    "name": "Comes",
+    "url": "https://www.tgcomes.es/",
+    "note": {
+     "en": "Transportes Comes, official site",
+     "ar": "الموقع الرسمي لشركة كوميس",
+     "fr": "Site officiel de Transportes Comes",
+     "es": "Web oficial de Transportes Comes",
+     "de": "Offizielle Seite von Transportes Comes"
+    }
+   },
+   {
+    "name": "Consorcio Campo de Gibraltar",
+    "url": "https://siu.ctmcg.es/movil/horarios_lineas_tabla.php?from=1&linea=7",
+    "note": {
+     "en": "Official timetable of line M-150",
+     "ar": "الجدول الرسمي للخط M-150",
+     "fr": "Horaire officiel de la ligne M-150",
+     "es": "Horario oficial de la línea M-150",
+     "de": "Offizieller Fahrplan der Linie M-150"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "Consorcio de Transportes Campo de Gibraltar: line M-150, valid 7 Sep 2026 to 20 Jun 2027",
+    "url": "https://siu.ctmcg.es/movil/horarios_lineas_tabla.php?from=1&linea=7"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Algeciras to Tarifa bus: M-150 timetable, 45 minutes",
+    "description": "All buses between Algeciras and Tarifa on line M-150: about 10 a day on weekdays, 45 minutes. Official timetable valid until June 2027, weekday and weekend times.",
+    "intro": [
+     "Line M-150 links Algeciras bus station and Tarifa in about 45 minutes, with a stop at Pelayo. It is run by Transportes Comes for the Campo de Gibraltar transport consortium.",
+     "Times differ on weekdays and at weekends: the table below marks each bus. Useful if you take the ferry from Tarifa to Tangier or arrive in Algeciras."
+    ],
+    "facts": [
+     [
+      "Line",
+      "M-150, Transportes Comes"
+     ],
+     [
+      "Duration",
+      "About 45 minutes"
+     ],
+     [
+      "Buses",
+      "About 10 Monday to Friday, 8 to 9 on Saturdays, Sundays and holidays"
+     ],
+     [
+      "Stops",
+      "Algeciras bus station, Pelayo, Tarifa"
+     ],
+     [
+      "Timetable",
+      "Valid 7 September 2026 to 20 June 2027"
+     ]
+    ],
+    "tips": [
+     "Tarifa bus station is a short walk from the port of the ferries to Tangier.",
+     "Holidays follow the Saturday and Sunday timetable.",
+     "The summer timetable starts after 20 June 2027: check again before you travel then."
+    ],
+    "faq": [
+     {
+      "q": "How long is the bus from Algeciras to Tarifa?",
+      "a": "About 45 minutes."
+     },
+     {
+      "q": "Does it run on Sundays?",
+      "a": "Yes, 8 to 9 buses a day each way on Saturdays, Sundays and holidays."
+     },
+     {
+      "q": "Where do I get off for the ferry?",
+      "a": "At Tarifa bus station, then walk down to the port."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة الجزيرة الخضراء طريفة: مواعيد الخط M-150 في 45 دقيقة",
+    "description": "كل الحافلات بين الجزيرة الخضراء وطريفة على الخط M-150: حوالي 10 رحلات في أيام العمل، 45 دقيقة. الجدول الرسمي الساري حتى يونيو 2027، مواعيد الأسبوع ونهاية الأسبوع.",
+    "intro": [
+     "يربط الخط M-150 بين محطة حافلات الجزيرة الخضراء وطريفة في حوالي 45 دقيقة، مع توقف في بيلايو. تشغله شركة كوميس لحساب اتحاد النقل في كامبو دي جبل طارق.",
+     "المواعيد تختلف بين أيام العمل ونهاية الأسبوع، والجدول أسفله يوضح كل حافلة. مفيد إن كنت ستأخذ الباخرة من طريفة إلى طنجة أو وصلت إلى الجزيرة الخضراء."
+    ],
+    "facts": [
+     [
+      "الخط",
+      "M-150، شركة كوميس"
+     ],
+     [
+      "المدة",
+      "حوالي 45 دقيقة"
+     ],
+     [
+      "عدد الرحلات",
+      "حوالي 10 من الإثنين إلى الجمعة، ومن 8 إلى 9 أيام السبت والأحد والعطل"
+     ],
+     [
+      "المحطات",
+      "محطة حافلات الجزيرة الخضراء، بيلايو، طريفة"
+     ],
+     [
+      "الجدول",
+      "ساري من 7 شتنبر 2026 إلى 20 يونيو 2027"
+     ]
+    ],
+    "tips": [
+     "محطة حافلات طريفة قريبة مشيا من ميناء البواخر إلى طنجة.",
+     "أيام العطل تتبع جدول السبت والأحد.",
+     "جدول الصيف يبدأ بعد 20 يونيو 2027، فتأكد من المواعيد إن كنت ستسافر بعدها."
+    ],
+    "faq": [
+     {
+      "q": "كم تستغرق الحافلة من الجزيرة الخضراء إلى طريفة؟",
+      "a": "حوالي 45 دقيقة."
+     },
+     {
+      "q": "هل تسير يوم الأحد؟",
+      "a": "نعم، من 8 إلى 9 رحلات في كل اتجاه أيام السبت والأحد والعطل."
+     },
+     {
+      "q": "أين أنزل من أجل الباخرة؟",
+      "a": "في محطة حافلات طريفة، ثم انزل مشيا إلى الميناء."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Algésiras Tarifa : horaires de la ligne M-150, 45 minutes",
+    "description": "Tous les bus entre Algésiras et Tarifa sur la ligne M-150 : environ 10 par jour en semaine, 45 minutes. Horaire officiel valable jusqu’en juin 2027, semaine et week-end.",
+    "intro": [
+     "La ligne M-150 relie la gare routière d’Algésiras à Tarifa en 45 minutes environ, avec un arrêt à Pelayo. Elle est exploitée par Transportes Comes pour le consortium de transport du Campo de Gibraltar.",
+     "Les horaires diffèrent en semaine et le week-end : le tableau ci-dessous l’indique pour chaque bus. Pratique pour le ferry Tarifa–Tanger."
+    ],
+    "facts": [
+     [
+      "Ligne",
+      "M-150, Transportes Comes"
+     ],
+     [
+      "Durée",
+      "Environ 45 minutes"
+     ],
+     [
+      "Bus",
+      "Environ 10 du lundi au vendredi, 8 à 9 les samedis, dimanches et fériés"
+     ],
+     [
+      "Arrêts",
+      "Gare routière d’Algésiras, Pelayo, Tarifa"
+     ],
+     [
+      "Horaire",
+      "Valable du 7 septembre 2026 au 20 juin 2027"
+     ]
+    ],
+    "tips": [
+     "La gare routière de Tarifa est à quelques minutes à pied du port.",
+     "Les jours fériés suivent l’horaire du week-end.",
+     "L’horaire d’été commence après le 20 juin 2027 : revérifiez alors."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le bus Algésiras Tarifa ?",
+      "a": "Environ 45 minutes."
+     },
+     {
+      "q": "Y a-t-il des bus le dimanche ?",
+      "a": "Oui, 8 à 9 par jour dans chaque sens le week-end et les jours fériés."
+     },
+     {
+      "q": "Où descendre pour le ferry ?",
+      "a": "À la gare routière de Tarifa, puis à pied jusqu’au port."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Algeciras Tarifa: horario de la línea M-150, 45 minutos",
+    "description": "Todos los autobuses entre Algeciras y Tarifa de la línea M-150: unos 10 al día laborables, 45 minutos. Horario oficial vigente hasta junio de 2027, laborables y fines de semana.",
+    "intro": [
+     "La línea M-150 une la estación de autobuses de Algeciras con Tarifa en unos 45 minutos, con parada en Pelayo. La opera Transportes Comes para el Consorcio de Transportes del Campo de Gibraltar.",
+     "Los horarios cambian entre laborables y fines de semana: la tabla lo indica en cada autobús. Útil si coges el ferry de Tarifa a Tánger."
+    ],
+    "facts": [
+     [
+      "Línea",
+      "M-150, Transportes Comes"
+     ],
+     [
+      "Duración",
+      "Unos 45 minutos"
+     ],
+     [
+      "Autobuses",
+      "Unos 10 de lunes a viernes, de 8 a 9 sábados, domingos y festivos"
+     ],
+     [
+      "Paradas",
+      "Estación de Algeciras, Pelayo, Tarifa"
+     ],
+     [
+      "Horario",
+      "Vigente del 7 de septiembre de 2026 al 20 de junio de 2027"
+     ]
+    ],
+    "tips": [
+     "La estación de autobuses de Tarifa está a pocos minutos a pie del puerto.",
+     "Los festivos siguen el horario de sábados y domingos.",
+     "El horario de verano empieza después del 20 de junio de 2027: compruébalo entonces."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el autobús de Algeciras a Tarifa?",
+      "a": "Unos 45 minutos."
+     },
+     {
+      "q": "¿Hay autobuses los domingos?",
+      "a": "Sí, de 8 a 9 al día en cada sentido sábados, domingos y festivos."
+     },
+     {
+      "q": "¿Dónde me bajo para el ferry?",
+      "a": "En la estación de autobuses de Tarifa, y de ahí a pie al puerto."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Algeciras Tarifa: Fahrplan der Linie M-150, 45 Minuten",
+    "description": "Alle Busse zwischen Algeciras und Tarifa auf der Linie M-150: etwa 10 an Werktagen, 45 Minuten. Offizieller Fahrplan bis Juni 2027, werktags und am Wochenende.",
+    "intro": [
+     "Die Linie M-150 verbindet den Busbahnhof Algeciras mit Tarifa in etwa 45 Minuten, mit Halt in Pelayo. Sie wird von Transportes Comes für den Verkehrsverbund Campo de Gibraltar betrieben.",
+     "Die Zeiten sind werktags und am Wochenende verschieden, die Tabelle zeigt es bei jedem Bus. Praktisch für die Fähre von Tarifa nach Tanger."
+    ],
+    "facts": [
+     [
+      "Linie",
+      "M-150, Transportes Comes"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 45 Minuten"
+     ],
+     [
+      "Busse",
+      "Etwa 10 montags bis freitags, 8 bis 9 an Samstagen, Sonn- und Feiertagen"
+     ],
+     [
+      "Halte",
+      "Busbahnhof Algeciras, Pelayo, Tarifa"
+     ],
+     [
+      "Fahrplan",
+      "Gültig vom 7. September 2026 bis 20. Juni 2027"
+     ]
+    ],
+    "tips": [
+     "Der Busbahnhof Tarifa liegt wenige Gehminuten vom Fährhafen.",
+     "Feiertage folgen dem Wochenendfahrplan.",
+     "Nach dem 20. Juni 2027 gilt der Sommerfahrplan: dann neu prüfen."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Bus von Algeciras nach Tarifa?",
+      "a": "Etwa 45 Minuten."
+     },
+     {
+      "q": "Fährt er sonntags?",
+      "a": "Ja, 8 bis 9 Busse je Richtung an Wochenenden und Feiertagen."
+     },
+     {
+      "q": "Wo steige ich für die Fähre aus?",
+      "a": "Am Busbahnhof Tarifa, dann zu Fuß zum Hafen."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "country": "ES",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Comes",
+     "rows": [
+      [
+       "07:05",
+       "07:50",
+       [
+        "ls"
+       ]
+      ],
+      [
+       "08:45",
+       "09:30",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "09:00",
+       "09:45",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "10:30",
+       "11:15",
+       []
+      ],
+      [
+       "12:00",
+       "12:45",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "12:45",
+       "13:30",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "13:15",
+       "14:00",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "14:00",
+       "14:45",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "14:45",
+       "15:30",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "16:00",
+       "16:45",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "16:30",
+       "17:15",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "18:15",
+       "19:00",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "18:45",
+       "19:30",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "20:00",
+       "20:45",
+       []
+      ],
+      [
+       "21:15",
+       "22:00",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "21:45",
+       "22:30",
+       [
+        "sdf"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Comes",
+     "rows": [
+      [
+       "06:30",
+       "07:15",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "08:00",
+       "08:45",
+       [
+        "ls"
+       ]
+      ],
+      [
+       "09:30",
+       "10:15",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "09:45",
+       "10:30",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "11:15",
+       "12:00",
+       []
+      ],
+      [
+       "12:45",
+       "13:30",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "13:30",
+       "14:15",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "14:00",
+       "14:45",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "14:45",
+       "15:30",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "15:30",
+       "16:15",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "16:45",
+       "17:30",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "17:15",
+       "18:00",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "19:00",
+       "19:45",
+       [
+        "sdf"
+       ]
+      ],
+      [
+       "19:30",
+       "20:15",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "20:45",
+       "21:30",
+       []
+      ],
+      [
+       "22:00",
+       "22:45",
+       [
+        "lv"
+       ]
+      ],
+      [
+       "22:30",
+       "23:15",
+       [
+        "sdf"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  }
 }

@@ -58,6 +58,11 @@ const KEYS = {
   change: { en: 'with a change', ar: 'مع تغيير القطار', fr: 'avec correspondance', es: 'con transbordo', de: 'mit Umstieg' },
   kenitra: { en: 'change at Kenitra', ar: 'تغيير في القنيطرة', fr: 'correspondance à Kénitra', es: 'transbordo en Kenitra', de: 'Umstieg in Kenitra' },
   casa: { en: 'change at Casa Voyageurs', ar: 'تغيير في الدار البيضاء المسافرين', fr: 'correspondance à Casa Voyageurs', es: 'transbordo en Casa Voyageurs', de: 'Umstieg in Casa Voyageurs' },
+  lv: { en: 'Mon–Fri, not holidays', ar: 'من الإثنين إلى الجمعة، ما عدا العطل', fr: 'lun–ven, sauf fériés', es: 'lunes a viernes laborables', de: 'Mo–Fr, nicht an Feiertagen' },
+  ls: { en: 'Mon–Sat, not holidays', ar: 'من الإثنين إلى السبت، ما عدا العطل', fr: 'lun–sam, sauf fériés', es: 'lunes a sábado laborables', de: 'Mo–Sa, nicht an Feiertagen' },
+  sdf: { en: 'Sat, Sun and holidays', ar: 'السبت والأحد والعطل', fr: 'sam, dim et fériés', es: 'sábados, domingos y festivos', de: 'Sa, So und Feiertage' },
+  tocadiz: { en: 'continues to Cádiz', ar: 'تكمل إلى قادس', fr: 'continue vers Cadix', es: 'continúa a Cádiz', de: 'fährt weiter nach Cádiz' },
+  coast: { en: 'stops in many towns', ar: 'تتوقف في بلدات كثيرة', fr: 'dessert de nombreuses villes', es: 'para en muchos pueblos', de: 'hält in vielen Orten' },
   rabat: { en: 'change at Rabat Agdal', ar: 'تغيير في الرباط أكدال', fr: 'correspondance à Rabat Agdal', es: 'transbordo en Rabat Agdal', de: 'Umstieg in Rabat Agdal' },
 };
 const OPS = { ar: { Supratours: 'سوبراتور', ONCF: 'ONCF', CTM: 'CTM' } };

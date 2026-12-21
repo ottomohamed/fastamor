@@ -9,6 +9,7 @@ const GUIDES: Record<string, string> = {
   'land:Agadir-Marrakech': 'bus-marrakech-agadir', 'land:Essaouira-Marrakech': 'bus-marrakech-essaouira',
   'land:Laayoune-Agadir': 'bus-laayoune-agadir', 'land:Dakhla-Agadir': 'bus-dakhla-agadir', 'land:Agadir-Casablanca': 'bus-agadir-casablanca',
   'land:Casablanca-Fes': 'train-casablanca-fes', 'land:Tangier-Fes': 'train-tangier-fes', 'land:Nador-Fes': 'train-nador-fes',
+  'land:Malaga-Algeciras': 'bus-malaga-algeciras', 'land:Algeciras-Tarifa': 'bus-algeciras-tarifa',
 };
 const SAY: Record<string, [string, string]> = {
   en: ['Route guide', 'Stations, check-in, luggage and tips on Fastamor'], ar: ['دليل الخط', 'المحطات ووقت الحضور والأمتعة ونصائح على فاستامور'],

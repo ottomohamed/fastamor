@@ -14,6 +14,8 @@ Malaga|مالقة||Málaga|Málaga|مالاغا,ملقة
 Granada|غرناطة|Grenade
 Cordoba|قرطبة|Cordoue|Córdoba|Córdoba
 Toledo|طليطلة|Tolède
+Algeciras|الجزيرة الخضراء|Algésiras|||الخزيرات,algesiras
+Tarifa|طريفة
 Bilbao|بلباو
 Vigo|فيغو
 #PT
