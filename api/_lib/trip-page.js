@@ -36,6 +36,46 @@ const faqHtml = (c, t) => `<h2>${t.faq}</h2>${c.faq.map(f => `<details><summary>
 const factsHtml = (c, t) => `<h2>${t.facts}</h2><table class="facts"><tbody>${c.facts.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>`;
 const sourcesHtml = (r, t) => `<h2>${t.sources}</h2><p class="note">${r.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join(' · ')}</p>`;
 const checkedHtml = (r, t, lang) => `<p class="note">${t.checked} <time datetime="${r.checked}">${esc(day(r.checked, lang))}</time></p>`;
+// Timetable: trips.json "schedule" = { checked, groups: [{ dir: go|back, op, note?, rows: [[dep, arr, [keys]]] }] }.
+const TT = {
+  en: { h: 'Timetable', dep: 'Departs', arr: 'Arrives', op: 'Company', info: 'Details', next: 'next day', seen: 'Times seen on', warn: 'Times can change on public holidays, in Ramadan and in summer. Check your ticket before you travel.', old: 'older timetable, confirm with the company', notdaily: 'not every day of the week' },
+  ar: { h: 'جدول المواعيد', dep: 'الانطلاق', arr: 'الوصول', op: 'الشركة', info: 'تفاصيل', next: 'اليوم الموالي', seen: 'مواعيد اطلعنا عليها يوم', warn: 'قد تتغير المواعيد في الأعياد ورمضان والصيف. تأكد من تذكرتك قبل السفر.', old: 'جدول أقدم، تأكد من الشركة', notdaily: 'ليس كل أيام الأسبوع' },
+  fr: { h: 'Horaires', dep: 'Départ', arr: 'Arrivée', op: 'Compagnie', info: 'Détails', next: 'lendemain', seen: 'Horaires relevés le', warn: 'Les horaires peuvent changer les jours fériés, pendant le ramadan et en été. Vérifiez votre billet avant de partir.', old: 'horaire plus ancien, à confirmer', notdaily: 'pas tous les jours' },
+  es: { h: 'Horarios', dep: 'Salida', arr: 'Llegada', op: 'Compañía', info: 'Detalles', next: 'día siguiente', seen: 'Horarios consultados el', warn: 'Los horarios pueden cambiar en festivos, en Ramadán y en verano. Comprueba tu billete antes de viajar.', old: 'horario más antiguo, confírmalo', notdaily: 'no todos los días' },
+  de: { h: 'Fahrplan', dep: 'Abfahrt', arr: 'Ankunft', op: 'Firma', info: 'Details', next: 'Folgetag', seen: 'Zeiten abgerufen am', warn: 'An Feiertagen, im Ramadan und im Sommer können sich die Zeiten ändern. Prüfe vor der Reise dein Ticket.', old: 'älterer Fahrplan, bitte bestätigen', notdaily: 'nicht täglich' },
+};
+const KEYS = {
+  laayoune: { en: 'Laayoune, 200 Rue Makka', ar: 'العيون، 200 شارع مكة', fr: 'Laâyoune, 200 rue Makka', es: 'El Aaiún, 200 Rue Makka', de: 'Laayoune, 200 Rue Makka' },
+  port: { en: 'Laayoune Port', ar: 'ميناء العيون', fr: 'Laâyoune Port', es: 'Puerto de El Aaiún', de: 'Laayoune Hafen' },
+  maarif: { en: 'Casablanca Maarif', ar: 'الدار البيضاء المعاريف', fr: 'Casablanca Maârif', es: 'Casablanca Maarif', de: 'Casablanca Maarif' },
+  far: { en: 'Casablanca FAR', ar: 'الدار البيضاء شارع FAR', fr: 'Casablanca FAR', es: 'Casablanca FAR', de: 'Casablanca FAR' },
+  ainsebaa: { en: 'Casablanca Ain Sebaa', ar: 'الدار البيضاء عين السبع', fr: 'Casablanca Aïn Sebaâ', es: 'Casablanca Ain Sebaa', de: 'Casablanca Ain Sebaa' },
+  premium: { en: 'Premium', ar: 'بريميوم', fr: 'Premium', es: 'Premium', de: 'Premium' },
+  boraq: { en: 'Al Boraq', ar: 'البراق', fr: 'Al Boraq', es: 'Al Boraq', de: 'Al Boraq' },
+  atlas: { en: 'Al Atlas', ar: 'الأطلس', fr: 'Al Atlas', es: 'Al Atlas', de: 'Al Atlas' },
+  tnr: { en: 'TNR', ar: 'قطار TNR', fr: 'TNR', es: 'TNR', de: 'TNR' },
+  direct: { en: 'direct', ar: 'مباشر', fr: 'direct', es: 'directo', de: 'direkt' },
+  change: { en: 'with a change', ar: 'مع تغيير القطار', fr: 'avec correspondance', es: 'con transbordo', de: 'mit Umstieg' },
+  kenitra: { en: 'change at Kenitra', ar: 'تغيير في القنيطرة', fr: 'correspondance à Kénitra', es: 'transbordo en Kenitra', de: 'Umstieg in Kenitra' },
+  casa: { en: 'change at Casa Voyageurs', ar: 'تغيير في الدار البيضاء المسافرين', fr: 'correspondance à Casa Voyageurs', es: 'transbordo en Casa Voyageurs', de: 'Umstieg in Casa Voyageurs' },
+  rabat: { en: 'change at Rabat Agdal', ar: 'تغيير في الرباط أكدال', fr: 'correspondance à Rabat Agdal', es: 'transbordo en Rabat Agdal', de: 'Umstieg in Rabat Agdal' },
+};
+const OPS = { ar: { Supratours: 'سوبراتور', ONCF: 'ONCF', CTM: 'CTM' } };
+function scheduleHtml(r, lang) {
+  const sc = r.schedule; if (!sc?.groups?.length) return '';
+  const t = TT[lang];
+  const side = d => d === 'go' ? name(r, lang) : `${r.to[lang]} ${lang === 'ar' ? '←' : '→'} ${r.from[lang]}`;
+  const time = x => x.endsWith('+1') ? `${x.slice(0, -2)} <small>(+1 ${esc(t.next)})</small>` : x;
+  return `<h2 id="timetable">${t.h}</h2><p class="note">${t.seen} <time datetime="${sc.checked}">${esc(day(sc.checked, lang))}</time>. ${esc(t.warn)}</p>` +
+    ['go', 'back'].map(d => {
+      const rows = sc.groups.filter(g => g.dir === d).flatMap(g => g.rows.map(([a, b, k = []]) => ({ a, b, op: OPS[lang]?.[g.op] || g.op, info: [...k.map(x => KEYS[x]?.[lang] || ''), g.note ? t[g.note] : ''].filter(Boolean).join(lang === 'ar' ? '، ' : ', ') })))
+        .sort((x, y) => x.a.localeCompare(y.a) || x.b.localeCompare(y.b));
+      if (!rows.length) return '';
+      return `<h3>${esc(side(d))}</h3><div class="tt-wrap"><table class="tt"><thead><tr><th>${t.dep}</th><th>${t.arr}</th><th>${t.op}</th><th>${t.info}</th></tr></thead><tbody>` +
+        rows.map(x => `<tr><td dir="ltr">${x.a}</td><td dir="ltr">${time(x.b)}</td><td>${esc(x.op)}</td><td>${esc(x.info)}</td></tr>`).join('') + `</tbody></table></div>`;
+    }).join('');
+}
+
 function structured(c, url, lang) {
   const t = T[lang];
   return [
@@ -64,7 +104,7 @@ export async function tripPage(slug, lang) {
   // Same kind of trip first, then the rest.
   const others = Object.entries(trips).filter(([s]) => s !== slug).sort((a, b) => (b[1].mode === r.mode) - (a[1].mode === r.mode));
   const body = `<div class="rp">${nav(p, lang)}<h1>${esc(c.title)}</h1>` + c.intro.map(x => `<p>${esc(x)}</p>`).join('') +
-    checkedHtml(r, t, lang) + factsHtml(c, t) +
+    checkedHtml(r, t, lang) + factsHtml(c, t) + scheduleHtml(r, lang) +
     `<h2>${t.book}</h2><ul class="links">${r.links.map(l => `<li><a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>${l.note?.[lang] ? ` <span>${esc(l.note[lang])}</span>` : ''}</li>`).join('')}</ul><p class="note">${t.free}</p>` +
     `<h2>${t.tips}</h2><ul>${c.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` +
     faqHtml(c, t) +

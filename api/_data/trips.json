@@ -2542,7 +2542,336 @@
     ]
    }
   },
-  "checked": "2026-12-19"
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "ONCF",
+     "rows": [
+      [
+       "05:45",
+       "11:39",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "06:00",
+       "08:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "07:00",
+       "09:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "07:40",
+       "14:39",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "08:00",
+       "10:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "09:00",
+       "11:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "10:00",
+       "12:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "10:30",
+       "16:39",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "11:00",
+       "13:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "11:50",
+       "18:39",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "12:00",
+       "14:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "14:00",
+       "16:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "14:50",
+       "21:39",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "15:00",
+       "17:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "16:00",
+       "18:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "16:45",
+       "22:39",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "17:00",
+       "19:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "18:00",
+       "20:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "19:00",
+       "21:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "21:00",
+       "23:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ONCF",
+     "rows": [
+      [
+       "06:00",
+       "08:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "07:00",
+       "09:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "08:00",
+       "10:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "08:28",
+       "14:43",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "09:00",
+       "11:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "10:00",
+       "12:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "10:19",
+       "13:17",
+       [
+        "tnr",
+        "rabat"
+       ]
+      ],
+      [
+       "11:00",
+       "13:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "11:28",
+       "18:41",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "12:00",
+       "14:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "12:28",
+       "17:53",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "14:00",
+       "16:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "15:00",
+       "17:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "16:00",
+       "18:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "16:28",
+       "22:05",
+       [
+        "atlas",
+        "change"
+       ]
+      ],
+      [
+       "17:00",
+       "19:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "18:00",
+       "20:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "19:00",
+       "21:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ],
+      [
+       "21:00",
+       "23:17",
+       [
+        "boraq",
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  },
  "train-tangier-marrakech": {
   "mode": "train",
@@ -2975,7 +3304,216 @@
     ]
    }
   },
-  "checked": "2026-12-19"
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "ONCF",
+     "rows": [
+      [
+       "06:00",
+       "11:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "07:00",
+       "12:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "08:00",
+       "13:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "09:00",
+       "14:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "10:00",
+       "15:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "11:00",
+       "16:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "12:00",
+       "17:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "14:00",
+       "19:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "15:00",
+       "20:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "16:00",
+       "21:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "17:00",
+       "22:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "18:00",
+       "23:37",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "19:00",
+       "00:37+1",
+       [
+        "boraq",
+        "casa"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ONCF",
+     "rows": [
+      [
+       "04:30",
+       "10:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "05:30",
+       "11:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "06:35",
+       "12:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "07:35",
+       "13:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "08:35",
+       "14:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "10:35",
+       "16:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "11:35",
+       "17:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "12:35",
+       "18:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "13:35",
+       "19:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "14:35",
+       "20:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ],
+      [
+       "15:35",
+       "21:17",
+       [
+        "boraq",
+        "casa"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  },
  "train-casablanca-marrakech": {
   "mode": "train",
@@ -3408,7 +3946,264 @@
     ]
    }
   },
-  "checked": "2026-12-19"
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "ONCF",
+     "rows": [
+      [
+       "06:36",
+       "09:30",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "08:43",
+       "11:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "09:43",
+       "12:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "10:43",
+       "13:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "11:43",
+       "14:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "12:43",
+       "15:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "13:43",
+       "16:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "14:43",
+       "17:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "15:43",
+       "18:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "16:43",
+       "19:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "17:43",
+       "20:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "18:43",
+       "21:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "19:43",
+       "22:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "20:43",
+       "23:37",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "21:43",
+       "00:37+1",
+       [
+        "atlas",
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ONCF",
+     "rows": [
+      [
+       "04:30",
+       "07:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "05:30",
+       "08:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "06:35",
+       "09:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "07:35",
+       "10:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "08:35",
+       "11:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "09:35",
+       "12:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "10:35",
+       "13:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "11:35",
+       "14:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "12:35",
+       "15:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "13:35",
+       "16:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "14:35",
+       "17:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "15:35",
+       "18:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "16:35",
+       "19:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "17:35",
+       "20:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "20:00",
+       "22:49",
+       [
+        "atlas",
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  },
  "bus-marrakech-agadir": {
   "mode": "bus",
@@ -3852,7 +4647,250 @@
     ]
    }
   },
-  "checked": "2026-12-19"
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Supratours",
+     "rows": [
+      [
+       "05:00",
+       "08:30",
+       []
+      ],
+      [
+       "08:30",
+       "11:59",
+       []
+      ],
+      [
+       "10:00",
+       "13:30",
+       []
+      ],
+      [
+       "12:00",
+       "15:30",
+       []
+      ],
+      [
+       "13:00",
+       "16:30",
+       []
+      ],
+      [
+       "14:00",
+       "17:29",
+       []
+      ],
+      [
+       "16:00",
+       "19:40",
+       []
+      ],
+      [
+       "17:00",
+       "20:30",
+       []
+      ],
+      [
+       "18:00",
+       "21:44",
+       []
+      ],
+      [
+       "19:00",
+       "22:30",
+       []
+      ],
+      [
+       "20:00",
+       "23:29",
+       []
+      ],
+      [
+       "21:15",
+       "01:15+1",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "go",
+     "op": "CTM",
+     "rows": [
+      [
+       "02:15",
+       "05:15",
+       []
+      ],
+      [
+       "09:00",
+       "12:00",
+       [
+        "premium"
+       ]
+      ],
+      [
+       "10:30",
+       "13:45",
+       []
+      ],
+      [
+       "12:30",
+       "16:00",
+       []
+      ],
+      [
+       "15:30",
+       "18:45",
+       []
+      ],
+      [
+       "15:45",
+       "19:00",
+       []
+      ],
+      [
+       "17:30",
+       "20:30",
+       []
+      ],
+      [
+       "22:00",
+       "01:15+1",
+       []
+      ],
+      [
+       "23:40",
+       "02:30+1",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Supratours",
+     "rows": [
+      [
+       "00:35",
+       "04:00",
+       []
+      ],
+      [
+       "04:30",
+       "08:15",
+       []
+      ],
+      [
+       "06:30",
+       "10:15",
+       []
+      ],
+      [
+       "08:30",
+       "12:15",
+       []
+      ],
+      [
+       "09:30",
+       "13:15",
+       []
+      ],
+      [
+       "11:30",
+       "15:15",
+       []
+      ],
+      [
+       "12:30",
+       "16:15",
+       []
+      ],
+      [
+       "13:30",
+       "17:15",
+       []
+      ],
+      [
+       "15:30",
+       "19:15",
+       []
+      ],
+      [
+       "17:00",
+       "20:45",
+       []
+      ],
+      [
+       "18:00",
+       "21:45",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "CTM",
+     "rows": [
+      [
+       "00:15",
+       "03:20",
+       []
+      ],
+      [
+       "05:15",
+       "09:00",
+       []
+      ],
+      [
+       "08:30",
+       "12:10",
+       []
+      ],
+      [
+       "09:30",
+       "13:10",
+       []
+      ],
+      [
+       "12:00",
+       "15:45",
+       []
+      ],
+      [
+       "13:00",
+       "16:50",
+       []
+      ],
+      [
+       "15:00",
+       "18:45",
+       [
+        "premium"
+       ]
+      ],
+      [
+       "16:00",
+       "19:40",
+       []
+      ],
+      [
+       "22:00",
+       "01:30+1",
+       []
+      ],
+      [
+       "23:00",
+       "02:25+1",
+       []
+      ]
+     ]
+    }
+   ]
+  }
  },
  "bus-marrakech-essaouira": {
   "mode": "bus",
@@ -4296,6 +5334,3214 @@
     ]
    }
   },
-  "checked": "2026-12-19"
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "Supratours",
+     "rows": [
+      [
+       "07:30",
+       "10:30",
+       []
+      ],
+      [
+       "09:00",
+       "12:00",
+       []
+      ],
+      [
+       "10:30",
+       "13:30",
+       []
+      ],
+      [
+       "12:00",
+       "15:00",
+       []
+      ],
+      [
+       "15:00",
+       "18:00",
+       []
+      ],
+      [
+       "17:00",
+       "20:00",
+       []
+      ],
+      [
+       "19:00",
+       "22:00",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "go",
+     "op": "CTM",
+     "rows": [
+      [
+       "08:30",
+       "11:30",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Supratours",
+     "rows": [
+      [
+       "07:00",
+       "10:00",
+       []
+      ],
+      [
+       "09:00",
+       "12:00",
+       []
+      ],
+      [
+       "11:00",
+       "14:00",
+       []
+      ],
+      [
+       "14:00",
+       "17:00",
+       []
+      ],
+      [
+       "15:30",
+       "18:30",
+       []
+      ],
+      [
+       "16:00",
+       "19:00",
+       []
+      ],
+      [
+       "18:30",
+       "21:30",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "CTM",
+     "rows": [
+      [
+       "17:00",
+       "20:00",
+       []
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-laayoune-agadir": {
+  "mode": "bus",
+  "from": {
+   "en": "Laayoune",
+   "ar": "العيون",
+   "fr": "Laâyoune",
+   "es": "El Aaiún",
+   "de": "Laayoune"
+  },
+  "to": {
+   "en": "Agadir",
+   "ar": "أكادير",
+   "fr": "Agadir",
+   "es": "Agadir",
+   "de": "Agadir"
+  },
+  "links": [
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   },
+   {
+    "name": "Supratours",
+    "url": "https://www.supratours.ma/",
+    "note": {
+     "en": "Official Supratours bus tickets",
+     "ar": "تذاكر حافلات سوبراتور الرسمية",
+     "fr": "Billets officiels des autocars Supratours",
+     "es": "Billetes oficiales de autobús Supratours",
+     "de": "Offizielle Supratours-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "CTM times, Laayoune to Agadir",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/laayoune/agadir"
+   },
+   {
+    "name": "CTM times, Agadir to Laayoune",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/agadir/laayoune"
+   },
+   {
+    "name": "CTM agencies",
+    "url": "https://www.ctm.ma/nos-agences-ctm/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Laayoune to Agadir bus: CTM and Supratours timetable",
+    "description": "All bus times from Laayoune to Agadir and back: about 8 CTM buses a day, 10 h 30 to 12 h on the road, from 330 DH. Stations, night buses and tips.",
+    "intro": [
+     "The bus from Laayoune to Agadir takes about 10 h 30 to 12 hours. CTM runs about 8 buses a day, each calling at two stops in Laayoune, most of them in the evening, so you can sleep on the way and arrive in Agadir in the morning.",
+     "There is no train in the south of Morocco, so the bus is the only public transport on the ground. Below are all the times we found for both directions, on our page, so you do not need to search elsewhere."
+    ],
+    "facts": [
+     [
+      "Companies",
+      "CTM and Supratours"
+     ],
+     [
+      "Duration",
+      "About 10 h 30 to 12 h"
+     ],
+     [
+      "Departures",
+      "About 8 CTM a day from Laayoune, 10 from Agadir, plus 2 Supratours"
+     ],
+     [
+      "Stops in Laayoune",
+      "CTM, 200 Rue Makka, and Laayoune Port (Bd Ba Hnini)"
+     ],
+     [
+      "Stop in Agadir",
+      "Municipal bus station (Gare Routière)"
+     ],
+     [
+      "CTM fare",
+      "About 330 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "Most buses leave in the evening and reach Agadir between 5 and 11 in the morning. A night bus saves a hotel night.",
+     "Keep your ID or passport at hand: there are police checks on the southern road.",
+     "Buses from the Port stop leave about one hour before those from Rue Makka and arrive at the same time: pick the stop closest to you.",
+     "Book a few days ahead before Eid and in summer, when the buses fill up."
+    ],
+    "faq": [
+     {
+      "q": "How long is the bus from Laayoune to Agadir?",
+      "a": "About 10 h 30 to 12 hours, depending on the bus and the stops on the way."
+     },
+     {
+      "q": "How much is the ticket?",
+      "a": "CTM charged about 330 DH in December 2026. Prices can change in high season."
+     },
+     {
+      "q": "Is there a train or a plane?",
+      "a": "There is no train. There are flights from Laayoune airport, but the bus is the cheapest way."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة العيون أكادير: مواعيد CTM وسوبراتور",
+    "description": "كل مواعيد الحافلات من العيون إلى أكادير والعكس: حوالي 8 رحلات CTM في اليوم، من 10 ساعات ونصف إلى 12 ساعة، ابتداء من 330 درهما. المحطات والرحلات الليلية ونصائح.",
+    "intro": [
+     "تستغرق الحافلة من العيون إلى أكادير حوالي 10 ساعات ونصف إلى 12 ساعة. تسير CTM حوالي 8 حافلات في اليوم، تمر كل واحدة بمحطتين في العيون، وأغلبها في المساء، فتنام في الطريق وتصل إلى أكادير في الصباح.",
+     "لا يوجد قطار في جنوب المغرب، فالحافلة هي وسيلة النقل البري الوحيدة. ستجد أسفله كل المواعيد التي وجدناها في الاتجاهين، هنا في صفحتنا، دون حاجة للبحث في مكان آخر."
+    ],
+    "facts": [
+     [
+      "الشركات",
+      "CTM وسوبراتور"
+     ],
+     [
+      "المدة",
+      "حوالي 10 ساعات ونصف إلى 12 ساعة"
+     ],
+     [
+      "عدد الرحلات",
+      "حوالي 8 رحلات CTM من العيون و10 من أكادير، و2 لسوبراتور"
+     ],
+     [
+      "المحطات في العيون",
+      "CTM، 200 شارع مكة، وميناء العيون (شارع با هنيني)"
+     ],
+     [
+      "المحطة في أكادير",
+      "المحطة الطرقية البلدية"
+     ],
+     [
+      "ثمن CTM",
+      "حوالي 330 درهما (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "أغلب الحافلات تنطلق في المساء وتصل إلى أكادير بين الخامسة والحادية عشرة صباحا. الرحلة الليلية توفر عليك ليلة في الفندق.",
+     "احمل بطاقتك الوطنية أو جواز سفرك، ففي الطريق نقاط مراقبة للشرطة.",
+     "حافلات محطة الميناء تنطلق قبل حافلات شارع مكة بحوالي ساعة وتصل في نفس الوقت، فاختر الأقرب إليك.",
+     "احجز قبل أيام في الأعياد والصيف، لأن الحافلات تمتلئ."
+    ],
+    "faq": [
+     {
+      "q": "كم تستغرق الحافلة من العيون إلى أكادير؟",
+      "a": "حوالي 10 ساعات ونصف إلى 12 ساعة، حسب الحافلة والتوقفات في الطريق."
+     },
+     {
+      "q": "كم ثمن التذكرة؟",
+      "a": "كان ثمن CTM حوالي 330 درهما في دجنبر 2026، وقد يتغير في فترات الذروة."
+     },
+     {
+      "q": "هل يوجد قطار أو طائرة؟",
+      "a": "لا يوجد قطار. توجد رحلات جوية من مطار العيون، لكن الحافلة أرخص."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Laâyoune Agadir : horaires CTM et Supratours",
+    "description": "Tous les horaires de bus de Laâyoune à Agadir et retour : environ 8 bus CTM par jour, 10 h 30 à 12 h de trajet, dès 330 DH. Gares, bus de nuit et conseils.",
+    "intro": [
+     "Le bus de Laâyoune à Agadir met environ 10 h 30 à 12 heures. La CTM assure environ 8 bus par jour, qui passent chacun par deux arrêts à Laâyoune, surtout le soir : vous dormez en route et arrivez à Agadir le matin.",
+     "Il n’y a pas de train dans le sud du Maroc : le bus est le seul transport terrestre. Voici tous les horaires trouvés dans les deux sens, directement sur notre page."
+    ],
+    "facts": [
+     [
+      "Compagnies",
+      "CTM et Supratours"
+     ],
+     [
+      "Durée",
+      "Environ 10 h 30 à 12 h"
+     ],
+     [
+      "Départs",
+      "Environ 8 CTM par jour depuis Laâyoune, 10 depuis Agadir, plus 2 Supratours"
+     ],
+     [
+      "Arrêts à Laâyoune",
+      "CTM, 200 rue Makka, et Laâyoune Port (bd Ba Hnini)"
+     ],
+     [
+      "Arrêt à Agadir",
+      "Gare routière municipale"
+     ],
+     [
+      "Prix CTM",
+      "Environ 330 DH (relevé en décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "La plupart des bus partent le soir et arrivent à Agadir entre 5 h et 11 h. Un bus de nuit vous fait économiser une nuit d’hôtel.",
+     "Gardez votre pièce d’identité à portée de main : la police contrôle sur la route du sud.",
+     "Les bus de l’arrêt Port partent environ une heure avant ceux de la rue Makka et arrivent en même temps.",
+     "Réservez quelques jours avant l’Aïd et en été."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le bus Laâyoune Agadir ?",
+      "a": "Environ 10 h 30 à 12 heures selon le bus."
+     },
+     {
+      "q": "Quel est le prix du billet ?",
+      "a": "La CTM affichait environ 330 DH en décembre 2026."
+     },
+     {
+      "q": "Y a-t-il un train ou un avion ?",
+      "a": "Pas de train. Il y a des vols depuis Laâyoune, mais le bus est le moins cher."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús El Aaiún Agadir: horarios de CTM y Supratours",
+    "description": "Todos los horarios de autobús de El Aaiún a Agadir y vuelta: unos 8 autobuses de CTM al día, de 10 h 30 a 12 h de viaje, desde 330 DH. Estaciones, buses nocturnos y consejos.",
+    "intro": [
+     "El autobús de El Aaiún a Agadir tarda unas 10 h 30 a 12 horas. CTM tiene unos 8 autobuses al día, cada uno con dos paradas en El Aaiún, casi todas por la tarde y la noche, así que duermes en el viaje y llegas a Agadir por la mañana.",
+     "En el sur de Marruecos no hay tren: el autobús es el único transporte por tierra. Aquí tienes todos los horarios que encontramos en los dos sentidos, en nuestra propia página."
+    ],
+    "facts": [
+     [
+      "Compañías",
+      "CTM y Supratours"
+     ],
+     [
+      "Duración",
+      "Unas 10 h 30 a 12 h"
+     ],
+     [
+      "Salidas",
+      "Unos 8 de CTM al día desde El Aaiún, 10 desde Agadir, más 2 de Supratours"
+     ],
+     [
+      "Paradas en El Aaiún",
+      "CTM, 200 Rue Makka, y Puerto de El Aaiún (bd Ba Hnini)"
+     ],
+     [
+      "Parada en Agadir",
+      "Estación de autobuses municipal"
+     ],
+     [
+      "Precio CTM",
+      "Unos 330 DH (diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "La mayoría de los autobuses salen por la tarde y llegan a Agadir entre las 5 y las 11 de la mañana. El nocturno te ahorra una noche de hotel.",
+     "Lleva el pasaporte a mano: hay controles de policía en la carretera del sur.",
+     "Los autobuses de la parada del Puerto salen una hora antes que los de Rue Makka y llegan a la vez.",
+     "Reserva con días de antelación en el Aid y en verano."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el autobús de El Aaiún a Agadir?",
+      "a": "Unas 10 h 30 a 12 horas, según el autobús."
+     },
+     {
+      "q": "¿Cuánto cuesta el billete?",
+      "a": "CTM cobraba unos 330 DH en diciembre de 2026."
+     },
+     {
+      "q": "¿Hay tren o avión?",
+      "a": "No hay tren. Hay vuelos desde El Aaiún, pero el autobús es lo más barato."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Laayoune Agadir: Fahrplan von CTM und Supratours",
+    "description": "Alle Busse von Laayoune nach Agadir und zurück: etwa 8 CTM-Busse am Tag, 10,5 bis 12 Stunden Fahrt, ab 330 DH. Haltestellen, Nachtbusse und Tipps.",
+    "intro": [
+     "Der Bus von Laayoune nach Agadir braucht etwa 10,5 bis 12 Stunden. CTM fährt rund 8 Busse am Tag, jeder hält an zwei Haltestellen in Laayoune, meist abends: Du schläfst unterwegs und kommst morgens in Agadir an.",
+     "Im Süden Marokkos gibt es keine Bahn, der Bus ist das einzige Verkehrsmittel über Land. Hier findest du alle Zeiten, die wir für beide Richtungen gefunden haben, direkt auf unserer Seite."
+    ],
+    "facts": [
+     [
+      "Busfirmen",
+      "CTM und Supratours"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 10,5 bis 12 Stunden"
+     ],
+     [
+      "Abfahrten",
+      "Rund 8 CTM-Busse ab Laayoune, 10 ab Agadir, dazu 2 Supratours"
+     ],
+     [
+      "Haltestellen in Laayoune",
+      "CTM, 200 Rue Makka, und Laayoune Hafen (Bd Ba Hnini)"
+     ],
+     [
+      "Haltestelle in Agadir",
+      "Städtischer Busbahnhof"
+     ],
+     [
+      "CTM-Preis",
+      "Etwa 330 DH (Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Die meisten Busse fahren abends und erreichen Agadir zwischen 5 und 11 Uhr morgens. Ein Nachtbus spart eine Hotelnacht.",
+     "Halte deinen Pass bereit: Auf der Straße im Süden gibt es Polizeikontrollen.",
+     "Busse ab dem Hafen fahren etwa eine Stunde früher als ab der Rue Makka und kommen gleichzeitig an.",
+     "Vor dem Opferfest und im Sommer einige Tage vorher buchen."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Bus von Laayoune nach Agadir?",
+      "a": "Etwa 10,5 bis 12 Stunden, je nach Bus."
+     },
+     {
+      "q": "Was kostet das Ticket?",
+      "a": "Bei CTM etwa 330 DH im Dezember 2026."
+     },
+     {
+      "q": "Gibt es Zug oder Flugzeug?",
+      "a": "Keinen Zug. Es gibt Flüge ab Laayoune, aber der Bus ist am günstigsten."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "CTM",
+     "rows": [
+      [
+       "07:00",
+       "17:30",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "10:30",
+       "23:05",
+       [
+        "port"
+       ]
+      ],
+      [
+       "11:30",
+       "23:05",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "15:00",
+       "02:45+1",
+       [
+        "port"
+       ]
+      ],
+      [
+       "16:00",
+       "02:45+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "17:30",
+       "05:00+1",
+       [
+        "port"
+       ]
+      ],
+      [
+       "18:30",
+       "05:00+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "19:45",
+       "06:45+1",
+       [
+        "port"
+       ]
+      ],
+      [
+       "20:30",
+       "06:45+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "20:30",
+       "08:00+1",
+       [
+        "port"
+       ]
+      ],
+      [
+       "21:15",
+       "08:00+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "21:30",
+       "08:30+1",
+       [
+        "port"
+       ]
+      ],
+      [
+       "22:30",
+       "08:30+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "22:45",
+       "11:15+1",
+       [
+        "port"
+       ]
+      ],
+      [
+       "23:30",
+       "11:15+1",
+       [
+        "laayoune"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "go",
+     "op": "Supratours",
+     "note": "old",
+     "rows": [
+      [
+       "00:05",
+       "10:25",
+       []
+      ],
+      [
+       "05:30",
+       "16:50",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "CTM",
+     "rows": [
+      [
+       "01:30",
+       "13:15",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "08:30",
+       "20:30",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "10:00",
+       "22:15",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "10:00",
+       "23:15",
+       [
+        "port"
+       ]
+      ],
+      [
+       "18:15",
+       "06:15+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "19:45",
+       "08:00+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "20:15",
+       "07:55+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "20:15",
+       "08:20+1",
+       [
+        "port"
+       ]
+      ],
+      [
+       "21:00",
+       "08:00+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "23:30",
+       "10:15+1",
+       [
+        "laayoune"
+       ]
+      ],
+      [
+       "23:30",
+       "10:55+1",
+       [
+        "port"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "Supratours",
+     "note": "old",
+     "rows": [
+      [
+       "10:15",
+       "22:00",
+       []
+      ],
+      [
+       "21:00",
+       "07:55+1",
+       []
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-dakhla-agadir": {
+  "mode": "bus",
+  "from": {
+   "en": "Dakhla",
+   "ar": "الداخلة",
+   "fr": "Dakhla",
+   "es": "Dajla",
+   "de": "Dakhla"
+  },
+  "to": {
+   "en": "Agadir",
+   "ar": "أكادير",
+   "fr": "Agadir",
+   "es": "Agadir",
+   "de": "Agadir"
+  },
+  "links": [
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   },
+   {
+    "name": "Supratours",
+    "url": "https://www.supratours.ma/",
+    "note": {
+     "en": "Official Supratours bus tickets",
+     "ar": "تذاكر حافلات سوبراتور الرسمية",
+     "fr": "Billets officiels des autocars Supratours",
+     "es": "Billetes oficiales de autobús Supratours",
+     "de": "Offizielle Supratours-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "CTM times, Dakhla to Agadir",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/dakhla/agadir"
+   },
+   {
+    "name": "CTM times, Agadir to Dakhla",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/agadir/dakhla"
+   },
+   {
+    "name": "CTM agencies",
+    "url": "https://www.ctm.ma/nos-agences-ctm/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Dakhla to Agadir bus: CTM timetable and tips",
+    "description": "Bus times from Dakhla to Agadir and back: 4 CTM buses on the days they run, about 18 h 30 to 20 h, about 550 DH. Station, night on the bus and tips.",
+    "intro": [
+     "The bus from Dakhla to Agadir is one of the longest trips in Morocco: about 18 h 30 to 20 hours, through Laayoune. CTM lists four departures on the days it runs, and you arrive the next day.",
+     "Below are the times we found for both directions. Buses do not run every day of the week, so check your date when you book."
+    ],
+    "facts": [
+     [
+      "Company",
+      "CTM (Supratours also runs this road)"
+     ],
+     [
+      "Duration",
+      "About 18 h 30 to 20 h"
+     ],
+     [
+      "Departures",
+      "4 a day on the days it runs, not every day"
+     ],
+     [
+      "Stop in Dakhla",
+      "Hay Essalam, Immeuble El Joumani"
+     ],
+     [
+      "Stop in Agadir",
+      "Municipal bus station"
+     ],
+     [
+      "CTM fare",
+      "About 550 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "Take water, food and a warm layer: the air conditioning is strong at night.",
+     "Keep your passport at hand for the police checks on the road.",
+     "If the trip is too long, you can stop a night in Laayoune: buses from there run every day.",
+     "A flight from Dakhla can cost about the same as two days of travel, so compare before you book."
+    ],
+    "faq": [
+     {
+      "q": "How long is the bus from Dakhla to Agadir?",
+      "a": "About 18 h 30 to 20 hours."
+     },
+     {
+      "q": "Does it run every day?",
+      "a": "No. In December 2026 CTM showed no buses on some days, such as Monday. Check your date on ctm.ma."
+     },
+     {
+      "q": "How much is it?",
+      "a": "About 550 DH with CTM in December 2026."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة الداخلة أكادير: مواعيد CTM ونصائح",
+    "description": "مواعيد الحافلات من الداخلة إلى أكادير والعكس: 4 رحلات CTM في أيام السير، من 18 ساعة ونصف إلى 20 ساعة، حوالي 550 درهما. المحطة ونصائح للرحلة.",
+    "intro": [
+     "الحافلة من الداخلة إلى أكادير من أطول الرحلات في المغرب: حوالي 18 ساعة ونصف إلى 20 ساعة مرورا بالعيون. تعرض CTM أربع رحلات في الأيام التي تسير فيها، وتصل في اليوم الموالي.",
+     "أسفله المواعيد التي وجدناها في الاتجاهين. الحافلات لا تسير كل أيام الأسبوع، فتأكد من التاريخ عند الحجز."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "CTM (وسوبراتور أيضا على هذا الطريق)"
+     ],
+     [
+      "المدة",
+      "حوالي 18 ساعة ونصف إلى 20 ساعة"
+     ],
+     [
+      "عدد الرحلات",
+      "4 رحلات في أيام السير، وليس كل يوم"
+     ],
+     [
+      "المحطة في الداخلة",
+      "حي السلام، عمارة الجماني"
+     ],
+     [
+      "المحطة في أكادير",
+      "المحطة الطرقية البلدية"
+     ],
+     [
+      "ثمن CTM",
+      "حوالي 550 درهما (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "خذ معك الماء والأكل وملابس دافئة، فالمكيف قوي في الليل.",
+     "احمل جواز سفرك أو بطاقتك لنقاط المراقبة في الطريق.",
+     "إن كانت الرحلة طويلة عليك، يمكنك المبيت في العيون، فالحافلات منها تسير كل يوم.",
+     "قد يكلف الطيران من الداخلة قريبا من ثمن يومين من السفر، فقارن قبل الحجز."
+    ],
+    "faq": [
+     {
+      "q": "كم تستغرق الحافلة من الداخلة إلى أكادير؟",
+      "a": "حوالي 18 ساعة ونصف إلى 20 ساعة."
+     },
+     {
+      "q": "هل تسير كل يوم؟",
+      "a": "لا. في دجنبر 2026 لم تعرض CTM رحلات في بعض الأيام مثل يوم الإثنين. تأكد من تاريخك على ctm.ma."
+     },
+     {
+      "q": "كم الثمن؟",
+      "a": "حوالي 550 درهما مع CTM في دجنبر 2026."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Dakhla Agadir : horaires CTM et conseils",
+    "description": "Horaires de bus de Dakhla à Agadir et retour : 4 départs CTM les jours de circulation, 18 h 30 à 20 h de trajet, environ 550 DH. Gare et conseils.",
+    "intro": [
+     "Le bus de Dakhla à Agadir est l’un des plus longs trajets du Maroc : environ 18 h 30 à 20 heures, via Laâyoune. La CTM propose quatre départs les jours où elle circule, avec arrivée le lendemain.",
+     "Voici les horaires trouvés dans les deux sens. Les bus ne roulent pas tous les jours : vérifiez votre date en réservant."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "CTM (Supratours dessert aussi cette route)"
+     ],
+     [
+      "Durée",
+      "Environ 18 h 30 à 20 h"
+     ],
+     [
+      "Départs",
+      "4 par jour les jours de circulation"
+     ],
+     [
+      "Arrêt à Dakhla",
+      "Hay Essalam, immeuble El Joumani"
+     ],
+     [
+      "Arrêt à Agadir",
+      "Gare routière municipale"
+     ],
+     [
+      "Prix CTM",
+      "Environ 550 DH (décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "Prévoyez eau, nourriture et une petite laine : la climatisation est forte la nuit.",
+     "Gardez votre passeport à portée de main pour les contrôles.",
+     "Trop long ? Faites étape à Laâyoune, d’où les bus partent tous les jours.",
+     "Comparez avec l’avion depuis Dakhla avant de réserver."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le bus Dakhla Agadir ?",
+      "a": "Environ 18 h 30 à 20 heures."
+     },
+     {
+      "q": "Y a-t-il un bus tous les jours ?",
+      "a": "Non. En décembre 2026, la CTM n’affichait pas de bus certains jours, comme le lundi."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Environ 550 DH avec la CTM en décembre 2026."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Dajla Agadir: horarios de CTM y consejos",
+    "description": "Horarios de autobús de Dajla a Agadir y vuelta: 4 salidas de CTM los días que opera, de 18 h 30 a 20 h, unos 550 DH. Estación y consejos.",
+    "intro": [
+     "El autobús de Dajla a Agadir es uno de los viajes más largos de Marruecos: unas 18 h 30 a 20 horas, pasando por El Aaiún. CTM tiene cuatro salidas los días que opera y llegas al día siguiente.",
+     "Abajo están los horarios que encontramos en los dos sentidos. No hay autobús todos los días, así que comprueba tu fecha al reservar."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "CTM (Supratours también hace esta ruta)"
+     ],
+     [
+      "Duración",
+      "Unas 18 h 30 a 20 h"
+     ],
+     [
+      "Salidas",
+      "4 al día los días que opera"
+     ],
+     [
+      "Parada en Dajla",
+      "Hay Essalam, edificio El Joumani"
+     ],
+     [
+      "Parada en Agadir",
+      "Estación de autobuses municipal"
+     ],
+     [
+      "Precio CTM",
+      "Unos 550 DH (diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "Lleva agua, comida y algo de abrigo: el aire acondicionado es fuerte de noche.",
+     "Ten el pasaporte a mano para los controles.",
+     "Si es demasiado largo, haz noche en El Aaiún, desde donde hay autobuses todos los días.",
+     "Compara con el avión desde Dajla antes de reservar."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el autobús de Dajla a Agadir?",
+      "a": "Unas 18 h 30 a 20 horas."
+     },
+     {
+      "q": "¿Hay autobús todos los días?",
+      "a": "No. En diciembre de 2026 CTM no mostraba salidas algunos días, como el lunes."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Unos 550 DH con CTM en diciembre de 2026."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Dakhla Agadir: CTM-Fahrplan und Tipps",
+    "description": "Busse von Dakhla nach Agadir und zurück: 4 CTM-Abfahrten an Betriebstagen, 18,5 bis 20 Stunden, etwa 550 DH. Haltestelle und Tipps.",
+    "intro": [
+     "Der Bus von Dakhla nach Agadir ist eine der längsten Fahrten in Marokko: etwa 18,5 bis 20 Stunden über Laayoune. CTM bietet an Betriebstagen vier Abfahrten, Ankunft am nächsten Tag.",
+     "Unten stehen die Zeiten für beide Richtungen. Die Busse fahren nicht jeden Tag, prüfe dein Datum bei der Buchung."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "CTM (auch Supratours fährt diese Strecke)"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 18,5 bis 20 Stunden"
+     ],
+     [
+      "Abfahrten",
+      "4 am Tag an Betriebstagen"
+     ],
+     [
+      "Haltestelle Dakhla",
+      "Hay Essalam, Immeuble El Joumani"
+     ],
+     [
+      "Haltestelle Agadir",
+      "Städtischer Busbahnhof"
+     ],
+     [
+      "CTM-Preis",
+      "Etwa 550 DH (Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Nimm Wasser, Essen und eine Jacke mit: Nachts ist die Klimaanlage kalt.",
+     "Halte den Pass für Kontrollen bereit.",
+     "Zu lang? Übernachte in Laayoune, von dort fahren täglich Busse.",
+     "Vergleiche vor der Buchung mit einem Flug ab Dakhla."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Bus von Dakhla nach Agadir?",
+      "a": "Etwa 18,5 bis 20 Stunden."
+     },
+     {
+      "q": "Fährt er jeden Tag?",
+      "a": "Nein. Im Dezember 2026 zeigte CTM an manchen Tagen, etwa montags, keine Busse."
+     },
+     {
+      "q": "Was kostet er?",
+      "a": "Etwa 550 DH bei CTM im Dezember 2026."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "CTM",
+     "note": "notdaily",
+     "rows": [
+      [
+       "12:00",
+       "06:45+1",
+       []
+      ],
+      [
+       "12:30",
+       "08:00+1",
+       []
+      ],
+      [
+       "15:00",
+       "11:15+1",
+       []
+      ],
+      [
+       "23:00",
+       "17:30+1",
+       []
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "CTM",
+     "note": "notdaily",
+     "rows": [
+      [
+       "10:00",
+       "06:45+1",
+       []
+      ],
+      [
+       "19:45",
+       "18:00+1",
+       []
+      ],
+      [
+       "20:15",
+       "17:00+1",
+       []
+      ],
+      [
+       "23:30",
+       "18:30+1",
+       []
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "bus-agadir-casablanca": {
+  "mode": "bus",
+  "from": {
+   "en": "Agadir",
+   "ar": "أكادير",
+   "fr": "Agadir",
+   "es": "Agadir",
+   "de": "Agadir"
+  },
+  "to": {
+   "en": "Casablanca",
+   "ar": "الدار البيضاء",
+   "fr": "Casablanca",
+   "es": "Casablanca",
+   "de": "Casablanca"
+  },
+  "links": [
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   },
+   {
+    "name": "Supratours",
+    "url": "https://www.supratours.ma/",
+    "note": {
+     "en": "Official Supratours bus tickets",
+     "ar": "تذاكر حافلات سوبراتور الرسمية",
+     "fr": "Billets officiels des autocars Supratours",
+     "es": "Billetes oficiales de autobús Supratours",
+     "de": "Offizielle Supratours-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "CTM times, Agadir to Casablanca",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/agadir/casablanca"
+   },
+   {
+    "name": "CTM times, Casablanca to Agadir",
+    "url": "https://www.annuaire-gratuit.ma/horaires-autocar-ctm/casablanca/agadir"
+   },
+   {
+    "name": "CTM agencies",
+    "url": "https://www.ctm.ma/nos-agences-ctm/"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Agadir to Casablanca bus: CTM timetable, stations and fares",
+    "description": "All CTM bus times between Agadir and Casablanca: about 8 departures a day each way, 5 h 30 to 7 h, from 285 DH, Premium 345 DH. Which Casablanca station to use.",
+    "intro": [
+     "The bus from Agadir to Casablanca takes about 5 h 30 to 7 hours on the motorway. CTM runs about 8 departures a day, day and night, and most stop at two stations in Casablanca: Maarif and the FAR station near the port.",
+     "There is no train to Agadir, so the bus is the direct way. A Premium bus has wider seats and costs a little more."
+    ],
+    "facts": [
+     [
+      "Company",
+      "CTM (Supratours also runs this road)"
+     ],
+     [
+      "Duration",
+      "About 5 h 30 to 7 h"
+     ],
+     [
+      "Departures",
+      "About 8 a day each way"
+     ],
+     [
+      "Stations in Casablanca",
+      "Maarif (Rue Georges Sand), FAR (23 Rue Léon l’Africain), Ain Sebaa"
+     ],
+     [
+      "Station in Agadir",
+      "Municipal bus station"
+     ],
+     [
+      "CTM fare",
+      "Confort 285 to 315 DH, Premium about 345 DH (seen December 2026)"
+     ]
+    ],
+    "tips": [
+     "Maarif is closer to the city centre and the west; FAR is near the port and Casa Port station. Choose your stop when you book.",
+     "Night buses reach Casablanca around 6 in the morning, early for the first trains and trams.",
+     "CTM takes two hold bags per person up to 20 kg each, for a small fee per bag."
+    ],
+    "faq": [
+     {
+      "q": "How long is the bus from Agadir to Casablanca?",
+      "a": "About 5 h 30 to 7 hours, depending on the bus and the stop."
+     },
+     {
+      "q": "How much is it?",
+      "a": "From 285 DH in Confort, about 345 DH in Premium (December 2026)."
+     },
+     {
+      "q": "Is there a train?",
+      "a": "No train reaches Agadir. You can take a Supratours bus to Marrakech and then the train, but it takes longer."
+     }
+    ]
+   },
+   "ar": {
+    "title": "حافلة أكادير الدار البيضاء: مواعيد CTM والمحطات والأثمان",
+    "description": "كل مواعيد حافلات CTM بين أكادير والدار البيضاء: حوالي 8 رحلات في اليوم في كل اتجاه، من 5 ساعات ونصف إلى 7 ساعات، ابتداء من 285 درهما، وبريميوم 345 درهما.",
+    "intro": [
+     "تستغرق الحافلة من أكادير إلى الدار البيضاء حوالي 5 ساعات ونصف إلى 7 ساعات عبر الطريق السيار. تسير CTM حوالي 8 رحلات في اليوم ليلا ونهارا، وأغلبها يتوقف في محطتين بالدار البيضاء: المعاريف ومحطة FAR قرب الميناء.",
+     "لا يوجد قطار إلى أكادير، فالحافلة هي الطريق المباشر. حافلة بريميوم مقاعدها أوسع وثمنها أعلى قليلا."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "CTM (وسوبراتور أيضا على هذا الطريق)"
+     ],
+     [
+      "المدة",
+      "حوالي 5 ساعات ونصف إلى 7 ساعات"
+     ],
+     [
+      "عدد الرحلات",
+      "حوالي 8 في اليوم في كل اتجاه"
+     ],
+     [
+      "المحطات في الدار البيضاء",
+      "المعاريف (زنقة جورج صاند)، FAR (23 زنقة ليون الإفريقي)، عين السبع"
+     ],
+     [
+      "المحطة في أكادير",
+      "المحطة الطرقية البلدية"
+     ],
+     [
+      "ثمن CTM",
+      "كونفور من 285 إلى 315 درهما، وبريميوم حوالي 345 درهما (دجنبر 2026)"
+     ]
+    ],
+    "tips": [
+     "المعاريف أقرب إلى وسط المدينة وغربها، وFAR قرب الميناء ومحطة الدار البيضاء الميناء. اختر محطتك عند الحجز.",
+     "الحافلات الليلية تصل حوالي السادسة صباحا، في وقت أول القطارات والترامواي.",
+     "تقبل CTM حقيبتين في الصندوق لكل مسافر حتى 20 كلغ لكل واحدة، مقابل مبلغ صغير."
+    ],
+    "faq": [
+     {
+      "q": "كم تستغرق الحافلة من أكادير إلى الدار البيضاء؟",
+      "a": "حوالي 5 ساعات ونصف إلى 7 ساعات حسب الحافلة والمحطة."
+     },
+     {
+      "q": "كم الثمن؟",
+      "a": "من 285 درهما في كونفور، وحوالي 345 درهما في بريميوم (دجنبر 2026)."
+     },
+     {
+      "q": "هل يوجد قطار؟",
+      "a": "لا يصل القطار إلى أكادير. يمكنك أخذ حافلة سوبراتور إلى مراكش ثم القطار، لكن الرحلة أطول."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bus Agadir Casablanca : horaires CTM, gares et prix",
+    "description": "Tous les horaires CTM entre Agadir et Casablanca : environ 8 départs par jour dans chaque sens, 5 h 30 à 7 h, dès 285 DH, Premium 345 DH. Quelle gare choisir à Casablanca.",
+    "intro": [
+     "Le bus d’Agadir à Casablanca met environ 5 h 30 à 7 heures par l’autoroute. La CTM propose environ 8 départs par jour, de jour comme de nuit, avec deux arrêts à Casablanca : Maârif et la gare FAR près du port.",
+     "Aucun train ne va à Agadir : le bus est la solution directe. Le Premium offre des sièges plus larges pour un peu plus cher."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "CTM (Supratours dessert aussi cette route)"
+     ],
+     [
+      "Durée",
+      "Environ 5 h 30 à 7 h"
+     ],
+     [
+      "Départs",
+      "Environ 8 par jour dans chaque sens"
+     ],
+     [
+      "Gares à Casablanca",
+      "Maârif (rue Georges Sand), FAR (23 rue Léon l’Africain), Aïn Sebaâ"
+     ],
+     [
+      "Gare à Agadir",
+      "Gare routière municipale"
+     ],
+     [
+      "Prix CTM",
+      "Confort 285 à 315 DH, Premium environ 345 DH (décembre 2026)"
+     ]
+    ],
+    "tips": [
+     "Maârif est plus proche du centre et de l’ouest ; FAR est près du port et de la gare Casa Port.",
+     "Les bus de nuit arrivent vers 6 h, à l’heure des premiers trains et trams.",
+     "La CTM accepte deux bagages en soute par personne, jusqu’à 20 kg chacun, contre un petit supplément."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le bus Agadir Casablanca ?",
+      "a": "Environ 5 h 30 à 7 heures."
+     },
+     {
+      "q": "Quel est le prix ?",
+      "a": "Dès 285 DH en Confort, environ 345 DH en Premium (décembre 2026)."
+     },
+     {
+      "q": "Y a-t-il un train ?",
+      "a": "Non. Vous pouvez prendre un car Supratours jusqu’à Marrakech puis le train, mais c’est plus long."
+     }
+    ]
+   },
+   "es": {
+    "title": "Autobús Agadir Casablanca: horarios de CTM, estaciones y precios",
+    "description": "Todos los horarios de CTM entre Agadir y Casablanca: unas 8 salidas al día en cada sentido, de 5 h 30 a 7 h, desde 285 DH, Premium 345 DH. Qué estación elegir.",
+    "intro": [
+     "El autobús de Agadir a Casablanca tarda unas 5 h 30 a 7 horas por autopista. CTM tiene unas 8 salidas al día, de día y de noche, y la mayoría para en dos estaciones de Casablanca: Maarif y FAR, cerca del puerto.",
+     "No hay tren a Agadir, así que el autobús es la vía directa. El Premium tiene asientos más anchos y cuesta algo más."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "CTM (Supratours también hace esta ruta)"
+     ],
+     [
+      "Duración",
+      "Unas 5 h 30 a 7 h"
+     ],
+     [
+      "Salidas",
+      "Unas 8 al día en cada sentido"
+     ],
+     [
+      "Estaciones en Casablanca",
+      "Maarif (Rue Georges Sand), FAR (23 Rue Léon l’Africain), Ain Sebaa"
+     ],
+     [
+      "Estación en Agadir",
+      "Estación de autobuses municipal"
+     ],
+     [
+      "Precio CTM",
+      "Confort de 285 a 315 DH, Premium unos 345 DH (diciembre de 2026)"
+     ]
+    ],
+    "tips": [
+     "Maarif está más cerca del centro y del oeste; FAR, del puerto y la estación Casa Port.",
+     "Los nocturnos llegan hacia las 6, a la hora de los primeros trenes y tranvías.",
+     "CTM admite dos maletas en bodega por persona, hasta 20 kg cada una, con un pequeño cargo."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el autobús de Agadir a Casablanca?",
+      "a": "Unas 5 h 30 a 7 horas."
+     },
+     {
+      "q": "¿Cuánto cuesta?",
+      "a": "Desde 285 DH en Confort, unos 345 DH en Premium (diciembre de 2026)."
+     },
+     {
+      "q": "¿Hay tren?",
+      "a": "No llega tren a Agadir. Puedes ir en autobús Supratours a Marrakech y luego en tren, pero se tarda más."
+     }
+    ]
+   },
+   "de": {
+    "title": "Bus Agadir Casablanca: CTM-Fahrplan, Busbahnhöfe und Preise",
+    "description": "Alle CTM-Busse zwischen Agadir und Casablanca: etwa 8 Abfahrten am Tag je Richtung, 5,5 bis 7 Stunden, ab 285 DH, Premium 345 DH. Welcher Busbahnhof in Casablanca.",
+    "intro": [
+     "Der Bus von Agadir nach Casablanca braucht über die Autobahn etwa 5,5 bis 7 Stunden. CTM fährt rund 8-mal am Tag, tags und nachts, und hält meist an zwei Stationen in Casablanca: Maarif und FAR nahe dem Hafen.",
+     "Nach Agadir fährt kein Zug, der Bus ist die direkte Verbindung. Premium-Busse haben breitere Sitze und kosten etwas mehr."
+    ],
+    "facts": [
+     [
+      "Busfirma",
+      "CTM (auch Supratours fährt diese Strecke)"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 5,5 bis 7 Stunden"
+     ],
+     [
+      "Abfahrten",
+      "Rund 8 am Tag je Richtung"
+     ],
+     [
+      "Stationen in Casablanca",
+      "Maarif (Rue Georges Sand), FAR (23 Rue Léon l’Africain), Ain Sebaa"
+     ],
+     [
+      "Station in Agadir",
+      "Städtischer Busbahnhof"
+     ],
+     [
+      "CTM-Preis",
+      "Confort 285 bis 315 DH, Premium etwa 345 DH (Dezember 2026)"
+     ]
+    ],
+    "tips": [
+     "Maarif liegt näher am Zentrum und im Westen, FAR am Hafen und am Bahnhof Casa Port.",
+     "Nachtbusse kommen gegen 6 Uhr an, zur Zeit der ersten Züge und Trams.",
+     "CTM nimmt pro Person zwei Koffer bis je 20 kg gegen eine kleine Gebühr mit."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Bus von Agadir nach Casablanca?",
+      "a": "Etwa 5,5 bis 7 Stunden."
+     },
+     {
+      "q": "Was kostet er?",
+      "a": "Ab 285 DH in Confort, etwa 345 DH in Premium (Dezember 2026)."
+     },
+     {
+      "q": "Gibt es einen Zug?",
+      "a": "Nein. Du kannst mit Supratours nach Marrakesch und dann mit dem Zug fahren, das dauert aber länger."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "CTM",
+     "rows": [
+      [
+       "00:15",
+       "06:00",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "00:15",
+       "06:30",
+       [
+        "far"
+       ]
+      ],
+      [
+       "08:30",
+       "15:20",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "08:30",
+       "16:00",
+       [
+        "far"
+       ]
+      ],
+      [
+       "11:00",
+       "16:30",
+       [
+        "maarif",
+        "premium"
+       ]
+      ],
+      [
+       "11:00",
+       "17:00",
+       [
+        "far",
+        "premium"
+       ]
+      ],
+      [
+       "13:00",
+       "20:00",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "13:00",
+       "20:30",
+       [
+        "far"
+       ]
+      ],
+      [
+       "15:30",
+       "21:00",
+       [
+        "maarif",
+        "premium"
+       ]
+      ],
+      [
+       "15:30",
+       "21:30",
+       [
+        "far",
+        "premium"
+       ]
+      ],
+      [
+       "16:00",
+       "22:30",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "16:00",
+       "23:00",
+       [
+        "far"
+       ]
+      ],
+      [
+       "23:00",
+       "05:50+1",
+       [
+        "far"
+       ]
+      ],
+      [
+       "23:59",
+       "05:40+1",
+       [
+        "maarif",
+        "premium"
+       ]
+      ],
+      [
+       "23:59",
+       "06:00+1",
+       [
+        "far",
+        "premium"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "CTM",
+     "rows": [
+      [
+       "06:30",
+       "13:45",
+       [
+        "far"
+       ]
+      ],
+      [
+       "07:00",
+       "13:45",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "08:30",
+       "16:00",
+       [
+        "far"
+       ]
+      ],
+      [
+       "09:00",
+       "16:00",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "11:00",
+       "17:00",
+       [
+        "far",
+        "premium"
+       ]
+      ],
+      [
+       "11:15",
+       "18:45",
+       [
+        "far"
+       ]
+      ],
+      [
+       "11:30",
+       "17:00",
+       [
+        "maarif",
+        "premium"
+       ]
+      ],
+      [
+       "11:45",
+       "18:45",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "15:00",
+       "21:00",
+       [
+        "far",
+        "premium"
+       ]
+      ],
+      [
+       "15:30",
+       "21:00",
+       [
+        "maarif",
+        "premium"
+       ]
+      ],
+      [
+       "18:30",
+       "02:30+1",
+       [
+        "ainsebaa"
+       ]
+      ],
+      [
+       "19:30",
+       "02:30+1",
+       [
+        "far"
+       ]
+      ],
+      [
+       "20:00",
+       "02:30+1",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "22:00",
+       "05:15+1",
+       [
+        "ainsebaa"
+       ]
+      ],
+      [
+       "22:30",
+       "05:15+1",
+       [
+        "far"
+       ]
+      ],
+      [
+       "22:50",
+       "05:15+1",
+       [
+        "maarif"
+       ]
+      ],
+      [
+       "23:45",
+       "05:45+1",
+       [
+        "far",
+        "premium"
+       ]
+      ],
+      [
+       "23:59",
+       "05:45+1",
+       [
+        "maarif",
+        "premium"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "train-casablanca-fes": {
+  "mode": "train",
+  "from": {
+   "en": "Casablanca",
+   "ar": "الدار البيضاء",
+   "fr": "Casablanca",
+   "es": "Casablanca",
+   "de": "Casablanca"
+  },
+  "to": {
+   "en": "Fes",
+   "ar": "فاس",
+   "fr": "Fès",
+   "es": "Fez",
+   "de": "Fès"
+  },
+  "links": [
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official train tickets and timetables",
+     "ar": "التذاكر والمواقيت الرسمية للقطارات",
+     "fr": "Billets et horaires officiels des trains",
+     "es": "Billetes y horarios oficiales de tren",
+     "de": "Offizielle Zugtickets und Fahrpläne"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "ONCF times, Casa-Voyageurs to Fes, 21 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-casa-voyageurs-a-fes-d32-a58-21-12-2026"
+   },
+   {
+    "name": "ONCF times, Fes to Casa-Voyageurs, 22 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-fes-a-casa-voyageurs-d58-a32-22-12-2026"
+   },
+   {
+    "name": "Seat61: train travel in Morocco",
+    "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Casablanca to Fes train: ONCF timetable, every hour",
+    "description": "Train times from Casablanca to Fes and back: 18 direct ONCF trains a day, about 4 hours, almost every hour from 6 am to 10 pm. Stations and tips.",
+    "intro": [
+     "The train from Casablanca to Fes takes about 4 hours and runs almost every hour. ONCF lists 18 direct trains a day in each direction, from early morning to late evening, via Rabat and Meknes.",
+     "Trains leave from Casa-Voyageurs and arrive at Fes station, in the new town. Below is the full timetable for both directions."
+    ],
+    "facts": [
+     [
+      "Company",
+      "ONCF (Al Atlas trains)"
+     ],
+     [
+      "Duration",
+      "About 4 hours, direct"
+     ],
+     [
+      "Trains",
+      "18 a day in each direction"
+     ],
+     [
+      "Departure station",
+      "Casa-Voyageurs, on tram line T1"
+     ],
+     [
+      "Arrival station",
+      "Fes, Ville Nouvelle"
+     ],
+     [
+      "Stops on the way",
+      "Rabat, Kenitra area and Meknes"
+     ]
+    ],
+    "tips": [
+     "Trains leave at 28 minutes past most hours from Casablanca and at 35 past from Fes: easy to remember.",
+     "First class costs more but you get a reserved seat; second class can be full on Fridays and Sundays.",
+     "Buy your ticket on oncf-voyages.ma or in the ONCF app to skip the queue."
+    ],
+    "faq": [
+     {
+      "q": "How long is the train from Casablanca to Fes?",
+      "a": "About 4 hours with a direct train."
+     },
+     {
+      "q": "How often do trains run?",
+      "a": "Almost every hour, 18 a day in each direction."
+     },
+     {
+      "q": "Is there a high-speed train?",
+      "a": "Not yet to Fes. The Al Boraq high-speed line runs from Tangier to Casablanca and Marrakech."
+     }
+    ]
+   },
+   "ar": {
+    "title": "قطار الدار البيضاء فاس: مواعيد ONCF كل ساعة",
+    "description": "مواعيد القطار من الدار البيضاء إلى فاس والعكس: 18 قطارا مباشرا في اليوم، حوالي 4 ساعات، تقريبا كل ساعة من السادسة صباحا إلى العاشرة ليلا.",
+    "intro": [
+     "يستغرق القطار من الدار البيضاء إلى فاس حوالي 4 ساعات ويسير تقريبا كل ساعة. تعرض ONCF 18 قطارا مباشرا في اليوم في كل اتجاه، من الصباح الباكر إلى آخر المساء، مرورا بالرباط ومكناس.",
+     "تنطلق القطارات من محطة الدار البيضاء المسافرين وتصل إلى محطة فاس في المدينة الجديدة. ستجد أسفله الجدول الكامل في الاتجاهين."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "ONCF (قطارات الأطلس)"
+     ],
+     [
+      "المدة",
+      "حوالي 4 ساعات مباشرة"
+     ],
+     [
+      "عدد القطارات",
+      "18 في اليوم في كل اتجاه"
+     ],
+     [
+      "محطة الانطلاق",
+      "الدار البيضاء المسافرين، على خط الترامواي T1"
+     ],
+     [
+      "محطة الوصول",
+      "فاس، المدينة الجديدة"
+     ],
+     [
+      "التوقفات",
+      "الرباط ونواحي القنيطرة ومكناس"
+     ]
+    ],
+    "tips": [
+     "أغلب القطارات تنطلق من الدار البيضاء على الدقيقة 28 من كل ساعة، ومن فاس على الدقيقة 35، فيسهل تذكرها.",
+     "الدرجة الأولى أغلى لكن مقعدك محجوز، والدرجة الثانية قد تكون ممتلئة يوم الجمعة والأحد.",
+     "اشتر التذكرة من oncf-voyages.ma أو تطبيق ONCF لتجنب الطابور."
+    ],
+    "faq": [
+     {
+      "q": "كم يستغرق القطار من الدار البيضاء إلى فاس؟",
+      "a": "حوالي 4 ساعات بالقطار المباشر."
+     },
+     {
+      "q": "كم مرة يسير القطار؟",
+      "a": "تقريبا كل ساعة، 18 قطارا في اليوم في كل اتجاه."
+     },
+     {
+      "q": "هل يوجد قطار فائق السرعة؟",
+      "a": "ليس إلى فاس بعد. البراق يسير من طنجة إلى الدار البيضاء ومراكش."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Train Casablanca Fès : horaires ONCF, toutes les heures",
+    "description": "Horaires des trains de Casablanca à Fès et retour : 18 trains directs par jour, environ 4 heures, presque toutes les heures de 6 h à 22 h.",
+    "intro": [
+     "Le train de Casablanca à Fès met environ 4 heures et passe presque toutes les heures. L’ONCF affiche 18 trains directs par jour dans chaque sens, via Rabat et Meknès.",
+     "Départ de Casa-Voyageurs, arrivée à la gare de Fès, en ville nouvelle. Voici l’horaire complet dans les deux sens."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "ONCF (trains Al Atlas)"
+     ],
+     [
+      "Durée",
+      "Environ 4 heures, direct"
+     ],
+     [
+      "Trains",
+      "18 par jour dans chaque sens"
+     ],
+     [
+      "Gare de départ",
+      "Casa-Voyageurs, tram T1"
+     ],
+     [
+      "Gare d’arrivée",
+      "Fès, ville nouvelle"
+     ],
+     [
+      "Arrêts",
+      "Rabat, région de Kénitra et Meknès"
+     ]
+    ],
+    "tips": [
+     "Depuis Casablanca, la plupart des trains partent à h28 ; depuis Fès, à h35.",
+     "La 1re classe garantit une place assise ; la 2e peut être pleine le vendredi et le dimanche.",
+     "Achetez sur oncf-voyages.ma ou l’appli ONCF pour éviter la file."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le train Casablanca Fès ?",
+      "a": "Environ 4 heures en direct."
+     },
+     {
+      "q": "Quelle fréquence ?",
+      "a": "Presque toutes les heures, 18 trains par jour dans chaque sens."
+     },
+     {
+      "q": "Y a-t-il un TGV ?",
+      "a": "Pas encore vers Fès. Al Boraq relie Tanger à Casablanca et Marrakech."
+     }
+    ]
+   },
+   "es": {
+    "title": "Tren Casablanca Fez: horarios de ONCF, cada hora",
+    "description": "Horarios de tren de Casablanca a Fez y vuelta: 18 trenes directos al día, unas 4 horas, casi cada hora de 6 a 22 h.",
+    "intro": [
+     "El tren de Casablanca a Fez tarda unas 4 horas y sale casi cada hora. ONCF ofrece 18 trenes directos al día en cada sentido, pasando por Rabat y Mequinez.",
+     "Salen de Casa-Voyageurs y llegan a la estación de Fez, en la ciudad nueva. Abajo tienes el horario completo en los dos sentidos."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "ONCF (trenes Al Atlas)"
+     ],
+     [
+      "Duración",
+      "Unas 4 horas, directo"
+     ],
+     [
+      "Trenes",
+      "18 al día en cada sentido"
+     ],
+     [
+      "Estación de salida",
+      "Casa-Voyageurs, tranvía T1"
+     ],
+     [
+      "Estación de llegada",
+      "Fez, ciudad nueva"
+     ],
+     [
+      "Paradas",
+      "Rabat, zona de Kenitra y Mequinez"
+     ]
+    ],
+    "tips": [
+     "Desde Casablanca casi todos salen a y 28; desde Fez, a y 35.",
+     "En primera tienes asiento reservado; segunda puede ir llena los viernes y domingos.",
+     "Compra en oncf-voyages.ma o en la app de ONCF para evitar colas."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el tren de Casablanca a Fez?",
+      "a": "Unas 4 horas en directo."
+     },
+     {
+      "q": "¿Con qué frecuencia?",
+      "a": "Casi cada hora, 18 trenes al día en cada sentido."
+     },
+     {
+      "q": "¿Hay tren de alta velocidad?",
+      "a": "Todavía no a Fez. Al Boraq une Tánger con Casablanca y Marrakech."
+     }
+    ]
+   },
+   "de": {
+    "title": "Zug Casablanca Fès: ONCF-Fahrplan, fast stündlich",
+    "description": "Züge von Casablanca nach Fès und zurück: 18 Direktzüge am Tag, etwa 4 Stunden, fast stündlich von 6 bis 22 Uhr.",
+    "intro": [
+     "Der Zug von Casablanca nach Fès braucht etwa 4 Stunden und fährt fast stündlich. ONCF bietet 18 Direktzüge am Tag je Richtung, über Rabat und Meknès.",
+     "Abfahrt in Casa-Voyageurs, Ankunft am Bahnhof Fès in der Neustadt. Unten steht der vollständige Fahrplan für beide Richtungen."
+    ],
+    "facts": [
+     [
+      "Bahn",
+      "ONCF (Al-Atlas-Züge)"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 4 Stunden, direkt"
+     ],
+     [
+      "Züge",
+      "18 am Tag je Richtung"
+     ],
+     [
+      "Abfahrt",
+      "Casa-Voyageurs, Tram T1"
+     ],
+     [
+      "Ankunft",
+      "Fès, Neustadt"
+     ],
+     [
+      "Halte",
+      "Rabat, Raum Kenitra und Meknès"
+     ]
+    ],
+    "tips": [
+     "Ab Casablanca fahren die meisten Züge zur Minute 28, ab Fès zur Minute 35.",
+     "In der 1. Klasse hast du einen festen Platz; die 2. Klasse ist freitags und sonntags oft voll.",
+     "Kaufe auf oncf-voyages.ma oder in der ONCF-App, dann sparst du die Warteschlange."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Zug von Casablanca nach Fès?",
+      "a": "Etwa 4 Stunden direkt."
+     },
+     {
+      "q": "Wie oft fährt er?",
+      "a": "Fast stündlich, 18 Züge am Tag je Richtung."
+     },
+     {
+      "q": "Gibt es einen Hochgeschwindigkeitszug?",
+      "a": "Nach Fès noch nicht. Al Boraq fährt von Tanger nach Casablanca und Marrakesch."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "ONCF",
+     "rows": [
+      [
+       "06:10",
+       "10:05",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "06:40",
+       "10:41",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "07:28",
+       "11:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "08:28",
+       "12:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "09:28",
+       "13:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "10:28",
+       "14:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "11:28",
+       "15:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "12:28",
+       "16:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "13:28",
+       "17:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "14:28",
+       "18:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "15:28",
+       "19:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "16:28",
+       "20:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "17:28",
+       "21:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "18:28",
+       "22:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "19:28",
+       "23:33",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "20:28",
+       "00:27+1",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "21:07",
+       "01:07+1",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "22:10",
+       "02:11+1",
+       [
+        "atlas"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ONCF",
+     "rows": [
+      [
+       "03:20",
+       "07:25",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "03:47",
+       "07:55",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "04:35",
+       "08:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "05:35",
+       "09:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "06:35",
+       "10:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "07:35",
+       "11:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "08:35",
+       "12:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "09:35",
+       "13:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "10:35",
+       "14:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "11:35",
+       "15:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "12:35",
+       "16:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "13:35",
+       "17:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "14:35",
+       "18:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "15:35",
+       "19:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "16:35",
+       "20:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "17:35",
+       "21:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "18:35",
+       "22:39",
+       [
+        "atlas"
+       ]
+      ],
+      [
+       "19:35",
+       "23:45",
+       [
+        "atlas"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "train-tangier-fes": {
+  "mode": "train",
+  "from": {
+   "en": "Tangier",
+   "ar": "طنجة",
+   "fr": "Tanger",
+   "es": "Tánger",
+   "de": "Tanger"
+  },
+  "to": {
+   "en": "Fes",
+   "ar": "فاس",
+   "fr": "Fès",
+   "es": "Fez",
+   "de": "Fès"
+  },
+  "links": [
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official train tickets and timetables",
+     "ar": "التذاكر والمواقيت الرسمية للقطارات",
+     "fr": "Billets et horaires officiels des trains",
+     "es": "Billetes y horarios oficiales de tren",
+     "de": "Offizielle Zugtickets und Fahrpläne"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "ONCF times, Tangier to Fes, 21 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-tanger-a-fes-d150-a58-21-12-2026"
+   },
+   {
+    "name": "ONCF times, Fes to Tangier, 22 Dec 2026",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-fes-a-tanger-d58-a150-22-12-2026"
+   },
+   {
+    "name": "Seat61: train travel in Morocco",
+    "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Tangier to Fes train: direct trains and Al Boraq via Kenitra",
+    "description": "Train times from Tangier to Fes and back: 4 direct trains of about 4 h 20 to 4 h 40, or Al Boraq with a change at Kenitra in about 3 h 35, almost every hour.",
+    "intro": [
+     "From Tangier to Fes you have two choices. Four direct Al Atlas trains a day take about 4 h 20 to 4 h 40. Faster is the Al Boraq high-speed train to Kenitra, then a connecting train to Fes: about 3 h 35, almost every hour.",
+     "Both leave from Tanger Ville station and arrive at Fes station. The full timetable for both directions is below, with the change marked."
+    ],
+    "facts": [
+     [
+      "Company",
+      "ONCF"
+     ],
+     [
+      "Direct trains",
+      "4 a day, about 4 h 20 to 4 h 40"
+     ],
+     [
+      "With a change",
+      "Al Boraq + train at Kenitra, about 3 h 35 to 4 h 05"
+     ],
+     [
+      "Departure station",
+      "Tanger Ville"
+     ],
+     [
+      "Arrival station",
+      "Fes, Ville Nouvelle"
+     ],
+     [
+      "Booking",
+      "One ticket covers both trains when you change"
+     ]
+    ],
+    "tips": [
+     "With a change you only have a few minutes at Kenitra: the ticket counts the connection, so stay on the platform shown.",
+     "The direct train is easier with big luggage; Al Boraq is faster.",
+     "Book Al Boraq early: cheap fares go first."
+    ],
+    "faq": [
+     {
+      "q": "How long is the train from Tangier to Fes?",
+      "a": "About 3 h 35 with Al Boraq and a change at Kenitra, about 4 h 20 to 4 h 40 direct."
+     },
+     {
+      "q": "Are there direct trains?",
+      "a": "Yes, four a day in each direction in December 2026."
+     },
+     {
+      "q": "Do I need two tickets?",
+      "a": "No. ONCF sells the whole trip, including the change, on one ticket."
+     }
+    ]
+   },
+   "ar": {
+    "title": "قطار طنجة فاس: قطارات مباشرة والبراق عبر القنيطرة",
+    "description": "مواعيد القطار من طنجة إلى فاس والعكس: 4 قطارات مباشرة من 4 ساعات و20 دقيقة إلى 4 ساعات و40 دقيقة، أو البراق مع تغيير في القنيطرة في حوالي 3 ساعات و35 دقيقة.",
+    "intro": [
+     "من طنجة إلى فاس لديك خياران. أربعة قطارات أطلس مباشرة في اليوم تستغرق حوالي 4 ساعات و20 دقيقة إلى 4 ساعات و40 دقيقة. والأسرع هو البراق إلى القنيطرة ثم قطار إلى فاس: حوالي 3 ساعات و35 دقيقة، تقريبا كل ساعة.",
+     "الخياران ينطلقان من محطة طنجة المدينة ويصلان إلى محطة فاس. الجدول الكامل في الاتجاهين أسفله، مع الإشارة إلى التغيير."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "ONCF"
+     ],
+     [
+      "القطارات المباشرة",
+      "4 في اليوم، حوالي 4 ساعات و20 إلى 40 دقيقة"
+     ],
+     [
+      "مع تغيير",
+      "البراق ثم قطار في القنيطرة، حوالي 3 ساعات و35 دقيقة إلى 4 ساعات"
+     ],
+     [
+      "محطة الانطلاق",
+      "طنجة المدينة"
+     ],
+     [
+      "محطة الوصول",
+      "فاس، المدينة الجديدة"
+     ],
+     [
+      "الحجز",
+      "تذكرة واحدة تشمل القطارين عند التغيير"
+     ]
+    ],
+    "tips": [
+     "عند التغيير لديك دقائق قليلة في القنيطرة، فانتبه للرصيف المكتوب.",
+     "القطار المباشر أسهل مع الأمتعة الكبيرة، والبراق أسرع.",
+     "احجز البراق مبكرا، فالأثمان الرخيصة تنفد أولا."
+    ],
+    "faq": [
+     {
+      "q": "كم يستغرق القطار من طنجة إلى فاس؟",
+      "a": "حوالي 3 ساعات و35 دقيقة بالبراق مع تغيير في القنيطرة، وحوالي 4 ساعات و20 إلى 40 دقيقة بالقطار المباشر."
+     },
+     {
+      "q": "هل توجد قطارات مباشرة؟",
+      "a": "نعم، أربعة في اليوم في كل اتجاه في دجنبر 2026."
+     },
+     {
+      "q": "هل أحتاج تذكرتين؟",
+      "a": "لا. تبيع ONCF الرحلة كاملة مع التغيير بتذكرة واحدة."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Train Tanger Fès : trains directs et Al Boraq via Kénitra",
+    "description": "Horaires des trains de Tanger à Fès et retour : 4 directs d’environ 4 h 20 à 4 h 40, ou Al Boraq avec correspondance à Kénitra en 3 h 35 environ.",
+    "intro": [
+     "De Tanger à Fès, deux options. Quatre trains Al Atlas directs par jour mettent environ 4 h 20 à 4 h 40. Plus rapide : Al Boraq jusqu’à Kénitra puis un train vers Fès, environ 3 h 35, presque toutes les heures.",
+     "Départ de Tanger Ville, arrivée à la gare de Fès. L’horaire complet dans les deux sens est ci-dessous."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "ONCF"
+     ],
+     [
+      "Trains directs",
+      "4 par jour, environ 4 h 20 à 4 h 40"
+     ],
+     [
+      "Avec correspondance",
+      "Al Boraq + train à Kénitra, environ 3 h 35 à 3 h 45"
+     ],
+     [
+      "Gare de départ",
+      "Tanger Ville"
+     ],
+     [
+      "Gare d’arrivée",
+      "Fès, ville nouvelle"
+     ],
+     [
+      "Billet",
+      "Un seul billet pour les deux trains"
+     ]
+    ],
+    "tips": [
+     "La correspondance à Kénitra est courte : suivez le quai indiqué.",
+     "Le direct est plus simple avec de gros bagages ; Al Boraq est plus rapide.",
+     "Réservez Al Boraq tôt pour les meilleurs prix."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le train Tanger Fès ?",
+      "a": "Environ 3 h 35 via Kénitra, 4 h 20 à 4 h 40 en direct."
+     },
+     {
+      "q": "Y a-t-il des trains directs ?",
+      "a": "Oui, quatre par jour dans chaque sens en décembre 2026."
+     },
+     {
+      "q": "Faut-il deux billets ?",
+      "a": "Non, l’ONCF vend le trajet complet sur un seul billet."
+     }
+    ]
+   },
+   "es": {
+    "title": "Tren Tánger Fez: directos y Al Boraq con transbordo en Kenitra",
+    "description": "Horarios de tren de Tánger a Fez y vuelta: 4 directos de unas 4 h 20 a 4 h 40, o Al Boraq con transbordo en Kenitra en unas 3 h 35, casi cada hora.",
+    "intro": [
+     "De Tánger a Fez hay dos opciones. Cuatro trenes Al Atlas directos al día tardan unas 4 h 20 a 4 h 40. Más rápido es el Al Boraq hasta Kenitra y otro tren a Fez: unas 3 h 35, casi cada hora.",
+     "Los dos salen de Tanger Ville y llegan a la estación de Fez. Abajo tienes el horario completo en los dos sentidos."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "ONCF"
+     ],
+     [
+      "Directos",
+      "4 al día, unas 4 h 20 a 4 h 40"
+     ],
+     [
+      "Con transbordo",
+      "Al Boraq + tren en Kenitra, unas 3 h 35 a 3 h 45"
+     ],
+     [
+      "Estación de salida",
+      "Tanger Ville"
+     ],
+     [
+      "Estación de llegada",
+      "Fez, ciudad nueva"
+     ],
+     [
+      "Billete",
+      "Un solo billete para los dos trenes"
+     ]
+    ],
+    "tips": [
+     "El transbordo en Kenitra es corto: ve al andén indicado.",
+     "El directo es más cómodo con mucho equipaje; Al Boraq es más rápido.",
+     "Reserva Al Boraq pronto: los precios bajos se agotan."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el tren de Tánger a Fez?",
+      "a": "Unas 3 h 35 con Al Boraq y transbordo, 4 h 20 a 4 h 40 en directo."
+     },
+     {
+      "q": "¿Hay trenes directos?",
+      "a": "Sí, cuatro al día en cada sentido en diciembre de 2026."
+     },
+     {
+      "q": "¿Necesito dos billetes?",
+      "a": "No. ONCF vende el viaje completo en un solo billete."
+     }
+    ]
+   },
+   "de": {
+    "title": "Zug Tanger Fès: Direktzüge und Al Boraq über Kenitra",
+    "description": "Züge von Tanger nach Fès und zurück: 4 Direktzüge mit etwa 4 Std. 20 bis 4 Std. 40, oder Al Boraq mit Umstieg in Kenitra in etwa 3 Std. 35, fast stündlich.",
+    "intro": [
+     "Von Tanger nach Fès hast du zwei Möglichkeiten. Vier direkte Al-Atlas-Züge am Tag brauchen etwa 4 Std. 20 bis 4 Std. 40. Schneller ist Al Boraq bis Kenitra und dann ein Anschlusszug: etwa 3 Std. 35, fast stündlich.",
+     "Beide fahren ab Tanger Ville und kommen am Bahnhof Fès an. Unten steht der vollständige Fahrplan für beide Richtungen."
+    ],
+    "facts": [
+     [
+      "Bahn",
+      "ONCF"
+     ],
+     [
+      "Direktzüge",
+      "4 am Tag, etwa 4 Std. 20 bis 4 Std. 40"
+     ],
+     [
+      "Mit Umstieg",
+      "Al Boraq + Zug in Kenitra, etwa 3 Std. 35 bis 4 Std. 05"
+     ],
+     [
+      "Abfahrt",
+      "Tanger Ville"
+     ],
+     [
+      "Ankunft",
+      "Fès, Neustadt"
+     ],
+     [
+      "Ticket",
+      "Ein Ticket für beide Züge"
+     ]
+    ],
+    "tips": [
+     "Der Umstieg in Kenitra ist kurz: Geh zum angegebenen Gleis.",
+     "Mit viel Gepäck ist der Direktzug einfacher, Al Boraq ist schneller.",
+     "Buche Al Boraq früh, günstige Preise sind schnell weg."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Zug von Tanger nach Fès?",
+      "a": "Etwa 3 Std. 35 mit Al Boraq und Umstieg, 4 Std. 20 bis 4 Std. 40 direkt."
+     },
+     {
+      "q": "Gibt es Direktzüge?",
+      "a": "Ja, im Dezember 2026 vier am Tag je Richtung."
+     },
+     {
+      "q": "Brauche ich zwei Tickets?",
+      "a": "Nein, ONCF verkauft die ganze Fahrt mit Umstieg auf einem Ticket."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "ONCF",
+     "rows": [
+      [
+       "06:00",
+       "10:05",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "07:00",
+       "10:41",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "07:40",
+       "12:04",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "08:00",
+       "11:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "09:00",
+       "12:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "10:00",
+       "13:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "11:00",
+       "14:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "11:50",
+       "16:08",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "12:00",
+       "15:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "14:00",
+       "17:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "14:50",
+       "19:02",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "15:00",
+       "18:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "16:00",
+       "19:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "17:00",
+       "20:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "18:00",
+       "21:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "19:00",
+       "22:33",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "19:15",
+       "23:55",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "21:00",
+       "00:27+1",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ONCF",
+     "rows": [
+      [
+       "04:35",
+       "08:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "05:35",
+       "09:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "06:35",
+       "10:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "07:00",
+       "11:38",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "07:35",
+       "11:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "08:35",
+       "12:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "09:35",
+       "13:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "10:35",
+       "14:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "11:05",
+       "16:01",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "12:35",
+       "16:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "14:15",
+       "18:41",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "14:35",
+       "18:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "15:35",
+       "19:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "16:35",
+       "20:17",
+       [
+        "boraq",
+        "kenitra"
+       ]
+      ],
+      [
+       "18:10",
+       "22:41",
+       [
+        "atlas",
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "train-nador-fes": {
+  "mode": "train",
+  "from": {
+   "en": "Nador",
+   "ar": "الناظور",
+   "fr": "Nador",
+   "es": "Nador",
+   "de": "Nador"
+  },
+  "to": {
+   "en": "Fes",
+   "ar": "فاس",
+   "fr": "Fès",
+   "es": "Fez",
+   "de": "Fès"
+  },
+  "links": [
+   {
+    "name": "ONCF Voyages",
+    "url": "https://www.oncf-voyages.ma/",
+    "note": {
+     "en": "Official train tickets and timetables",
+     "ar": "التذاكر والمواقيت الرسمية للقطارات",
+     "fr": "Billets et horaires officiels des trains",
+     "es": "Billetes y horarios oficiales de tren",
+     "de": "Offizielle Zugtickets und Fahrpläne"
+    }
+   },
+   {
+    "name": "CTM",
+    "url": "https://www.ctm.ma/",
+    "note": {
+     "en": "Official CTM bus tickets",
+     "ar": "تذاكر حافلات CTM الرسمية",
+     "fr": "Billets officiels des autocars CTM",
+     "es": "Billetes oficiales de autobús CTM",
+     "de": "Offizielle CTM-Bustickets"
+    }
+   }
+  ],
+  "sources": [
+   {
+    "name": "ONCF times, Nador Ville to Fes",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-nador-ville-a-fes-d102-a58-21-12-2026"
+   },
+   {
+    "name": "ONCF times, Fes to Nador Ville",
+    "url": "https://www.annuaire-gratuit.ma/horaires-train-maroc/train-fes-a-nador-ville-d58-a102-22-12-2026"
+   },
+   {
+    "name": "Seat61: train travel in Morocco",
+    "url": "https://www.seat61.com/train-travel-in-morocco.htm"
+   }
+  ],
+  "content": {
+   "en": {
+    "title": "Nador to Fes train: ONCF timetable, 2 direct trains a day",
+    "description": "Train times from Nador to Fes and back: 2 direct ONCF trains a day, about 5 h 35 to 6 h. Useful after the ferry from Almería or Sète. Stations and tips.",
+    "intro": [
+     "Two direct trains a day link Nador and Fes, in about 5 h 35 to 6 hours. It is a good way inland after the ferry from Almería or Sète, and from Fes you can continue to Casablanca, Rabat or Marrakech.",
+     "Trains leave from Nador Ville station. Below is the full timetable for both directions."
+    ],
+    "facts": [
+     [
+      "Company",
+      "ONCF"
+     ],
+     [
+      "Duration",
+      "About 5 h 35 to 6 h, direct"
+     ],
+     [
+      "Trains",
+      "2 a day in each direction"
+     ],
+     [
+      "Departure station",
+      "Nador Ville"
+     ],
+     [
+      "Arrival station",
+      "Fes, Ville Nouvelle"
+     ],
+     [
+      "After the ferry",
+      "From Beni Ensar port, take a taxi to Nador Ville station"
+     ]
+    ],
+    "tips": [
+     "With only two trains a day, book ahead in summer, when many families travel after the ferry.",
+     "The evening train reaches Fes after 2 in the morning: book a room that accepts late arrivals.",
+     "There are also CTM buses between Nador and Fes if the trains are full."
+    ],
+    "faq": [
+     {
+      "q": "How long is the train from Nador to Fes?",
+      "a": "About 5 h 35 to 6 hours."
+     },
+     {
+      "q": "How many trains a day?",
+      "a": "Two direct trains in each direction in December 2026."
+     },
+     {
+      "q": "Can I go on to Casablanca?",
+      "a": "Yes, change at Fes: trains to Casablanca run almost every hour."
+     }
+    ]
+   },
+   "ar": {
+    "title": "قطار الناظور فاس: مواعيد ONCF، قطاران مباشران في اليوم",
+    "description": "مواعيد القطار من الناظور إلى فاس والعكس: قطاران مباشران في اليوم، حوالي 5 ساعات و35 دقيقة إلى 6 ساعات. مفيد بعد الباخرة من ألميريا أو سيت.",
+    "intro": [
+     "يربط قطاران مباشران في اليوم بين الناظور وفاس في حوالي 5 ساعات و35 دقيقة إلى 6 ساعات. هو طريق جيد نحو الداخل بعد باخرة ألميريا أو سيت، ومن فاس تكمل إلى الدار البيضاء أو الرباط أو مراكش.",
+     "تنطلق القطارات من محطة الناظور المدينة. الجدول الكامل في الاتجاهين أسفله."
+    ],
+    "facts": [
+     [
+      "الشركة",
+      "ONCF"
+     ],
+     [
+      "المدة",
+      "حوالي 5 ساعات و35 دقيقة إلى 6 ساعات، مباشر"
+     ],
+     [
+      "عدد القطارات",
+      "2 في اليوم في كل اتجاه"
+     ],
+     [
+      "محطة الانطلاق",
+      "الناظور المدينة"
+     ],
+     [
+      "محطة الوصول",
+      "فاس، المدينة الجديدة"
+     ],
+     [
+      "بعد الباخرة",
+      "من ميناء بني انصار خذ سيارة أجرة إلى محطة الناظور المدينة"
+     ]
+    ],
+    "tips": [
+     "بما أن هناك قطارين فقط، احجز مسبقا في الصيف حين تسافر عائلات كثيرة بعد الباخرة.",
+     "قطار المساء يصل إلى فاس بعد الثانية ليلا، فاحجز مكانا يقبل الوصول المتأخر.",
+     "توجد أيضا حافلات CTM بين الناظور وفاس إن امتلأت القطارات."
+    ],
+    "faq": [
+     {
+      "q": "كم يستغرق القطار من الناظور إلى فاس؟",
+      "a": "حوالي 5 ساعات و35 دقيقة إلى 6 ساعات."
+     },
+     {
+      "q": "كم قطارا في اليوم؟",
+      "a": "قطاران مباشران في كل اتجاه في دجنبر 2026."
+     },
+     {
+      "q": "هل أستطيع الإكمال إلى الدار البيضاء؟",
+      "a": "نعم، غيّر القطار في فاس، فالقطارات إلى الدار البيضاء تسير تقريبا كل ساعة."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Train Nador Fès : horaires ONCF, 2 directs par jour",
+    "description": "Horaires des trains de Nador à Fès et retour : 2 trains directs par jour, environ 5 h 35 à 6 h. Pratique après le ferry d’Almería ou de Sète.",
+    "intro": [
+     "Deux trains directs par jour relient Nador et Fès en 5 h 35 à 6 heures environ. Pratique après le ferry d’Almería ou de Sète ; de Fès, continuez vers Casablanca, Rabat ou Marrakech.",
+     "Départ de la gare de Nador Ville. L’horaire complet dans les deux sens est ci-dessous."
+    ],
+    "facts": [
+     [
+      "Compagnie",
+      "ONCF"
+     ],
+     [
+      "Durée",
+      "Environ 5 h 35 à 6 h, direct"
+     ],
+     [
+      "Trains",
+      "2 par jour dans chaque sens"
+     ],
+     [
+      "Gare de départ",
+      "Nador Ville"
+     ],
+     [
+      "Gare d’arrivée",
+      "Fès, ville nouvelle"
+     ],
+     [
+      "Après le ferry",
+      "Du port de Beni Ensar, taxi jusqu’à Nador Ville"
+     ]
+    ],
+    "tips": [
+     "Avec deux trains par jour, réservez en été.",
+     "Le train du soir arrive à Fès après 2 h du matin : prévoyez un hébergement qui accepte les arrivées tardives.",
+     "Des cars CTM relient aussi Nador et Fès."
+    ],
+    "faq": [
+     {
+      "q": "Combien de temps dure le train Nador Fès ?",
+      "a": "Environ 5 h 35 à 6 heures."
+     },
+     {
+      "q": "Combien de trains par jour ?",
+      "a": "Deux directs dans chaque sens en décembre 2026."
+     },
+     {
+      "q": "Peut-on continuer vers Casablanca ?",
+      "a": "Oui, avec un changement à Fès, presque toutes les heures."
+     }
+    ]
+   },
+   "es": {
+    "title": "Tren Nador Fez: horarios de ONCF, 2 directos al día",
+    "description": "Horarios de tren de Nador a Fez y vuelta: 2 trenes directos al día, unas 5 h 35 a 6 h. Práctico tras el ferry de Almería o Sète.",
+    "intro": [
+     "Dos trenes directos al día unen Nador y Fez en unas 5 h 35 a 6 horas. Es una buena forma de ir al interior tras el ferry de Almería o Sète; desde Fez sigues a Casablanca, Rabat o Marrakech.",
+     "Salen de la estación de Nador Ville. Abajo tienes el horario completo en los dos sentidos."
+    ],
+    "facts": [
+     [
+      "Compañía",
+      "ONCF"
+     ],
+     [
+      "Duración",
+      "Unas 5 h 35 a 6 h, directo"
+     ],
+     [
+      "Trenes",
+      "2 al día en cada sentido"
+     ],
+     [
+      "Estación de salida",
+      "Nador Ville"
+     ],
+     [
+      "Estación de llegada",
+      "Fez, ciudad nueva"
+     ],
+     [
+      "Tras el ferry",
+      "Del puerto de Beni Ensar, taxi a Nador Ville"
+     ]
+    ],
+    "tips": [
+     "Con solo dos trenes al día, reserva en verano.",
+     "El tren de la tarde llega a Fez pasadas las 2 de la madrugada: busca alojamiento con llegada tardía.",
+     "También hay autobuses CTM entre Nador y Fez."
+    ],
+    "faq": [
+     {
+      "q": "¿Cuánto tarda el tren de Nador a Fez?",
+      "a": "Unas 5 h 35 a 6 horas."
+     },
+     {
+      "q": "¿Cuántos trenes hay al día?",
+      "a": "Dos directos en cada sentido en diciembre de 2026."
+     },
+     {
+      "q": "¿Puedo seguir a Casablanca?",
+      "a": "Sí, cambiando en Fez; hay trenes casi cada hora."
+     }
+    ]
+   },
+   "de": {
+    "title": "Zug Nador Fès: ONCF-Fahrplan, 2 Direktzüge am Tag",
+    "description": "Züge von Nador nach Fès und zurück: 2 Direktzüge am Tag, etwa 5 Std. 35 bis 6 Std. Praktisch nach der Fähre aus Almería oder Sète.",
+    "intro": [
+     "Zwei Direktzüge am Tag verbinden Nador und Fès in etwa 5 Std. 35 bis 6 Stunden. Praktisch nach der Fähre aus Almería oder Sète; ab Fès geht es weiter nach Casablanca, Rabat oder Marrakesch.",
+     "Abfahrt am Bahnhof Nador Ville. Unten steht der vollständige Fahrplan für beide Richtungen."
+    ],
+    "facts": [
+     [
+      "Bahn",
+      "ONCF"
+     ],
+     [
+      "Fahrzeit",
+      "Etwa 5 Std. 35 bis 6 Std., direkt"
+     ],
+     [
+      "Züge",
+      "2 am Tag je Richtung"
+     ],
+     [
+      "Abfahrt",
+      "Nador Ville"
+     ],
+     [
+      "Ankunft",
+      "Fès, Neustadt"
+     ],
+     [
+      "Nach der Fähre",
+      "Vom Hafen Beni Ensar mit dem Taxi zum Bahnhof Nador Ville"
+     ]
+    ],
+    "tips": [
+     "Bei nur zwei Zügen am Tag im Sommer früh buchen.",
+     "Der Abendzug kommt nach 2 Uhr nachts in Fès an: Buche eine Unterkunft mit später Anreise.",
+     "Zwischen Nador und Fès fahren auch CTM-Busse."
+    ],
+    "faq": [
+     {
+      "q": "Wie lange fährt der Zug von Nador nach Fès?",
+      "a": "Etwa 5 Std. 35 bis 6 Stunden."
+     },
+     {
+      "q": "Wie viele Züge am Tag?",
+      "a": "Im Dezember 2026 zwei Direktzüge je Richtung."
+     },
+     {
+      "q": "Kann ich nach Casablanca weiterfahren?",
+      "a": "Ja, mit Umstieg in Fès, fast stündlich."
+     }
+    ]
+   }
+  },
+  "checked": "2026-12-21",
+  "schedule": {
+   "checked": "2026-12-21",
+   "groups": [
+    {
+     "dir": "go",
+     "op": "ONCF",
+     "rows": [
+      [
+       "09:36",
+       "15:44",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "20:26",
+       "02:20+1",
+       [
+        "atlas",
+        "direct"
+       ]
+      ]
+     ]
+    },
+    {
+     "dir": "back",
+     "op": "ONCF",
+     "rows": [
+      [
+       "02:41",
+       "08:14",
+       [
+        "atlas",
+        "direct"
+       ]
+      ],
+      [
+       "10:38",
+       "16:24",
+       [
+        "atlas",
+        "direct"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
  }
 }

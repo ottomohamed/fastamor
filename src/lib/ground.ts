@@ -5,6 +5,7 @@ import { tripGuide } from './trip-guides';
 import { plain } from './ferries';
 import { longDate } from './ui-text';
 import { CITY_LIST, ROUTE_LIST } from './ground-data';
+import { timetableAnswer } from './timetable-answer';
 
 type L = 'en' | 'ar' | 'fr' | 'es' | 'de';
 type City = { names: Record<L, string>; alias: string[]; country: string };
@@ -166,6 +167,9 @@ export function groundSearch(trip: GroundTrip, lang: string, today = new Date().
     return where && !plain(name).includes(plain(where)) ? `${name} (${where})` : name;
   };
   const from = shown(trip.from, a), to = shown(trip.to, b);
+  // A route with our own timetable: answer with the next departures and keep the traveller here.
+  const tt = a && b ? timetableAnswer(a.names.en, b.names.en, from, to, l, /^\d{4}-\d{2}-\d{2}$/.test(trip.date || '') ? trip.date : '') : null;
+  if (tt) return tt;
   const info = a && b ? ROUTES.get(pair(a.names.en, b.names.en)) : undefined;
 
   const train = !info ? '' : info.train === 'none' ? (trip.mode === 'bus' ? '' : say.noTrain)
