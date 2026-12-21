@@ -20923,5 +20923,4494 @@
     "description": "Was Künefe ist, warum der Käse kein Salz haben darf, was die aus Antakya von Knafeh aus Nablus trennt, richtig bestellen und ein Pfannenrezept."
    }
   }
+ },
+ "sushi": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "JIP",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Sushi_at_restaurant_Tsuki_in_November_2025.jpg",
+   "alt": {
+    "en": "Plate of mixed nigiri sushi with salmon and seared toppings on a restaurant table",
+    "ar": "طبق سوشي نيغيري متنوع بالسلمون وقطع محمرة على طاولة مطعم",
+    "fr": "Assiette de nigiri variés au saumon et garnitures snackées sur une table de restaurant",
+    "es": "Plato de nigiri variado con salmón y piezas soasadas en la mesa de un restaurante",
+    "de": "Teller mit gemischtem Nigiri-Sushi mit Lachs und abgeflämmten Stücken auf einem Restauranttisch"
+   }
+  },
+  "sources": [
+   {
+    "name": "Nippon.com: when sushi became fast food in Edo",
+    "url": "https://www.nippon.com/en/japan-topics/g00962/"
+   },
+   {
+    "name": "Sushi-pedia: the sushi shop",
+    "url": "https://www.sushi-pedia.com/en/glossary/sushiya"
+   },
+   {
+    "name": "Wikipedia: history of sushi",
+    "url": "https://en.wikipedia.org/wiki/History_of_sushi"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Sushi is vinegared rice with something on it or in it, usually fish. The form most people know, nigiri, is a small hand-pressed block of rice with a slice of fish on top.",
+     "Nigiri was the fast food of Edo, today's Tokyo. The chef Hanaya Yohei is usually credited with it in the 1820s, at a shop in Ryōgoku, and stalls sold it to people in a hurry."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Short-grain rice, rice vinegar, sugar, salt"
+     ],
+     [
+      "Topping",
+      "Raw or cooked fish, egg, vegetables"
+     ],
+     [
+      "With it",
+      "Soy sauce, wasabi, pickled ginger, green tea"
+     ],
+     [
+      "Price",
+      "From cheap conveyor belts to very expensive counters"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The kinds by name",
+      "p": [
+       "A menu is easier with six words."
+      ],
+      "ul": [
+       "Nigiri: a block of rice with a topping. Usually two of the same come together.",
+       "Maki: a roll wrapped in seaweed. Hosomaki is thin, futomaki is thick.",
+       "Gunkan: a ring of seaweed filled with roe or sea urchin.",
+       "Temaki: a cone rolled by hand. Eat it at once, while the seaweed is crisp.",
+       "Chirashi: a bowl of rice with toppings scattered on it."
+      ]
+     },
+     {
+      "h": "How to eat it",
+      "p": [
+       "There are few real rules, and the chef will not mind a beginner."
+      ],
+      "ul": [
+       "Hands are fine for nigiri. Chopsticks too.",
+       "Dip the fish side lightly in soy sauce, not the rice, which falls apart.",
+       "At a counter the wasabi is often already inside. Taste before you add more.",
+       "Ginger is to clean your mouth between pieces, not a topping."
+      ]
+     },
+     {
+      "h": "Conveyor-belt sushi",
+      "p": [
+       "Kaitenzushi was born in 1958, when Yoshiaki Shiraishi opened Genroku Sushi in Higashi-Osaka."
+      ],
+      "ul": [
+       "The colour or pattern of the plate shows the price.",
+       "Most chains now take orders on a tablet, often in English.",
+       "Green tea is free: powder in the box, hot water from the tap at your seat.",
+       "Stack your plates. The staff count them for the bill."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Sushi rolls at home",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 20,
+      "intro": "Hosomaki with cucumber and salmon. No raw fish needed if you use smoked salmon.",
+      "ingredients": [
+       "400 g Japanese short-grain rice",
+       "440 ml water",
+       "60 ml rice vinegar",
+       "2 tbsp sugar",
+       "1 tsp salt",
+       "4 sheets of nori, cut in half",
+       "1 cucumber, cut in long thin sticks",
+       "200 g smoked salmon, or salmon sold for eating raw",
+       "Wasabi, soy sauce and pickled ginger to serve"
+      ],
+      "steps": [
+       "Wash the rice in cold water until it runs almost clear. Leave it in the measured water for 30 minutes.",
+       "Bring it to the boil, cover and cook on the lowest heat for 13 minutes. Leave it covered off the heat for 10 minutes.",
+       "Warm the vinegar, sugar and salt until dissolved. Fold into the hot rice with a flat spoon, fanning it to cool and shine.",
+       "Put half a sheet of nori, shiny side down, on a mat. Spread a thin layer of rice with wet hands, leaving 1 cm free at the top.",
+       "Lay cucumber or salmon in a line near you. Roll it away from you, pressing gently, and seal it with a few grains of rice.",
+       "Cut each roll into 6 with a wet sharp knife. Serve with soy sauce, wasabi and ginger."
+      ],
+      "tip": "Keep a bowl of water with a little vinegar beside you for your hands, or the rice sticks to everything."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is raw fish at home safe?",
+      "a": "Use fish sold for raw eating, or fish frozen first at -20 °C for at least 24 hours, which kills parasites. Pregnant women and people with weak immunity should choose cooked or smoked fish."
+     },
+     {
+      "q": "Is sushi halal?",
+      "a": "The fish and rice usually are. Ask about the rice vinegar seasoning and the sauces: some contain mirin, a sweet rice wine."
+     }
+    ],
+    "name": "Sushi",
+    "title": "Sushi in Japan: how to order, eat it right, and make it",
+    "description": "Where nigiri comes from, how to eat sushi at a counter or on a conveyor belt, what each kind is called, raw fish safety, and a recipe for rolls at home."
+   },
+   "ar": {
+    "intro": [
+     "السوشي أرز بالخل فوقه أو داخله شيء آخر، وغالبا سمك. والشكل الذي يعرفه أكثر الناس هو «النيغيري»: قطعة صغيرة من الأرز تضغط باليد وفوقها شريحة سمك.",
+     "كان النيغيري الوجبة السريعة لمدينة إيدو، أي طوكيو اليوم. وينسب في العادة إلى الطاهي هانايا يوهي في عشرينيات القرن التاسع عشر، في محله بحي ريوغوكو، وكانت الأكشاك تبيعه للمستعجلين."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "أرز قصير الحبة وخل الأرز وسكر وملح"
+     ],
+     [
+      "فوقه",
+      "سمك نيئ أو مطبوخ أو بيض أو خضر"
+     ],
+     [
+      "معه",
+      "صويا ووسابي وزنجبيل مخلل وشاي أخضر"
+     ],
+     [
+      "السعر",
+      "من الأحزمة الدوارة الرخيصة إلى طاولات غالية جدا"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "الأنواع بأسمائها",
+      "p": [
+       "القائمة أسهل إذا عرفت ست كلمات."
+      ],
+      "ul": [
+       "«نيغيري»: قطعة أرز فوقها حشوة. تأتي غالبا قطعتان متشابهتان.",
+       "«ماكي»: لفافة بالطحالب. «هوسوماكي» رفيعة و«فوتوماكي» سميكة.",
+       "«غونكان»: حلقة من الطحالب مملوءة ببيض السمك أو قنفذ البحر.",
+       "«تيماكي»: قمع يلف باليد. كله فورا والطحالب ما زالت مقرمشة.",
+       "«تشيراشي»: وعاء أرز تنثر فوقه الحشوات."
+      ]
+     },
+     {
+      "h": "كيف تأكله",
+      "p": [
+       "القواعد الحقيقية قليلة، ولن ينزعج الطاهي من مبتدئ."
+      ],
+      "ul": [
+       "لا بأس بالأكل باليد للنيغيري، وبالعيدان أيضا.",
+       "اغمس جهة السمك قليلا في الصويا لا جهة الأرز، فهو يتفكك.",
+       "عند الطاولة يكون الوسابي غالبا في الداخل. تذوق قبل أن تضيف.",
+       "الزنجبيل لتنظيف الفم بين القطع، لا ليوضع فوقها."
+      ]
+     },
+     {
+      "h": "سوشي الحزام الدوار",
+      "p": [
+       "ولد «كايتين زوشي» سنة 1958 حين فتح يوشياكي شيرايشي مطعم «غينروكو زوشي» في هيغاشي أوساكا."
+      ],
+      "ul": [
+       "لون الطبق أو نقشه يدل على السعر.",
+       "معظم السلاسل تأخذ الطلب اليوم بجهاز لوحي، وغالبا بالإنجليزية.",
+       "الشاي الأخضر مجاني: مسحوق في العلبة وماء ساخن من صنبور أمام مقعدك.",
+       "كدس أطباقك، فالعاملون يعدونها للفاتورة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "لفائف السوشي في البيت",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 20,
+      "intro": "«هوسوماكي» بالخيار والسلمون. لا تحتاج إلى سمك نيئ إذا استعملت السلمون المدخن.",
+      "ingredients": [
+       "400 غرام من الأرز الياباني القصير الحبة",
+       "440 مل من الماء",
+       "60 مل من خل الأرز",
+       "ملعقتان كبيرتان من السكر",
+       "ملعقة صغيرة من الملح",
+       "4 أوراق نوري مقطوعة نصفين",
+       "خيارة مقطعة أصابع طويلة رفيعة",
+       "200 غرام من السلمون المدخن، أو سلمون يباع للأكل نيئا",
+       "وسابي وصويا وزنجبيل مخلل للتقديم"
+      ],
+      "steps": [
+       "اغسل الأرز بالماء البارد حتى يصير الماء شبه صاف. اتركه في الماء المقيس 30 دقيقة.",
+       "اجعله يغلي، وغطه واطهه على أهدأ نار 13 دقيقة. اتركه مغطى بعيدا عن النار 10 دقائق.",
+       "سخن الخل والسكر والملح حتى يذوبا. اخلطها برفق مع الأرز الساخن بملعقة مسطحة، وهوه ليبرد ويلمع.",
+       "ضع نصف ورقة نوري، الوجه اللامع إلى الأسفل، على الحصيرة. افرد طبقة رقيقة من الأرز بيدين مبللتين، واترك 1 سنتيمتر فارغا في الأعلى.",
+       "ضع الخيار أو السلمون في خط قريب منك. لف بعيدا عنك مع ضغط خفيف، وألصق الطرف ببضع حبات أرز.",
+       "قطع كل لفافة 6 قطع بسكين حادة مبللة. قدمها مع الصويا والوسابي والزنجبيل."
+      ],
+      "tip": "ضع بجانبك وعاء ماء فيه قليل من الخل لتبلل يديك، وإلا التصق الأرز بكل شيء."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل السمك النيئ آمن في البيت؟",
+      "a": "استعمل سمكا يباع للأكل نيئا، أو سمكا جمد أولا على 20 درجة تحت الصفر 24 ساعة على الأقل، فهذا يقتل الطفيليات. والحوامل وضعاف المناعة يختارون السمك المطبوخ أو المدخن."
+     },
+     {
+      "q": "هل السوشي حلال؟",
+      "a": "السمك والأرز حلال في العادة. اسأل عن تتبيلة الأرز والصلصات، فبعضها فيه «ميرين»، وهو نبيذ أرز حلو."
+     }
+    ],
+    "name": "السوشي",
+    "title": "السوشي في اليابان: كيف تطلبه وتأكله وتصنعه",
+    "description": "من أين جاء النيغيري، وكيف تأكل السوشي عند الطاولة أو على الحزام الدوار، وأسماء أنواعه، وسلامة السمك النيئ، ووصفة اللفائف في البيت."
+   },
+   "fr": {
+    "intro": [
+     "Le sushi, c'est du riz vinaigré avec quelque chose dessus ou dedans, le plus souvent du poisson. La forme la plus connue, le nigiri, est un petit bloc de riz pressé à la main, coiffé d'une tranche de poisson.",
+     "Le nigiri était la restauration rapide d'Edo, l'actuelle Tokyo. On l'attribue en général au chef Hanaya Yohei, dans les années 1820, dans sa boutique de Ryōgoku, et des stands le vendaient aux gens pressés."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Riz rond, vinaigre de riz, sucre, sel"
+     ],
+     [
+      "Dessus",
+      "Poisson cru ou cuit, omelette, légumes"
+     ],
+     [
+      "Avec",
+      "Sauce soja, wasabi, gingembre mariné, thé vert"
+     ],
+     [
+      "Prix",
+      "Du tapis roulant bon marché au comptoir très cher"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les sortes par leur nom",
+      "p": [
+       "Six mots suffisent pour lire la carte."
+      ],
+      "ul": [
+       "Nigiri : un bloc de riz garni. Ils arrivent souvent par deux.",
+       "Maki : un rouleau entouré d'algue. Hosomaki est fin, futomaki épais.",
+       "Gunkan : un anneau d'algue rempli d'œufs de poisson ou d'oursin.",
+       "Temaki : un cornet roulé à la main. À manger tout de suite, quand l'algue croustille.",
+       "Chirashi : un bol de riz parsemé de garnitures."
+      ]
+     },
+     {
+      "h": "Comment les manger",
+      "p": [
+       "Il y a peu de vraies règles, et le chef ne vous en voudra pas d'être débutant."
+      ],
+      "ul": [
+       "Les doigts conviennent pour les nigiri. Les baguettes aussi.",
+       "Trempez le côté poisson dans la sauce soja, légèrement, pas le riz, qui se défait.",
+       "Au comptoir, le wasabi est souvent déjà dedans. Goûtez avant d'en ajouter.",
+       "Le gingembre sert à se rincer la bouche entre deux pièces, pas à garnir."
+      ]
+     },
+     {
+      "h": "Le sushi au tapis roulant",
+      "p": [
+       "Le kaitenzushi est né en 1958, quand Yoshiaki Shiraishi a ouvert Genroku Sushi à Higashi-Osaka."
+      ],
+      "ul": [
+       "La couleur ou le motif de l'assiette indique le prix.",
+       "La plupart des chaînes prennent la commande sur tablette, souvent en anglais.",
+       "Le thé vert est gratuit : poudre dans la boîte, eau chaude au robinet devant vous.",
+       "Empilez vos assiettes : on les compte pour l'addition."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Makis à la maison",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 20,
+      "intro": "Des hosomaki au concombre et au saumon. Sans poisson cru si vous prenez du saumon fumé.",
+      "ingredients": [
+       "400 g de riz japonais rond",
+       "440 ml d'eau",
+       "60 ml de vinaigre de riz",
+       "2 c. à soupe de sucre",
+       "1 c. à café de sel",
+       "4 feuilles de nori coupées en deux",
+       "1 concombre en longs bâtonnets fins",
+       "200 g de saumon fumé, ou de saumon vendu pour être mangé cru",
+       "Wasabi, sauce soja et gingembre mariné pour servir"
+      ],
+      "steps": [
+       "Lavez le riz à l'eau froide jusqu'à ce qu'elle soit presque claire. Laissez-le 30 minutes dans l'eau mesurée.",
+       "Portez à ébullition, couvrez et cuisez à feu très doux 13 minutes. Laissez reposer couvert hors du feu 10 minutes.",
+       "Chauffez vinaigre, sucre et sel jusqu'à dissolution. Mélangez au riz chaud avec une spatule plate, en éventant pour le refroidir et le faire briller.",
+       "Posez une demi-feuille de nori, face brillante dessous, sur la natte. Étalez une fine couche de riz avec les mains mouillées, en laissant 1 cm libre en haut.",
+       "Disposez concombre ou saumon en ligne près de vous. Roulez vers l'avant en pressant doucement et collez le bord avec quelques grains de riz.",
+       "Coupez chaque rouleau en 6 avec un couteau tranchant mouillé. Servez avec soja, wasabi et gingembre."
+      ],
+      "tip": "Gardez un bol d'eau légèrement vinaigrée pour vos mains, sinon le riz colle partout."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Le poisson cru à la maison est-il sûr ?",
+      "a": "Prenez du poisson vendu pour être consommé cru, ou congelé d'abord à -20 °C pendant au moins 24 heures, ce qui tue les parasites. Femmes enceintes et personnes immunodéprimées : poisson cuit ou fumé."
+     },
+     {
+      "q": "Les sushis sont-ils halal ?",
+      "a": "Le poisson et le riz le sont en général. Demandez pour l'assaisonnement du riz et les sauces : certaines contiennent du mirin, un vin de riz sucré."
+     }
+    ],
+    "name": "Sushi",
+    "title": "Sushi au Japon : commander, manger et faire maison",
+    "description": "D'où vient le nigiri, comment manger des sushis au comptoir ou au tapis roulant, le nom de chaque sorte, le poisson cru sans risque, et une recette."
+   },
+   "es": {
+    "intro": [
+     "El sushi es arroz con vinagre con algo encima o dentro, casi siempre pescado. La forma que más gente conoce, el nigiri, es un bloque pequeño de arroz apretado a mano con una loncha de pescado encima.",
+     "El nigiri era la comida rápida de Edo, la Tokio de hoy. Se suele atribuir al cocinero Hanaya Yohei, en la década de 1820, en su local de Ryōgoku, y los puestos lo vendían a quien tenía prisa."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Arroz de grano corto, vinagre de arroz, azúcar y sal"
+     ],
+     [
+      "Encima",
+      "Pescado crudo o cocinado, tortilla, verduras"
+     ],
+     [
+      "Con",
+      "Salsa de soja, wasabi, jengibre encurtido y té verde"
+     ],
+     [
+      "Precio",
+      "Desde cintas baratas hasta barras muy caras"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Los tipos por su nombre",
+      "p": [
+       "La carta es más fácil con seis palabras."
+      ],
+      "ul": [
+       "Nigiri: un bloque de arroz con algo encima. Suelen venir dos iguales.",
+       "Maki: un rollo envuelto en alga. El hosomaki es fino y el futomaki, grueso.",
+       "Gunkan: un aro de alga relleno de huevas o erizo.",
+       "Temaki: un cucurucho enrollado a mano. Cómelo enseguida, cuando el alga cruje.",
+       "Chirashi: un bol de arroz con los ingredientes repartidos por encima."
+      ]
+     },
+     {
+      "h": "Cómo comerlo",
+      "p": [
+       "Hay pocas reglas de verdad, y al cocinero no le molesta que seas principiante."
+      ],
+      "ul": [
+       "Con la mano se puede comer el nigiri. Con palillos también.",
+       "Moja un poco el lado del pescado en la soja, no el arroz, que se deshace.",
+       "En la barra el wasabi suele ir ya dentro. Prueba antes de añadir.",
+       "El jengibre sirve para limpiar la boca entre pieza y pieza, no para ponerlo encima."
+      ]
+     },
+     {
+      "h": "Sushi en cinta",
+      "p": [
+       "El kaitenzushi nació en 1958, cuando Yoshiaki Shiraishi abrió Genroku Sushi en Higashi-Osaka."
+      ],
+      "ul": [
+       "El color o el dibujo del plato indica el precio.",
+       "Casi todas las cadenas toman el pedido en una tableta, muchas veces en inglés.",
+       "El té verde es gratis: polvo en la caja y agua caliente del grifo de tu sitio.",
+       "Apila los platos. El personal los cuenta para la cuenta."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Rollos de sushi en casa",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 20,
+      "intro": "Hosomaki de pepino y de salmón. Sin pescado crudo si usas salmón ahumado.",
+      "ingredients": [
+       "400 g de arroz japonés de grano corto",
+       "440 ml de agua",
+       "60 ml de vinagre de arroz",
+       "2 cucharadas de azúcar",
+       "1 cucharadita de sal",
+       "4 hojas de nori cortadas por la mitad",
+       "1 pepino en bastones largos y finos",
+       "200 g de salmón ahumado, o salmón que se vende para comer crudo",
+       "Wasabi, salsa de soja y jengibre encurtido para servir"
+      ],
+      "steps": [
+       "Lava el arroz con agua fría hasta que salga casi transparente. Déjalo 30 minutos en el agua medida.",
+       "Llévalo a ebullición, tapa y cuece a fuego mínimo 13 minutos. Déjalo tapado fuera del fuego 10 minutos.",
+       "Calienta el vinagre, el azúcar y la sal hasta que se disuelvan. Mézclalo con el arroz caliente con una pala plana, abanicando para que se enfríe y brille.",
+       "Pon media hoja de nori, con la cara brillante abajo, sobre la esterilla. Extiende una capa fina de arroz con las manos mojadas y deja 1 cm libre arriba.",
+       "Coloca pepino o salmón en línea cerca de ti. Enrolla hacia delante apretando un poco y pega el borde con unos granos de arroz.",
+       "Corta cada rollo en 6 con un cuchillo afilado y mojado. Sirve con soja, wasabi y jengibre."
+      ],
+      "tip": "Ten al lado un bol de agua con un poco de vinagre para las manos, o el arroz se pegará a todo."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Es seguro el pescado crudo en casa?",
+      "a": "Usa pescado vendido para comer crudo, o congélalo antes a -20 °C durante al menos 24 horas, lo que mata los parásitos. Las embarazadas y las personas con defensas bajas, mejor cocinado o ahumado."
+     },
+     {
+      "q": "¿El sushi es halal?",
+      "a": "El pescado y el arroz suelen serlo. Pregunta por el aliño del arroz y las salsas: algunas llevan mirin, un vino de arroz dulce."
+     }
+    ],
+    "name": "Sushi",
+    "title": "Sushi en Japón: cómo pedirlo, comerlo y hacerlo en casa",
+    "description": "De dónde viene el nigiri, cómo comer sushi en la barra o en la cinta, cómo se llama cada tipo, el pescado crudo sin riesgos y una receta de rollos."
+   },
+   "de": {
+    "intro": [
+     "Sushi ist Reis mit Essig, auf dem oder in dem etwas liegt, meist Fisch. Die bekannteste Form, Nigiri, ist ein kleiner, von Hand geformter Reisblock mit einer Scheibe Fisch.",
+     "Nigiri war das Fast Food von Edo, dem heutigen Tokio. Meist gilt der Koch Hanaya Yohei als Erfinder, in den 1820er-Jahren in seinem Laden in Ryōgoku, und Stände verkauften es an Leute in Eile."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Rundkornreis, Reisessig, Zucker, Salz"
+     ],
+     [
+      "Belag",
+      "Roher oder gegarter Fisch, Omelett, Gemüse"
+     ],
+     [
+      "Dazu",
+      "Sojasoße, Wasabi, eingelegter Ingwer, grüner Tee"
+     ],
+     [
+      "Preis",
+      "Vom günstigen Laufband bis zur sehr teuren Theke"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die Sorten beim Namen",
+      "p": [
+       "Mit sechs Wörtern liest sich die Karte leicht."
+      ],
+      "ul": [
+       "Nigiri: ein Reisblock mit Belag. Meist kommen zwei gleiche zusammen.",
+       "Maki: eine Rolle in Algenblatt. Hosomaki ist dünn, Futomaki dick.",
+       "Gunkan: ein Algenring, gefüllt mit Fischrogen oder Seeigel.",
+       "Temaki: eine von Hand gerollte Tüte. Sofort essen, solange die Alge knackt.",
+       "Chirashi: eine Schale Reis mit verteiltem Belag."
+      ]
+     },
+     {
+      "h": "So isst man es",
+      "p": [
+       "Echte Regeln gibt es wenige, und der Koch nimmt Anfängern nichts übel."
+      ],
+      "ul": [
+       "Nigiri darf man mit den Fingern essen. Mit Stäbchen auch.",
+       "Die Fischseite kurz in Sojasoße tauchen, nicht den Reis, der zerfällt.",
+       "An der Theke ist der Wasabi oft schon drin. Erst probieren, dann nachlegen.",
+       "Der Ingwer neutralisiert den Mund zwischen zwei Stücken, er ist kein Belag."
+      ]
+     },
+     {
+      "h": "Sushi vom Laufband",
+      "p": [
+       "Kaitenzushi entstand 1958, als Yoshiaki Shiraishi in Higashi-Osaka das Genroku Sushi eröffnete."
+      ],
+      "ul": [
+       "Farbe oder Muster des Tellers zeigen den Preis.",
+       "Die meisten Ketten nehmen Bestellungen per Tablet an, oft auf Englisch.",
+       "Grüner Tee ist gratis: Pulver aus der Dose, heißes Wasser aus dem Hahn am Platz.",
+       "Stapel deine Teller. Das Personal zählt sie für die Rechnung."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Sushi-Rollen zu Hause",
+      "serves": 4,
+      "prep_min": 60,
+      "cook_min": 20,
+      "intro": "Hosomaki mit Gurke und Lachs. Ohne rohen Fisch, wenn du Räucherlachs nimmst.",
+      "ingredients": [
+       "400 g japanischer Rundkornreis",
+       "440 ml Wasser",
+       "60 ml Reisessig",
+       "2 EL Zucker",
+       "1 TL Salz",
+       "4 Noriblätter, halbiert",
+       "1 Gurke in langen dünnen Stiften",
+       "200 g Räucherlachs oder Lachs, der zum Rohessen verkauft wird",
+       "Wasabi, Sojasoße und eingelegter Ingwer zum Servieren"
+      ],
+      "steps": [
+       "Den Reis in kaltem Wasser waschen, bis es fast klar bleibt. 30 Minuten im abgemessenen Wasser quellen lassen.",
+       "Aufkochen, zudecken und bei kleinster Hitze 13 Minuten garen. Vom Herd nehmen und zugedeckt 10 Minuten ruhen lassen.",
+       "Essig, Zucker und Salz erwärmen, bis sie gelöst sind. Mit einem flachen Spatel unter den heißen Reis heben und dabei fächeln, damit er abkühlt und glänzt.",
+       "Ein halbes Noriblatt mit der glänzenden Seite nach unten auf die Matte legen. Mit nassen Händen dünn Reis verteilen, oben 1 cm frei lassen.",
+       "Gurke oder Lachs als Linie auf die vordere Seite legen. Von dir weg aufrollen, sanft andrücken und den Rand mit ein paar Reiskörnern verkleben.",
+       "Jede Rolle mit einem scharfen, nassen Messer in 6 Stücke schneiden. Mit Soja, Wasabi und Ingwer servieren."
+      ],
+      "tip": "Stell dir eine Schale Wasser mit etwas Essig für die Hände hin, sonst klebt der Reis überall."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist roher Fisch zu Hause sicher?",
+      "a": "Nimm Fisch, der zum Rohessen verkauft wird, oder friere ihn vorher mindestens 24 Stunden bei -20 °C ein, das tötet Parasiten. Schwangere und Menschen mit schwachem Immunsystem nehmen besser gegarten oder geräucherten Fisch."
+     },
+     {
+      "q": "Ist Sushi halal?",
+      "a": "Fisch und Reis sind es meist. Frag nach der Reiswürze und den Soßen: Manche enthalten Mirin, einen süßen Reiswein."
+     }
+    ],
+    "name": "Sushi",
+    "title": "Sushi in Japan: bestellen, richtig essen, selbst machen",
+    "description": "Woher Nigiri kommt, wie man Sushi an der Theke oder vom Band isst, wie jede Sorte heißt, roher Fisch ohne Risiko und ein Rezept für Rollen."
+   }
+  }
+ },
+ "ramen": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "0Zephiron0",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Free-photo-of-a-bowl-of-ramen-with-eggs-and-meat.jpg",
+   "alt": {
+    "en": "Bowl of ramen with soft-boiled eggs, sliced pork, spring onion and nori",
+    "ar": "وعاء رامن ببيض مسلوق طري وشرائح لحم وبصل أخضر ونوري",
+    "fr": "Bol de ramen avec œufs mollets, tranches de porc, ciboule et nori",
+    "es": "Cuenco de ramen con huevos mollets, lonchas de cerdo, cebolleta y nori",
+    "de": "Schale Ramen mit wachsweichen Eiern, Fleischscheiben, Frühlingszwiebel und Nori"
+   }
+  },
+  "sources": [
+   {
+    "name": "Japan National Tourism Organization: a guide to ramen",
+    "url": "https://www.japan.travel/en/guide/a-guide-to-ramen-in-japan/"
+   },
+   {
+    "name": "Gurunavi: regional ramen",
+    "url": "https://gurunavi.com/en/japanfoodie/2018/02/regional-ramen.html"
+   },
+   {
+    "name": "Time Out Tokyo: types of ramen",
+    "url": "https://timeout.com/tokyo/restaurants/types-of-ramen-in-tokyo-tonkotsu-miso-shoyu-shio-vegan-tsukemen"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Ramen is wheat noodles in a hot broth, with toppings such as sliced meat, egg, spring onion and seaweed. It came from China and became one of the most loved everyday meals in Japan.",
+     "Each region has its own bowl, and most shops do one or two kinds very well rather than many."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Wheat noodles, broth, seasoning sauce, oil"
+     ],
+     [
+      "Toppings",
+      "Chashu meat, egg, spring onion, bamboo shoots, nori"
+     ],
+     [
+      "Price",
+      "Usually a cheap, quick meal"
+     ],
+     [
+      "Time",
+      "10 to 20 minutes at a counter"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The four broths",
+      "p": [
+       "Three are named after the seasoning, the fourth after the broth itself."
+      ],
+      "ul": [
+       "Shoyu: soy sauce, clear and brown. The classic of Tokyo.",
+       "Shio: salt, the lightest and clearest. Hakodate is known for it.",
+       "Miso: soybean paste, rich and filling. Sapporo, often with butter and corn.",
+       "Tonkotsu: pork bones boiled until the broth is white and creamy. Hakata, in Fukuoka, with thin noodles."
+      ]
+     },
+     {
+      "h": "How to order",
+      "p": [
+       "Many shops work without a waiter."
+      ],
+      "ul": [
+       "Pay first at the ticket machine by the door, then give the ticket at the counter.",
+       "You may be asked how firm you want the noodles: katame is firm, futsū normal.",
+       "In tonkotsu shops, kaedama is a second portion of noodles for the broth left in your bowl.",
+       "Slurping is normal. It cools the noodles."
+      ]
+     },
+     {
+      "h": "Pork, alcohol and alternatives",
+      "p": [
+       "Most broths and the chashu on top are pork."
+      ],
+      "ul": [
+       "Tonkotsu is always pork. Shoyu and shio are often chicken, but ask.",
+       "Tori paitan is a creamy chicken broth, a good choice if you avoid pork.",
+       "Big cities have shops with halal ramen and vegan ramen. Look for the sign.",
+       "The seasoning can include mirin or sake. Ask if it matters to you."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Chicken shoyu ramen",
+      "serves": 2,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "A clear chicken broth seasoned with soy, without pork or alcohol.",
+      "ingredients": [
+       "1.5 l chicken stock",
+       "4 cm ginger, sliced",
+       "2 garlic cloves, crushed",
+       "2 spring onions",
+       "2 chicken thighs, boneless",
+       "4 tbsp soy sauce",
+       "1 tsp sugar",
+       "2 eggs",
+       "2 portions fresh ramen noodles, about 240 g",
+       "1 tbsp sesame oil",
+       "Nori, spring onion and sesame to serve"
+      ],
+      "steps": [
+       "Simmer the stock with the ginger, garlic and the white part of the spring onions for 30 minutes. Strain.",
+       "Boil the eggs for 6 and a half minutes, cool them in cold water and peel. Soak them in 2 tbsp soy and 2 tbsp water.",
+       "Fry the chicken skin side down for 8 minutes, turn and cook 5 more. Rest it and slice it.",
+       "Put 2 tbsp soy, half the sugar and half the sesame oil in each bowl. Pour in the hot broth and stir.",
+       "Boil the noodles as the packet says, usually 1 to 2 minutes. Drain them well and add them to the bowls.",
+       "Top with chicken, half eggs, nori and sliced spring onion. Eat at once."
+      ],
+      "tip": "Heat the bowls with hot water first. Ramen goes cold fast in a cold bowl."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is instant ramen Japanese?",
+      "a": "Yes. Momofuku Ando sold the first instant noodles in Japan in 1958, and there is a Cup Noodles Museum in Yokohama."
+     },
+     {
+      "q": "Where can I try many kinds at once?",
+      "a": "In big stations and in ramen streets such as Tokyo Station Ramen Street. Each shop has its own style."
+     }
+    ],
+    "name": "Ramen",
+    "title": "Ramen in Japan: the four broths, how to order, and recipe",
+    "description": "The four kinds of ramen and the cities behind them, how the ticket machine works, how to ask for more noodles, what to know about pork, and a recipe."
+   },
+   "ar": {
+    "intro": [
+     "الرامن نودلز من القمح في مرق ساخن، وفوقها شرائح لحم وبيض وبصل أخضر وطحالب. جاء من الصين وصار من أحب الوجبات اليومية في اليابان.",
+     "لكل منطقة وعاؤها، ومعظم المحلات تتقن نوعا أو نوعين بدل أن تقدم أنواعا كثيرة."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "نودلز القمح ومرق وصلصة تتبيل وزيت"
+     ],
+     [
+      "فوقه",
+      "لحم «تشاشو» وبيض وبصل أخضر وبراعم خيزران ونوري"
+     ],
+     [
+      "السعر",
+      "وجبة رخيصة وسريعة في العادة"
+     ],
+     [
+      "المدة",
+      "من 10 إلى 20 دقيقة عند الطاولة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أربعة أنواع من المرق",
+      "p": [
+       "ثلاثة منها تسمى باسم التتبيلة، والرابع باسم المرق نفسه."
+      ],
+      "ul": [
+       "«شويو»: صلصة الصويا، مرق صاف بني. كلاسيكي طوكيو.",
+       "«شيو»: الملح، الأخف والأصفى. تشتهر به هاكوداته.",
+       "«ميسو»: معجون فول الصويا، غني ومشبع. سابورو، وغالبا مع الزبدة والذرة.",
+       "«تونكوتسو»: عظام خنزير تغلى حتى يصير المرق أبيض كريميا. هاكاتا في فوكوكا، بنودلز رفيعة."
+      ]
+     },
+     {
+      "h": "كيف تطلب",
+      "p": [
+       "كثير من المحلات تعمل بلا نادل."
+      ],
+      "ul": [
+       "ادفع أولا في آلة التذاكر عند الباب، ثم أعط التذكرة عند الطاولة.",
+       "قد يسألونك عن صلابة النودلز: «كاتامي» صلبة و«فوتسو» عادية.",
+       "في محلات التونكوتسو، «كايداما» حصة ثانية من النودلز للمرق الباقي في وعائك.",
+       "الشفط بصوت عادي هناك، فهو يبرد النودلز."
+      ]
+     },
+     {
+      "h": "الخنزير والكحول والبدائل",
+      "p": [
+       "معظم المرق واللحم الذي فوقه من الخنزير."
+      ],
+      "ul": [
+       "«تونكوتسو» خنزير دائما. و«شويو» و«شيو» من الدجاج غالبا، لكن اسأل.",
+       "«توري بايتان» مرق دجاج كريمي، وهو اختيار جيد إن كنت تتجنب الخنزير.",
+       "في المدن الكبرى محلات رامن حلال ونباتي. ابحث عن اللافتة.",
+       "قد تحتوي التتبيلة على «ميرين» أو «ساكي». اسأل إن كان ذلك يهمك."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "رامن الدجاج بالصويا",
+      "serves": 2,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "مرق دجاج صاف متبل بالصويا، بلا خنزير ولا كحول.",
+      "ingredients": [
+       "1.5 لتر من مرق الدجاج",
+       "4 سنتيمترات من الزنجبيل، شرائح",
+       "فصا ثوم مهروسان",
+       "عودا بصل أخضر",
+       "فخذا دجاج بلا عظم",
+       "4 ملاعق كبيرة من الصويا",
+       "ملعقة صغيرة من السكر",
+       "بيضتان",
+       "حصتان من نودلز الرامن الطازجة، نحو 240 غراما",
+       "ملعقة كبيرة من زيت السمسم",
+       "نوري وبصل أخضر وسمسم للتقديم"
+      ],
+      "steps": [
+       "اطه المرق على نار هادئة مع الزنجبيل والثوم والجزء الأبيض من البصل 30 دقيقة. صفه.",
+       "اسلق البيض 6 دقائق ونصفا، وبرده في ماء بارد وقشره. انقعه في ملعقتين من الصويا وملعقتين من الماء.",
+       "حمر الدجاج على جهة الجلد 8 دقائق، واقلبه واطهه 5 دقائق أخرى. أرحه وقطعه شرائح.",
+       "ضع في كل وعاء ملعقتين من الصويا ونصف السكر ونصف زيت السمسم. صب المرق الساخن وحرك.",
+       "اسلق النودلز كما في العلبة، دقيقة أو دقيقتين عادة. صفها جيدا وضعها في الوعاءين.",
+       "زينه بالدجاج وأنصاف البيض والنوري وشرائح البصل الأخضر. كله فورا."
+      ],
+      "tip": "سخن الوعاءين بماء ساخن أولا، فالرامن يبرد بسرعة في وعاء بارد."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل الرامن السريع ياباني؟",
+      "a": "نعم. باع موموفوكو أندو أول نودلز سريعة التحضير في اليابان سنة 1958، وفي يوكوهاما متحف «كب نودلز»."
+     },
+     {
+      "q": "أين أجرب أنواعا كثيرة معا؟",
+      "a": "في المحطات الكبرى وفي «شوارع الرامن» مثل شارع الرامن في محطة طوكيو. لكل محل أسلوبه."
+     }
+    ],
+    "name": "الرامن",
+    "title": "الرامن في اليابان: أربعة أنواع من المرق وكيف تطلبه ووصفة",
+    "description": "أنواع الرامن الأربعة ومدنها، وكيف تعمل آلة التذاكر، وكيف تطلب نودلز إضافية، وما يجب معرفته عن لحم الخنزير، ووصفة بالدجاج بلا كحول."
+   },
+   "fr": {
+    "intro": [
+     "Les ramen sont des nouilles de blé dans un bouillon chaud, garnies de viande en tranches, d'œuf, de ciboule et d'algue. Venues de Chine, elles sont devenues l'un des repas quotidiens préférés du Japon.",
+     "Chaque région a son bol, et la plupart des boutiques font très bien une ou deux sortes plutôt que beaucoup."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Nouilles de blé, bouillon, sauce d'assaisonnement, huile"
+     ],
+     [
+      "Garniture",
+      "Viande chashu, œuf, ciboule, pousses de bambou, nori"
+     ],
+     [
+      "Prix",
+      "En général un repas rapide et bon marché"
+     ],
+     [
+      "Durée",
+      "10 à 20 minutes au comptoir"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les quatre bouillons",
+      "p": [
+       "Trois portent le nom de l'assaisonnement, le quatrième celui du bouillon."
+      ],
+      "ul": [
+       "Shoyu : sauce soja, clair et brun. Le classique de Tokyo.",
+       "Shio : sel, le plus léger et limpide. Hakodate en est réputée.",
+       "Miso : pâte de soja, riche et nourrissant. Sapporo, souvent avec beurre et maïs.",
+       "Tonkotsu : os de porc bouillis jusqu'à un bouillon blanc et crémeux. Hakata, à Fukuoka, avec des nouilles fines."
+      ]
+     },
+     {
+      "h": "Commander",
+      "p": [
+       "Beaucoup de boutiques fonctionnent sans serveur."
+      ],
+      "ul": [
+       "Payez d'abord à la machine à tickets près de la porte, puis donnez le ticket au comptoir.",
+       "On peut vous demander la fermeté des nouilles : katame ferme, futsū normal.",
+       "Dans les boutiques de tonkotsu, le kaedama est une seconde portion de nouilles pour le bouillon restant.",
+       "Aspirer bruyamment est normal. Cela refroidit les nouilles."
+      ]
+     },
+     {
+      "h": "Porc, alcool et alternatives",
+      "p": [
+       "La plupart des bouillons et le chashu sont au porc."
+      ],
+      "ul": [
+       "Le tonkotsu est toujours au porc. Shoyu et shio sont souvent au poulet, mais demandez.",
+       "Le tori paitan est un bouillon de poulet crémeux, un bon choix si vous évitez le porc.",
+       "Les grandes villes ont des boutiques de ramen halal et vegan. Cherchez l'enseigne.",
+       "L'assaisonnement peut contenir du mirin ou du saké. Demandez si c'est important pour vous."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Ramen shoyu au poulet",
+      "serves": 2,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "Un bouillon clair de poulet relevé au soja, sans porc ni alcool.",
+      "ingredients": [
+       "1,5 l de bouillon de poulet",
+       "4 cm de gingembre en lamelles",
+       "2 gousses d'ail écrasées",
+       "2 cébettes",
+       "2 hauts de cuisse de poulet désossés",
+       "4 c. à soupe de sauce soja",
+       "1 c. à café de sucre",
+       "2 œufs",
+       "2 portions de nouilles ramen fraîches, environ 240 g",
+       "1 c. à soupe d'huile de sésame",
+       "Nori, cébette et sésame pour servir"
+      ],
+      "steps": [
+       "Faites frémir le bouillon avec le gingembre, l'ail et le blanc des cébettes 30 minutes. Filtrez.",
+       "Cuisez les œufs 6 minutes et demie, refroidissez-les à l'eau froide et écalez-les. Faites-les tremper dans 2 c. à soupe de soja et 2 d'eau.",
+       "Saisissez le poulet côté peau 8 minutes, retournez et cuisez encore 5 minutes. Laissez reposer et tranchez.",
+       "Mettez dans chaque bol 2 c. à soupe de soja, la moitié du sucre et de l'huile de sésame. Versez le bouillon chaud et mélangez.",
+       "Cuisez les nouilles selon le paquet, en général 1 à 2 minutes. Égouttez-les bien et mettez-les dans les bols.",
+       "Garnissez de poulet, de demi-œufs, de nori et de cébette émincée. Mangez aussitôt."
+      ],
+      "tip": "Chauffez d'abord les bols à l'eau chaude : dans un bol froid, les ramen refroidissent vite."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Les nouilles instantanées sont-elles japonaises ?",
+      "a": "Oui. Momofuku Ando a vendu les premières au Japon en 1958, et il existe un musée Cup Noodles à Yokohama."
+     },
+     {
+      "q": "Où goûter plusieurs sortes à la fois ?",
+      "a": "Dans les grandes gares et les rues de ramen, comme la Ramen Street de la gare de Tokyo. Chaque boutique a son style."
+     }
+    ],
+    "name": "Ramen",
+    "title": "Ramen au Japon : les quatre bouillons, commander, recette",
+    "description": "Les quatre sortes de ramen et leurs villes, la machine à tickets, comment redemander des nouilles, ce qu'il faut savoir sur le porc, et une recette."
+   },
+   "es": {
+    "intro": [
+     "El ramen son fideos de trigo en un caldo caliente, con carne en lonchas, huevo, cebolleta y alga por encima. Llegó de China y se convirtió en una de las comidas diarias más queridas de Japón.",
+     "Cada región tiene su cuenco, y casi todos los locales hacen muy bien uno o dos tipos en vez de muchos."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Fideos de trigo, caldo, salsa de aliño y aceite"
+     ],
+     [
+      "Encima",
+      "Carne chashu, huevo, cebolleta, brotes de bambú, nori"
+     ],
+     [
+      "Precio",
+      "Casi siempre una comida barata y rápida"
+     ],
+     [
+      "Tiempo",
+      "De 10 a 20 minutos en la barra"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Los cuatro caldos",
+      "p": [
+       "Tres se llaman por el aliño y el cuarto por el propio caldo."
+      ],
+      "ul": [
+       "Shoyu: salsa de soja, claro y marrón. El clásico de Tokio.",
+       "Shio: sal, el más ligero y transparente. Hakodate es famosa por él.",
+       "Miso: pasta de soja, intenso y contundente. Sapporo, a menudo con mantequilla y maíz.",
+       "Tonkotsu: huesos de cerdo cocidos hasta que el caldo sale blanco y cremoso. Hakata, en Fukuoka, con fideos finos."
+      ]
+     },
+     {
+      "h": "Cómo pedir",
+      "p": [
+       "Muchos locales funcionan sin camarero."
+      ],
+      "ul": [
+       "Paga primero en la máquina de tiques de la entrada y luego da el tique en la barra.",
+       "Pueden preguntarte cómo quieres los fideos: katame es firme y futsū, normal.",
+       "En los locales de tonkotsu, kaedama es otra ración de fideos para el caldo que te queda.",
+       "Sorber haciendo ruido es normal. Enfría los fideos."
+      ]
+     },
+     {
+      "h": "Cerdo, alcohol y alternativas",
+      "p": [
+       "Casi todos los caldos y el chashu de encima son de cerdo."
+      ],
+      "ul": [
+       "El tonkotsu siempre es de cerdo. El shoyu y el shio suelen ser de pollo, pero pregunta.",
+       "El tori paitan es un caldo cremoso de pollo, buena opción si no comes cerdo.",
+       "En las ciudades grandes hay locales de ramen halal y vegano. Busca el cartel.",
+       "El aliño puede llevar mirin o sake. Pregunta si te importa."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Ramen shoyu de pollo",
+      "serves": 2,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "Un caldo claro de pollo con soja, sin cerdo ni alcohol.",
+      "ingredients": [
+       "1,5 l de caldo de pollo",
+       "4 cm de jengibre en láminas",
+       "2 dientes de ajo machacados",
+       "2 cebolletas",
+       "2 contramuslos de pollo deshuesados",
+       "4 cucharadas de salsa de soja",
+       "1 cucharadita de azúcar",
+       "2 huevos",
+       "2 raciones de fideos ramen frescos, unos 240 g",
+       "1 cucharada de aceite de sésamo",
+       "Nori, cebolleta y sésamo para servir"
+      ],
+      "steps": [
+       "Cuece el caldo a fuego suave con el jengibre, el ajo y la parte blanca de las cebolletas 30 minutos. Cuélalo.",
+       "Cuece los huevos 6 minutos y medio, enfríalos en agua fría y pélalos. Déjalos en 2 cucharadas de soja y 2 de agua.",
+       "Dora el pollo con la piel hacia abajo 8 minutos, dale la vuelta y hazlo 5 más. Déjalo reposar y córtalo.",
+       "Pon en cada cuenco 2 cucharadas de soja y la mitad del azúcar y del aceite de sésamo. Echa el caldo caliente y remueve.",
+       "Cuece los fideos como diga el paquete, normalmente 1 o 2 minutos. Escúrrelos bien y ponlos en los cuencos.",
+       "Añade el pollo, los huevos partidos, el nori y la cebolleta en rodajas. Cómelo enseguida."
+      ],
+      "tip": "Calienta antes los cuencos con agua caliente. En un cuenco frío el ramen se enfría enseguida."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿El ramen instantáneo es japonés?",
+      "a": "Sí. Momofuku Ando vendió los primeros fideos instantáneos en Japón en 1958, y en Yokohama hay un museo Cup Noodles."
+     },
+     {
+      "q": "¿Dónde pruebo muchos tipos a la vez?",
+      "a": "En las estaciones grandes y en las calles del ramen, como la Ramen Street de la estación de Tokio. Cada local tiene su estilo."
+     }
+    ],
+    "name": "Ramen",
+    "title": "Ramen en Japón: los cuatro caldos, cómo pedirlo y receta",
+    "description": "Los cuatro tipos de ramen y sus ciudades, cómo funciona la máquina de tiques, cómo pedir más fideos, qué saber del cerdo y una receta de pollo."
+   },
+   "de": {
+    "intro": [
+     "Ramen sind Weizennudeln in heißer Brühe, mit Fleischscheiben, Ei, Frühlingszwiebel und Alge obendrauf. Sie kamen aus China und wurden zu einem der beliebtesten Alltagsessen Japans.",
+     "Jede Region hat ihre eigene Schale, und die meisten Läden machen ein oder zwei Sorten sehr gut statt vieler."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Weizennudeln, Brühe, Würzsoße, Öl"
+     ],
+     [
+      "Belag",
+      "Chashu-Fleisch, Ei, Frühlingszwiebel, Bambussprossen, Nori"
+     ],
+     [
+      "Preis",
+      "Meist ein schnelles, günstiges Essen"
+     ],
+     [
+      "Dauer",
+      "10 bis 20 Minuten an der Theke"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die vier Brühen",
+      "p": [
+       "Drei heißen nach der Würze, die vierte nach der Brühe selbst."
+      ],
+      "ul": [
+       "Shoyu: Sojasoße, klar und braun. Der Klassiker aus Tokio.",
+       "Shio: Salz, die leichteste und klarste. Hakodate ist dafür bekannt.",
+       "Miso: Sojabohnenpaste, kräftig und sättigend. Sapporo, oft mit Butter und Mais.",
+       "Tonkotsu: Schweineknochen, gekocht bis die Brühe weiß und cremig ist. Hakata in Fukuoka, mit dünnen Nudeln."
+      ]
+     },
+     {
+      "h": "So bestellst du",
+      "p": [
+       "Viele Läden kommen ohne Kellner aus."
+      ],
+      "ul": [
+       "Zuerst am Ticketautomaten an der Tür zahlen, dann das Ticket an der Theke abgeben.",
+       "Man fragt dich vielleicht nach der Festigkeit der Nudeln: katame ist fest, futsū normal.",
+       "In Tonkotsu-Läden ist Kaedama eine zweite Portion Nudeln für die restliche Brühe.",
+       "Schlürfen ist normal. Es kühlt die Nudeln."
+      ]
+     },
+     {
+      "h": "Schwein, Alkohol und Alternativen",
+      "p": [
+       "Die meisten Brühen und das Chashu obendrauf sind aus Schwein."
+      ],
+      "ul": [
+       "Tonkotsu ist immer Schwein. Shoyu und Shio sind oft Huhn, aber frag nach.",
+       "Tori Paitan ist eine cremige Hühnerbrühe, eine gute Wahl ohne Schwein.",
+       "Große Städte haben Läden mit Halal- und veganen Ramen. Achte auf das Schild.",
+       "Die Würze kann Mirin oder Sake enthalten. Frag, wenn es dir wichtig ist."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Shoyu-Ramen mit Huhn",
+      "serves": 2,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "Eine klare Hühnerbrühe mit Soja, ohne Schwein und ohne Alkohol.",
+      "ingredients": [
+       "1,5 l Hühnerbrühe",
+       "4 cm Ingwer in Scheiben",
+       "2 Knoblauchzehen, angedrückt",
+       "2 Frühlingszwiebeln",
+       "2 Hähnchenschenkel ohne Knochen",
+       "4 EL Sojasoße",
+       "1 TL Zucker",
+       "2 Eier",
+       "2 Portionen frische Ramen-Nudeln, etwa 240 g",
+       "1 EL Sesamöl",
+       "Nori, Frühlingszwiebel und Sesam zum Servieren"
+      ],
+      "steps": [
+       "Die Brühe mit Ingwer, Knoblauch und dem Weißen der Frühlingszwiebeln 30 Minuten leise köcheln. Abseihen.",
+       "Die Eier 6 1/2 Minuten kochen, kalt abschrecken und schälen. In 2 EL Soja und 2 EL Wasser einlegen.",
+       "Das Huhn mit der Hautseite nach unten 8 Minuten braten, wenden und 5 Minuten weiterbraten. Ruhen lassen und schneiden.",
+       "In jede Schale 2 EL Soja und je die Hälfte von Zucker und Sesamöl geben. Die heiße Brühe darübergießen und umrühren.",
+       "Die Nudeln nach Packung kochen, meist 1 bis 2 Minuten. Gut abtropfen lassen und in die Schalen geben.",
+       "Mit Huhn, halben Eiern, Nori und Frühlingszwiebelringen belegen. Sofort essen."
+      ],
+      "tip": "Wärm die Schalen vorher mit heißem Wasser an. In einer kalten Schale werden Ramen schnell kalt."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Sind Instantnudeln japanisch?",
+      "a": "Ja. Momofuku Ando verkaufte 1958 in Japan die ersten Instantnudeln, und in Yokohama gibt es ein Cup-Noodles-Museum."
+     },
+     {
+      "q": "Wo kann ich viele Sorten auf einmal probieren?",
+      "a": "In großen Bahnhöfen und Ramen-Straßen wie der Ramen Street im Bahnhof Tokio. Jeder Laden hat seinen Stil."
+     }
+    ],
+    "name": "Ramen",
+    "title": "Ramen in Japan: die vier Brühen, bestellen, Rezept",
+    "description": "Die vier Arten Ramen und ihre Städte, wie der Ticketautomat funktioniert, wie man Nudeln nachbestellt, was man über Schwein wissen muss, und ein Rezept."
+   }
+  }
+ },
+ "tempura": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "kennejima",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%81%A4%E3%81%AA%E5%85%AB_%E7%9B%9B%E3%82%8A%E4%BB%98%E3%81%91_(25086067202).jpg",
+   "alt": {
+    "en": "Prawn tempura with a thin crisp batter on paper in a Japanese restaurant",
+    "ar": "تمبورا الروبيان بخليط رقيق مقرمش على ورق في مطعم ياباني",
+    "fr": "Tempura de crevettes à la pâte fine et croustillante sur papier dans un restaurant japonais",
+    "es": "Tempura de langostinos con rebozado fino y crujiente sobre papel en un restaurante japonés",
+    "de": "Garnelen-Tempura mit dünnem, knusprigem Teig auf Papier in einem japanischen Restaurant"
+   }
+  },
+  "sources": [
+   {
+    "name": "Michelin Guide: the history of tempura",
+    "url": "https://guide.michelin.com/hk/en/article/features/tempura_en"
+   },
+   {
+    "name": "Kikkoman: tempura",
+    "url": "https://www.kikkoman.com/en/cookbook/glossary/tenpura.html"
+   },
+   {
+    "name": "Wikipedia: tempura",
+    "url": "https://en.wikipedia.org/wiki/Tempura"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Tempura is seafood and vegetables dipped in a very light batter and fried for a short time. Good tempura is pale, crisp and not greasy, and you can still see the food through the coating.",
+     "The idea came with Portuguese missionaries and traders in Nagasaki in the 16th century. In Edo it became street food, fried and sold on skewers at stalls."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Flour, egg, ice-cold water"
+     ],
+     [
+      "Inside",
+      "Prawns, fish, squid, sweet potato, aubergine, mushrooms"
+     ],
+     [
+      "With it",
+      "Tentsuyu dipping sauce with grated radish, or salt"
+     ],
+     [
+      "Best place",
+      "A counter where the chef fries piece by piece"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "From Portugal to Tokyo",
+      "p": [
+       "The Japanese changed the dish until it became their own."
+      ],
+      "ul": [
+       "The Portuguese ate fried green beans in batter, among other dishes, on days without meat.",
+       "Early Nagasaki tempura had a thick, sweet batter. Tokyo made it thin.",
+       "Frying indoors was a fire risk in wooden Edo, so it grew up at outdoor stalls.",
+       "Tempura, sushi and soba became the three street foods of Edo."
+      ]
+     },
+     {
+      "h": "At a tempura counter",
+      "p": [
+       "At the best places tempura is a set meal, served one piece at a time."
+      ],
+      "ul": [
+       "Eat each piece as soon as it arrives. It is best in the first minute.",
+       "Dip it in tentsuyu with grated daikon radish, or touch it to the salt.",
+       "Matcha salt or plain salt suits fish and vegetables. The sauce suits prawns.",
+       "Kakiage is a fried bundle of thin vegetables and small shrimp."
+      ]
+     },
+     {
+      "h": "Other ways to eat it",
+      "p": [
+       "Tempura is also part of cheaper everyday meals."
+      ],
+      "ul": [
+       "Tendon: tempura on rice with a sweet soy sauce.",
+       "Tempura udon or soba: on top of noodle soup.",
+       "Tempura teishoku: a set with rice, miso soup and pickles.",
+       "Ask what oil they use. Some shops fry in sesame oil, which is darker and nuttier."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Prawn and vegetable tempura",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "A batter that stays light if you keep it cold and do not mix it too much.",
+      "ingredients": [
+       "12 large prawns, peeled with tails on",
+       "1 small sweet potato, in 5 mm slices",
+       "1 aubergine, in thick slices",
+       "8 shiitake or mushrooms",
+       "100 g plain flour, plus a little for dusting",
+       "1 egg yolk",
+       "200 ml ice-cold water",
+       "Oil for frying, about 1 l",
+       "200 ml dashi or water, 50 ml soy sauce and 1 tbsp sugar for the sauce",
+       "4 tbsp grated daikon radish"
+      ],
+      "steps": [
+       "Heat the dashi, soy and sugar until the sugar melts. Keep the sauce warm.",
+       "Make 3 small cuts across the belly of each prawn so they stay straight. Dry everything well.",
+       "Heat the oil to 170 to 180 °C. A drop of batter should sink a little and rise at once.",
+       "Mix the yolk and the iced water, add the flour and stir only a few times with chopsticks. Lumps are fine.",
+       "Dust each piece with flour, dip it in the batter and fry a few at a time: vegetables 2 to 3 minutes, prawns 1 to 2.",
+       "Drain on a rack or paper. Serve at once with the sauce and the radish."
+      ],
+      "tip": "Keep the bowl of batter inside a bowl of ice. Warm batter makes heavy tempura."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is tempura halal?",
+      "a": "The food is usually fine. Ask about the sauce, which often contains mirin, and whether the oil is also used for pork."
+     },
+     {
+      "q": "Why is my tempura greasy?",
+      "a": "Usually the oil is too cold, or you fried too many pieces at once and the temperature dropped."
+     }
+    ],
+    "name": "Tempura",
+    "title": "Tempura: its Portuguese roots, how to eat it, and recipe",
+    "description": "Why tempura came from Portugal, how it is eaten at a tempura counter, with salt or with sauce, the dishes it goes on, and a light batter recipe."
+   },
+   "ar": {
+    "intro": [
+     "التمبورا مأكولات بحرية وخضر تغمس في خليط خفيف جدا وتقلى وقتا قصيرا. التمبورا الجيدة فاتحة اللون مقرمشة غير دهنية، وما زلت ترى الطعام تحت الغلاف.",
+     "جاءت الفكرة مع المبشرين والتجار البرتغاليين في ناغاساكي في القرن السادس عشر. وفي إيدو صارت أكلة شارع تقلى وتباع على أسياخ في الأكشاك."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "دقيق وبيض وماء مثلج"
+     ],
+     [
+      "في الداخل",
+      "روبيان وسمك وحبار وبطاطا حلوة وباذنجان وفطر"
+     ],
+     [
+      "معها",
+      "صلصة «تينتسويو» مع فجل مبشور، أو ملح"
+     ],
+     [
+      "أفضل مكان",
+      "طاولة يقلي فيها الطاهي قطعة قطعة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "من البرتغال إلى طوكيو",
+      "p": [
+       "غير اليابانيون الطبق حتى صار طبقهم."
+      ],
+      "ul": [
+       "كان البرتغاليون يأكلون فاصوليا خضراء مقلية في خليط، بين أطباق أخرى، في أيام الامتناع عن اللحم.",
+       "كانت تمبورا ناغاساكي الأولى بخليط سميك حلو. وطوكيو جعلته رقيقا.",
+       "كان القلي داخل البيوت خطرا في إيدو المبنية من الخشب، فنشأت في الأكشاك المكشوفة.",
+       "صارت التمبورا والسوشي والسوبا أكلات الشارع الثلاث في إيدو."
+      ]
+     },
+     {
+      "h": "عند طاولة التمبورا",
+      "p": [
+       "في أفضل الأماكن تقدم التمبورا وجبة كاملة، قطعة بعد قطعة."
+      ],
+      "ul": [
+       "كل كل قطعة فور وصولها، فهي في أحسن حال في الدقيقة الأولى.",
+       "اغمسها في «تينتسويو» مع فجل «دايكون» مبشور، أو المسها بالملح.",
+       "ملح الماتشا أو الملح العادي يناسبان السمك والخضر، والصلصة تناسب الروبيان.",
+       "«كاكياغي» حزمة مقلية من خضر رفيعة وروبيان صغير."
+      ]
+     },
+     {
+      "h": "طرق أخرى لأكلها",
+      "p": [
+       "التمبورا أيضا جزء من وجبات يومية أرخص."
+      ],
+      "ul": [
+       "«تيندون»: تمبورا على الأرز بصلصة صويا حلوة.",
+       "تمبورا «أودون» أو «سوبا»: فوق حساء النودلز.",
+       "«تمبورا تيشوكو»: وجبة مع أرز وحساء ميسو ومخللات.",
+       "اسأل عن الزيت. بعض المحلات تقلي بزيت السمسم، وهو أغمق وطعمه كالمكسرات."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "تمبورا الروبيان والخضر",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "خليط يبقى خفيفا إذا حفظته باردا ولم تخلطه كثيرا.",
+      "ingredients": [
+       "12 حبة روبيان كبيرة مقشرة مع الذيل",
+       "بطاطا حلوة صغيرة، شرائح من 5 مليمترات",
+       "باذنجانة، شرائح سميكة",
+       "8 حبات فطر شيتاكي أو فطر عادي",
+       "100 غرام من الدقيق العادي وقليل للتغبير",
+       "صفار بيضة",
+       "200 مل من الماء المثلج",
+       "زيت للقلي، نحو لتر",
+       "للصلصة: 200 مل من مرق «داشي» أو الماء، و50 مل من الصويا، وملعقة كبيرة من السكر",
+       "4 ملاعق كبيرة من فجل «دايكون» المبشور"
+      ],
+      "steps": [
+       "سخن الداشي والصويا والسكر حتى يذوب السكر. أبق الصلصة دافئة.",
+       "اعمل 3 شقوق صغيرة في بطن كل حبة روبيان لتبقى مستقيمة. جفف كل شيء جيدا.",
+       "سخن الزيت إلى ما بين 170 و180 درجة. يجب أن تنزل قطرة الخليط قليلا ثم تصعد فورا.",
+       "اخلط الصفار والماء المثلج، وأضف الدقيق وحرك بضع مرات فقط بالعيدان. لا بأس بالكتل.",
+       "غبر كل قطعة بالدقيق، واغمسها في الخليط، واقل قطعا قليلة في كل مرة: الخضر من دقيقتين إلى 3، والروبيان من دقيقة إلى دقيقتين.",
+       "صفها على شبكة أو ورق. قدمها فورا مع الصلصة والفجل."
+      ],
+      "tip": "ضع وعاء الخليط داخل وعاء فيه ثلج. الخليط الدافئ يعطي تمبورا ثقيلة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل التمبورا حلال؟",
+      "a": "الطعام نفسه مقبول في العادة. اسأل عن الصلصة، ففيها غالبا «ميرين»، وهل يستعمل الزيت نفسه لقلي الخنزير."
+     },
+     {
+      "q": "لماذا تخرج تمبورتي دهنية؟",
+      "a": "غالبا لأن الزيت بارد، أو لأنك قليت قطعا كثيرة دفعة واحدة فانخفضت الحرارة."
+     }
+    ],
+    "name": "التمبورا",
+    "title": "التمبورا: أصلها البرتغالي وكيف تؤكل ووصفة",
+    "description": "لماذا جاءت التمبورا من البرتغال، وكيف تؤكل عند طاولة التمبورا، بالملح أم بالصلصة، والأطباق التي توضع عليها، ووصفة لخليط خفيف."
+   },
+   "fr": {
+    "intro": [
+     "La tempura, ce sont des fruits de mer et des légumes trempés dans une pâte très légère et frits peu de temps. Une bonne tempura est pâle, croustillante, pas grasse, et l'on devine encore l'aliment sous l'enrobage.",
+     "L'idée est arrivée avec les missionnaires et marchands portugais à Nagasaki au XVIe siècle. À Edo, elle est devenue un plat de rue, frit et vendu en brochettes sur des stands."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Farine, œuf, eau glacée"
+     ],
+     [
+      "Dedans",
+      "Crevettes, poisson, calamar, patate douce, aubergine, champignons"
+     ],
+     [
+      "Avec",
+      "Sauce tentsuyu au radis râpé, ou du sel"
+     ],
+     [
+      "Le meilleur endroit",
+      "Un comptoir où le chef frit pièce par pièce"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Du Portugal à Tokyo",
+      "p": [
+       "Les Japonais ont transformé le plat jusqu'à en faire le leur."
+      ],
+      "ul": [
+       "Les Portugais mangeaient, entre autres, des haricots verts frits en pâte les jours maigres.",
+       "La première tempura de Nagasaki avait une pâte épaisse et sucrée. Tokyo l'a affinée.",
+       "Frire à l'intérieur était dangereux dans l'Edo en bois : elle a grandi sur les stands de rue.",
+       "Tempura, sushi et soba sont devenus les trois plats de rue d'Edo."
+      ]
+     },
+     {
+      "h": "Au comptoir de tempura",
+      "p": [
+       "Dans les meilleures adresses, la tempura est un menu servi pièce par pièce."
+      ],
+      "ul": [
+       "Mangez chaque pièce dès qu'elle arrive : elle est à son meilleur dans la première minute.",
+       "Trempez-la dans la tentsuyu avec du radis daikon râpé, ou effleurez le sel.",
+       "Le sel au matcha ou nature va au poisson et aux légumes, la sauce aux crevettes.",
+       "Le kakiage est un petit fagot frit de légumes fins et de petites crevettes."
+      ]
+     },
+     {
+      "h": "D'autres façons de la manger",
+      "p": [
+       "La tempura entre aussi dans des repas quotidiens moins chers."
+      ],
+      "ul": [
+       "Tendon : tempura sur du riz avec une sauce soja sucrée.",
+       "Tempura udon ou soba : posée sur une soupe de nouilles.",
+       "Tempura teishoku : un menu avec riz, soupe miso et pickles.",
+       "Demandez l'huile utilisée : certaines maisons friturent à l'huile de sésame, plus foncée et plus parfumée."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tempura de crevettes et légumes",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Une pâte qui reste légère si elle est bien froide et peu mélangée.",
+      "ingredients": [
+       "12 grosses crevettes décortiquées, queue gardée",
+       "1 petite patate douce en tranches de 5 mm",
+       "1 aubergine en tranches épaisses",
+       "8 shiitakés ou champignons",
+       "100 g de farine, plus un peu pour fariner",
+       "1 jaune d'œuf",
+       "200 ml d'eau glacée",
+       "Huile de friture, environ 1 l",
+       "Pour la sauce : 200 ml de dashi ou d'eau, 50 ml de sauce soja et 1 c. à soupe de sucre",
+       "4 c. à soupe de radis daikon râpé"
+      ],
+      "steps": [
+       "Chauffez dashi, soja et sucre jusqu'à ce que le sucre fonde. Gardez la sauce au chaud.",
+       "Faites 3 petites incisions sous le ventre de chaque crevette pour qu'elle reste droite. Séchez bien le tout.",
+       "Chauffez l'huile à 170-180 °C. Une goutte de pâte doit couler un peu puis remonter aussitôt.",
+       "Mélangez le jaune et l'eau glacée, ajoutez la farine et remuez juste quelques fois avec des baguettes. Les grumeaux sont normaux.",
+       "Farinez chaque morceau, trempez-le dans la pâte et faites frire quelques pièces à la fois : légumes 2 à 3 minutes, crevettes 1 à 2.",
+       "Égouttez sur une grille ou du papier. Servez aussitôt avec la sauce et le radis."
+      ],
+      "tip": "Posez le bol de pâte dans un bol de glaçons. Une pâte tiède donne une tempura lourde."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "La tempura est-elle halal ?",
+      "a": "Les aliments le sont en général. Demandez pour la sauce, qui contient souvent du mirin, et si l'huile sert aussi au porc."
+     },
+     {
+      "q": "Pourquoi ma tempura est-elle grasse ?",
+      "a": "Le plus souvent l'huile est trop froide, ou vous avez frit trop de pièces à la fois et la température a chuté."
+     }
+    ],
+    "name": "Tempura",
+    "title": "Tempura : ses racines portugaises, la manger, la recette",
+    "description": "Pourquoi la tempura vient du Portugal, comment la manger au comptoir, au sel ou à la sauce, les plats qu'elle garnit, et une recette de pâte légère."
+   },
+   "es": {
+    "intro": [
+     "La tempura es marisco y verdura bañados en una masa muy ligera y fritos muy poco tiempo. Una buena tempura es pálida, crujiente y no grasienta, y se sigue viendo el alimento bajo la capa.",
+     "La idea llegó con los misioneros y comerciantes portugueses a Nagasaki en el siglo XVI. En Edo se convirtió en comida callejera, frita y vendida en brochetas en los puestos."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Harina, huevo y agua helada"
+     ],
+     [
+      "Dentro",
+      "Langostinos, pescado, calamar, boniato, berenjena, setas"
+     ],
+     [
+      "Con",
+      "Salsa tentsuyu con rábano rallado, o sal"
+     ],
+     [
+      "El mejor sitio",
+      "Una barra donde el cocinero fríe pieza a pieza"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "De Portugal a Tokio",
+      "p": [
+       "Los japoneses cambiaron el plato hasta hacerlo suyo."
+      ],
+      "ul": [
+       "Los portugueses comían, entre otras cosas, judías verdes rebozadas los días sin carne.",
+       "La primera tempura de Nagasaki tenía una masa gruesa y dulce. Tokio la hizo fina.",
+       "Freír dentro de casa era un peligro en el Edo de madera, así que creció en los puestos de la calle.",
+       "Tempura, sushi y soba fueron las tres comidas callejeras de Edo."
+      ]
+     },
+     {
+      "h": "En una barra de tempura",
+      "p": [
+       "En los mejores sitios la tempura es un menú que se sirve pieza a pieza."
+      ],
+      "ul": [
+       "Come cada pieza en cuanto llegue. Está en su mejor momento el primer minuto.",
+       "Mójala en tentsuyu con rábano daikon rallado, o tócala con la sal.",
+       "La sal de matcha o la sal sola van con el pescado y la verdura. La salsa, con los langostinos.",
+       "El kakiage es un manojo frito de verduras finas y gambitas."
+      ]
+     },
+     {
+      "h": "Otras formas de comerla",
+      "p": [
+       "La tempura también forma parte de comidas diarias más baratas."
+      ],
+      "ul": [
+       "Tendon: tempura sobre arroz con una salsa de soja dulce.",
+       "Tempura udon o soba: encima de una sopa de fideos.",
+       "Tempura teishoku: un menú con arroz, sopa de miso y encurtidos.",
+       "Pregunta qué aceite usan. Algunos sitios fríen en aceite de sésamo, más oscuro y con sabor a fruto seco."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tempura de langostinos y verduras",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Una masa que sigue ligera si la mantienes fría y no la mezclas de más.",
+      "ingredients": [
+       "12 langostinos grandes pelados, con la cola",
+       "1 boniato pequeño en rodajas de 5 mm",
+       "1 berenjena en rodajas gruesas",
+       "8 shiitakes o champiñones",
+       "100 g de harina común, y un poco más para enharinar",
+       "1 yema de huevo",
+       "200 ml de agua helada",
+       "Aceite para freír, alrededor de 1 l",
+       "Para la salsa: 200 ml de dashi o agua, 50 ml de salsa de soja y 1 cucharada de azúcar",
+       "4 cucharadas de rábano daikon rallado"
+      ],
+      "steps": [
+       "Calienta el dashi, la soja y el azúcar hasta que se disuelva. Mantén la salsa caliente.",
+       "Haz 3 cortes pequeños en la parte de abajo de cada langostino para que quede recto. Seca todo bien.",
+       "Calienta el aceite a 170-180 °C. Una gota de masa debe bajar un poco y subir enseguida.",
+       "Mezcla la yema y el agua helada, añade la harina y remueve solo unas veces con palillos. Los grumos no importan.",
+       "Enharina cada pieza, pásala por la masa y fríe pocas a la vez: verduras de 2 a 3 minutos, langostinos de 1 a 2.",
+       "Escurre sobre una rejilla o papel. Sirve enseguida con la salsa y el rábano."
+      ],
+      "tip": "Pon el bol de la masa dentro de otro con hielo. La masa templada da una tempura pesada."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿La tempura es halal?",
+      "a": "Los alimentos suelen serlo. Pregunta por la salsa, que a menudo lleva mirin, y si el aceite se usa también para cerdo."
+     },
+     {
+      "q": "¿Por qué me sale grasienta?",
+      "a": "Casi siempre el aceite está demasiado frío, o has frito muchas piezas a la vez y ha bajado la temperatura."
+     }
+    ],
+    "name": "Tempura",
+    "title": "Tempura: sus raíces portuguesas, cómo comerla y receta",
+    "description": "Por qué la tempura vino de Portugal, cómo se come en una barra de tempura, con sal o con salsa, los platos que lleva y una receta de rebozado ligero."
+   },
+   "de": {
+    "intro": [
+     "Tempura sind Meeresfrüchte und Gemüse in einem sehr leichten Teig, kurz frittiert. Gute Tempura ist hell, knusprig und nicht fettig, und man sieht das Essen noch durch die Hülle.",
+     "Die Idee kam im 16. Jahrhundert mit portugiesischen Missionaren und Händlern nach Nagasaki. In Edo wurde sie zum Straßenessen, frittiert und an Ständen auf Spießen verkauft."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Mehl, Ei, eiskaltes Wasser"
+     ],
+     [
+      "Innen",
+      "Garnelen, Fisch, Tintenfisch, Süßkartoffel, Aubergine, Pilze"
+     ],
+     [
+      "Dazu",
+      "Tentsuyu-Dip mit geriebenem Rettich, oder Salz"
+     ],
+     [
+      "Bester Ort",
+      "Eine Theke, an der der Koch Stück für Stück frittiert"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Von Portugal nach Tokio",
+      "p": [
+       "Die Japaner veränderten das Gericht, bis es ihr eigenes war."
+      ],
+      "ul": [
+       "Die Portugiesen aßen an fleischlosen Tagen unter anderem grüne Bohnen im Teig.",
+       "Die frühe Tempura aus Nagasaki hatte einen dicken, süßen Teig. Tokio machte ihn dünn.",
+       "Frittieren im Haus war im hölzernen Edo eine Brandgefahr, also wuchs sie an Ständen im Freien.",
+       "Tempura, Sushi und Soba wurden die drei Straßengerichte von Edo."
+      ]
+     },
+     {
+      "h": "An der Tempura-Theke",
+      "p": [
+       "In den besten Lokalen ist Tempura ein Menü, Stück für Stück serviert."
+      ],
+      "ul": [
+       "Iss jedes Stück, sobald es kommt. In der ersten Minute ist es am besten.",
+       "Tauch es in Tentsuyu mit geriebenem Daikon-Rettich oder tupf es ins Salz.",
+       "Matcha-Salz oder normales Salz passt zu Fisch und Gemüse, die Soße zu Garnelen.",
+       "Kakiage ist ein frittiertes Bündel aus feinem Gemüse und kleinen Garnelen."
+      ]
+     },
+     {
+      "h": "Andere Arten, sie zu essen",
+      "p": [
+       "Tempura gehört auch zu günstigeren Alltagsgerichten."
+      ],
+      "ul": [
+       "Tendon: Tempura auf Reis mit süßer Sojasoße.",
+       "Tempura-Udon oder -Soba: auf einer Nudelsuppe.",
+       "Tempura-Teishoku: ein Set mit Reis, Misosuppe und Eingelegtem.",
+       "Frag nach dem Öl. Manche Läden frittieren in Sesamöl, das dunkler und nussiger ist."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Tempura mit Garnelen und Gemüse",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 20,
+      "intro": "Ein Teig, der leicht bleibt, wenn du ihn kalt hältst und wenig rührst.",
+      "ingredients": [
+       "12 große Garnelen, geschält, mit Schwanz",
+       "1 kleine Süßkartoffel in 5 mm dicken Scheiben",
+       "1 Aubergine in dicken Scheiben",
+       "8 Shiitake oder Champignons",
+       "100 g Weizenmehl und etwas zum Bestäuben",
+       "1 Eigelb",
+       "200 ml eiskaltes Wasser",
+       "Öl zum Frittieren, etwa 1 l",
+       "Für die Soße: 200 ml Dashi oder Wasser, 50 ml Sojasoße und 1 EL Zucker",
+       "4 EL geriebener Daikon-Rettich"
+      ],
+      "steps": [
+       "Dashi, Soja und Zucker erhitzen, bis der Zucker gelöst ist. Die Soße warm halten.",
+       "Jede Garnele an der Bauchseite 3-mal leicht einschneiden, damit sie gerade bleibt. Alles gut trocken tupfen.",
+       "Das Öl auf 170 bis 180 °C erhitzen. Ein Tropfen Teig sinkt kurz und steigt sofort auf.",
+       "Eigelb und Eiswasser verrühren, das Mehl zugeben und nur ein paarmal mit Stäbchen rühren. Klümpchen sind in Ordnung.",
+       "Jedes Stück mit Mehl bestäuben, durch den Teig ziehen und wenige auf einmal frittieren: Gemüse 2 bis 3 Minuten, Garnelen 1 bis 2.",
+       "Auf einem Gitter oder Papier abtropfen lassen. Sofort mit Soße und Rettich servieren."
+      ],
+      "tip": "Stell die Teigschüssel in eine Schüssel mit Eis. Warmer Teig ergibt schwere Tempura."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Tempura halal?",
+      "a": "Die Zutaten meist schon. Frag nach der Soße, die oft Mirin enthält, und ob im selben Öl auch Schwein frittiert wird."
+     },
+     {
+      "q": "Warum wird meine Tempura fettig?",
+      "a": "Meist ist das Öl zu kalt, oder du hast zu viele Stücke auf einmal frittiert und die Temperatur ist gefallen."
+     }
+    ],
+    "name": "Tempura",
+    "title": "Tempura: portugiesische Wurzeln, richtig essen, Rezept",
+    "description": "Warum Tempura aus Portugal kam, wie man sie an der Tempura-Theke isst, mit Salz oder Soße, auf welchen Gerichten sie landet, und ein leichter Teig."
+   }
+  }
+ },
+ "okonomiyaki": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "Ted Barrera",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Home-made_okonomiyaki;_May_2013.jpg",
+   "alt": {
+    "en": "Homemade okonomiyaki with sauce, bonito flakes and green seaweed in a pan",
+    "ar": "أوكونومياكي منزلية بالصلصة ورقائق البونيتو والطحالب الخضراء في مقلاة",
+    "fr": "Okonomiyaki maison avec sauce, copeaux de bonite et algue verte dans une poêle",
+    "es": "Okonomiyaki casero con salsa, copos de bonito y alga verde en una sartén",
+    "de": "Hausgemachter Okonomiyaki mit Soße, Bonitoflocken und grüner Alge in der Pfanne"
+   }
+  },
+  "sources": [
+   {
+    "name": "Japan National Tourism Organization: Osaka vs Hiroshima",
+    "url": "https://www.japan.travel/en/sg/story/good-natured-battle-okonomiyaki-osaka-vs-hiroshima"
+   },
+   {
+    "name": "Japan Tourism Agency: Hiroshima okonomiyaki",
+    "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00502.html"
+   },
+   {
+    "name": "Japan Travel: how to order in Hiroshima",
+    "url": "https://en.japantravel.com/hiroshima/okonomiyaki/1165"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Okonomiyaki is a thick savoury pancake of batter and shredded cabbage, cooked on a hot iron plate and covered with a sweet brown sauce, mayonnaise, dried bonito flakes and green seaweed.",
+     "The name means grilled as you like it. You choose what goes in: pork, squid, prawns, cheese, rice cake."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Flour, egg, dashi, a lot of cabbage"
+     ],
+     [
+      "Fillings",
+      "Pork, squid, prawns, cheese, noodles"
+     ],
+     [
+      "On top",
+      "Okonomi sauce, mayonnaise, bonito flakes, aonori"
+     ],
+     [
+      "Where",
+      "Osaka and Hiroshima, and all over Japan"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Osaka or Hiroshima",
+      "p": [
+       "The two cities make two different dishes, and both are proud of theirs."
+      ],
+      "ul": [
+       "Osaka: everything is mixed into the batter and cooked as one thick pancake.",
+       "Hiroshima: thin crêpe, then a mountain of cabbage, then fried noodles and an egg, built in layers.",
+       "In Osaka you often cook it yourself on the griddle in your table. In Hiroshima the cook makes it.",
+       "Hiroshima has Okonomimura, a building with many small okonomiyaki stalls."
+      ]
+     },
+     {
+      "h": "How to order",
+      "p": [
+       "The names follow a simple pattern."
+      ],
+      "ul": [
+       "Buta-tama: pork and egg. Ika-tama: squid. Ebi-tama: prawns.",
+       "Mix: a bit of everything.",
+       "In Hiroshima, niku-tama-soba is pork, egg and soba noodles. Say udon for thick noodles.",
+       "Eat it straight from the plate with the small spatula, called a hera."
+      ]
+     },
+     {
+      "h": "Pork and alternatives",
+      "p": [
+       "Pork belly is the usual filling, but not the only one."
+      ],
+      "ul": [
+       "Ask for ebi or ika if you avoid pork.",
+       "The same griddle is used for everything. Ask if that matters to you.",
+       "Bottled okonomi sauce is made from fruit, vegetables and vinegar, and is usually free of pork.",
+       "Monjayaki in Tokyo is a runny cousin, eaten from the griddle with a tiny spatula."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Okonomiyaki with prawns or chicken",
+      "serves": 2,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "Osaka style, two pancakes, in a frying pan.",
+      "ingredients": [
+       "100 g plain flour",
+       "120 ml dashi or water",
+       "2 eggs",
+       "300 g white cabbage, finely shredded",
+       "2 spring onions, sliced",
+       "3 tbsp tenkasu tempura crumbs, or panko",
+       "150 g peeled prawns or thinly sliced chicken",
+       "1 tbsp oil",
+       "For the sauce: 3 tbsp ketchup, 2 tbsp Worcestershire sauce, 1 tbsp soy sauce and 1 tbsp sugar",
+       "Japanese mayonnaise, bonito flakes and aonori to finish"
+      ],
+      "steps": [
+       "Whisk the flour and the dashi until smooth, then beat in the eggs.",
+       "Fold in the cabbage, spring onions and crumbs. There should be just enough batter to hold the cabbage.",
+       "Heat half the oil in a pan on medium heat. Pour in half the mix and shape a round 2 cm thick. Lay half the prawns or chicken on top.",
+       "Cook for 5 to 6 minutes, turn with two spatulas, and cook 5 to 6 minutes more, pressing lightly. Make the second one.",
+       "Mix the sauce ingredients. Brush the sauce over the hot pancake.",
+       "Draw lines of mayonnaise, then add bonito flakes and aonori. Cut into wedges."
+      ],
+      "tip": "Shred the cabbage very fine. Thick pieces stay raw and make the pancake fall apart."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Why do the bonito flakes move?",
+      "a": "The heat makes the thin flakes curl and wave. They are not alive."
+     },
+     {
+      "q": "Can I make it vegetarian?",
+      "a": "Yes. Use water instead of dashi, leave out the bonito, and add cheese or mushrooms."
+     }
+    ],
+    "name": "Okonomiyaki",
+    "title": "Okonomiyaki: Osaka or Hiroshima style, and a recipe",
+    "description": "The savoury cabbage pancake of Japan: how Osaka mixes it and Hiroshima layers it with noodles, how to order at the griddle, and a recipe without pork."
+   },
+   "ar": {
+    "intro": [
+     "الأوكونومياكي فطيرة مالحة سميكة من الخليط والملفوف المبشور، تطهى على صفيحة حديد ساخنة، ثم تغطى بصلصة بنية حلوة ومايونيز ورقائق سمك البونيتو المجفف وطحالب خضراء.",
+     "معنى اسمها «مشوية كما تحب». أنت تختار ما بداخلها: لحم خنزير أو حبار أو روبيان أو جبن أو كعك الأرز."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "دقيق وبيض ومرق «داشي» وملفوف كثير"
+     ],
+     [
+      "الحشوات",
+      "لحم وحبار وروبيان وجبن ونودلز"
+     ],
+     [
+      "على الوجه",
+      "صلصة «أوكونومي» ومايونيز ورقائق البونيتو و«آونوري»"
+     ],
+     [
+      "موطنها",
+      "أوساكا وهيروشيما، وفي كل اليابان"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "أوساكا أم هيروشيما",
+      "p": [
+       "المدينتان تصنعان طبقين مختلفين، وكل منهما فخورة بطبقها."
+      ],
+      "ul": [
+       "أوساكا: يخلط كل شيء في الخليط ويطهى فطيرة واحدة سميكة.",
+       "هيروشيما: كريب رقيق، ثم جبل من الملفوف، ثم نودلز مقلية وبيضة، طبقة فوق طبقة.",
+       "في أوساكا تطهوها غالبا بنفسك على صفيحة في طاولتك. وفي هيروشيما يطهوها الطاهي.",
+       "في هيروشيما مبنى «أوكونوميمورا» فيه أكشاك صغيرة كثيرة للأوكونومياكي."
+      ]
+     },
+     {
+      "h": "كيف تطلب",
+      "p": [
+       "الأسماء تتبع قاعدة بسيطة."
+      ],
+      "ul": [
+       "«بوتا تاما»: خنزير وبيض. «إيكا تاما»: حبار. «إيبي تاما»: روبيان.",
+       "«ميكس»: قليل من كل شيء.",
+       "في هيروشيما «نيكو تاما سوبا»: لحم وبيض ونودلز سوبا. قل «أودون» للنودلز السميكة.",
+       "كلها مباشرة من الصفيحة بالملعقة المسطحة الصغيرة، واسمها «هيرا»."
+      ]
+     },
+     {
+      "h": "الخنزير والبدائل",
+      "p": [
+       "لحم بطن الخنزير هو الحشوة المعتادة، لكنه ليس الوحيد."
+      ],
+      "ul": [
+       "اطلب «إيبي» أو «إيكا» إن كنت تتجنب الخنزير.",
+       "الصفيحة نفسها تستعمل لكل شيء. اسأل إن كان ذلك يهمك.",
+       "صلصة «أوكونومي» المعبأة مصنوعة من الفواكه والخضر والخل، وتخلو من الخنزير في العادة.",
+       "«مونجاياكي» في طوكيو قريبة سائلة منها، تؤكل من الصفيحة بملعقة صغيرة جدا."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "أوكونومياكي بالروبيان أو الدجاج",
+      "serves": 2,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "على طريقة أوساكا، فطيرتان في المقلاة.",
+      "ingredients": [
+       "100 غرام من الدقيق العادي",
+       "120 مل من مرق «داشي» أو الماء",
+       "بيضتان",
+       "300 غرام من الملفوف الأبيض، مقطع رفيعا جدا",
+       "عودا بصل أخضر، شرائح",
+       "3 ملاعق كبيرة من فتات التمبورا «تينكاسو» أو البانكو",
+       "150 غراما من الروبيان المقشر أو الدجاج المقطع شرائح رقيقة",
+       "ملعقة كبيرة من الزيت",
+       "للصلصة: 3 ملاعق كبيرة من الكاتشب وملعقتان من صلصة ورسيستر وملعقة من الصويا وملعقة من السكر",
+       "مايونيز ياباني ورقائق البونيتو و«آونوري» للتزيين"
+      ],
+      "steps": [
+       "اخفق الدقيق والداشي حتى يصير الخليط ناعما، ثم أضف البيض واخفقه.",
+       "أضف الملفوف والبصل والفتات بلطف. يجب أن يكفي الخليط بالكاد لتماسك الملفوف.",
+       "سخن نصف الزيت في مقلاة على نار متوسطة. صب نصف الخليط واصنع دائرة سمكها 2 سنتيمتر. ضع فوقها نصف الروبيان أو الدجاج.",
+       "اطهها من 5 إلى 6 دقائق، واقلبها بملعقتين مسطحتين، واطهها من 5 إلى 6 دقائق أخرى مع ضغط خفيف. اصنع الثانية.",
+       "اخلط مكونات الصلصة. ادهن بها الفطيرة الساخنة.",
+       "ارسم خطوطا من المايونيز، ثم أضف رقائق البونيتو و«آونوري». قطعها مثلثات."
+      ],
+      "tip": "قطع الملفوف رفيعا جدا. القطع السميكة تبقى نيئة وتفكك الفطيرة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "لماذا تتحرك رقائق البونيتو؟",
+      "a": "الحرارة تجعل الرقائق الرقيقة تلتف وتتموج. ليست حية."
+     },
+     {
+      "q": "هل أستطيع جعلها نباتية؟",
+      "a": "نعم. استعمل الماء بدل الداشي، واترك البونيتو، وأضف جبنا أو فطرا."
+     }
+    ],
+    "name": "الأوكونومياكي",
+    "title": "الأوكونومياكي: على طريقة أوساكا أم هيروشيما؟ مع الوصفة",
+    "description": "فطيرة الملفوف اليابانية المالحة: كيف تخلطها أوساكا وكيف تبنيها هيروشيما طبقات مع النودلز، وكيف تطلبها عند الصفيحة، ووصفة بلا خنزير."
+   },
+   "fr": {
+    "intro": [
+     "L'okonomiyaki est une épaisse galette salée de pâte et de chou émincé, cuite sur une plaque de fonte brûlante, puis nappée de sauce brune sucrée, de mayonnaise, de copeaux de bonite séchée et d'algue verte.",
+     "Son nom veut dire grillé comme vous l'aimez. On choisit la garniture : porc, calamar, crevettes, fromage, galette de riz."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Farine, œuf, dashi, beaucoup de chou"
+     ],
+     [
+      "Garnitures",
+      "Porc, calamar, crevettes, fromage, nouilles"
+     ],
+     [
+      "Dessus",
+      "Sauce okonomi, mayonnaise, copeaux de bonite, aonori"
+     ],
+     [
+      "Où",
+      "Osaka et Hiroshima, et partout au Japon"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Osaka ou Hiroshima",
+      "p": [
+       "Les deux villes font deux plats différents, et chacune est fière du sien."
+      ],
+      "ul": [
+       "Osaka : tout est mélangé à la pâte et cuit en une seule galette épaisse.",
+       "Hiroshima : une crêpe fine, puis une montagne de chou, puis des nouilles sautées et un œuf, par couches.",
+       "À Osaka, on la cuit souvent soi-même sur la plaque de la table. À Hiroshima, c'est le cuisinier.",
+       "Hiroshima a Okonomimura, un immeuble rempli de petits comptoirs d'okonomiyaki."
+      ]
+     },
+     {
+      "h": "Commander",
+      "p": [
+       "Les noms suivent une logique simple."
+      ],
+      "ul": [
+       "Buta-tama : porc et œuf. Ika-tama : calamar. Ebi-tama : crevettes.",
+       "Mix : un peu de tout.",
+       "À Hiroshima, niku-tama-soba : porc, œuf et nouilles soba. Dites udon pour des nouilles épaisses.",
+       "Mangez-la directement sur la plaque avec la petite spatule, la hera."
+      ]
+     },
+     {
+      "h": "Porc et alternatives",
+      "p": [
+       "La poitrine de porc est la garniture habituelle, mais pas la seule."
+      ],
+      "ul": [
+       "Demandez ebi ou ika si vous évitez le porc.",
+       "La même plaque sert pour tout. Demandez si c'est important pour vous.",
+       "La sauce okonomi en bouteille est faite de fruits, de légumes et de vinaigre, et en général sans porc.",
+       "À Tokyo, le monjayaki est un cousin coulant, mangé sur la plaque avec une minuscule spatule."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Okonomiyaki aux crevettes ou au poulet",
+      "serves": 2,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "Façon Osaka, deux galettes, à la poêle.",
+      "ingredients": [
+       "100 g de farine",
+       "120 ml de dashi ou d'eau",
+       "2 œufs",
+       "300 g de chou blanc émincé très fin",
+       "2 cébettes émincées",
+       "3 c. à soupe de tenkasu, miettes de tempura, ou de panko",
+       "150 g de crevettes décortiquées ou de poulet en fines lamelles",
+       "1 c. à soupe d'huile",
+       "Pour la sauce : 3 c. à soupe de ketchup, 2 de sauce Worcestershire, 1 de sauce soja et 1 de sucre",
+       "Mayonnaise japonaise, copeaux de bonite et aonori pour finir"
+      ],
+      "steps": [
+       "Fouettez la farine et le dashi jusqu'à ce que ce soit lisse, puis incorporez les œufs.",
+       "Ajoutez chou, cébettes et miettes. Il faut juste assez de pâte pour lier le chou.",
+       "Chauffez la moitié de l'huile à feu moyen. Versez la moitié du mélange en un disque de 2 cm d'épaisseur. Posez dessus la moitié des crevettes ou du poulet.",
+       "Cuisez 5 à 6 minutes, retournez avec deux spatules et cuisez encore 5 à 6 minutes en pressant légèrement. Faites la seconde.",
+       "Mélangez les ingrédients de la sauce. Badigeonnez-en la galette chaude.",
+       "Tracez des lignes de mayonnaise, puis ajoutez bonite et aonori. Coupez en parts."
+      ],
+      "tip": "Émincez le chou très finement. Les gros morceaux restent crus et la galette se défait."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Pourquoi les copeaux de bonite bougent-ils ?",
+      "a": "La chaleur fait onduler les copeaux très fins. Ils ne sont pas vivants."
+     },
+     {
+      "q": "Peut-on la faire végétarienne ?",
+      "a": "Oui. Remplacez le dashi par de l'eau, supprimez la bonite et ajoutez fromage ou champignons."
+     }
+    ],
+    "name": "Okonomiyaki",
+    "title": "Okonomiyaki : façon Osaka ou Hiroshima, et la recette",
+    "description": "La galette salée au chou du Japon : Osaka mélange tout, Hiroshima superpose avec des nouilles, comment commander à la plaque, et une recette sans porc."
+   },
+   "es": {
+    "intro": [
+     "El okonomiyaki es una torta salada y gruesa de masa y col picada, hecha en una plancha de hierro muy caliente y cubierta con una salsa marrón dulce, mayonesa, copos de bonito seco y alga verde.",
+     "Su nombre significa a la plancha como te guste. Tú eliges el relleno: cerdo, calamar, gambas, queso, pastel de arroz."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Harina, huevo, dashi y mucha col"
+     ],
+     [
+      "Rellenos",
+      "Cerdo, calamar, gambas, queso, fideos"
+     ],
+     [
+      "Encima",
+      "Salsa okonomi, mayonesa, copos de bonito, aonori"
+     ],
+     [
+      "Dónde",
+      "Osaka e Hiroshima, y en todo Japón"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Osaka o Hiroshima",
+      "p": [
+       "Las dos ciudades hacen dos platos distintos y cada una presume del suyo."
+      ],
+      "ul": [
+       "Osaka: todo se mezcla en la masa y se hace una sola torta gruesa.",
+       "Hiroshima: un crep fino, luego una montaña de col, luego fideos salteados y un huevo, por capas.",
+       "En Osaka muchas veces la haces tú en la plancha de la mesa. En Hiroshima la hace el cocinero.",
+       "Hiroshima tiene Okonomimura, un edificio lleno de puestecitos de okonomiyaki."
+      ]
+     },
+     {
+      "h": "Cómo pedir",
+      "p": [
+       "Los nombres siguen un patrón sencillo."
+      ],
+      "ul": [
+       "Buta-tama: cerdo y huevo. Ika-tama: calamar. Ebi-tama: gambas.",
+       "Mix: un poco de todo.",
+       "En Hiroshima, niku-tama-soba es cerdo, huevo y fideos soba. Di udon si los quieres gruesos.",
+       "Cómela directamente de la plancha con la espátula pequeña, la hera."
+      ]
+     },
+     {
+      "h": "Cerdo y alternativas",
+      "p": [
+       "La panceta de cerdo es el relleno habitual, pero no el único."
+      ],
+      "ul": [
+       "Pide ebi o ika si no comes cerdo.",
+       "La misma plancha se usa para todo. Pregunta si te importa.",
+       "La salsa okonomi embotellada lleva fruta, verdura y vinagre, y normalmente no lleva cerdo.",
+       "En Tokio, el monjayaki es un primo más líquido que se come de la plancha con una espátula diminuta."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Okonomiyaki de gambas o pollo",
+      "serves": 2,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "Estilo Osaka, dos tortas, en sartén.",
+      "ingredients": [
+       "100 g de harina común",
+       "120 ml de dashi o agua",
+       "2 huevos",
+       "300 g de col blanca muy picada",
+       "2 cebolletas en rodajas",
+       "3 cucharadas de tenkasu, migas de tempura, o panko",
+       "150 g de gambas peladas o pollo en tiras finas",
+       "1 cucharada de aceite",
+       "Para la salsa: 3 cucharadas de kétchup, 2 de salsa Worcestershire, 1 de soja y 1 de azúcar",
+       "Mayonesa japonesa, copos de bonito y aonori para terminar"
+      ],
+      "steps": [
+       "Bate la harina con el dashi hasta que quede lisa y luego añade los huevos.",
+       "Incorpora la col, la cebolleta y las migas. Solo tiene que haber masa suficiente para unir la col.",
+       "Calienta la mitad del aceite a fuego medio. Echa la mitad de la mezcla y forma un círculo de 2 cm de grosor. Pon encima la mitad de las gambas o el pollo.",
+       "Hazla de 5 a 6 minutos, dale la vuelta con dos espátulas y hazla de 5 a 6 minutos más, apretando un poco. Haz la segunda.",
+       "Mezcla los ingredientes de la salsa. Píntala sobre la torta caliente.",
+       "Dibuja líneas de mayonesa y añade el bonito y el aonori. Corta en porciones."
+      ],
+      "tip": "Pica la col muy fina. Los trozos gruesos se quedan crudos y la torta se rompe."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Por qué se mueven los copos de bonito?",
+      "a": "El calor hace que los copos finos se ricen y ondulen. No están vivos."
+     },
+     {
+      "q": "¿Se puede hacer vegetariana?",
+      "a": "Sí. Usa agua en vez de dashi, quita el bonito y añade queso o setas."
+     }
+    ],
+    "name": "Okonomiyaki",
+    "title": "Okonomiyaki: estilo Osaka o Hiroshima, y receta",
+    "description": "La torta salada de col de Japón: cómo la mezcla Osaka y cómo la monta Hiroshima con fideos, cómo pedirla en la plancha y una receta sin cerdo."
+   },
+   "de": {
+    "intro": [
+     "Okonomiyaki ist ein dicker, herzhafter Pfannkuchen aus Teig und fein geschnittenem Kohl, auf einer heißen Eisenplatte gebraten und mit süßer brauner Soße, Mayonnaise, getrockneten Bonitoflocken und grüner Alge bedeckt.",
+     "Der Name heißt etwa gegrillt, wie du es magst. Du wählst die Füllung: Schwein, Tintenfisch, Garnelen, Käse, Reiskuchen."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Mehl, Ei, Dashi, viel Kohl"
+     ],
+     [
+      "Füllungen",
+      "Schwein, Tintenfisch, Garnelen, Käse, Nudeln"
+     ],
+     [
+      "Obendrauf",
+      "Okonomi-Soße, Mayonnaise, Bonitoflocken, Aonori"
+     ],
+     [
+      "Wo",
+      "Osaka und Hiroshima, und überall in Japan"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Osaka oder Hiroshima",
+      "p": [
+       "Die zwei Städte machen zwei verschiedene Gerichte, und beide sind stolz auf ihres."
+      ],
+      "ul": [
+       "Osaka: Alles wird in den Teig gemischt und als ein dicker Pfannkuchen gebraten.",
+       "Hiroshima: dünner Crêpe, darauf ein Berg Kohl, dann gebratene Nudeln und ein Ei, in Schichten.",
+       "In Osaka brätst du ihn oft selbst auf der Platte im Tisch. In Hiroshima macht ihn der Koch.",
+       "Hiroshima hat Okonomimura, ein Haus voller kleiner Okonomiyaki-Stände."
+      ]
+     },
+     {
+      "h": "So bestellst du",
+      "p": [
+       "Die Namen folgen einem einfachen Muster."
+      ],
+      "ul": [
+       "Buta-tama: Schwein und Ei. Ika-tama: Tintenfisch. Ebi-tama: Garnelen.",
+       "Mix: von allem etwas.",
+       "In Hiroshima ist Niku-tama-soba Schwein, Ei und Soba-Nudeln. Sag Udon für dicke Nudeln.",
+       "Iss direkt von der Platte mit dem kleinen Spatel, der Hera."
+      ]
+     },
+     {
+      "h": "Schwein und Alternativen",
+      "p": [
+       "Schweinebauch ist die übliche Füllung, aber nicht die einzige."
+      ],
+      "ul": [
+       "Bestell Ebi oder Ika, wenn du kein Schwein isst.",
+       "Dieselbe Platte wird für alles benutzt. Frag, wenn es dir wichtig ist.",
+       "Okonomi-Soße aus der Flasche besteht aus Obst, Gemüse und Essig und ist meist ohne Schwein.",
+       "In Tokio ist Monjayaki ein flüssiger Verwandter, der mit einem winzigen Spatel von der Platte gegessen wird."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Okonomiyaki mit Garnelen oder Huhn",
+      "serves": 2,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "Nach Osaka-Art, zwei Pfannkuchen, in der Pfanne.",
+      "ingredients": [
+       "100 g Weizenmehl",
+       "120 ml Dashi oder Wasser",
+       "2 Eier",
+       "300 g Weißkohl, sehr fein geschnitten",
+       "2 Frühlingszwiebeln in Ringen",
+       "3 EL Tenkasu-Tempurakrümel oder Panko",
+       "150 g geschälte Garnelen oder Hähnchen in dünnen Streifen",
+       "1 EL Öl",
+       "Für die Soße: 3 EL Ketchup, 2 EL Worcestershiresoße, 1 EL Sojasoße und 1 EL Zucker",
+       "Japanische Mayonnaise, Bonitoflocken und Aonori zum Fertigstellen"
+      ],
+      "steps": [
+       "Mehl und Dashi glatt rühren, dann die Eier unterschlagen.",
+       "Kohl, Frühlingszwiebeln und Krümel unterheben. Es soll gerade genug Teig da sein, um den Kohl zu binden.",
+       "Die Hälfte des Öls bei mittlerer Hitze erhitzen. Die Hälfte der Masse zu einem 2 cm dicken Kreis formen. Die Hälfte der Garnelen oder des Huhns darauflegen.",
+       "5 bis 6 Minuten braten, mit zwei Pfannenwendern wenden und weitere 5 bis 6 Minuten braten, leicht andrücken. Den zweiten genauso machen.",
+       "Die Soßenzutaten verrühren. Den heißen Pfannkuchen damit bestreichen.",
+       "Linien aus Mayonnaise ziehen, dann Bonitoflocken und Aonori darüber. In Stücke schneiden."
+      ],
+      "tip": "Schneide den Kohl sehr fein. Dicke Stücke bleiben roh, und der Pfannkuchen fällt auseinander."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Warum bewegen sich die Bonitoflocken?",
+      "a": "Die Hitze lässt die dünnen Flocken sich kräuseln und wiegen. Sie leben nicht."
+     },
+     {
+      "q": "Geht es vegetarisch?",
+      "a": "Ja. Nimm Wasser statt Dashi, lass den Bonito weg und gib Käse oder Pilze dazu."
+     }
+    ],
+    "name": "Okonomiyaki",
+    "title": "Okonomiyaki: Osaka oder Hiroshima, mit Rezept",
+    "description": "Japans herzhafter Kohlpfannkuchen: wie Osaka ihn mischt und Hiroshima ihn mit Nudeln schichtet, wie man an der Platte bestellt, und ein Rezept ohne Schwein."
+   }
+  }
+ },
+ "takoyaki": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "円周率３パーセント",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Niku_Tokidoki_Lemon_Sour_Foods_20220807-10.jpg",
+   "alt": {
+    "en": "Takoyaki with sauce and bonito flakes on a black plate",
+    "ar": "تاكوياكي بالصلصة ورقائق البونيتو في طبق أسود",
+    "fr": "Takoyaki avec sauce et copeaux de bonite sur une assiette noire",
+    "es": "Takoyaki con salsa y copos de bonito en un plato negro",
+    "de": "Takoyaki mit Soße und Bonitoflocken auf einem schwarzen Teller"
+   }
+  },
+  "sources": [
+   {
+    "name": "Japan Experience: takoyaki and Osaka",
+    "url": "https://www.japan-experience.com/plan-your-trip/to-know/japanese-food-and-drink/takoyaki-and-osaka"
+   },
+   {
+    "name": "Unseen Japan: the history of takoyaki",
+    "url": "https://unseen-japan.com/takoyaki-japan-history/"
+   },
+   {
+    "name": "JETRO: takoyaki",
+    "url": "https://japan-food.jetro.go.jp/en/feature/detail/755.html"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Takoyaki are small balls of runny batter with a piece of octopus inside, cooked in a pan with round holes and turned with a pick until crisp outside and soft inside.",
+     "They are Osaka's favourite snack. Many families there own a takoyaki pan and make them at home with friends."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Flour, egg, dashi"
+     ],
+     [
+      "Inside",
+      "Boiled octopus, spring onion, pickled ginger, tempura crumbs"
+     ],
+     [
+      "On top",
+      "Sauce, mayonnaise, aonori, bonito flakes"
+     ],
+     [
+      "Usual portion",
+      "6, 8 or 10 balls in a paper boat"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Where they come from",
+      "p": [
+       "The story starts with a street vendor in Osaka."
+      ],
+      "ul": [
+       "Tomekichi Endo is credited with takoyaki in 1935. His shop, Aizuya, is still open.",
+       "Before that he sold similar balls with beef and other fillings. Octopus came later.",
+       "Aizuya still serves them plain, without sauce or mayonnaise, as at the start.",
+       "In Akashi, near Kobe, akashiyaki are softer, rich in egg, and dipped in broth."
+      ]
+     },
+     {
+      "h": "How to eat them",
+      "p": [
+       "The first bite teaches everyone the same lesson."
+      ],
+      "ul": [
+       "The inside stays very hot for minutes. Bite a small hole first and let the steam out.",
+       "Use the pick or toothpick in the boat. Chopsticks are not needed.",
+       "Dōtonbori in Osaka has many stands next to each other. Long queues usually mean fresh batches.",
+       "Ask for negi-pon, with spring onion and citrus soy sauce, for a lighter version."
+      ]
+     },
+     {
+      "h": "Good to know",
+      "p": [
+       "A few details help if you have rules about food."
+      ],
+      "ul": [
+       "The octopus is the only meat in the classic version.",
+       "The batter is made with dashi, a fish broth.",
+       "Some stalls add cheese, sausage or kimchi. Read the board.",
+       "Frozen takoyaki in supermarkets abroad are a quick way to taste them, but not the same."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Takoyaki at home",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "About 28 balls. You need a takoyaki pan or an electric takoyaki plate.",
+      "ingredients": [
+       "100 g plain flour",
+       "2 eggs",
+       "400 ml cold dashi",
+       "1 tsp soy sauce",
+       "150 g boiled octopus, in 1 cm pieces",
+       "3 spring onions, finely sliced",
+       "2 tbsp pickled ginger, chopped",
+       "4 tbsp tenkasu tempura crumbs",
+       "Oil for the pan",
+       "Takoyaki or okonomi sauce, mayonnaise, aonori and bonito flakes"
+      ],
+      "steps": [
+       "Whisk the flour, eggs, dashi and soy into a thin batter. Pour it into a jug.",
+       "Heat the pan well on medium-high heat and brush every hole and the flat parts with oil.",
+       "Fill the holes to the top and let the batter flow over. Put a piece of octopus in each, then sprinkle spring onion, ginger and crumbs over everything.",
+       "After 2 minutes, when the bottoms are set, use a pick to turn each ball a quarter turn, folding the extra batter in.",
+       "Keep turning every minute for 6 to 8 minutes, until round, brown and crisp.",
+       "Put them on plates, add sauce and mayonnaise, then aonori and bonito flakes."
+      ],
+      "tip": "Use more batter than seems right. The extra outside the holes becomes the shell when you turn them."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is there an alternative to octopus?",
+      "a": "Yes: prawns, sausage, cheese or a piece of mochi. Then it is no longer tako, octopus, but the method is the same."
+     },
+     {
+      "q": "Why are mine flat on one side?",
+      "a": "The batter was not overflowing the holes, or you turned them too early."
+     }
+    ],
+    "name": "Takoyaki",
+    "title": "Takoyaki: Osaka's octopus balls, how to eat them, recipe",
+    "description": "Who invented takoyaki in Osaka in 1935, why the inside burns, where to eat them in Dōtonbori, their cousin from Akashi, and a recipe if you have the pan."
+   },
+   "ar": {
+    "intro": [
+     "التاكوياكي كرات صغيرة من خليط سائل في داخلها قطعة أخطبوط، تطهى في مقلاة فيها حفر مستديرة، وتقلب بعود حتى تقرمش من الخارج وتبقى طرية من الداخل.",
+     "هي الوجبة الخفيفة المفضلة في أوساكا. تملك عائلات كثيرة هناك مقلاة تاكوياكي وتصنعها في البيت مع الأصدقاء."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "دقيق وبيض ومرق «داشي»"
+     ],
+     [
+      "في الداخل",
+      "أخطبوط مسلوق وبصل أخضر وزنجبيل مخلل وفتات تمبورا"
+     ],
+     [
+      "على الوجه",
+      "صلصة ومايونيز و«آونوري» ورقائق البونيتو"
+     ],
+     [
+      "الحصة المعتادة",
+      "6 أو 8 أو 10 كرات في قارب من الورق"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "من أين جاءت",
+      "p": [
+       "تبدأ القصة ببائع في شوارع أوساكا."
+      ],
+      "ul": [
+       "ينسب التاكوياكي إلى تومكيتشي إندو سنة 1935. ومحله «آيزويا» ما زال مفتوحا.",
+       "قبل ذلك كان يبيع كرات شبيهة باللحم البقري وحشوات أخرى، ثم جاء الأخطبوط.",
+       "ما زال «آيزويا» يقدمها سادة بلا صلصة ولا مايونيز، كما في البداية.",
+       "في أكاشي قرب كوبي، «أكاشي ياكي» أطرى وغنية بالبيض، وتغمس في المرق."
+      ]
+     },
+     {
+      "h": "كيف تأكلها",
+      "p": [
+       "اللقمة الأولى تعلم الجميع الدرس نفسه."
+      ],
+      "ul": [
+       "يبقى داخلها ساخنا جدا عدة دقائق. اقضم ثقبا صغيرا أولا ودع البخار يخرج.",
+       "استعمل العود الموجود في القارب، فلا حاجة إلى العيدان.",
+       "في دوتونبوري بأوساكا أكشاك كثيرة متجاورة. الطابور الطويل يعني غالبا دفعات طازجة.",
+       "اطلب «نيغي بون» بالبصل الأخضر وصويا الحمضيات لنسخة أخف."
+      ]
+     },
+     {
+      "h": "من المفيد أن تعرف",
+      "p": [
+       "بعض التفاصيل تساعدك إن كانت لك قواعد في الطعام."
+      ],
+      "ul": [
+       "الأخطبوط هو اللحم الوحيد في النسخة الكلاسيكية.",
+       "يصنع الخليط بالداشي، وهو مرق سمك.",
+       "بعض الأكشاك تضيف الجبن أو النقانق أو الكيمتشي. اقرأ اللوحة.",
+       "التاكوياكي المجمدة في متاجر الخارج طريقة سريعة لتذوقها، لكنها ليست مثلها."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "تاكوياكي في البيت",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "نحو 28 كرة. تحتاج إلى مقلاة تاكوياكي أو صفيحة كهربائية خاصة بها.",
+      "ingredients": [
+       "100 غرام من الدقيق العادي",
+       "بيضتان",
+       "400 مل من مرق «داشي» البارد",
+       "ملعقة صغيرة من الصويا",
+       "150 غراما من الأخطبوط المسلوق، قطع من 1 سنتيمتر",
+       "3 أعواد بصل أخضر، شرائح رفيعة",
+       "ملعقتان كبيرتان من الزنجبيل المخلل المفروم",
+       "4 ملاعق كبيرة من فتات التمبورا «تينكاسو»",
+       "زيت للمقلاة",
+       "صلصة تاكوياكي أو أوكونومي ومايونيز و«آونوري» ورقائق البونيتو"
+      ],
+      "steps": [
+       "اخفق الدقيق والبيض والداشي والصويا حتى يصير خليطا سائلا. صبه في إبريق.",
+       "سخن المقلاة جيدا على نار متوسطة إلى عالية، وادهن كل حفرة والأجزاء المسطحة بالزيت.",
+       "املأ الحفر حتى الحافة ودع الخليط يفيض. ضع قطعة أخطبوط في كل حفرة، ثم انثر البصل والزنجبيل والفتات فوق الكل.",
+       "بعد دقيقتين، حين يتماسك القاع، أدر كل كرة ربع دورة بالعود، مع طي الخليط الزائد إلى الداخل.",
+       "واصل التقليب كل دقيقة من 6 إلى 8 دقائق حتى تستدير وتحمر وتقرمش.",
+       "ضعها في الأطباق، وأضف الصلصة والمايونيز، ثم «آونوري» ورقائق البونيتو."
+      ],
+      "tip": "استعمل خليطا أكثر مما يبدو مناسبا. الزائد خارج الحفر يصير القشرة حين تقلبها."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل هناك بديل للأخطبوط؟",
+      "a": "نعم: روبيان أو نقانق أو جبن أو قطعة «موتشي». عندها لم يعد اسمها «تاكو» أي أخطبوط، لكن الطريقة واحدة."
+     },
+     {
+      "q": "لماذا تخرج كراتي مسطحة من جهة؟",
+      "a": "لم يفض الخليط من الحفر، أو قلبتها مبكرا."
+     }
+    ],
+    "name": "التاكوياكي",
+    "title": "التاكوياكي: كرات الأخطبوط في أوساكا وكيف تؤكل ووصفة",
+    "description": "من اخترع التاكوياكي في أوساكا سنة 1935، ولماذا يحرق داخلها، وأين تأكلها في دوتونبوري، وقريبتها من أكاشي، ووصفة إن كانت لديك المقلاة."
+   },
+   "fr": {
+    "intro": [
+     "Les takoyaki sont de petites boules de pâte fluide avec un morceau de poulpe au centre, cuites dans une plaque à alvéoles rondes et tournées avec une pique jusqu'à être croustillantes dehors et fondantes dedans.",
+     "C'est l'en-cas préféré d'Osaka. Beaucoup de familles y ont une plaque à takoyaki et en font à la maison entre amis."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Farine, œuf, dashi"
+     ],
+     [
+      "Dedans",
+      "Poulpe cuit, cébette, gingembre mariné, miettes de tempura"
+     ],
+     [
+      "Dessus",
+      "Sauce, mayonnaise, aonori, copeaux de bonite"
+     ],
+     [
+      "Portion habituelle",
+      "6, 8 ou 10 boules dans une barquette en papier"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "D'où ils viennent",
+      "p": [
+       "L'histoire commence avec un marchand de rue d'Osaka."
+      ],
+      "ul": [
+       "On attribue les takoyaki à Tomekichi Endo, en 1935. Sa boutique, Aizuya, existe toujours.",
+       "Avant cela, il vendait des boules semblables au bœuf et à d'autres garnitures. Le poulpe est venu ensuite.",
+       "Aizuya les sert encore nature, sans sauce ni mayonnaise, comme au début.",
+       "À Akashi, près de Kobe, les akashiyaki sont plus tendres, riches en œuf, et trempés dans un bouillon."
+      ]
+     },
+     {
+      "h": "Comment les manger",
+      "p": [
+       "La première bouchée apprend à tout le monde la même leçon."
+      ],
+      "ul": [
+       "L'intérieur reste brûlant plusieurs minutes. Croquez d'abord un petit trou pour laisser sortir la vapeur.",
+       "Utilisez la pique fournie dans la barquette. Pas besoin de baguettes.",
+       "À Dōtonbori, à Osaka, les stands se suivent. Une longue file signifie souvent des fournées fraîches.",
+       "Demandez negi-pon, avec cébette et soja aux agrumes, pour une version plus légère."
+      ]
+     },
+     {
+      "h": "Bon à savoir",
+      "p": [
+       "Quelques détails aident si vous suivez des règles alimentaires."
+      ],
+      "ul": [
+       "Le poulpe est la seule viande de la version classique.",
+       "La pâte est faite au dashi, un bouillon de poisson.",
+       "Certains stands ajoutent fromage, saucisse ou kimchi. Lisez le panneau.",
+       "Les takoyaki surgelés des supermarchés à l'étranger donnent une idée, mais ce n'est pas pareil."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Takoyaki à la maison",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "Environ 28 boules. Il faut une plaque à takoyaki, en fonte ou électrique.",
+      "ingredients": [
+       "100 g de farine",
+       "2 œufs",
+       "400 ml de dashi froid",
+       "1 c. à café de sauce soja",
+       "150 g de poulpe cuit en dés de 1 cm",
+       "3 cébettes finement émincées",
+       "2 c. à soupe de gingembre mariné haché",
+       "4 c. à soupe de tenkasu, miettes de tempura",
+       "Huile pour la plaque",
+       "Sauce takoyaki ou okonomi, mayonnaise, aonori et copeaux de bonite"
+      ],
+      "steps": [
+       "Fouettez farine, œufs, dashi et soja en une pâte fluide. Versez-la dans un pichet.",
+       "Chauffez bien la plaque à feu moyen-vif et huilez chaque alvéole et les parties plates.",
+       "Remplissez les alvéoles à ras bord en laissant déborder. Mettez un dé de poulpe dans chacune, puis parsemez le tout de cébette, gingembre et miettes.",
+       "Au bout de 2 minutes, quand le fond a pris, tournez chaque boule d'un quart de tour avec la pique en repliant l'excédent de pâte.",
+       "Continuez à tourner chaque minute pendant 6 à 8 minutes, jusqu'à ce qu'elles soient rondes, dorées et croustillantes.",
+       "Disposez-les, ajoutez sauce et mayonnaise, puis aonori et bonite."
+      ],
+      "tip": "Mettez plus de pâte que vous ne le pensez. Ce qui déborde forme la coque quand on tourne."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Existe-t-il une alternative au poulpe ?",
+      "a": "Oui : crevette, saucisse, fromage ou un morceau de mochi. Ce n'est plus du tako, du poulpe, mais la méthode est la même."
+     },
+     {
+      "q": "Pourquoi les miens sont-ils plats d'un côté ?",
+      "a": "La pâte ne débordait pas assez, ou vous les avez tournés trop tôt."
+     }
+    ],
+    "name": "Takoyaki",
+    "title": "Takoyaki : les boulettes de poulpe d'Osaka, et la recette",
+    "description": "Qui a inventé les takoyaki à Osaka en 1935, pourquoi l'intérieur brûle, où en manger à Dōtonbori, leur cousin d'Akashi, et une recette avec la plaque."
+   },
+   "es": {
+    "intro": [
+     "Los takoyaki son bolitas de masa líquida con un trozo de pulpo dentro, hechas en una plancha con huecos redondos y giradas con un pincho hasta que quedan crujientes por fuera y tiernas por dentro.",
+     "Son el aperitivo favorito de Osaka. Muchas familias tienen allí una plancha de takoyaki y los hacen en casa con amigos."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Harina, huevo y dashi"
+     ],
+     [
+      "Dentro",
+      "Pulpo cocido, cebolleta, jengibre encurtido, migas de tempura"
+     ],
+     [
+      "Encima",
+      "Salsa, mayonesa, aonori, copos de bonito"
+     ],
+     [
+      "Ración habitual",
+      "6, 8 o 10 bolas en una barquita de papel"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "De dónde vienen",
+      "p": [
+       "La historia empieza con un vendedor callejero de Osaka."
+      ],
+      "ul": [
+       "Se atribuyen a Tomekichi Endo en 1935. Su local, Aizuya, sigue abierto.",
+       "Antes vendía bolas parecidas con ternera y otros rellenos. El pulpo llegó después.",
+       "Aizuya los sigue sirviendo solos, sin salsa ni mayonesa, como al principio.",
+       "En Akashi, cerca de Kobe, los akashiyaki son más tiernos, llevan mucho huevo y se mojan en caldo."
+      ]
+     },
+     {
+      "h": "Cómo comerlos",
+      "p": [
+       "El primer bocado enseña a todos la misma lección."
+      ],
+      "ul": [
+       "El interior sigue ardiendo varios minutos. Muerde primero un agujerito y deja salir el vapor.",
+       "Usa el palillo que viene en la barquita. No hacen falta palillos chinos.",
+       "En Dōtonbori, en Osaka, hay muchos puestos seguidos. Una cola larga suele significar tandas recién hechas.",
+       "Pide negi-pon, con cebolleta y soja de cítricos, si quieres una versión más ligera."
+      ]
+     },
+     {
+      "h": "Conviene saber",
+      "p": [
+       "Algunos detalles ayudan si sigues normas con la comida."
+      ],
+      "ul": [
+       "El pulpo es la única carne de la versión clásica.",
+       "La masa se hace con dashi, un caldo de pescado.",
+       "Algunos puestos añaden queso, salchicha o kimchi. Lee el cartel.",
+       "Los takoyaki congelados de los supermercados fuera de Japón sirven para probar, pero no son lo mismo."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Takoyaki en casa",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "Unas 28 bolas. Necesitas una plancha de takoyaki o una eléctrica.",
+      "ingredients": [
+       "100 g de harina común",
+       "2 huevos",
+       "400 ml de dashi frío",
+       "1 cucharadita de salsa de soja",
+       "150 g de pulpo cocido en trozos de 1 cm",
+       "3 cebolletas muy picadas",
+       "2 cucharadas de jengibre encurtido picado",
+       "4 cucharadas de tenkasu, migas de tempura",
+       "Aceite para la plancha",
+       "Salsa takoyaki u okonomi, mayonesa, aonori y copos de bonito"
+      ],
+      "steps": [
+       "Bate la harina, los huevos, el dashi y la soja hasta tener una masa líquida. Pásala a una jarra.",
+       "Calienta bien la plancha a fuego medio-alto y unta de aceite cada hueco y las partes planas.",
+       "Llena los huecos hasta arriba y deja que se desborde. Pon un trozo de pulpo en cada uno y reparte cebolleta, jengibre y migas por encima de todo.",
+       "A los 2 minutos, cuando cuaje el fondo, gira cada bola un cuarto de vuelta con el pincho, metiendo dentro la masa que sobra.",
+       "Sigue girando cada minuto durante 6 a 8 minutos, hasta que estén redondas, doradas y crujientes.",
+       "Ponlas en platos, añade salsa y mayonesa, y luego aonori y bonito."
+      ],
+      "tip": "Usa más masa de la que parece. La que sobra fuera de los huecos se convierte en la cáscara al girarlas."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Hay alternativa al pulpo?",
+      "a": "Sí: gambas, salchicha, queso o un trozo de mochi. Ya no es tako, pulpo, pero el método es el mismo."
+     },
+     {
+      "q": "¿Por qué me salen planas por un lado?",
+      "a": "La masa no desbordaba los huecos, o las giraste demasiado pronto."
+     }
+    ],
+    "name": "Takoyaki",
+    "title": "Takoyaki: las bolas de pulpo de Osaka, y la receta",
+    "description": "Quién inventó el takoyaki en Osaka en 1935, por qué quema por dentro, dónde comerlo en Dōtonbori, su primo de Akashi y una receta si tienes la plancha."
+   },
+   "de": {
+    "intro": [
+     "Takoyaki sind kleine Kugeln aus flüssigem Teig mit einem Stück Oktopus darin. Man gart sie in einer Pfanne mit runden Mulden und dreht sie mit einem Spieß, bis sie außen knusprig und innen weich sind.",
+     "Sie sind Osakas liebster Snack. Viele Familien dort besitzen eine Takoyaki-Pfanne und machen sie zu Hause mit Freunden."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Mehl, Ei, Dashi"
+     ],
+     [
+      "Innen",
+      "Gekochter Oktopus, Frühlingszwiebel, eingelegter Ingwer, Tempurakrümel"
+     ],
+     [
+      "Obendrauf",
+      "Soße, Mayonnaise, Aonori, Bonitoflocken"
+     ],
+     [
+      "Übliche Portion",
+      "6, 8 oder 10 Kugeln im Papierschiffchen"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Woher sie kommen",
+      "p": [
+       "Die Geschichte beginnt bei einem Straßenhändler in Osaka."
+      ],
+      "ul": [
+       "Als Erfinder gilt Tomekichi Endo, 1935. Sein Laden Aizuya gibt es noch.",
+       "Vorher verkaufte er ähnliche Kugeln mit Rindfleisch und anderen Füllungen. Der Oktopus kam später.",
+       "Aizuya serviert sie noch pur, ohne Soße und Mayonnaise, wie am Anfang.",
+       "In Akashi bei Kobe sind Akashiyaki weicher, eireich und werden in Brühe getunkt."
+      ]
+     },
+     {
+      "h": "So isst man sie",
+      "p": [
+       "Der erste Bissen lehrt alle dieselbe Lektion."
+      ],
+      "ul": [
+       "Das Innere bleibt minutenlang sehr heiß. Beiß zuerst ein kleines Loch und lass den Dampf heraus.",
+       "Nimm den Spieß aus dem Schiffchen. Stäbchen brauchst du nicht.",
+       "In Dōtonbori in Osaka stehen viele Stände nebeneinander. Lange Schlangen heißen meist frische Ware.",
+       "Bestell Negi-pon mit Frühlingszwiebel und Zitrus-Soja für eine leichtere Version."
+      ]
+     },
+     {
+      "h": "Gut zu wissen",
+      "p": [
+       "Ein paar Details helfen, wenn du beim Essen Regeln folgst."
+      ],
+      "ul": [
+       "Oktopus ist das einzige Fleisch in der klassischen Version.",
+       "Der Teig wird mit Dashi gemacht, einer Fischbrühe.",
+       "Manche Stände geben Käse, Wurst oder Kimchi dazu. Lies die Tafel.",
+       "Tiefgekühlte Takoyaki aus Supermärkten im Ausland geben einen Eindruck, sind aber nicht dasselbe."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Takoyaki zu Hause",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 15,
+      "intro": "Etwa 28 Kugeln. Du brauchst eine Takoyaki-Pfanne oder eine elektrische Platte.",
+      "ingredients": [
+       "100 g Weizenmehl",
+       "2 Eier",
+       "400 ml kaltes Dashi",
+       "1 TL Sojasoße",
+       "150 g gekochter Oktopus in 1-cm-Stücken",
+       "3 Frühlingszwiebeln, fein geschnitten",
+       "2 EL eingelegter Ingwer, gehackt",
+       "4 EL Tenkasu-Tempurakrümel",
+       "Öl für die Pfanne",
+       "Takoyaki- oder Okonomi-Soße, Mayonnaise, Aonori und Bonitoflocken"
+      ],
+      "steps": [
+       "Mehl, Eier, Dashi und Soja zu einem flüssigen Teig verrühren. In einen Krug füllen.",
+       "Die Pfanne bei mittlerer bis starker Hitze gut erhitzen und alle Mulden und flachen Teile einölen.",
+       "Die Mulden randvoll füllen und den Teig überlaufen lassen. In jede ein Stück Oktopus geben, dann Frühlingszwiebel, Ingwer und Krümel über alles streuen.",
+       "Nach 2 Minuten, wenn der Boden fest ist, jede Kugel mit dem Spieß eine Vierteldrehung weiterdrehen und den überschüssigen Teig einschlagen.",
+       "6 bis 8 Minuten lang jede Minute weiterdrehen, bis sie rund, braun und knusprig sind.",
+       "Auf Teller geben, Soße und Mayonnaise darauf, dann Aonori und Bonitoflocken."
+      ],
+      "tip": "Nimm mehr Teig, als richtig scheint. Was über die Mulden läuft, wird beim Drehen zur Hülle."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Gibt es eine Alternative zum Oktopus?",
+      "a": "Ja: Garnelen, Wurst, Käse oder ein Stück Mochi. Dann ist es kein Tako, kein Oktopus, mehr, aber die Methode bleibt."
+     },
+     {
+      "q": "Warum sind meine auf einer Seite flach?",
+      "a": "Der Teig ist nicht über die Mulden gelaufen, oder du hast zu früh gedreht."
+     }
+    ],
+    "name": "Takoyaki",
+    "title": "Takoyaki: Osakas Oktopusbällchen, richtig essen, Rezept",
+    "description": "Wer Takoyaki 1935 in Osaka erfand, warum das Innere so heiß ist, wo man sie in Dōtonbori isst, ihr Verwandter aus Akashi und ein Rezept mit der Pfanne."
+   }
+  }
+ },
+ "udon": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "Nori Norisa",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Udon_%E4%BA%8C%E6%9D%A1%E5%9F%8E%E5%86%85%E3%81%A7%E9%A3%9F%E3%81%B9%E3%81%9F1000%E5%86%86%E3%81%AE%E3%81%8D%E3%81%A4%E3%81%AD%E3%81%86%E3%81%A9%E3%82%93_(55581436759).jpg",
+   "alt": {
+    "en": "Kitsune udon with fried tofu, spring onion and fish cake in a dark bowl",
+    "ar": "أودون «كيتسوني» بالتوفو المقلي والبصل الأخضر وكعكة السمك في وعاء داكن",
+    "fr": "Kitsune udon au tofu frit, cébette et pâte de poisson dans un bol sombre",
+    "es": "Kitsune udon con tofu frito, cebolleta y pasta de pescado en un cuenco oscuro",
+    "de": "Kitsune-Udon mit frittiertem Tofu, Frühlingszwiebel und Fischkuchen in einer dunklen Schale"
+   }
+  },
+  "sources": [
+   {
+    "name": "Japan Tourism Agency: Sanuki udon",
+    "url": "https://www.mlit.go.jp/tagengo-db/en/H30-01110.html"
+   },
+   {
+    "name": "Kagawa University: Sanuki udon",
+    "url": "https://www.kagawa-u.ac.jp/iecms_english/history_and_culture_of_kagawa/sanuki_udon.html"
+   },
+   {
+    "name": "Government of Japan: Kagawa, the udon prefecture",
+    "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/201707/201707_12_en.html"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Udon are thick, soft and chewy wheat noodles. They are served hot in broth or cold with a dipping sauce, and they are one of the cheapest good meals in Japan.",
+     "The most famous are Sanuki udon from Kagawa, on the island of Shikoku. Sanuki is the old name of the region, and the noodles are firm and square-edged."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Wheat flour, water, salt"
+     ],
+     [
+      "Broth",
+      "Dashi with soy sauce, lighter in the west, darker in the east"
+     ],
+     [
+      "Price",
+      "Often one of the cheapest meals around"
+     ],
+     [
+      "Best region",
+      "Kagawa, on Shikoku"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Kagawa, the udon prefecture",
+      "p": [
+       "Kagawa promotes itself as Udon Prefecture, and it has hundreds of udon shops for a small population."
+      ],
+      "ul": [
+       "Flour, salt from the coast, soy from Shōdoshima and dried sardines for broth were all made locally.",
+       "The broth there is made with iriko, small dried sardines.",
+       "Many shops are self-service: take a tray, choose your noodles, add toppings and pay at the end.",
+       "Visitors book udon taxis whose drivers know the best small shops."
+      ]
+     },
+     {
+      "h": "The bowls by name",
+      "p": [
+       "The name tells you what is on top."
+      ],
+      "ul": [
+       "Kake: plain noodles in hot broth.",
+       "Kitsune: with a sweet fried tofu pouch. Kitsune means fox, which is said to love fried tofu.",
+       "Tanuki: in Tokyo, with tempura crumbs. In Osaka the word can mean something else, so ask.",
+       "Kamatama: hot noodles with a raw egg and soy. Zaru: cold noodles with a dip."
+      ]
+     },
+     {
+      "h": "Eating it",
+      "p": [
+       "Udon is everyday food, so there is little ceremony."
+      ],
+      "ul": [
+       "Slurping is normal, as with ramen.",
+       "Add shichimi pepper and spring onion from the counter.",
+       "Tempura bought on the side often goes straight on top.",
+       "Broth is usually fish-based. The sauces may contain mirin, so ask if that matters to you."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Kitsune udon",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "The fried tofu is simmered sweet, so it soaks the broth like a sponge.",
+      "ingredients": [
+       "2 sheets of aburaage fried tofu",
+       "150 ml dashi for the tofu",
+       "2 tbsp soy sauce",
+       "2 tbsp sugar",
+       "800 ml dashi for the broth",
+       "2 tbsp light soy sauce",
+       "1 tsp salt",
+       "1 tsp sugar",
+       "2 portions frozen udon, about 500 g",
+       "2 spring onions, sliced",
+       "Shichimi pepper, optional"
+      ],
+      "steps": [
+       "Pour boiling water over the fried tofu to remove the oil. Cut each sheet in half.",
+       "Simmer it with 150 ml dashi, the soy and the sugar for 10 minutes, turning once, until most of the liquid is gone.",
+       "Heat the 800 ml dashi with the light soy, salt and sugar. Taste: it should be gentle and clear.",
+       "Boil the frozen udon for 1 to 2 minutes, until loose. Drain.",
+       "Put the noodles in hot bowls and pour over the broth.",
+       "Lay the tofu on top with spring onion. Add shichimi if you like."
+      ],
+      "tip": "Frozen udon is better than dried and nearly as good as fresh. Look for it in Asian shops."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "How is udon different from soba?",
+      "a": "Udon is thick and made from wheat. Soba is thin and made with buckwheat."
+     },
+     {
+      "q": "Can I make dashi without fish?",
+      "a": "Yes. Soak kombu and dried shiitake in cold water overnight for a vegetarian dashi."
+     }
+    ],
+    "name": "Udon",
+    "title": "Udon: Kagawa, the udon prefecture, and kitsune udon recipe",
+    "description": "Japan's thick wheat noodles: why Kagawa calls itself the udon prefecture, how self-service shops work, what kitsune and tanuki mean, and a recipe."
+   },
+   "ar": {
+    "intro": [
+     "الأودون نودلز قمح سميكة طرية ومطاطية. تقدم ساخنة في المرق أو باردة مع صلصة للغمس، وهي من أرخص الوجبات الجيدة في اليابان.",
+     "أشهرها «سانوكي أودون» من كاغاوا في جزيرة شيكوكو. «سانوكي» هو الاسم القديم للمنطقة، ونودلزها متماسكة بحواف مربعة."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "دقيق القمح والماء والملح"
+     ],
+     [
+      "المرق",
+      "«داشي» مع الصويا، أفتح في الغرب وأغمق في الشرق"
+     ],
+     [
+      "السعر",
+      "غالبا من أرخص الوجبات حولك"
+     ],
+     [
+      "أفضل منطقة",
+      "كاغاوا في شيكوكو"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "كاغاوا محافظة الأودون",
+      "p": [
+       "تروج كاغاوا لنفسها باسم «محافظة الأودون»، وفيها مئات المحلات لسكان قليلين."
+      ],
+      "ul": [
+       "الدقيق وملح الساحل وصويا جزيرة شودوشيما والسردين المجفف للمرق كلها كانت تنتج محليا.",
+       "يصنع المرق هناك بـ«إيريكو»، وهو سردين صغير مجفف.",
+       "محلات كثيرة بالخدمة الذاتية: خذ صينية، واختر النودلز، وأضف ما تشاء، وادفع في النهاية.",
+       "يحجز الزوار «سيارات أجرة الأودون» التي يعرف سائقوها أفضل المحلات الصغيرة."
+      ]
+     },
+     {
+      "h": "الأوعية بأسمائها",
+      "p": [
+       "الاسم يخبرك بما فوق النودلز."
+      ],
+      "ul": [
+       "«كاكي»: نودلز سادة في مرق ساخن.",
+       "«كيتسوني»: بجيب توفو مقلي حلو. «كيتسوني» تعني الثعلب، ويقال إنه يحب التوفو المقلي.",
+       "«تانوكي»: في طوكيو بفتات التمبورا. وفي أوساكا قد تعني الكلمة شيئا آخر، فاسأل.",
+       "«كاماتاما»: نودلز ساخنة ببيضة نيئة وصويا. «زارو»: نودلز باردة مع صلصة للغمس."
+      ]
+     },
+     {
+      "h": "كيف تأكله",
+      "p": [
+       "الأودون طعام يومي، فلا مراسم كثيرة."
+      ],
+      "ul": [
+       "الشفط بصوت عادي، كما مع الرامن.",
+       "أضف فلفل «شيتشيمي» والبصل الأخضر من الطاولة.",
+       "التمبورا التي تشتريها جانبا توضع غالبا فوق النودلز مباشرة.",
+       "المرق من السمك في العادة. وقد تحتوي الصلصات على «ميرين»، فاسأل إن كان ذلك يهمك."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "أودون «كيتسوني»",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "يطهى التوفو المقلي حلوا، فيمتص المرق مثل الإسفنجة.",
+      "ingredients": [
+       "ورقتا توفو مقلي «أبوراآغي»",
+       "150 مل من «داشي» للتوفو",
+       "ملعقتان كبيرتان من الصويا",
+       "ملعقتان كبيرتان من السكر",
+       "800 مل من «داشي» للمرق",
+       "ملعقتان كبيرتان من الصويا الفاتحة",
+       "ملعقة صغيرة من الملح",
+       "ملعقة صغيرة من السكر",
+       "حصتان من الأودون المجمد، نحو 500 غرام",
+       "عودا بصل أخضر، شرائح",
+       "فلفل «شيتشيمي»، اختياري"
+      ],
+      "steps": [
+       "صب ماء مغليا على التوفو المقلي لإزالة الزيت. قطع كل ورقة نصفين.",
+       "اطهه على نار هادئة مع 150 مل من الداشي والصويا والسكر 10 دقائق، واقلبه مرة، حتى يذهب معظم السائل.",
+       "سخن 800 مل من الداشي مع الصويا الفاتحة والملح والسكر. ذقه: يجب أن يكون لطيفا صافيا.",
+       "اسلق الأودون المجمد من دقيقة إلى دقيقتين حتى يتفكك. صفه.",
+       "ضع النودلز في وعاءين ساخنين وصب فوقها المرق.",
+       "ضع التوفو فوقها مع البصل الأخضر. أضف «شيتشيمي» إن أحببت."
+      ],
+      "tip": "الأودون المجمد أفضل من المجفف ويكاد يعادل الطازج. ابحث عنه في المتاجر الآسيوية."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "ما الفرق بين الأودون والسوبا؟",
+      "a": "الأودون سميك ومن القمح. والسوبا رفيعة وفيها الحنطة السوداء."
+     },
+     {
+      "q": "هل أصنع «داشي» بلا سمك؟",
+      "a": "نعم. انقع «كومبو» والشيتاكي المجفف في ماء بارد ليلة كاملة لتحصل على داشي نباتي."
+     }
+    ],
+    "name": "الأودون",
+    "title": "الأودون: كاغاوا عاصمته، ووصفة أودون «كيتسوني»",
+    "description": "نودلز القمح السميكة في اليابان: لماذا تسمي كاغاوا نفسها محافظة الأودون، وكيف تعمل محلات الخدمة الذاتية، ومعنى «كيتسوني» و«تانوكي»، ووصفة."
+   },
+   "fr": {
+    "intro": [
+     "Les udon sont de grosses nouilles de blé, tendres et élastiques. On les sert chaudes dans un bouillon ou froides avec une sauce à tremper, et c'est l'un des bons repas les moins chers du Japon.",
+     "Les plus célèbres sont les Sanuki udon de Kagawa, sur l'île de Shikoku. Sanuki est l'ancien nom de la région, et ses nouilles sont fermes, aux bords carrés."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Farine de blé, eau, sel"
+     ],
+     [
+      "Bouillon",
+      "Dashi au soja, plus clair à l'ouest, plus foncé à l'est"
+     ],
+     [
+      "Prix",
+      "Souvent l'un des repas les moins chers du coin"
+     ],
+     [
+      "Meilleure région",
+      "Kagawa, sur Shikoku"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Kagawa, la préfecture de l'udon",
+      "p": [
+       "Kagawa se présente comme la Préfecture de l'udon, avec des centaines de boutiques pour une petite population."
+      ],
+      "ul": [
+       "Farine, sel de la côte, soja de Shōdoshima et sardines séchées pour le bouillon étaient tous produits sur place.",
+       "Le bouillon y est fait d'iriko, de petites sardines séchées.",
+       "Beaucoup de boutiques sont en libre-service : on prend un plateau, on choisit ses nouilles, on ajoute les garnitures et on paie à la fin.",
+       "Les visiteurs réservent des taxis udon dont les chauffeurs connaissent les meilleures petites adresses."
+      ]
+     },
+     {
+      "h": "Les bols par leur nom",
+      "p": [
+       "Le nom dit ce qu'il y a dessus."
+      ],
+      "ul": [
+       "Kake : nouilles nature dans un bouillon chaud.",
+       "Kitsune : avec une poche de tofu frit sucrée. Kitsune veut dire renard, qui adorerait le tofu frit.",
+       "Tanuki : à Tokyo, avec des miettes de tempura. À Osaka, le mot peut désigner autre chose : demandez.",
+       "Kamatama : nouilles chaudes à l'œuf cru et au soja. Zaru : nouilles froides à tremper."
+      ]
+     },
+     {
+      "h": "Les manger",
+      "p": [
+       "L'udon est un plat du quotidien, sans cérémonie."
+      ],
+      "ul": [
+       "Aspirer bruyamment est normal, comme pour les ramen.",
+       "Ajoutez le piment shichimi et la cébette posés sur le comptoir.",
+       "La tempura achetée à côté se pose souvent directement dessus.",
+       "Le bouillon est en général à base de poisson. Les sauces peuvent contenir du mirin : demandez si c'est important pour vous."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Kitsune udon",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Le tofu frit est mijoté sucré, pour boire le bouillon comme une éponge.",
+      "ingredients": [
+       "2 feuilles de tofu frit aburaage",
+       "150 ml de dashi pour le tofu",
+       "2 c. à soupe de sauce soja",
+       "2 c. à soupe de sucre",
+       "800 ml de dashi pour le bouillon",
+       "2 c. à soupe de sauce soja claire",
+       "1 c. à café de sel",
+       "1 c. à café de sucre",
+       "2 portions d'udon surgelées, environ 500 g",
+       "2 cébettes émincées",
+       "Piment shichimi, facultatif"
+      ],
+      "steps": [
+       "Arrosez le tofu frit d'eau bouillante pour enlever l'huile. Coupez chaque feuille en deux.",
+       "Faites-le mijoter 10 minutes avec 150 ml de dashi, le soja et le sucre, en le retournant une fois, jusqu'à ce que presque tout le liquide soit absorbé.",
+       "Chauffez les 800 ml de dashi avec le soja clair, le sel et le sucre. Goûtez : il doit être doux et limpide.",
+       "Faites bouillir les udon surgelées 1 à 2 minutes, jusqu'à ce qu'elles se détachent. Égouttez.",
+       "Mettez les nouilles dans des bols chauds et versez le bouillon.",
+       "Posez le tofu dessus avec la cébette. Ajoutez du shichimi si vous aimez."
+      ],
+      "tip": "Les udon surgelées sont meilleures que les sèches et presque aussi bonnes que les fraîches. Cherchez-les dans les épiceries asiatiques."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Quelle différence entre udon et soba ?",
+      "a": "L'udon est épaisse et de blé. La soba est fine et contient du sarrasin."
+     },
+     {
+      "q": "Peut-on faire un dashi sans poisson ?",
+      "a": "Oui. Faites tremper kombu et shiitakés séchés dans l'eau froide toute une nuit pour un dashi végétarien."
+     }
+    ],
+    "name": "Udon",
+    "title": "Udon : Kagawa, la préfecture de l'udon, et la recette",
+    "description": "Les grosses nouilles de blé du Japon : pourquoi Kagawa se dit préfecture de l'udon, les boutiques en libre-service, kitsune et tanuki, et une recette."
+   },
+   "es": {
+    "intro": [
+     "Los udon son fideos de trigo gruesos, blandos y elásticos. Se sirven calientes en caldo o fríos con una salsa para mojar, y son una de las buenas comidas más baratas de Japón.",
+     "Los más famosos son los Sanuki udon de Kagawa, en la isla de Shikoku. Sanuki es el nombre antiguo de la región, y sus fideos son firmes y de cantos cuadrados."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Harina de trigo, agua y sal"
+     ],
+     [
+      "Caldo",
+      "Dashi con soja, más claro en el oeste y más oscuro en el este"
+     ],
+     [
+      "Precio",
+      "A menudo de lo más barato que hay"
+     ],
+     [
+      "Mejor región",
+      "Kagawa, en Shikoku"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Kagawa, la prefectura del udon",
+      "p": [
+       "Kagawa se promociona como Prefectura del Udon y tiene cientos de locales para poca población."
+      ],
+      "ul": [
+       "La harina, la sal de la costa, la soja de Shōdoshima y las sardinas secas del caldo se producían allí mismo.",
+       "Allí el caldo se hace con iriko, sardinitas secas.",
+       "Muchos locales son de autoservicio: coges una bandeja, eliges los fideos, añades lo que quieras y pagas al final.",
+       "Los visitantes reservan taxis del udon cuyos conductores conocen los mejores sitios pequeños."
+      ]
+     },
+     {
+      "h": "Los cuencos por su nombre",
+      "p": [
+       "El nombre dice lo que lleva encima."
+      ],
+      "ul": [
+       "Kake: fideos solos en caldo caliente.",
+       "Kitsune: con una bolsita de tofu frito dulce. Kitsune significa zorro, al que dicen que le encanta el tofu frito.",
+       "Tanuki: en Tokio, con migas de tempura. En Osaka la palabra puede ser otra cosa, así que pregunta.",
+       "Kamatama: fideos calientes con huevo crudo y soja. Zaru: fideos fríos para mojar."
+      ]
+     },
+     {
+      "h": "Cómo comerlo",
+      "p": [
+       "El udon es comida de diario, sin ceremonia."
+      ],
+      "ul": [
+       "Sorber haciendo ruido es normal, como con el ramen.",
+       "Añade pimienta shichimi y cebolleta del mostrador.",
+       "La tempura que compras aparte suele ir directamente encima.",
+       "El caldo suele ser de pescado. Las salsas pueden llevar mirin, así que pregunta si te importa."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Kitsune udon",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "El tofu frito se cuece dulce, para que empape el caldo como una esponja.",
+      "ingredients": [
+       "2 láminas de tofu frito aburaage",
+       "150 ml de dashi para el tofu",
+       "2 cucharadas de salsa de soja",
+       "2 cucharadas de azúcar",
+       "800 ml de dashi para el caldo",
+       "2 cucharadas de salsa de soja clara",
+       "1 cucharadita de sal",
+       "1 cucharadita de azúcar",
+       "2 raciones de udon congelado, unos 500 g",
+       "2 cebolletas en rodajas",
+       "Pimienta shichimi, opcional"
+      ],
+      "steps": [
+       "Echa agua hirviendo sobre el tofu frito para quitarle el aceite. Corta cada lámina por la mitad.",
+       "Cuécelo a fuego suave con 150 ml de dashi, la soja y el azúcar 10 minutos, dándole una vuelta, hasta que se vaya casi todo el líquido.",
+       "Calienta los 800 ml de dashi con la soja clara, la sal y el azúcar. Pruébalo: debe ser suave y limpio.",
+       "Cuece el udon congelado de 1 a 2 minutos, hasta que se suelte. Escúrrelo.",
+       "Pon los fideos en cuencos calientes y echa el caldo por encima.",
+       "Coloca el tofu encima con la cebolleta. Añade shichimi si te gusta."
+      ],
+      "tip": "El udon congelado es mejor que el seco y casi tan bueno como el fresco. Búscalo en tiendas asiáticas."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿En qué se diferencia del soba?",
+      "a": "El udon es grueso y de trigo. El soba es fino y lleva trigo sarraceno."
+     },
+     {
+      "q": "¿Puedo hacer dashi sin pescado?",
+      "a": "Sí. Deja kombu y shiitake seco en agua fría toda la noche y tendrás un dashi vegetariano."
+     }
+    ],
+    "name": "Udon",
+    "title": "Udon: Kagawa, la prefectura del udon, y kitsune udon",
+    "description": "Los fideos gruesos de trigo de Japón: por qué Kagawa se llama prefectura del udon, cómo funcionan los locales de autoservicio, kitsune y tanuki, y receta."
+   },
+   "de": {
+    "intro": [
+     "Udon sind dicke, weiche und elastische Weizennudeln. Man isst sie heiß in Brühe oder kalt mit Dip, und sie gehören zu den günstigsten guten Mahlzeiten in Japan.",
+     "Am berühmtesten sind Sanuki-Udon aus Kagawa auf der Insel Shikoku. Sanuki ist der alte Name der Gegend, und die Nudeln sind fest und kantig."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Weizenmehl, Wasser, Salz"
+     ],
+     [
+      "Brühe",
+      "Dashi mit Soja, im Westen heller, im Osten dunkler"
+     ],
+     [
+      "Preis",
+      "Oft eines der günstigsten Essen weit und breit"
+     ],
+     [
+      "Beste Region",
+      "Kagawa auf Shikoku"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Kagawa, die Udon-Präfektur",
+      "p": [
+       "Kagawa wirbt mit dem Namen Udon-Präfektur und hat Hunderte Udon-Läden für wenige Einwohner."
+      ],
+      "ul": [
+       "Mehl, Salz von der Küste, Soja von Shōdoshima und getrocknete Sardinen für die Brühe kamen alle aus der Gegend.",
+       "Die Brühe wird dort mit Iriko gemacht, kleinen getrockneten Sardinen.",
+       "Viele Läden sind Selbstbedienung: Tablett nehmen, Nudeln wählen, Beläge dazu, am Ende zahlen.",
+       "Besucher buchen Udon-Taxis, deren Fahrer die besten kleinen Läden kennen."
+      ]
+     },
+     {
+      "h": "Die Schalen beim Namen",
+      "p": [
+       "Der Name sagt, was obendrauf liegt."
+      ],
+      "ul": [
+       "Kake: einfache Nudeln in heißer Brühe.",
+       "Kitsune: mit süßer, frittierter Tofutasche. Kitsune heißt Fuchs, der angeblich frittierten Tofu liebt.",
+       "Tanuki: in Tokio mit Tempurakrümeln. In Osaka kann das Wort etwas anderes heißen, also frag.",
+       "Kamatama: heiße Nudeln mit rohem Ei und Soja. Zaru: kalte Nudeln zum Dippen."
+      ]
+     },
+     {
+      "h": "So isst man sie",
+      "p": [
+       "Udon ist Alltagsessen, da gibt es wenig Zeremonie."
+      ],
+      "ul": [
+       "Schlürfen ist normal, wie bei Ramen.",
+       "Nimm Shichimi-Pfeffer und Frühlingszwiebel von der Theke.",
+       "Tempura, die du dazukaufst, kommt oft direkt obendrauf.",
+       "Die Brühe ist meist auf Fischbasis. Die Soßen können Mirin enthalten, frag, wenn es dir wichtig ist."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Kitsune-Udon",
+      "serves": 2,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Der frittierte Tofu wird süß geschmort und saugt die Brühe auf wie ein Schwamm.",
+      "ingredients": [
+       "2 Blätter frittierter Tofu, Aburaage",
+       "150 ml Dashi für den Tofu",
+       "2 EL Sojasoße",
+       "2 EL Zucker",
+       "800 ml Dashi für die Brühe",
+       "2 EL helle Sojasoße",
+       "1 TL Salz",
+       "1 TL Zucker",
+       "2 Portionen tiefgekühlte Udon, etwa 500 g",
+       "2 Frühlingszwiebeln in Ringen",
+       "Shichimi-Pfeffer nach Wunsch"
+      ],
+      "steps": [
+       "Den frittierten Tofu mit kochendem Wasser übergießen, um das Öl zu entfernen. Jedes Blatt halbieren.",
+       "Mit 150 ml Dashi, Soja und Zucker 10 Minuten leise köcheln, einmal wenden, bis fast keine Flüssigkeit mehr da ist.",
+       "Die 800 ml Dashi mit heller Soja, Salz und Zucker erhitzen. Abschmecken: Sie soll mild und klar sein.",
+       "Die gefrorenen Udon 1 bis 2 Minuten kochen, bis sie sich lösen. Abgießen.",
+       "Die Nudeln in heiße Schalen geben und die Brühe darübergießen.",
+       "Den Tofu mit Frühlingszwiebel darauflegen. Nach Wunsch Shichimi dazu."
+      ],
+      "tip": "Tiefgekühlte Udon sind besser als getrocknete und fast so gut wie frische. Du findest sie im Asialaden."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Was ist der Unterschied zu Soba?",
+      "a": "Udon sind dick und aus Weizen. Soba sind dünn und enthalten Buchweizen."
+     },
+     {
+      "q": "Geht Dashi ohne Fisch?",
+      "a": "Ja. Kombu und getrocknete Shiitake über Nacht in kaltem Wasser einweichen, das ergibt ein vegetarisches Dashi."
+     }
+    ],
+    "name": "Udon",
+    "title": "Udon: Kagawa, die Udon-Präfektur, und Kitsune-Udon",
+    "description": "Japans dicke Weizennudeln: warum Kagawa sich Udon-Präfektur nennt, wie Selbstbedienungsläden funktionieren, was Kitsune und Tanuki heißen, und ein Rezept."
+   }
+  }
+ },
+ "yakitori": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "Anagoria",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-09-07_Liangmaqiao_Japanese_Restaurant_meat_skewer_anagoria.jpg",
+   "alt": {
+    "en": "Grilled skewers of chicken glazed with dark sauce on a plate",
+    "ar": "أسياخ دجاج مشوية مدهونة بصلصة داكنة في طبق",
+    "fr": "Brochettes de poulet grillées nappées de sauce sombre sur une assiette",
+    "es": "Brochetas de pollo a la parrilla con salsa oscura en un plato",
+    "de": "Gegrillte Hähnchenspieße mit dunkler Glasur auf einem Teller"
+   }
+  },
+  "sources": [
+   {
+    "name": "TableCheck: yakitori 101",
+    "url": "https://www.tablecheck.com/en/blog/yakitori-101-your-guide-to-japan-s-grilled-chicken-skewers/"
+   },
+   {
+    "name": "byFood: what is yakitori",
+    "url": "https://byfood.com/blog/tokyo/what-is-yakitori"
+   },
+   {
+    "name": "byFood: Yurakucho under the tracks",
+    "url": "https://www.byfood.com/blog/tokyo/where-to-eat-in-yurakucho"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Yakitori are small pieces of chicken on bamboo skewers, grilled over charcoal. Almost every part of the bird is used, each on its own skewer.",
+     "They are the classic food of the after-work evening, eaten one or two skewers at a time with a drink at a small counter full of smoke."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Chicken, salt or tare sauce"
+     ],
+     [
+      "Grill",
+      "Charcoal, often hard white binchōtan"
+     ],
+     [
+      "Where",
+      "Yakitori-ya and izakaya, from tiny stalls to fine counters"
+     ],
+     [
+      "Price",
+      "Per skewer, from cheap to expensive"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The skewers by name",
+      "p": [
+       "Start with the first four, then try the rest."
+      ],
+      "ul": [
+       "Momo: thigh. Negima: thigh with pieces of leek.",
+       "Tsukune: a chicken meatball, often with a raw egg yolk to dip it in.",
+       "Kawa: crisp skin. Tebasaki: wing.",
+       "Reba is liver, hatsu is heart, sunagimo is gizzard, bonjiri is the tail."
+      ]
+     },
+     {
+      "h": "Salt or tare",
+      "p": [
+       "You will usually be asked shio or tare."
+      ],
+      "ul": [
+       "Shio is salt only, so you taste the meat and the charcoal.",
+       "Tare is a sweet and salty soy glaze, kept in a pot and dipped again and again.",
+       "Rule of thumb: fattier cuts and liver with tare, lean meat and skin with salt.",
+       "Omakase means the chef chooses the cuts and the seasoning for you."
+      ]
+     },
+     {
+      "h": "Under the tracks",
+      "p": [
+       "Some of the most famous yakitori in Tokyo is eaten under a railway."
+      ],
+      "ul": [
+       "Between Yurakucho and Shinbashi, small bars fill the brick arches below the JR lines.",
+       "Weekday evenings are crowded and smoky. Go early for a seat.",
+       "Chicken in Japan is usually not halal. Some halal-certified restaurants serve yakitori: check the certificate.",
+       "Tare often contains mirin and sake. Ask for shio if you avoid alcohol."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Yakitori at home",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 15,
+      "intro": "Thigh and leek skewers with a tare made without alcohol.",
+      "ingredients": [
+       "600 g boneless chicken thighs, skin on",
+       "3 thick spring onions or 1 leek, white part",
+       "16 bamboo skewers, soaked in water for 30 minutes",
+       "100 ml soy sauce",
+       "60 g sugar",
+       "50 ml water",
+       "1 tsp salt for the salt skewers",
+       "Shichimi pepper and lemon to serve"
+      ],
+      "steps": [
+       "Simmer the soy, sugar and water for 8 to 10 minutes, until it coats a spoon. This is the tare. Let it cool a little.",
+       "Cut the chicken into 3 cm pieces and the onion into 3 cm lengths.",
+       "Thread 3 to 4 pieces of chicken on each skewer, some with onion between them. Do not press them too tight.",
+       "Heat the oven grill to the highest setting, or use a grill pan. Cook the skewers 5 to 6 minutes on each side.",
+       "For tare skewers, brush them with sauce 2 or 3 times in the last 3 minutes. For salt skewers, salt them before cooking.",
+       "Serve hot with shichimi and lemon."
+      ],
+      "tip": "Wrap the ends of the skewers in foil so they do not burn."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is yakitori only chicken?",
+      "a": "Mostly. Menus also have vegetable skewers, and kushiyaki means skewers of other meats, often pork."
+     },
+     {
+      "q": "Do I eat it off the stick?",
+      "a": "Yes, at most places. In a group you may take pieces off with chopsticks to share, but some chefs prefer you eat from the skewer."
+     }
+    ],
+    "name": "Yakitori",
+    "title": "Yakitori: the skewers by name, salt or sauce, and recipe",
+    "description": "Japan's grilled chicken skewers: what each cut is called, when to choose salt or tare, eating under the tracks in Yurakucho, halal notes, and a recipe."
+   },
+   "ar": {
+    "intro": [
+     "الياكيتوري قطع صغيرة من الدجاج على أسياخ خيزران، تشوى على الفحم. يستعمل كل جزء تقريبا من الطائر، ولكل جزء سيخه.",
+     "هي الأكلة الكلاسيكية لمساء ما بعد العمل، تؤكل سيخا أو سيخين في كل مرة مع شراب عند طاولة صغيرة مليئة بالدخان."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "دجاج وملح أو صلصة «تاره»"
+     ],
+     [
+      "الشواء",
+      "فحم، وغالبا فحم «بينشوتان» الأبيض الصلب"
+     ],
+     [
+      "أين",
+      "محلات الياكيتوري والإيزاكايا، من الأكشاك الصغيرة إلى الطاولات الراقية"
+     ],
+     [
+      "السعر",
+      "بالسيخ، من الرخيص إلى الغالي"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "الأسياخ بأسمائها",
+      "p": [
+       "ابدأ بالأربعة الأولى ثم جرب الباقي."
+      ],
+      "ul": [
+       "«مومو»: الفخذ. «نيغيما»: فخذ مع قطع من الكراث.",
+       "«تسوكوني»: كرة دجاج مفروم، غالبا مع صفار بيض نيئ لتغمسها فيه.",
+       "«كاوا»: جلد مقرمش. «تيباساكي»: الجناح.",
+       "«ريبا» الكبد، و«هاتسو» القلب، و«سوناغيمو» القانصة، و«بونجيري» الذيل."
+      ]
+     },
+     {
+      "h": "الملح أم الصلصة",
+      "p": [
+       "سيسألونك غالبا: «شيو» أم «تاره»؟"
+      ],
+      "ul": [
+       "«شيو» ملح فقط، فتتذوق اللحم والفحم.",
+       "«تاره» طلاء صويا حلو ومالح، يحفظ في قدر وتغمس فيه الأسياخ مرة بعد مرة.",
+       "القاعدة: القطع الدسمة والكبد بالصلصة، واللحم القليل الدهن والجلد بالملح.",
+       "«أوماكاسي» تعني أن الطاهي يختار لك القطع والتتبيل."
+      ]
+     },
+     {
+      "h": "تحت سكة القطار",
+      "p": [
+       "بعض أشهر الياكيتوري في طوكيو يؤكل تحت سكة حديد."
+      ],
+      "ul": [
+       "بين يوراكوتشو وشينباشي تملأ الحانات الصغيرة الأقواس الحجرية تحت خطوط JR.",
+       "أمسيات أيام العمل مزدحمة ومدخنة. اذهب مبكرا لتجد مقعدا.",
+       "الدجاج في اليابان غير حلال في العادة. بعض المطاعم الحاصلة على شهادة حلال تقدم الياكيتوري: تحقق من الشهادة.",
+       "صلصة «تاره» فيها غالبا «ميرين» و«ساكي». اطلب «شيو» إن كنت تتجنب الكحول."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "ياكيتوري في البيت",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 15,
+      "intro": "أسياخ فخذ وكراث بصلصة «تاره» بلا كحول.",
+      "ingredients": [
+       "600 غرام من أفخاذ الدجاج بلا عظم مع الجلد",
+       "3 أعواد بصل أخضر سميكة أو كراثة، الجزء الأبيض",
+       "16 سيخ خيزران منقوعة في الماء 30 دقيقة",
+       "100 مل من الصويا",
+       "60 غراما من السكر",
+       "50 مل من الماء",
+       "ملعقة صغيرة من الملح لأسياخ الملح",
+       "فلفل «شيتشيمي» وليمون للتقديم"
+      ],
+      "steps": [
+       "اطه الصويا والسكر والماء على نار هادئة من 8 إلى 10 دقائق حتى تغطي الملعقة. هذه هي «تاره». اتركها تبرد قليلا.",
+       "قطع الدجاج قطعا من 3 سنتيمترات، والبصل أطوالا من 3 سنتيمترات.",
+       "اشبك من 3 إلى 4 قطع دجاج في كل سيخ، وبعضها بينها بصل. لا تضغطها كثيرا.",
+       "سخن شواية الفرن على أعلى درجة، أو استعمل مقلاة شواء. اطه الأسياخ من 5 إلى 6 دقائق لكل جهة.",
+       "لأسياخ الصلصة ادهنها مرتين أو ثلاثا في آخر 3 دقائق. ولأسياخ الملح رش الملح قبل الطهي.",
+       "قدمها ساخنة مع «شيتشيمي» والليمون."
+      ],
+      "tip": "لف أطراف الأسياخ بورق الألومنيوم كي لا تحترق."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل الياكيتوري دجاج فقط؟",
+      "a": "في الغالب. في القوائم أيضا أسياخ خضر، و«كوشي ياكي» تعني أسياخ لحوم أخرى، وكثيرا ما تكون خنزيرا."
+     },
+     {
+      "q": "هل آكله من السيخ؟",
+      "a": "نعم في معظم الأماكن. في المجموعة قد تنزع القطع بالعيدان للمشاركة، لكن بعض الطهاة يفضلون أن تأكل من السيخ."
+     }
+    ],
+    "name": "الياكيتوري",
+    "title": "الياكيتوري: الأسياخ بأسمائها، بالملح أم بالصلصة، ووصفة",
+    "description": "أسياخ الدجاج المشوية في اليابان: اسم كل قطعة، ومتى تختار الملح أو صلصة «تاره»، والأكل تحت سكة القطار في يوراكوتشو، وملاحظات الحلال، ووصفة."
+   },
+   "fr": {
+    "intro": [
+     "Les yakitori sont de petits morceaux de poulet sur des piques de bambou, grillés au charbon de bois. Presque toutes les parties de la volaille sont utilisées, chacune sur sa propre brochette.",
+     "C'est le plat classique de l'après-travail, mangé une ou deux brochettes à la fois avec un verre, à un petit comptoir enfumé."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Poulet, sel ou sauce tare"
+     ],
+     [
+      "Grill",
+      "Charbon de bois, souvent le binchōtan blanc et dur"
+     ],
+     [
+      "Où",
+      "Yakitori-ya et izakaya, du petit stand au comptoir raffiné"
+     ],
+     [
+      "Prix",
+      "À la brochette, du bon marché au très cher"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les brochettes par leur nom",
+      "p": [
+       "Commencez par les quatre premières, puis goûtez le reste."
+      ],
+      "ul": [
+       "Momo : cuisse. Negima : cuisse alternée avec du poireau.",
+       "Tsukune : boulette de poulet, souvent avec un jaune d'œuf cru pour la tremper.",
+       "Kawa : peau croustillante. Tebasaki : aile.",
+       "Reba est le foie, hatsu le cœur, sunagimo le gésier, bonjiri le croupion."
+      ]
+     },
+     {
+      "h": "Sel ou tare",
+      "p": [
+       "On vous demandera en général shio ou tare."
+      ],
+      "ul": [
+       "Shio, c'est le sel seul : on goûte la viande et le charbon.",
+       "La tare est un glaçage sucré-salé au soja, gardé dans un pot où l'on retrempe sans cesse.",
+       "En règle générale : morceaux gras et foie à la tare, viande maigre et peau au sel.",
+       "Omakase : le chef choisit pour vous les morceaux et l'assaisonnement."
+      ]
+     },
+     {
+      "h": "Sous les voies ferrées",
+      "p": [
+       "Certains des yakitori les plus connus de Tokyo se mangent sous un pont ferroviaire."
+      ],
+      "ul": [
+       "Entre Yurakucho et Shinbashi, de petits bars occupent les arches de brique sous les lignes JR.",
+       "Les soirs de semaine, c'est plein et enfumé. Venez tôt pour avoir une place.",
+       "Au Japon, le poulet n'est en général pas halal. Quelques restaurants certifiés halal servent des yakitori : vérifiez le certificat.",
+       "La tare contient souvent du mirin et du saké. Demandez shio si vous évitez l'alcool."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Yakitori à la maison",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 15,
+      "intro": "Brochettes de cuisse et poireau avec une tare sans alcool.",
+      "ingredients": [
+       "600 g de hauts de cuisse de poulet désossés avec la peau",
+       "3 grosses cébettes ou 1 poireau, le blanc",
+       "16 piques en bambou trempées 30 minutes dans l'eau",
+       "100 ml de sauce soja",
+       "60 g de sucre",
+       "50 ml d'eau",
+       "1 c. à café de sel pour les brochettes au sel",
+       "Piment shichimi et citron pour servir"
+      ],
+      "steps": [
+       "Faites frémir soja, sucre et eau 8 à 10 minutes, jusqu'à ce que la sauce nappe une cuillère. C'est la tare. Laissez tiédir.",
+       "Coupez le poulet en morceaux de 3 cm et le poireau en tronçons de 3 cm.",
+       "Enfilez 3 à 4 morceaux de poulet par pique, certains avec du poireau entre eux. Ne serrez pas trop.",
+       "Chauffez le gril du four au maximum, ou prenez une poêle-gril. Cuisez les brochettes 5 à 6 minutes de chaque côté.",
+       "Pour la version tare, badigeonnez 2 ou 3 fois pendant les 3 dernières minutes. Pour la version sel, salez avant cuisson.",
+       "Servez chaud avec shichimi et citron."
+      ],
+      "tip": "Entourez le bout des piques de papier aluminium pour qu'il ne brûle pas."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Les yakitori, c'est seulement du poulet ?",
+      "a": "Surtout. Les cartes ont aussi des brochettes de légumes, et kushiyaki désigne des brochettes d'autres viandes, souvent du porc."
+     },
+     {
+      "q": "Mange-t-on directement sur la pique ?",
+      "a": "Oui, dans la plupart des endroits. En groupe, on détache parfois les morceaux aux baguettes pour partager, mais certains chefs préfèrent qu'on mange sur la pique."
+     }
+    ],
+    "name": "Yakitori",
+    "title": "Yakitori : les brochettes par leur nom, sel ou sauce",
+    "description": "Les brochettes de poulet grillé du Japon : le nom de chaque morceau, quand choisir le sel ou la tare, manger sous les voies à Yurakucho, halal, et recette."
+   },
+   "es": {
+    "intro": [
+     "Los yakitori son trocitos de pollo en brochetas de bambú, asados sobre carbón. Se usa casi todo el animal, cada parte en su propia brocheta.",
+     "Son la comida clásica de después del trabajo: una o dos brochetas cada vez, con algo de beber, en una barra pequeña llena de humo."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pollo con sal o salsa tare"
+     ],
+     [
+      "Brasa",
+      "Carbón, muchas veces binchōtan blanco y duro"
+     ],
+     [
+      "Dónde",
+      "Yakitori-ya e izakaya, de puestos diminutos a barras finas"
+     ],
+     [
+      "Precio",
+      "Por brocheta, de barato a caro"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Las brochetas por su nombre",
+      "p": [
+       "Empieza por las cuatro primeras y luego prueba el resto."
+      ],
+      "ul": [
+       "Momo: muslo. Negima: muslo con trozos de puerro.",
+       "Tsukune: albóndiga de pollo, a menudo con una yema cruda para mojar.",
+       "Kawa: piel crujiente. Tebasaki: ala.",
+       "Reba es hígado, hatsu corazón, sunagimo molleja y bonjiri la rabadilla."
+      ]
+     },
+     {
+      "h": "Sal o tare",
+      "p": [
+       "Casi siempre te preguntarán shio o tare."
+      ],
+      "ul": [
+       "Shio es solo sal, y así notas la carne y el carbón.",
+       "Tare es un glaseado de soja dulce y salado, que se guarda en una olla donde se mojan una y otra vez.",
+       "Regla práctica: las partes grasas y el hígado con tare; la carne magra y la piel con sal.",
+       "Omakase significa que el cocinero elige por ti las piezas y el aliño."
+      ]
+     },
+     {
+      "h": "Bajo las vías",
+      "p": [
+       "Algunos de los yakitori más famosos de Tokio se comen bajo un puente del tren."
+      ],
+      "ul": [
+       "Entre Yurakucho y Shinbashi, los bares pequeños ocupan los arcos de ladrillo bajo las líneas de JR.",
+       "Entre semana por la noche hay mucha gente y mucho humo. Ve pronto para sentarte.",
+       "El pollo en Japón no suele ser halal. Algunos restaurantes con certificado halal sirven yakitori: comprueba el certificado.",
+       "La tare suele llevar mirin y sake. Pide shio si no tomas alcohol."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Yakitori en casa",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 15,
+      "intro": "Brochetas de muslo y puerro con una tare sin alcohol.",
+      "ingredients": [
+       "600 g de contramuslo de pollo deshuesado con piel",
+       "3 cebolletas gruesas o 1 puerro, la parte blanca",
+       "16 brochetas de bambú en remojo 30 minutos",
+       "100 ml de salsa de soja",
+       "60 g de azúcar",
+       "50 ml de agua",
+       "1 cucharadita de sal para las de sal",
+       "Pimienta shichimi y limón para servir"
+      ],
+      "steps": [
+       "Cuece la soja, el azúcar y el agua a fuego suave de 8 a 10 minutos, hasta que napen una cuchara. Esa es la tare. Deja que se temple.",
+       "Corta el pollo en trozos de 3 cm y el puerro en tramos de 3 cm.",
+       "Ensarta 3 o 4 trozos de pollo en cada brocheta, algunos con puerro en medio. No los aprietes mucho.",
+       "Calienta el grill del horno al máximo o usa una sartén grill. Haz las brochetas de 5 a 6 minutos por cada lado.",
+       "A las de tare, píntalas 2 o 3 veces en los últimos 3 minutos. A las de sal, sálalas antes de cocinarlas.",
+       "Sírvelas calientes con shichimi y limón."
+      ],
+      "tip": "Envuelve los extremos de las brochetas en papel de aluminio para que no se quemen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿El yakitori es solo pollo?",
+      "a": "Casi siempre. En la carta también hay brochetas de verdura, y kushiyaki son brochetas de otras carnes, a menudo cerdo."
+     },
+     {
+      "q": "¿Se come de la brocheta?",
+      "a": "Sí, en la mayoría de sitios. En grupo a veces se sacan los trozos con palillos para compartir, pero algunos cocineros prefieren que se coma de la brocheta."
+     }
+    ],
+    "name": "Yakitori",
+    "title": "Yakitori: las brochetas por su nombre, sal o salsa, receta",
+    "description": "Las brochetas de pollo a la brasa de Japón: cómo se llama cada parte, cuándo pedir sal o tare, comer bajo las vías en Yurakucho, el halal y una receta."
+   },
+   "de": {
+    "intro": [
+     "Yakitori sind kleine Stücke Hähnchen auf Bambusspießen, über Holzkohle gegrillt. Fast jedes Teil des Huhns wird verwendet, jedes auf einem eigenen Spieß.",
+     "Sie sind das klassische Feierabendessen, ein oder zwei Spieße auf einmal mit einem Getränk an einer kleinen, verrauchten Theke."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Hähnchen, Salz oder Tare-Soße"
+     ],
+     [
+      "Grill",
+      "Holzkohle, oft harte weiße Binchōtan"
+     ],
+     [
+      "Wo",
+      "Yakitori-ya und Izakaya, vom winzigen Stand bis zur feinen Theke"
+     ],
+     [
+      "Preis",
+      "Pro Spieß, von günstig bis teuer"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die Spieße beim Namen",
+      "p": [
+       "Fang mit den ersten vier an und probier dann den Rest."
+      ],
+      "ul": [
+       "Momo: Schenkel. Negima: Schenkel mit Lauchstücken.",
+       "Tsukune: Hackbällchen vom Huhn, oft mit rohem Eigelb zum Dippen.",
+       "Kawa: knusprige Haut. Tebasaki: Flügel.",
+       "Reba ist Leber, Hatsu Herz, Sunagimo Magen, Bonjiri der Bürzel."
+      ]
+     },
+     {
+      "h": "Salz oder Tare",
+      "p": [
+       "Meist wirst du gefragt: Shio oder Tare?"
+      ],
+      "ul": [
+       "Shio ist nur Salz, so schmeckst du Fleisch und Holzkohle.",
+       "Tare ist eine süß-salzige Sojaglasur aus einem Topf, in den die Spieße immer wieder getaucht werden.",
+       "Faustregel: fette Stücke und Leber mit Tare, mageres Fleisch und Haut mit Salz.",
+       "Omakase heißt, der Koch wählt Stücke und Würze für dich."
+      ]
+     },
+     {
+      "h": "Unter den Gleisen",
+      "p": [
+       "Einige der bekanntesten Yakitori Tokios isst man unter einer Bahnstrecke."
+      ],
+      "ul": [
+       "Zwischen Yurakucho und Shinbashi füllen kleine Lokale die Backsteinbögen unter den JR-Gleisen.",
+       "Werktagabends ist es voll und verraucht. Komm früh, um einen Platz zu bekommen.",
+       "Hähnchen ist in Japan meist nicht halal. Einige halal-zertifizierte Restaurants servieren Yakitori: prüf das Zertifikat.",
+       "Tare enthält oft Mirin und Sake. Bestell Shio, wenn du keinen Alkohol möchtest."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Yakitori zu Hause",
+      "serves": 4,
+      "prep_min": 30,
+      "cook_min": 15,
+      "intro": "Spieße aus Schenkel und Lauch mit einer Tare ohne Alkohol.",
+      "ingredients": [
+       "600 g Hähnchenschenkel ohne Knochen, mit Haut",
+       "3 dicke Frühlingszwiebeln oder 1 Lauch, das Weiße",
+       "16 Bambusspieße, 30 Minuten in Wasser eingeweicht",
+       "100 ml Sojasoße",
+       "60 g Zucker",
+       "50 ml Wasser",
+       "1 TL Salz für die Salzspieße",
+       "Shichimi-Pfeffer und Zitrone zum Servieren"
+      ],
+      "steps": [
+       "Soja, Zucker und Wasser 8 bis 10 Minuten köcheln, bis die Soße einen Löffel überzieht. Das ist die Tare. Etwas abkühlen lassen.",
+       "Das Hähnchen in 3-cm-Stücke und den Lauch in 3 cm lange Stücke schneiden.",
+       "Je 3 bis 4 Stücke Hähnchen aufspießen, manche mit Lauch dazwischen. Nicht zu fest drücken.",
+       "Den Backofengrill auf höchste Stufe stellen oder eine Grillpfanne nehmen. Die Spieße je Seite 5 bis 6 Minuten garen.",
+       "Tare-Spieße in den letzten 3 Minuten 2- bis 3-mal mit Soße bestreichen. Salzspieße vor dem Garen salzen.",
+       "Heiß mit Shichimi und Zitrone servieren."
+      ],
+      "tip": "Wickel die Enden der Spieße in Alufolie, damit sie nicht verbrennen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Yakitori nur Hähnchen?",
+      "a": "Meistens. Auf der Karte stehen auch Gemüsespieße, und Kushiyaki sind Spieße mit anderem Fleisch, oft Schwein."
+     },
+     {
+      "q": "Isst man direkt vom Spieß?",
+      "a": "Ja, in den meisten Lokalen. In der Gruppe zieht man die Stücke manchmal mit Stäbchen ab, um zu teilen, aber manche Köche sehen lieber, dass man vom Spieß isst."
+     }
+    ],
+    "name": "Yakitori",
+    "title": "Yakitori: Spieße beim Namen, Salz oder Soße, Rezept",
+    "description": "Japans gegrillte Hähnchenspieße: wie jedes Teil heißt, wann Salz und wann Tare, essen unter den Gleisen in Yurakucho, Hinweise zu Halal und ein Rezept."
+   }
+  }
+ },
+ "mochi": {
+  "country": "japan",
+  "checked": "2026-12-21",
+  "photo": {
+   "author": "Ocdp",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+   "page": "https://commons.wikimedia.org/wiki/File:Daifuku_001.jpg",
+   "alt": {
+    "en": "Two daifuku on a striped plate, one cut open to show red bean paste",
+    "ar": "قطعتا دايفوكو في طبق مخطط، إحداهما مقطوعة تظهر معجون الفاصوليا الحمراء",
+    "fr": "Deux daifuku sur une assiette rayée, l'un coupé montrant la pâte de haricots rouges",
+    "es": "Dos daifuku en un plato de rayas, uno partido que deja ver la pasta de judía roja",
+    "de": "Zwei Daifuku auf gestreiftem Teller, eines aufgeschnitten mit roter Bohnenpaste"
+   }
+  },
+  "sources": [
+   {
+    "name": "South China Morning Post: the New Year mochi warnings",
+    "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3292871/japan-grapples-sticky-problem-potentially-fatal-mochi-binge-over-holidays"
+   },
+   {
+    "name": "CBS News: the Tokyo Fire Department advice",
+    "url": "https://www.cbsnews.com/news/mochi-deaths-japan-2025"
+   },
+   {
+    "name": "Wikipedia: mochi",
+    "url": "https://en.wikipedia.org/wiki/Mochi"
+   }
+  ],
+  "content": {
+   "en": {
+    "intro": [
+     "Mochi is a soft, sticky cake made from glutinous rice, steamed and pounded until smooth. It is eaten grilled, in soup, or as a sweet wrapped around a filling.",
+     "It belongs above all to New Year. Families and shrines still pound it by hand with a wooden mallet in a big mortar, a custom called mochitsuki."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Glutinous rice, or flour made from it"
+     ],
+     [
+      "Sweet fillings",
+      "Red bean paste, strawberry, cream"
+     ],
+     [
+      "Season",
+      "All year, above all at New Year"
+     ],
+     [
+      "Keeps",
+      "Fresh mochi hardens in a day or two"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The kinds to try",
+      "p": [
+       "Mochi changes shape and taste with the season."
+      ],
+      "ul": [
+       "Daifuku: mochi wrapped around sweet red bean paste. Ichigo daifuku hides a whole strawberry too.",
+       "Kirimochi: hard squares that puff up when grilled, eaten with soy and seaweed.",
+       "Ozōni: New Year soup with mochi. Every region makes it differently.",
+       "Dango: smaller rice dumplings on a skewer, often with a sweet soy glaze.",
+       "Warabimochi is not true mochi: it is made from bracken starch and dusted with roasted soy flour."
+      ]
+     },
+     {
+      "h": "Eat it safely",
+      "p": [
+       "Mochi is very sticky, and each New Year Tokyo's fire department takes people to hospital after choking on it. Most are over 65."
+      ],
+      "ul": [
+       "Cut it into small pieces before eating.",
+       "Drink tea or soup first to moisten your throat, and chew slowly.",
+       "Watch children and older people while they eat it.",
+       "Learn what to do if someone chokes, and call the emergency number at once if they cannot breathe."
+      ]
+     },
+     {
+      "h": "Where to try it",
+      "p": [
+       "Fresh mochi tastes very different from the packaged kind."
+      ],
+      "ul": [
+       "Wagashi shops sell fresh daifuku every morning. They often sell out by afternoon.",
+       "In Nara, a shop pounds mochi in front of visitors at high speed. It is a famous show.",
+       "Mochi ice cream is a modern idea, popular abroad.",
+       "Daifuku is usually free of animal products. Check the label for cream or gelatine in modern versions."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Daifuku in the microwave",
+      "serves": 8,
+      "prep_min": 20,
+      "cook_min": 5,
+      "intro": "A quick home version with glutinous rice flour. Eat it the same day.",
+      "ingredients": [
+       "100 g glutinous rice flour, such as shiratamako or mochiko",
+       "50 g sugar",
+       "120 ml water",
+       "240 g sweet red bean paste, anko",
+       "Potato or corn starch for dusting",
+       "8 small strawberries, optional"
+      ],
+      "steps": [
+       "Roll the bean paste into 8 balls of 30 g. Press a strawberry into each if you use them, tip up, and wrap the paste around it.",
+       "Mix the flour, sugar and water in a bowl that can go in the microwave until smooth.",
+       "Cover loosely and heat for 1 minute. Stir hard with a wet spatula. Heat 1 minute more and stir again.",
+       "Heat 30 seconds more, until the dough is shiny and slightly see-through.",
+       "Tip it onto a tray dusted with starch. Dust the top and divide it into 8 pieces while warm.",
+       "Flatten each piece, put a bean ball in the middle and pinch the dough closed. Turn the seam down."
+      ],
+      "tip": "Keep your hands and tools dusted with starch. Wet mochi sticks to everything."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I keep daifuku in the fridge?",
+      "a": "It becomes hard in the cold. Keep it covered at room temperature and eat it within a day."
+     },
+     {
+      "q": "Where do I find glutinous rice flour?",
+      "a": "In Asian shops. Ask for shiratamako, mochiko or sweet rice flour. Normal rice flour does not work."
+     }
+    ],
+    "name": "Mochi and daifuku",
+    "title": "Mochi and daifuku: the rice cake of New Year, and recipe",
+    "description": "What mochi is and how it is pounded, the kinds to try, why New Year brings choking warnings and how to eat it safely, and a daifuku recipe."
+   },
+   "ar": {
+    "intro": [
+     "الموتشي كعكة طرية لزجة من الأرز الدبق، يطهى بالبخار ثم يدق حتى ينعم. يؤكل مشويا أو في الحساء أو حلوى ملفوفة حول حشوة.",
+     "وهو مرتبط قبل كل شيء برأس السنة. ما زالت العائلات والمعابد تدقه باليد بمطرقة خشبية في جرن كبير، وتسمى هذه العادة «موتشيتسوكي»."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "أرز دبق أو دقيقه"
+     ],
+     [
+      "الحشوات الحلوة",
+      "معجون الفاصوليا الحمراء والفراولة والكريمة"
+     ],
+     [
+      "موسمه",
+      "طوال السنة، وخاصة رأس السنة"
+     ],
+     [
+      "الحفظ",
+      "يتصلب الموتشي الطازج في يوم أو يومين"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "الأنواع التي تستحق التجربة",
+      "p": [
+       "يتغير شكل الموتشي وطعمه مع الموسم."
+      ],
+      "ul": [
+       "«دايفوكو»: موتشي ملفوف حول معجون فاصوليا حمراء حلو. و«إيتشيغو دايفوكو» يخفي أيضا حبة فراولة كاملة.",
+       "«كيريموتشي»: مربعات صلبة تنتفخ عند الشوي، تؤكل بالصويا والطحالب.",
+       "«أوزوني»: حساء رأس السنة بالموتشي، ولكل منطقة طريقتها.",
+       "«دانغو»: كرات أرز أصغر على سيخ، غالبا بطلاء صويا حلو.",
+       "«وارابيموتشي» ليس موتشي حقيقيا: يصنع من نشا السرخس ويغطى بدقيق الصويا المحمص."
+      ]
+     },
+     {
+      "h": "كله بأمان",
+      "p": [
+       "الموتشي لزج جدا، وفي كل رأس سنة تنقل إطفائية طوكيو أشخاصا إلى المستشفى بعد اختناقهم به، وأكثرهم فوق 65 سنة."
+      ],
+      "ul": [
+       "قطعه قطعا صغيرة قبل الأكل.",
+       "اشرب الشاي أو الحساء أولا لترطيب حلقك، وامضغ ببطء.",
+       "راقب الأطفال وكبار السن وهم يأكلونه.",
+       "تعلم ما تفعله إذا اختنق أحد، واتصل برقم الطوارئ فورا إذا لم يستطع التنفس."
+      ]
+     },
+     {
+      "h": "أين تجربه",
+      "p": [
+       "طعم الموتشي الطازج مختلف جدا عن المعلب."
+      ],
+      "ul": [
+       "محلات «واغاشي» تبيع الدايفوكو الطازج كل صباح، وكثيرا ما ينفد بعد الظهر.",
+       "في نارا محل يدق الموتشي أمام الزوار بسرعة كبيرة، وهو عرض مشهور.",
+       "مثلجات الموتشي فكرة حديثة، رائجة في الخارج.",
+       "الدايفوكو يخلو عادة من المنتجات الحيوانية. اقرأ الملصق بحثا عن الكريمة أو الجيلاتين في النسخ الحديثة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "دايفوكو في الميكروويف",
+      "serves": 8,
+      "prep_min": 20,
+      "cook_min": 5,
+      "intro": "نسخة منزلية سريعة بدقيق الأرز الدبق. كله في اليوم نفسه.",
+      "ingredients": [
+       "100 غرام من دقيق الأرز الدبق مثل «شيراتاماكو» أو «موتشيكو»",
+       "50 غراما من السكر",
+       "120 مل من الماء",
+       "240 غراما من معجون الفاصوليا الحمراء الحلو «أنكو»",
+       "نشا البطاطس أو الذرة للتغبير",
+       "8 حبات فراولة صغيرة، اختياري"
+      ],
+      "steps": [
+       "شكل معجون الفاصوليا 8 كرات من 30 غراما. اضغط حبة فراولة في كل كرة إن استعملتها، رأسها إلى الأعلى، ولف المعجون حولها.",
+       "اخلط الدقيق والسكر والماء في وعاء صالح للميكروويف حتى ينعم.",
+       "غطه تغطية خفيفة وسخنه دقيقة. حركه بقوة بملعقة مسطحة مبللة. سخنه دقيقة أخرى وحركه من جديد.",
+       "سخنه 30 ثانية أخرى حتى يلمع العجين ويصير شبه شفاف.",
+       "اقلبه على صينية مغبرة بالنشا. غبر وجهه وقسمه 8 قطع وهو دافئ.",
+       "افرد كل قطعة، وضع كرة الفاصوليا في الوسط، واجمع العجين حولها. اجعل مكان الإغلاق إلى الأسفل."
+      ],
+      "tip": "أبق يديك وأدواتك مغبرة بالنشا. الموتشي المبلل يلتصق بكل شيء."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل أحفظ الدايفوكو في الثلاجة؟",
+      "a": "يتصلب في البرد. أبقه مغطى بحرارة الغرفة وكله خلال يوم."
+     },
+     {
+      "q": "أين أجد دقيق الأرز الدبق؟",
+      "a": "في المتاجر الآسيوية. اطلب «شيراتاماكو» أو «موتشيكو» أو «دقيق الأرز الحلو». دقيق الأرز العادي لا ينفع."
+     }
+    ],
+    "name": "الموتشي والدايفوكو",
+    "title": "الموتشي والدايفوكو: كعكة أرز رأس السنة، مع الوصفة",
+    "description": "ما هو الموتشي وكيف يدق، والأنواع التي تستحق التجربة، ولماذا يأتي رأس السنة بتحذيرات من الاختناق وكيف تأكله بأمان، ووصفة الدايفوكو."
+   },
+   "fr": {
+    "intro": [
+     "Le mochi est une pâte douce et collante de riz gluant, cuit à la vapeur puis pilé jusqu'à devenir lisse. On le mange grillé, dans une soupe, ou en douceur autour d'une garniture.",
+     "Il appartient surtout au Nouvel An. Des familles et des sanctuaires le pilent encore à la main avec un maillet en bois dans un grand mortier : c'est le mochitsuki."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Riz gluant, ou sa farine"
+     ],
+     [
+      "Garnitures sucrées",
+      "Pâte de haricots rouges, fraise, crème"
+     ],
+     [
+      "Saison",
+      "Toute l'année, surtout au Nouvel An"
+     ],
+     [
+      "Conservation",
+      "Le mochi frais durcit en un ou deux jours"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Les sortes à goûter",
+      "p": [
+       "Le mochi change de forme et de goût selon la saison."
+      ],
+      "ul": [
+       "Daifuku : mochi autour d'une pâte de haricots rouges sucrée. L'ichigo daifuku cache en plus une fraise entière.",
+       "Kirimochi : carrés durs qui gonflent au gril, mangés au soja et à l'algue.",
+       "Ozōni : soupe du Nouvel An au mochi. Chaque région a la sienne.",
+       "Dango : petites boulettes de riz en brochette, souvent nappées de soja sucré.",
+       "Le warabimochi n'est pas un vrai mochi : il est fait d'amidon de fougère et roulé dans la farine de soja grillé."
+      ]
+     },
+     {
+      "h": "Le manger sans risque",
+      "p": [
+       "Le mochi est très collant, et chaque Nouvel An les pompiers de Tokyo hospitalisent des personnes qui s'en sont étouffées. La plupart ont plus de 65 ans."
+      ],
+      "ul": [
+       "Coupez-le en petits morceaux avant de manger.",
+       "Buvez d'abord du thé ou de la soupe pour humidifier la gorge, et mâchez lentement.",
+       "Surveillez les enfants et les personnes âgées pendant qu'ils en mangent.",
+       "Apprenez les gestes en cas d'étouffement, et appelez les secours tout de suite si la personne ne peut plus respirer."
+      ]
+     },
+     {
+      "h": "Où le goûter",
+      "p": [
+       "Le mochi frais n'a rien à voir avec celui en sachet."
+      ],
+      "ul": [
+       "Les boutiques de wagashi vendent des daifuku frais chaque matin, souvent épuisés l'après-midi.",
+       "À Nara, une boutique pile le mochi devant les passants à toute vitesse. Un spectacle célèbre.",
+       "La glace au mochi est une idée moderne, populaire à l'étranger.",
+       "Le daifuku est en général sans produit animal. Vérifiez l'étiquette pour la crème ou la gélatine des versions modernes."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Daifuku au micro-ondes",
+      "serves": 8,
+      "prep_min": 20,
+      "cook_min": 5,
+      "intro": "Une version rapide à la farine de riz gluant. À manger le jour même.",
+      "ingredients": [
+       "100 g de farine de riz gluant, shiratamako ou mochiko",
+       "50 g de sucre",
+       "120 ml d'eau",
+       "240 g de pâte de haricots rouges sucrée, anko",
+       "Fécule de pomme de terre ou de maïs pour fariner",
+       "8 petites fraises, facultatif"
+      ],
+      "steps": [
+       "Formez 8 boules de 30 g de pâte de haricots. Si vous utilisez des fraises, enfoncez-en une dans chaque boule, pointe en haut, et enrobez-la.",
+       "Mélangez farine, sucre et eau dans un bol allant au micro-ondes jusqu'à ce que ce soit lisse.",
+       "Couvrez sans serrer et chauffez 1 minute. Remuez énergiquement avec une spatule mouillée. Chauffez encore 1 minute et remuez.",
+       "Chauffez encore 30 secondes, jusqu'à ce que la pâte soit brillante et un peu translucide.",
+       "Versez-la sur un plateau fariné de fécule. Saupoudrez le dessus et partagez en 8 pendant qu'elle est tiède.",
+       "Aplatissez chaque part, posez une boule de haricots au centre et refermez en pinçant. Retournez, jointure dessous."
+      ],
+      "tip": "Gardez mains et ustensiles farinés de fécule. Le mochi humide colle à tout."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on garder les daifuku au réfrigérateur ?",
+      "a": "Ils durcissent au froid. Gardez-les couverts à température ambiante et mangez-les dans la journée."
+     },
+     {
+      "q": "Où trouver de la farine de riz gluant ?",
+      "a": "Dans les épiceries asiatiques : shiratamako, mochiko ou farine de riz gluant. La farine de riz ordinaire ne marche pas."
+     }
+    ],
+    "name": "Mochi et daifuku",
+    "title": "Mochi et daifuku : le gâteau de riz du Nouvel An",
+    "description": "Ce qu'est le mochi et comment on le pile, les sortes à goûter, pourquoi le Nouvel An amène des alertes d'étouffement, le manger sans risque, et recette."
+   },
+   "es": {
+    "intro": [
+     "El mochi es una masa blanda y pegajosa de arroz glutinoso, cocido al vapor y machacado hasta quedar liso. Se come a la plancha, en sopa o como dulce envolviendo un relleno.",
+     "Es sobre todo cosa de Año Nuevo. Familias y santuarios lo siguen machacando a mano con un mazo de madera en un mortero grande, una costumbre llamada mochitsuki."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Arroz glutinoso o su harina"
+     ],
+     [
+      "Rellenos dulces",
+      "Pasta de judía roja, fresa, nata"
+     ],
+     [
+      "Temporada",
+      "Todo el año, sobre todo en Año Nuevo"
+     ],
+     [
+      "Conservación",
+      "El mochi fresco se endurece en uno o dos días"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Los tipos que hay que probar",
+      "p": [
+       "El mochi cambia de forma y sabor según la estación."
+      ],
+      "ul": [
+       "Daifuku: mochi envolviendo pasta dulce de judía roja. El ichigo daifuku esconde además una fresa entera.",
+       "Kirimochi: cuadrados duros que se hinchan a la plancha, con soja y alga.",
+       "Ozōni: sopa de Año Nuevo con mochi. Cada región la hace a su manera.",
+       "Dango: bolitas de arroz más pequeñas en brocheta, a menudo con glaseado dulce de soja.",
+       "El warabimochi no es mochi de verdad: se hace con almidón de helecho y se reboza en harina de soja tostada."
+      ]
+     },
+     {
+      "h": "Cómelo con seguridad",
+      "p": [
+       "El mochi es muy pegajoso, y cada Año Nuevo los bomberos de Tokio llevan al hospital a personas que se han atragantado con él. La mayoría tiene más de 65 años."
+      ],
+      "ul": [
+       "Córtalo en trozos pequeños antes de comer.",
+       "Bebe antes té o sopa para humedecer la garganta y mastica despacio.",
+       "Vigila a los niños y a las personas mayores mientras lo comen.",
+       "Aprende qué hacer si alguien se atraganta y llama enseguida al número de emergencias si no puede respirar."
+      ]
+     },
+     {
+      "h": "Dónde probarlo",
+      "p": [
+       "El mochi fresco sabe muy distinto del envasado."
+      ],
+      "ul": [
+       "Las tiendas de wagashi venden daifuku fresco cada mañana, y muchas veces se acaba por la tarde.",
+       "En Nara hay una tienda que machaca el mochi delante de los visitantes a toda velocidad. Es un espectáculo famoso.",
+       "El helado de mochi es una idea moderna, popular fuera de Japón.",
+       "El daifuku no suele llevar productos animales. Mira en la etiqueta si las versiones modernas llevan nata o gelatina."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Daifuku en el microondas",
+      "serves": 8,
+      "prep_min": 20,
+      "cook_min": 5,
+      "intro": "Una versión casera rápida con harina de arroz glutinoso. Para comer el mismo día.",
+      "ingredients": [
+       "100 g de harina de arroz glutinoso, shiratamako o mochiko",
+       "50 g de azúcar",
+       "120 ml de agua",
+       "240 g de pasta dulce de judía roja, anko",
+       "Fécula de patata o maicena para espolvorear",
+       "8 fresas pequeñas, opcional"
+      ],
+      "steps": [
+       "Haz 8 bolas de 30 g con la pasta de judía. Si usas fresas, mete una en cada bola, con la punta hacia arriba, y envuélvela.",
+       "Mezcla la harina, el azúcar y el agua en un bol apto para microondas hasta que quede liso.",
+       "Tapa sin cerrar y calienta 1 minuto. Remueve con fuerza con una espátula mojada. Calienta 1 minuto más y vuelve a remover.",
+       "Calienta 30 segundos más, hasta que la masa brille y sea algo transparente.",
+       "Vuélcala en una bandeja con fécula. Espolvorea por encima y divídela en 8 trozos mientras está templada.",
+       "Aplana cada trozo, pon una bola de judía en el centro y ciérralo pellizcando. Ponlo con el cierre hacia abajo."
+      ],
+      "tip": "Ten las manos y los utensilios siempre con fécula. El mochi húmedo se pega a todo."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se guarda el daifuku en la nevera?",
+      "a": "Con el frío se pone duro. Guárdalo tapado a temperatura ambiente y cómelo en el día."
+     },
+     {
+      "q": "¿Dónde encuentro harina de arroz glutinoso?",
+      "a": "En tiendas asiáticas: pide shiratamako, mochiko o harina de arroz dulce. La harina de arroz normal no sirve."
+     }
+    ],
+    "name": "Mochi y daifuku",
+    "title": "Mochi y daifuku: el pastel de arroz de Año Nuevo, y receta",
+    "description": "Qué es el mochi y cómo se machaca, los tipos que vale la pena probar, por qué el Año Nuevo trae avisos de atragantamiento, cómo comerlo seguro y una receta."
+   },
+   "de": {
+    "intro": [
+     "Mochi ist ein weicher, klebriger Kuchen aus Klebreis, gedämpft und gestampft, bis er glatt ist. Man isst ihn gegrillt, in Suppe oder als Süßigkeit um eine Füllung.",
+     "Er gehört vor allem zu Neujahr. Familien und Schreine stampfen ihn noch von Hand mit einem Holzhammer in einem großen Mörser, ein Brauch namens Mochitsuki."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Klebreis oder sein Mehl"
+     ],
+     [
+      "Süße Füllungen",
+      "Rote Bohnenpaste, Erdbeere, Creme"
+     ],
+     [
+      "Saison",
+      "Das ganze Jahr, vor allem zu Neujahr"
+     ],
+     [
+      "Haltbar",
+      "Frischer Mochi wird in ein bis zwei Tagen hart"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die Sorten zum Probieren",
+      "p": [
+       "Mochi ändert mit der Jahreszeit Form und Geschmack."
+      ],
+      "ul": [
+       "Daifuku: Mochi um süße rote Bohnenpaste. Ichigo Daifuku versteckt zusätzlich eine ganze Erdbeere.",
+       "Kirimochi: harte Quadrate, die beim Grillen aufgehen, mit Soja und Alge gegessen.",
+       "Ozōni: Neujahrssuppe mit Mochi. Jede Region macht sie anders.",
+       "Dango: kleinere Reisklößchen am Spieß, oft mit süßer Sojaglasur.",
+       "Warabimochi ist kein echter Mochi: Er wird aus Adlerfarnstärke gemacht und in geröstetem Sojamehl gewälzt."
+      ]
+     },
+     {
+      "h": "Sicher essen",
+      "p": [
+       "Mochi ist sehr klebrig, und jedes Neujahr bringt die Feuerwehr von Tokio Menschen ins Krankenhaus, die sich daran verschluckt haben. Die meisten sind über 65."
+      ],
+      "ul": [
+       "Schneid ihn vor dem Essen in kleine Stücke.",
+       "Trink zuerst Tee oder Suppe, um den Hals zu befeuchten, und kau langsam.",
+       "Behalte Kinder und ältere Menschen beim Essen im Blick.",
+       "Lern, was bei Ersticken zu tun ist, und ruf sofort den Notruf, wenn jemand nicht mehr atmen kann."
+      ]
+     },
+     {
+      "h": "Wo man ihn probiert",
+      "p": [
+       "Frischer Mochi schmeckt ganz anders als abgepackter."
+      ],
+      "ul": [
+       "Wagashi-Läden verkaufen jeden Morgen frische Daifuku, oft sind sie am Nachmittag ausverkauft.",
+       "In Nara stampft ein Laden Mochi in rasendem Tempo vor den Besuchern. Eine berühmte Vorführung.",
+       "Mochi-Eis ist eine moderne Idee, im Ausland beliebt.",
+       "Daifuku ist meist frei von tierischen Zutaten. Prüf bei modernen Varianten das Etikett auf Sahne oder Gelatine."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Daifuku aus der Mikrowelle",
+      "serves": 8,
+      "prep_min": 20,
+      "cook_min": 5,
+      "intro": "Eine schnelle Version mit Klebreismehl. Am selben Tag essen.",
+      "ingredients": [
+       "100 g Klebreismehl, etwa Shiratamako oder Mochiko",
+       "50 g Zucker",
+       "120 ml Wasser",
+       "240 g süße rote Bohnenpaste, Anko",
+       "Kartoffel- oder Maisstärke zum Bestäuben",
+       "8 kleine Erdbeeren nach Wunsch"
+      ],
+      "steps": [
+       "Die Bohnenpaste zu 8 Kugeln à 30 g formen. Wenn du Erdbeeren nimmst, je eine mit der Spitze nach oben hineindrücken und mit Paste umhüllen.",
+       "Mehl, Zucker und Wasser in einer mikrowellenfesten Schüssel glatt rühren.",
+       "Locker abdecken und 1 Minute erhitzen. Mit einem nassen Spatel kräftig rühren. Noch 1 Minute erhitzen und wieder rühren.",
+       "Weitere 30 Sekunden erhitzen, bis der Teig glänzt und leicht durchscheinend ist.",
+       "Auf ein mit Stärke bestäubtes Blech stürzen. Oben bestäuben und noch warm in 8 Stücke teilen.",
+       "Jedes Stück flach drücken, eine Bohnenkugel in die Mitte setzen und den Teig zusammendrücken. Mit der Naht nach unten legen."
+      ],
+      "tip": "Halte Hände und Werkzeug mit Stärke bestäubt. Feuchter Mochi klebt überall."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Kann ich Daifuku im Kühlschrank aufbewahren?",
+      "a": "In der Kälte wird er hart. Abgedeckt bei Raumtemperatur lagern und innerhalb eines Tages essen."
+     },
+     {
+      "q": "Wo bekomme ich Klebreismehl?",
+      "a": "Im Asialaden: Frag nach Shiratamako, Mochiko oder süßem Reismehl. Normales Reismehl funktioniert nicht."
+     }
+    ],
+    "name": "Mochi und Daifuku",
+    "title": "Mochi und Daifuku: der Reiskuchen zu Neujahr, mit Rezept",
+    "description": "Was Mochi ist und wie er gestampft wird, die Sorten zum Probieren, warum Neujahr Warnungen vor dem Ersticken bringt, sicher essen und ein Daifuku-Rezept."
+   }
+  }
  }
 }

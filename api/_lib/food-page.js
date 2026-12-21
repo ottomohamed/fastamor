@@ -48,6 +48,13 @@ const CUISINES = {
     es: { hub: 'Cocina turca', hubTitle: 'Cocina turca: platos, ciudades y recetas', hubDesc: 'Los platos turcos uno a uno: de dónde es cada uno, qué cambia de una ciudad a otra, cómo pedirlos y recetas con cantidades exactas.', trip: 'Planifica un viaje a Turquía con el asistente' },
     de: { hub: 'Türkische Küche', hubTitle: 'Türkische Küche: Gerichte, Städte, Rezepte', hubDesc: 'Türkische Gerichte einzeln erklärt: woher sie kommen, die Unterschiede von Stadt zu Stadt, richtig bestellen und Rezepte mit genauen Mengen.', trip: 'Plane eine Türkei-Reise mit dem Assistenten' },
   },
+  japan: { adjective: 'Japanese', article: '',
+    en: { hub: 'Japanese food', hubTitle: 'Japanese food: dishes, cities and recipes', hubDesc: 'Japanese dishes one by one: where each one comes from, how to order and eat it without mistakes, what to know about pork and alcohol, and recipes.', trip: 'Plan a trip to Japan with the assistant' },
+    ar: { hub: 'المطبخ الياباني', hubTitle: 'المطبخ الياباني: الأكلات والمدن والوصفات', hubDesc: 'الأكلات اليابانية واحدة واحدة: موطن كل منها، وكيف تطلبها وتأكلها بلا أخطاء، وما يجب معرفته عن الخنزير والكحول، ووصفات للبيت.', trip: 'خطط لرحلة إلى اليابان مع المساعد' },
+    fr: { hub: 'Cuisine japonaise', hubTitle: 'Cuisine japonaise : plats, villes et recettes', hubDesc: 'Les plats japonais un par un : d’où vient chacun, comment les commander et les manger, ce qu’il faut savoir sur le porc et l’alcool, et des recettes.', trip: 'Préparez un voyage au Japon avec l’assistant' },
+    es: { hub: 'Cocina japonesa', hubTitle: 'Cocina japonesa: platos, ciudades y recetas', hubDesc: 'Los platos japoneses uno a uno: de dónde es cada uno, cómo pedirlos y comerlos, qué saber del cerdo y el alcohol, y recetas para casa.', trip: 'Planifica un viaje a Japón con el asistente' },
+    de: { hub: 'Japanische Küche', hubTitle: 'Japanische Küche: Gerichte, Städte, Rezepte', hubDesc: 'Japanische Gerichte einzeln erklärt: woher sie kommen, richtig bestellen und essen, was man über Schwein und Alkohol wissen muss, und Rezepte.', trip: 'Plane eine Japan-Reise mit dem Assistenten' },
+  },
 };
 const WORLD = {
   en: { hub: 'World food', hubTitle: 'World food: famous dishes, their cities and recipes', hubDesc: 'Famous dishes from the great cuisines of the world: their kinds, where each one is at home, and recipes with exact quantities.' },
