@@ -50,6 +50,17 @@ export function visitor(h = {}) {
   return h['sec-fetch-mode'] === 'navigate' && h['accept-language'] ? 'person' : 'unsure';
 }
 
+/** True when the request is a click made on one of our own pages. A robot that calls
+ *  /go/ links directly (the kind that faked hundreds of clicks in December 2026) is not. */
+export function fromOurPage(h = {}) {
+  const site = h['sec-fetch-site'];
+  if (site) return site === 'same-origin';
+  // Browsers without Sec-Fetch headers: the Referer must be one of our pages.
+  try { return new URL(String(h.referer || '')).host === String(h.host || ''); } catch { return false; }
+}
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+
 async function go(req, res) {
   const partner = String(req.query.p || '').toLowerCase();
   if (!Object.hasOwn(PARTNERS, partner)) return res.status(404).end();
@@ -57,7 +68,16 @@ async function go(req, res) {
   // The answer depends on who asks, so it is never shared from the cache.
   res.setHeader('Cache-Control', 'private, no-store');
   const who = visitor(req.headers);
+  const own = fromOurPage(req.headers);
+  console.log(`go ${partner} who=${who} own=${own} country=${req.headers['x-vercel-ip-country'] || '-'}`);
   if (who === 'bot') return res.status(403).send('Partner links are for people only.');
+  // Opened from outside the site (a direct request, a copied link): a person gets one button
+  // to press, and pressing it comes back from our page. Nothing reaches the partner before that.
+  if (!own) {
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    const href = esc(req.url || `/go/${partner}`);
+    return res.status(200).send(`<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex,nofollow"><title>Fastamor</title><style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0}a{background:#0b6bcb;color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-size:18px}</style></head><body><a href="${href}" rel="nofollow">Continue · Continuer · Continuar · متابعة</a></body></html>`);
+  }
   // Older browsers land here too: a script sends them on at once, a simple robot stops.
   if (who === 'unsure' && req.query.c !== '1') {
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
