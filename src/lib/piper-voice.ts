@@ -10,7 +10,17 @@ const VOICES: Record<string, string> = {
 const ORT = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/';
 const PIPER = 'https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize';
 
-export const piperCan = (lang: string) => typeof WebAssembly !== 'undefined' && !!VOICES[lang];
+// Phones and tablets: the voice file is tens of megabytes and the model runs on the page's own
+// thread, so the page stopped scrolling while an answer was being voiced (Android, Dec 2026).
+// There the answer is read by the device's voice, or stays in writing.
+const handheld = () => {
+  if (typeof navigator === 'undefined') return true;
+  const n = navigator as Navigator & { userAgentData?: { mobile?: boolean } };
+  return !!n.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile/i.test(n.userAgent)
+    || (n.maxTouchPoints > 1 && /Macintosh/.test(n.userAgent)); // iPad asking for the desktop site
+};
+
+export const piperCan = (lang: string) => typeof WebAssembly !== 'undefined' && !!VOICES[lang] && !handheld();
 
 const sessions: Record<string, Promise<any>> = {};
 async function session(lang: string) {
