@@ -1,4 +1,5 @@
 // Fastamor Click Tracking
+import { openPartner } from './partner-click';
 export function initTracking() {
   const params = new URLSearchParams(window.location.search);
   const ref = params.get('ref') || params.get('subid');
@@ -27,7 +28,9 @@ export function trackClick(_url?: string) {
 /** For buttons (not links): counts the click and opens the affiliate URL once, in a new tab. */
 export function openTracked(url: string, subid = 'app') {
   trackClick(url);
-  window.open(aff(url, subid), '_blank', 'noopener');
+  const target = aff(url, subid);
+  if (target.startsWith('/go/')) openPartner(target, true);
+  else window.open(target, '_blank', 'noopener');
 }
 
 export function trackSearch() {

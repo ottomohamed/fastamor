@@ -59,44 +59,41 @@ export function fromOurPage(h = {}) {
   try { return new URL(String(h.referer || '')).host === String(h.host || ''); } catch { return false; }
 }
 
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-
-async function go(req, res) {
-  const partner = String(req.query.p || '').toLowerCase();
-  if (!Object.hasOwn(PARTNERS, partner)) return res.status(404).end();
-  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
-  // The answer depends on who asks, so it is never shared from the cache.
-  res.setHeader('Cache-Control', 'private, no-store');
-  const who = visitor(req.headers);
-  const own = fromOurPage(req.headers);
-  console.log(`go ${partner} who=${who} own=${own} country=${req.headers['x-vercel-ip-country'] || '-'}`);
-  if (who === 'bot') return res.status(403).send('Partner links are for people only.');
-  // Opened from outside the site (a direct request, a copied link): a person gets one button
-  // to press, and pressing it comes back from our page. Nothing reaches the partner before that.
-  if (!own) {
-    res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    const href = esc(req.url || `/go/${partner}`);
-    return res.status(200).send(`<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex,nofollow"><title>Fastamor</title><style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0}a{background:#0b6bcb;color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-size:18px}</style></head><body><a href="${href}" rel="nofollow">Continue · Continuer · Continuar · متابعة</a></body></html>`);
-  }
-  // Older browsers land here too: a script sends them on at once, a simple robot stops.
-  if (who === 'unsure' && req.query.c !== '1') {
-    res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    return res.status(200).send('<!doctype html><meta name="viewport" content="width=device-width"><title>Fastamor</title><p>Fastamor…</p><script>var u=new URL(location.href);u.searchParams.set("c","1");location.replace(u)</script>');
-  }
-  const subid = String(req.query.s || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 60);
+/** Partner address for a /go/ link: partner key, SubID and an optional deep link on its domain. */
+export async function resolvePartner(partner, sRaw, toRaw) {
+  partner = String(partner || '').toLowerCase();
+  if (!Object.hasOwn(PARTNERS, partner)) return null;
+  const subid = String(sRaw || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 60);
   // Deep links are only allowed on the partner's own domain.
   let to = '';
-  if (req.query.to) {
+  if (toRaw) {
     try {
-      const u = new URL(String(req.query.to));
+      const u = new URL(String(toRaw));
       const base = new URL(PARTNERS[partner].url).hostname.replace(/^www\./, '');
       if (u.protocol === 'https:' && (u.hostname === base || u.hostname.endsWith('.' + base))) to = u.toString();
     } catch {}
   }
   let target = PARTNERS[partner].short;
   try { target = await partnerLink(partner, subid, to); } catch {}
-  if (req.query.debug === '1' && process.env.VERCEL_ENV === 'preview') return res.json({ partner, subid, to, target });
-  return res.redirect(302, target);
+  return { partner, subid, to, target };
+}
+
+// GET /go/:partner never sends anyone to the partner by itself any more: it returns the site's page,
+// whose script asks POST /api/go (checked by Vercel BotID) for the address and then goes on.
+async function go(req, res) {
+  const partner = String(req.query.p || '').toLowerCase();
+  if (!Object.hasOwn(PARTNERS, partner)) return res.status(404).end();
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+  res.setHeader('Cache-Control', 'private, no-store');
+  const who = visitor(req.headers);
+  console.log(`go-page ${partner} who=${who} own=${fromOurPage(req.headers)} country=${req.headers['x-vercel-ip-country'] || '-'}`);
+  if (who === 'bot') return res.status(403).send('Partner links are for people only.');
+  let html = '';
+  try { html = (await import('./_lib/template.generated.js')).default || ''; } catch {}
+  if (!html) return res.status(503).send('Please try again.');
+  html = html.replace('<head>', '<head><meta name="robots" content="noindex,nofollow">');
+  res.setHeader('Content-Type', 'text/html; charset=utf-8');
+  return res.status(200).send(html);
 }
 
 export default async function handler(req, res) {
