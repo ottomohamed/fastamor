@@ -25412,5 +25412,4008 @@
     "description": "Was Mochi ist und wie er gestampft wird, die Sorten zum Probieren, warum Neujahr Warnungen vor dem Ersticken bringt, sicher essen und ein Daifuku-Rezept."
    }
   }
+ },
+ "boeuf-bourguignon": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "Arnaud 25",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bœuf_bourguignon.JPG",
+   "alt": {
+    "en": "Bœuf bourguignon: beef stewed in a dark sauce with carrots",
+    "ar": "بوف بورغينيون: لحم بقر مطهو في صلصة داكنة مع الجزر",
+    "fr": "Bœuf bourguignon mijoté dans une sauce brune avec des carottes",
+    "es": "Bœuf bourguignon: ternera guisada en salsa oscura con zanahorias",
+    "de": "Bœuf bourguignon: Rindfleisch in dunkler Soße mit Karotten"
+   }
+  },
+  "sources": [
+   {
+    "name": "Wikipédia: Bœuf bourguignon",
+    "url": "https://fr.wikipedia.org/wiki/B%C5%93uf_bourguignon"
+   },
+   {
+    "name": "USDA: alcohol left after cooking (Table of Nutrient Retention Factors, Release 6)",
+    "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf"
+   },
+   {
+    "name": "Wikipedia: Mastering the Art of French Cooking",
+    "url": "https://en.wikipedia.org/wiki/Mastering_the_Art_of_French_Cooking"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Bœuf bourguignon",
+    "title": "Bœuf bourguignon: what is in it, and a recipe with or without wine",
+    "description": "Bœuf bourguignon explained: beef slowly braised in red wine with mushrooms and small onions, the right cut, what to ask in a restaurant, and a recipe with an alcohol-free version.",
+    "intro": [
+     "Bœuf bourguignon is beef braised for hours in red wine, with small onions, mushrooms and bacon. It comes from Burgundy, the wine region around Dijon and Beaune.",
+     "It began as a farmhouse way to make tough meat tender. The American cook Julia Child made it famous abroad with her 1961 book Mastering the Art of French Cooking."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Beef, red wine, lardons, small onions, mushrooms"
+     ],
+     [
+      "Where",
+      "Burgundy, in eastern France"
+     ],
+     [
+      "Cut",
+      "Chuck or cheek: meat that needs long cooking"
+     ],
+     [
+      "Time",
+      "About 3 hours, mostly in the oven"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "What to know before you order",
+      "p": [
+       "It is a winter dish, often on the menu of bistros and brasseries all over France."
+      ],
+      "ul": [
+       "The sauce is made with wine. Long cooking removes much of the alcohol, but not all of it: about 5% can remain after two and a half hours.",
+       "The lardons are pork. If you avoid pork or alcohol, ask before you order: many restaurants have no other version.",
+       "It is usually served with boiled potatoes, fresh pasta or mashed potatoes.",
+       "It tastes even better the next day, so many cooks make it a day ahead."
+      ]
+     },
+     {
+      "h": "Its family",
+      "p": [
+       "Burgundy cooks other dishes in red wine in the same way."
+      ],
+      "ul": [
+       "Coq au vin: chicken in red wine.",
+       "Œufs en meurette: eggs poached in a red wine sauce.",
+       "Daube provençale: the beef stew of Provence, with orange peel and olives."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Bœuf bourguignon (with a no-wine option)",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 180,
+      "intro": "Without wine it becomes a beef stew in the same style: good, but not the original.",
+      "ingredients": [
+       "1.5 kg beef chuck or cheek, in 5 cm pieces",
+       "750 ml dry red wine, or 750 ml beef stock and 3 tbsp red wine vinegar",
+       "150 g lardons, or smoked beef",
+       "250 g small mushrooms",
+       "15 small onions or shallots, peeled",
+       "2 carrots, sliced",
+       "1 onion, chopped",
+       "2 garlic cloves",
+       "2 tbsp flour",
+       "1 tbsp tomato paste",
+       "1 bouquet garni: thyme, bay leaf, parsley",
+       "2 tbsp oil, 30 g butter, salt, pepper"
+      ],
+      "steps": [
+       "Heat the oven to 150 °C. Dry the meat with paper towels.",
+       "Brown the lardons in a heavy pot, then take them out. Brown the beef in batches in the fat, 3 to 4 minutes per side. Do not crowd the pot.",
+       "Soften the carrots and the chopped onion in the pot for 5 minutes. Add the flour and the tomato paste and stir for 1 minute.",
+       "Pour in the wine, or the stock and vinegar, and scrape the bottom. Put back the meat and the lardons, add the garlic and the bouquet garni. The liquid should almost cover the meat.",
+       "Cover and cook in the oven for 2 hours 30 minutes to 3 hours, until a fork goes in easily.",
+       "Meanwhile, brown the small onions and the mushrooms in the butter. Add them for the last 30 minutes.",
+       "Taste, add salt and pepper, and remove the bouquet garni."
+      ],
+      "tip": "If the sauce is thin at the end, take out the meat and boil the sauce for 10 minutes."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Does the alcohol cook off?",
+      "a": "Not completely. Long simmering leaves only a small part, but some remains. Make the no-wine version if that matters to you."
+     },
+     {
+      "q": "Which wine do cooks use?",
+      "a": "A dry red, often a Burgundy made from pinot noir. A simple, inexpensive bottle is fine."
+     }
+    ]
+   },
+   "ar": {
+    "name": "بوف بورغينيون",
+    "title": "البوف بورغينيون: مكوناته ووصفته بالنبيذ أو بدونه",
+    "description": "البوف بورغينيون: لحم بقر يُطهى ببطء في النبيذ الأحمر مع الفطر والبصل الصغير، وأي قطعة تختار، وماذا تسأل في المطعم، ووصفة بديلة بلا كحول.",
+    "intro": [
+     "البوف بورغينيون لحم بقر يُطهى ساعات في النبيذ الأحمر مع البصل الصغير والفطر وقطع لحم الخنزير المقدد. موطنه بورغونيا، منطقة الكروم حول ديجون وبون.",
+     "بدأ طبقًا ريفيًا لتليين اللحم القاسي، ثم اشتهر خارج فرنسا بفضل الطاهية الأمريكية جوليا تشايلد وكتابها الصادر عام 1961."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "لحم بقر ونبيذ أحمر ولحم خنزير مقدد وبصل صغير وفطر"
+     ],
+     [
+      "موطنه",
+      "بورغونيا في شرق فرنسا"
+     ],
+     [
+      "القطعة",
+      "الكتف أو الخد: لحم يحتاج طهيًا طويلًا"
+     ],
+     [
+      "المدة",
+      "نحو 3 ساعات، أغلبها في الفرن"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "ما يجب معرفته قبل أن تطلبه",
+      "p": [
+       "طبق شتوي تجده في قوائم المطاعم الشعبية والبراسري في كل فرنسا."
+      ],
+      "ul": [
+       "الصلصة مصنوعة بالنبيذ. الطهي الطويل يذهب بجزء كبير من الكحول لا بكله: قد يبقى نحو 5% منه بعد ساعتين ونصف.",
+       "قطع اللحم المقدد (اللاردون) من الخنزير. إن كنت تتجنب الخنزير أو الكحول فاسأل قبل الطلب، فأغلب المطاعم لا تقدم نسخة أخرى.",
+       "يُقدَّم عادة مع البطاطس المسلوقة أو المعكرونة الطازجة أو البطاطس المهروسة.",
+       "طعمه أفضل في اليوم التالي، لذلك يحضّره كثير من الطهاة قبل يوم."
+      ]
+     },
+     {
+      "h": "أطباق من العائلة نفسها",
+      "p": [
+       "تطهو بورغونيا أطباقًا أخرى بالنبيذ الأحمر بالطريقة نفسها."
+      ],
+      "ul": [
+       "كوك أو فان: دجاج بالنبيذ الأحمر.",
+       "بيض الموريت: بيض مسلوق في صلصة النبيذ الأحمر.",
+       "الدوب البروفنسالية: يخنة لحم بروفانس بقشر البرتقال والزيتون."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "بوف بورغينيون (مع بديل بلا نبيذ)",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 180,
+      "intro": "من دون نبيذ يصبح يخنة لحم على الطريقة نفسها: لذيذة، لكنها ليست الأصل.",
+      "ingredients": [
+       "1.5 كغ لحم بقر من الكتف أو الخد، قطع 5 سم",
+       "750 مل نبيذ أحمر جاف، أو 750 مل مرق لحم و3 ملاعق كبيرة خل نبيذ أحمر",
+       "150 غ لاردون، أو لحم بقر مدخن",
+       "250 غ فطر صغير",
+       "15 بصلة صغيرة أو كراث أندلسي مقشر",
+       "2 جزر مقطع شرائح",
+       "1 بصلة مفرومة",
+       "2 فص ثوم",
+       "2 ملعقة كبيرة دقيق",
+       "1 ملعقة كبيرة معجون طماطم",
+       "باقة أعشاب: زعتر وورق غار وبقدونس",
+       "2 ملعقة كبيرة زيت، 30 غ زبدة، ملح، فلفل"
+      ],
+      "steps": [
+       "سخّن الفرن على 150 درجة. جفف اللحم بورق المطبخ.",
+       "حمّر اللاردون في قدر ثقيلة ثم أخرجه. حمّر اللحم على دفعات في الدهن، من 3 إلى 4 دقائق لكل جهة، ولا تملأ القدر.",
+       "قلّب الجزر والبصل المفروم في القدر 5 دقائق. أضف الدقيق ومعجون الطماطم وحرّك دقيقة.",
+       "اسكب النبيذ، أو المرق والخل، وحك قاع القدر. أعد اللحم واللاردون، وأضف الثوم وباقة الأعشاب. يجب أن يغطي السائل اللحم تقريبًا.",
+       "غطِّ القدر واطهه في الفرن من ساعتين ونصف إلى 3 ساعات، حتى تدخل الشوكة بسهولة.",
+       "في الأثناء حمّر البصل الصغير والفطر في الزبدة، وأضفهما في آخر 30 دقيقة.",
+       "تذوق، وعدّل الملح والفلفل، وأخرج باقة الأعشاب."
+      ],
+      "tip": "إذا كانت الصلصة خفيفة في النهاية، أخرج اللحم واغلِ الصلصة 10 دقائق."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يتبخر الكحول كله أثناء الطهي؟",
+      "a": "لا. الغليان الطويل يترك جزءًا صغيرًا فقط، لكنه يبقى. حضّر النسخة بلا نبيذ إن كان ذلك يهمك."
+     },
+     {
+      "q": "أي نبيذ يستعمل الطهاة؟",
+      "a": "نبيذ أحمر جاف، غالبًا من بورغونيا من عنب البينو نوار. وتكفي زجاجة بسيطة رخيصة."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Bœuf bourguignon",
+    "title": "Bœuf bourguignon : ce qu’il contient, et une recette avec ou sans vin",
+    "description": "Le bœuf bourguignon expliqué : bœuf mijoté au vin rouge avec champignons et petits oignons, le bon morceau, ce qu’il faut demander au restaurant, et une version sans alcool.",
+    "intro": [
+     "Le bœuf bourguignon, c’est du bœuf mijoté des heures dans le vin rouge, avec des petits oignons, des champignons et des lardons. Il vient de Bourgogne, la région viticole de Dijon et Beaune.",
+     "C’était au départ une façon paysanne d’attendrir une viande dure. La cuisinière américaine Julia Child l’a rendu célèbre à l’étranger avec son livre de 1961, Mastering the Art of French Cooking."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Bœuf, vin rouge, lardons, petits oignons, champignons"
+     ],
+     [
+      "Où",
+      "Bourgogne, dans l’est de la France"
+     ],
+     [
+      "Morceau",
+      "Paleron ou joue : une viande à cuisson longue"
+     ],
+     [
+      "Temps",
+      "Environ 3 heures, surtout au four"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "À savoir avant de commander",
+      "p": [
+       "C’est un plat d’hiver, souvent à la carte des bistrots et brasseries de toute la France."
+      ],
+      "ul": [
+       "La sauce est faite au vin. La longue cuisson enlève une grande partie de l’alcool, pas tout : il peut en rester environ 5 % après deux heures et demie.",
+       "Les lardons sont du porc. Si vous évitez le porc ou l’alcool, demandez avant de commander : beaucoup de restaurants n’ont pas d’autre version.",
+       "On le sert avec des pommes de terre vapeur, des pâtes fraîches ou une purée.",
+       "Il est encore meilleur le lendemain, c’est pourquoi beaucoup le préparent la veille."
+      ]
+     },
+     {
+      "h": "Sa famille",
+      "p": [
+       "La Bourgogne cuisine d’autres plats au vin rouge de la même manière."
+      ],
+      "ul": [
+       "Coq au vin : poulet au vin rouge.",
+       "Œufs en meurette : œufs pochés dans une sauce au vin rouge.",
+       "Daube provençale : le ragoût de bœuf de Provence, au zeste d’orange et aux olives."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Bœuf bourguignon (avec une option sans vin)",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 180,
+      "intro": "Sans vin, cela devient un ragoût de bœuf dans le même esprit : bon, mais pas l’original.",
+      "ingredients": [
+       "1,5 kg de paleron ou de joue de bœuf, en morceaux de 5 cm",
+       "75 cl de vin rouge sec, ou 75 cl de bouillon de bœuf et 3 c. à s. de vinaigre de vin rouge",
+       "150 g de lardons, ou de bœuf fumé",
+       "250 g de petits champignons",
+       "15 petits oignons ou échalotes, pelés",
+       "2 carottes en rondelles",
+       "1 oignon haché",
+       "2 gousses d’ail",
+       "2 c. à s. de farine",
+       "1 c. à s. de concentré de tomate",
+       "1 bouquet garni : thym, laurier, persil",
+       "2 c. à s. d’huile, 30 g de beurre, sel, poivre"
+      ],
+      "steps": [
+       "Préchauffez le four à 150 °C. Séchez la viande avec du papier absorbant.",
+       "Faites dorer les lardons dans une cocotte en fonte, puis retirez-les. Saisissez le bœuf en plusieurs fois dans la graisse, 3 à 4 minutes par face, sans surcharger la cocotte.",
+       "Faites revenir les carottes et l’oignon haché 5 minutes. Ajoutez la farine et le concentré, remuez 1 minute.",
+       "Versez le vin, ou le bouillon et le vinaigre, en grattant le fond. Remettez la viande et les lardons, ajoutez l’ail et le bouquet garni. Le liquide doit presque couvrir la viande.",
+       "Couvrez et enfournez 2 h 30 à 3 h, jusqu’à ce qu’une fourchette entre facilement.",
+       "Pendant ce temps, faites dorer les petits oignons et les champignons au beurre. Ajoutez-les pour les 30 dernières minutes.",
+       "Goûtez, salez, poivrez et retirez le bouquet garni."
+      ],
+      "tip": "Si la sauce est trop liquide à la fin, retirez la viande et faites bouillir la sauce 10 minutes."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "L’alcool s’évapore-t-il complètement ?",
+      "a": "Non. Un long mijotage n’en laisse qu’une petite partie, mais il en reste. Faites la version sans vin si c’est important pour vous."
+     },
+     {
+      "q": "Quel vin utilisent les cuisiniers ?",
+      "a": "Un rouge sec, souvent un bourgogne de pinot noir. Une bouteille simple et peu chère suffit."
+     }
+    ]
+   },
+   "es": {
+    "name": "Bœuf bourguignon",
+    "title": "Bœuf bourguignon: qué lleva y receta con o sin vino",
+    "description": "El bœuf bourguignon explicado: ternera guisada despacio en vino tinto con champiñones y cebollitas, el corte adecuado, qué preguntar en el restaurante y una versión sin alcohol.",
+    "intro": [
+     "El bœuf bourguignon es ternera guisada durante horas en vino tinto, con cebollitas, champiñones y panceta. Viene de Borgoña, la región vinícola de Dijon y Beaune.",
+     "Nació como forma campesina de ablandar carne dura. La cocinera estadounidense Julia Child lo hizo famoso fuera de Francia con su libro de 1961, Mastering the Art of French Cooking."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Ternera, vino tinto, panceta, cebollitas, champiñones"
+     ],
+     [
+      "Dónde",
+      "Borgoña, en el este de Francia"
+     ],
+     [
+      "Corte",
+      "Aguja o carrillera: carne de cocción larga"
+     ],
+     [
+      "Tiempo",
+      "Unas 3 horas, casi todas en el horno"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Qué saber antes de pedirlo",
+      "p": [
+       "Es un plato de invierno, frecuente en bistrós y brasseries de toda Francia."
+      ],
+      "ul": [
+       "La salsa lleva vino. La cocción larga elimina buena parte del alcohol, pero no todo: puede quedar en torno al 5 % tras dos horas y media.",
+       "La panceta (lardons) es cerdo. Si evitas el cerdo o el alcohol, pregunta antes de pedir: muchos restaurantes no tienen otra versión.",
+       "Se sirve con patatas cocidas, pasta fresca o puré.",
+       "Está aún mejor al día siguiente, por eso muchos lo preparan la víspera."
+      ]
+     },
+     {
+      "h": "Su familia",
+      "p": [
+       "En Borgoña se guisan otros platos en vino tinto de la misma manera."
+      ],
+      "ul": [
+       "Coq au vin: pollo al vino tinto.",
+       "Œufs en meurette: huevos escalfados en salsa de vino tinto.",
+       "Daube provenzal: el guiso de ternera de la Provenza, con piel de naranja y aceitunas."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Bœuf bourguignon (con opción sin vino)",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 180,
+      "intro": "Sin vino se convierte en un guiso de ternera del mismo estilo: bueno, pero no el original.",
+      "ingredients": [
+       "1,5 kg de aguja o carrillera de ternera, en trozos de 5 cm",
+       "750 ml de vino tinto seco, o 750 ml de caldo de carne y 3 cdas. de vinagre de vino tinto",
+       "150 g de panceta en tiras, o cecina",
+       "250 g de champiñones pequeños",
+       "15 cebollitas o chalotas peladas",
+       "2 zanahorias en rodajas",
+       "1 cebolla picada",
+       "2 dientes de ajo",
+       "2 cdas. de harina",
+       "1 cda. de concentrado de tomate",
+       "1 ramillete: tomillo, laurel, perejil",
+       "2 cdas. de aceite, 30 g de mantequilla, sal, pimienta"
+      ],
+      "steps": [
+       "Calienta el horno a 150 °C. Seca la carne con papel de cocina.",
+       "Dora la panceta en una cazuela gruesa y retírala. Dora la carne por tandas en esa grasa, 3 o 4 minutos por lado, sin llenar demasiado la cazuela.",
+       "Rehoga las zanahorias y la cebolla 5 minutos. Añade la harina y el concentrado y remueve 1 minuto.",
+       "Vierte el vino, o el caldo y el vinagre, rascando el fondo. Vuelve a poner la carne y la panceta, el ajo y el ramillete. El líquido debe cubrir casi la carne.",
+       "Tapa y hornea de 2 h 30 a 3 h, hasta que un tenedor entre sin esfuerzo.",
+       "Mientras, dora las cebollitas y los champiñones en la mantequilla y añádelos en los últimos 30 minutos.",
+       "Prueba, ajusta de sal y pimienta y retira el ramillete."
+      ],
+      "tip": "Si al final la salsa está líquida, saca la carne y hierve la salsa 10 minutos."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se evapora todo el alcohol?",
+      "a": "No. Un guiso largo deja solo una pequeña parte, pero queda algo. Haz la versión sin vino si te importa."
+     },
+     {
+      "q": "¿Qué vino usan los cocineros?",
+      "a": "Un tinto seco, a menudo un borgoña de pinot noir. Basta una botella sencilla y barata."
+     }
+    ]
+   },
+   "de": {
+    "name": "Bœuf bourguignon",
+    "title": "Bœuf bourguignon: was drin ist, Rezept mit oder ohne Wein",
+    "description": "Bœuf bourguignon erklärt: Rindfleisch, langsam in Rotwein geschmort, mit Pilzen und Perlzwiebeln, das richtige Stück, was du im Restaurant fragst, und eine Version ohne Alkohol.",
+    "intro": [
+     "Bœuf bourguignon ist Rindfleisch, stundenlang in Rotwein geschmort, mit Perlzwiebeln, Champignons und Speck. Es stammt aus Burgund, der Weinregion um Dijon und Beaune.",
+     "Es begann als bäuerliche Art, zähes Fleisch weich zu bekommen. Berühmt machte es im Ausland die US-Köchin Julia Child mit ihrem Buch Mastering the Art of French Cooking von 1961."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Rindfleisch, Rotwein, Speckwürfel, Perlzwiebeln, Champignons"
+     ],
+     [
+      "Herkunft",
+      "Burgund, im Osten Frankreichs"
+     ],
+     [
+      "Stück",
+      "Schulter oder Backe: Fleisch zum langen Schmoren"
+     ],
+     [
+      "Zeit",
+      "Rund 3 Stunden, meist im Ofen"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Gut zu wissen vor dem Bestellen",
+      "p": [
+       "Ein Wintergericht, das du in Bistros und Brasserien in ganz Frankreich findest."
+      ],
+      "ul": [
+       "Die Soße wird mit Wein gekocht. Das lange Schmoren entfernt viel vom Alkohol, aber nicht alles: Nach zweieinhalb Stunden können noch etwa 5 % übrig sein.",
+       "Die Speckwürfel (lardons) sind vom Schwein. Wenn du Schwein oder Alkohol meidest, frag vor der Bestellung: Viele Restaurants haben keine andere Version.",
+       "Dazu gibt es meist Salzkartoffeln, frische Nudeln oder Kartoffelpüree.",
+       "Am nächsten Tag schmeckt es noch besser, deshalb kochen es viele schon am Vortag."
+      ]
+     },
+     {
+      "h": "Verwandte Gerichte",
+      "p": [
+       "Burgund schmort noch mehr in Rotwein, auf dieselbe Art."
+      ],
+      "ul": [
+       "Coq au vin: Huhn in Rotwein.",
+       "Œufs en meurette: pochierte Eier in Rotweinsoße.",
+       "Daube provençale: der Rindereintopf der Provence, mit Orangenschale und Oliven."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Bœuf bourguignon (auch ohne Wein)",
+      "serves": 6,
+      "prep_min": 30,
+      "cook_min": 180,
+      "intro": "Ohne Wein wird daraus ein Rinderschmortopf im gleichen Stil: gut, aber nicht das Original.",
+      "ingredients": [
+       "1,5 kg Rinderschulter oder Rinderbacke, in 5-cm-Stücken",
+       "750 ml trockener Rotwein, oder 750 ml Rinderbrühe und 3 EL Rotweinessig",
+       "150 g Speckwürfel, oder geräuchertes Rindfleisch",
+       "250 g kleine Champignons",
+       "15 Perlzwiebeln oder Schalotten, geschält",
+       "2 Karotten in Scheiben",
+       "1 Zwiebel, gehackt",
+       "2 Knoblauchzehen",
+       "2 EL Mehl",
+       "1 EL Tomatenmark",
+       "1 Kräuterbündel: Thymian, Lorbeer, Petersilie",
+       "2 EL Öl, 30 g Butter, Salz, Pfeffer"
+      ],
+      "steps": [
+       "Den Ofen auf 150 °C heizen. Das Fleisch mit Küchenpapier trocken tupfen.",
+       "Den Speck in einem schweren Bräter anbraten und herausnehmen. Das Fleisch portionsweise im Fett 3 bis 4 Minuten pro Seite anbraten, nicht zu viel auf einmal.",
+       "Karotten und Zwiebel 5 Minuten andünsten. Mehl und Tomatenmark einrühren, 1 Minute rühren.",
+       "Den Wein, oder Brühe und Essig, angießen und den Boden lösen. Fleisch und Speck zurückgeben, Knoblauch und Kräuterbündel dazu. Die Flüssigkeit soll das Fleisch fast bedecken.",
+       "Zugedeckt 2 Stunden 30 Minuten bis 3 Stunden im Ofen schmoren, bis eine Gabel leicht hineingleitet.",
+       "Inzwischen Perlzwiebeln und Champignons in der Butter bräunen und für die letzten 30 Minuten dazugeben.",
+       "Abschmecken und das Kräuterbündel entfernen."
+      ],
+      "tip": "Ist die Soße am Ende zu dünn, das Fleisch herausnehmen und die Soße 10 Minuten einkochen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Verkocht der Alkohol ganz?",
+      "a": "Nein. Langes Schmoren lässt nur einen kleinen Teil übrig, aber etwas bleibt. Koch die Version ohne Wein, wenn dir das wichtig ist."
+     },
+     {
+      "q": "Welchen Wein nehmen Köche?",
+      "a": "Einen trockenen Roten, oft einen Burgunder aus Pinot noir. Eine einfache, günstige Flasche reicht."
+     }
+    ]
+   }
+  }
+ },
+ "ratatouille": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "Marcus Guimarães",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Ratatouille.jpg",
+   "alt": {
+    "en": "Ratatouille of aubergine, courgette, peppers and tomato",
+    "ar": "راتاتوي من الباذنجان والكوسة والفلفل والطماطم",
+    "fr": "Ratatouille d’aubergines, courgettes, poivrons et tomates",
+    "es": "Ratatouille de berenjena, calabacín, pimiento y tomate",
+    "de": "Ratatouille aus Aubergine, Zucchini, Paprika und Tomate"
+   }
+  },
+  "sources": [
+   {
+    "name": "Wikipédia: Ratatouille",
+    "url": "https://fr.wikipedia.org/wiki/Ratatouille"
+   },
+   {
+    "name": "Wikipedia: Confit byaldi",
+    "url": "https://en.wikipedia.org/wiki/Confit_byaldi"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Ratatouille",
+    "title": "Ratatouille: the vegetable stew of Nice, and the recipe",
+    "description": "Ratatouille from Nice: aubergine, courgette, peppers and tomato in olive oil, why each vegetable is cooked on its own, how it differs from the film version, and a recipe.",
+    "intro": [
+     "Ratatouille is a summer stew of aubergine, courgette, peppers, tomato and onion, cooked in olive oil with garlic and herbs. It comes from Nice, on the Mediterranean.",
+     "It is vegetarian and needs no special tool. People eat it hot with meat or fish, warm with rice, or cold the next day with bread."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Aubergine, courgette, peppers, tomato, onion, garlic, olive oil"
+     ],
+     [
+      "Where",
+      "Nice and Provence"
+     ],
+     [
+      "Diet",
+      "Vegan and gluten-free"
+     ],
+     [
+      "Time",
+      "About 1 hour 15 minutes"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The secret: one vegetable at a time",
+      "p": [
+       "The careful Nice method fries each vegetable separately, then brings them together."
+      ],
+      "ul": [
+       "Each vegetable keeps its own taste and shape instead of turning into a purée.",
+       "The aubergine drinks oil, so it gets its own pan and enough time.",
+       "The tomato is cooked down first into a thick base.",
+       "Thyme, bay leaf and basil are the usual herbs."
+      ]
+     },
+     {
+      "h": "The film version",
+      "p": [
+       "The 2007 animated film Ratatouille shows thin slices arranged in a spiral."
+      ],
+      "ul": [
+       "That dish is a confit byaldi, a refined version created by the chef Michel Guérard.",
+       "It looks different, but uses the same vegetables.",
+       "In Nice, a ratatouille served as a chunky stew is the normal one."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Ratatouille niçoise",
+      "serves": 6,
+      "prep_min": 25,
+      "cook_min": 50,
+      "intro": "Use ripe summer tomatoes, or good canned ones in winter.",
+      "ingredients": [
+       "2 aubergines",
+       "3 courgettes",
+       "2 red peppers and 1 green pepper",
+       "4 ripe tomatoes, or 1 can (400 g) of chopped tomatoes",
+       "2 onions",
+       "4 garlic cloves",
+       "8 tbsp olive oil",
+       "2 sprigs thyme, 1 bay leaf, a few basil leaves",
+       "Salt and pepper"
+      ],
+      "steps": [
+       "Cut the aubergines, courgettes and peppers into 2 cm pieces. Slice the onions and chop the garlic.",
+       "Soften the onions in 2 tbsp oil for 8 minutes. Add the garlic, the tomatoes, the thyme and the bay leaf, and cook for 15 minutes into a thick sauce.",
+       "Meanwhile fry the aubergine in 3 tbsp oil for 10 minutes until golden. Set aside.",
+       "Fry the courgettes and the peppers in the rest of the oil for 8 to 10 minutes.",
+       "Put all the vegetables into the tomato sauce, add salt and pepper, and simmer gently for 20 minutes without stirring too much.",
+       "Add torn basil at the end."
+      ],
+      "tip": "It is even better the next day. Keep it 3 days in the fridge."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is ratatouille a main dish?",
+      "a": "It can be: with rice, an egg or bread it is a full vegetarian meal. In France it is often a side dish."
+     },
+     {
+      "q": "Can I freeze it?",
+      "a": "Yes, for up to 3 months. The vegetables get a little softer."
+     }
+    ]
+   },
+   "ar": {
+    "name": "راتاتوي",
+    "title": "الراتاتوي: يخنة خضار نيس ووصفتها",
+    "description": "الراتاتوي من نيس: الباذنجان والكوسة والفلفل والطماطم بزيت الزيتون، ولماذا تُطهى كل خضرة وحدها، والفرق بينها وبين نسخة الفيلم، مع الوصفة.",
+    "intro": [
+     "الراتاتوي يخنة صيفية من الباذنجان والكوسة والفلفل والطماطم والبصل، تُطهى بزيت الزيتون مع الثوم والأعشاب. موطنها مدينة نيس على البحر المتوسط.",
+     "طبق نباتي لا يحتاج أي أداة خاصة. يُؤكل ساخنًا مع اللحم أو السمك، أو دافئًا مع الأرز، أو باردًا في اليوم التالي مع الخبز."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "باذنجان وكوسة وفلفل وطماطم وبصل وثوم وزيت زيتون"
+     ],
+     [
+      "موطنه",
+      "نيس وبروفانس"
+     ],
+     [
+      "النظام الغذائي",
+      "نباتي وخالٍ من الغلوتين"
+     ],
+     [
+      "المدة",
+      "نحو ساعة وربع"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "السر: كل خضرة وحدها",
+      "p": [
+       "الطريقة الدقيقة في نيس تقلي كل خضرة على حدة ثم تجمعها."
+      ],
+      "ul": [
+       "تحتفظ كل خضرة بطعمها وشكلها ولا تتحول إلى هريس.",
+       "الباذنجان يشرب الزيت، فيأخذ مقلاته ووقته.",
+       "تُطهى الطماطم أولًا حتى تصير قاعدة كثيفة.",
+       "الأعشاب المعتادة: الزعتر وورق الغار والريحان."
+      ]
+     },
+     {
+      "h": "نسخة الفيلم",
+      "p": [
+       "فيلم الرسوم المتحركة «راتاتوي» (2007) يُظهر شرائح رقيقة مصفوفة في شكل حلزوني."
+      ],
+      "ul": [
+       "ذلك الطبق اسمه «كونفي بيالدي»، نسخة راقية ابتكرها الطاهي ميشال غيرار.",
+       "شكله مختلف، لكن خضاره نفسها.",
+       "في نيس، الراتاتوي العادي يخنة بقطع كبيرة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "راتاتوي على طريقة نيس",
+      "serves": 6,
+      "prep_min": 25,
+      "cook_min": 50,
+      "intro": "استعمل طماطم صيفية ناضجة، أو طماطم معلبة جيدة في الشتاء.",
+      "ingredients": [
+       "2 باذنجان",
+       "3 كوسة",
+       "2 فلفل أحمر و1 فلفل أخضر",
+       "4 حبات طماطم ناضجة، أو علبة طماطم مقطعة (400 غ)",
+       "2 بصل",
+       "4 فصوص ثوم",
+       "8 ملاعق كبيرة زيت زيتون",
+       "عودان من الزعتر، ورقة غار، بعض أوراق الريحان",
+       "ملح وفلفل"
+      ],
+      "steps": [
+       "قطّع الباذنجان والكوسة والفلفل مكعبات 2 سم. اقطع البصل شرائح وافرم الثوم.",
+       "ليّن البصل في ملعقتي زيت 8 دقائق. أضف الثوم والطماطم والزعتر وورق الغار، واطهُ 15 دقيقة حتى تصير صلصة كثيفة.",
+       "في الأثناء اقلِ الباذنجان في 3 ملاعق زيت 10 دقائق حتى يتحمر، ثم ضعه جانبًا.",
+       "اقلِ الكوسة والفلفل في بقية الزيت من 8 إلى 10 دقائق.",
+       "ضع الخضار كلها في صلصة الطماطم، وأضف الملح والفلفل، واتركها على نار هادئة 20 دقيقة دون تحريك كثير.",
+       "أضف الريحان المقطع في النهاية."
+      ],
+      "tip": "طعمها أفضل في اليوم التالي، وتبقى 3 أيام في الثلاجة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل الراتاتوي طبق رئيسي؟",
+      "a": "يمكن أن يكون: مع الأرز أو بيضة أو خبز يصبح وجبة نباتية كاملة. وفي فرنسا يُقدم غالبًا طبقًا جانبيًا."
+     },
+     {
+      "q": "هل يمكن تجميده؟",
+      "a": "نعم، حتى 3 أشهر. تصبح الخضار أطرى قليلًا."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Ratatouille",
+    "title": "Ratatouille : le plat de légumes de Nice, et la recette",
+    "description": "La ratatouille niçoise : aubergine, courgette, poivrons et tomate à l’huile d’olive, pourquoi chaque légume cuit à part, la différence avec la version du film, et une recette.",
+    "intro": [
+     "La ratatouille est un plat d’été d’aubergines, de courgettes, de poivrons, de tomates et d’oignons, cuits à l’huile d’olive avec de l’ail et des herbes. Elle vient de Nice.",
+     "Elle est végétarienne et ne demande aucun ustensile particulier. On la mange chaude avec une viande ou un poisson, tiède avec du riz, ou froide le lendemain avec du pain."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Aubergine, courgette, poivrons, tomate, oignon, ail, huile d’olive"
+     ],
+     [
+      "Où",
+      "Nice et la Provence"
+     ],
+     [
+      "Régime",
+      "Végétalienne et sans gluten"
+     ],
+     [
+      "Temps",
+      "Environ 1 h 15"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Le secret : un légume à la fois",
+      "p": [
+       "La méthode niçoise soignée fait revenir chaque légume séparément, puis les réunit."
+      ],
+      "ul": [
+       "Chaque légume garde son goût et sa forme au lieu de finir en purée.",
+       "L’aubergine boit l’huile : elle a droit à sa propre poêle et à son temps.",
+       "La tomate est d’abord réduite en une base épaisse.",
+       "Thym, laurier et basilic sont les herbes habituelles."
+      ]
+     },
+     {
+      "h": "La version du film",
+      "p": [
+       "Le film d’animation Ratatouille (2007) montre de fines tranches disposées en spirale."
+      ],
+      "ul": [
+       "Ce plat est un confit byaldi, une version raffinée créée par le chef Michel Guérard.",
+       "L’aspect change, mais les légumes sont les mêmes.",
+       "À Nice, la ratatouille normale est un plat en morceaux."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Ratatouille niçoise",
+      "serves": 6,
+      "prep_min": 25,
+      "cook_min": 50,
+      "intro": "Prenez des tomates d’été bien mûres, ou de bonnes tomates en conserve en hiver.",
+      "ingredients": [
+       "2 aubergines",
+       "3 courgettes",
+       "2 poivrons rouges et 1 poivron vert",
+       "4 tomates mûres, ou 1 boîte (400 g) de tomates concassées",
+       "2 oignons",
+       "4 gousses d’ail",
+       "8 c. à s. d’huile d’olive",
+       "2 brins de thym, 1 feuille de laurier, quelques feuilles de basilic",
+       "Sel et poivre"
+      ],
+      "steps": [
+       "Coupez aubergines, courgettes et poivrons en morceaux de 2 cm. Émincez les oignons et hachez l’ail.",
+       "Faites fondre les oignons dans 2 c. à s. d’huile 8 minutes. Ajoutez l’ail, les tomates, le thym et le laurier, et laissez réduire 15 minutes.",
+       "Pendant ce temps, faites dorer l’aubergine dans 3 c. à s. d’huile 10 minutes. Réservez.",
+       "Faites revenir courgettes et poivrons dans le reste de l’huile 8 à 10 minutes.",
+       "Mettez tous les légumes dans la sauce tomate, salez, poivrez et laissez mijoter doucement 20 minutes en remuant peu.",
+       "Ajoutez le basilic ciselé à la fin."
+      ],
+      "tip": "Elle est encore meilleure le lendemain. Elle se garde 3 jours au réfrigérateur."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "La ratatouille est-elle un plat principal ?",
+      "a": "Elle peut l’être : avec du riz, un œuf ou du pain, c’est un repas végétarien complet. En France, elle sert souvent d’accompagnement."
+     },
+     {
+      "q": "Peut-on la congeler ?",
+      "a": "Oui, jusqu’à 3 mois. Les légumes deviennent un peu plus tendres."
+     }
+    ]
+   },
+   "es": {
+    "name": "Ratatouille",
+    "title": "Ratatouille: el pisto de Niza y su receta",
+    "description": "La ratatouille de Niza: berenjena, calabacín, pimientos y tomate en aceite de oliva, por qué cada verdura se cocina aparte, en qué se diferencia de la de la película, y receta.",
+    "intro": [
+     "La ratatouille es un guiso de verano de berenjena, calabacín, pimientos, tomate y cebolla, hecho en aceite de oliva con ajo y hierbas. Viene de Niza. Se parece al pisto manchego.",
+     "Es vegetariana y no necesita ningún utensilio especial. Se come caliente con carne o pescado, templada con arroz o fría al día siguiente con pan."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Berenjena, calabacín, pimientos, tomate, cebolla, ajo, aceite de oliva"
+     ],
+     [
+      "Dónde",
+      "Niza y la Provenza"
+     ],
+     [
+      "Dieta",
+      "Vegana y sin gluten"
+     ],
+     [
+      "Tiempo",
+      "Alrededor de 1 h 15 min"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "El secreto: verdura a verdura",
+      "p": [
+       "El método cuidadoso de Niza fríe cada verdura por separado y luego las junta."
+      ],
+      "ul": [
+       "Cada verdura conserva su sabor y su forma en vez de convertirse en puré.",
+       "La berenjena absorbe aceite, así que tiene su propia sartén y su tiempo.",
+       "El tomate se reduce primero hasta formar una base espesa.",
+       "Tomillo, laurel y albahaca son las hierbas habituales."
+      ]
+     },
+     {
+      "h": "La versión de la película",
+      "p": [
+       "La película de animación Ratatouille (2007) muestra rodajas finas en espiral."
+      ],
+      "ul": [
+       "Ese plato es un confit byaldi, una versión refinada creada por el chef Michel Guérard.",
+       "El aspecto cambia, pero las verduras son las mismas.",
+       "En Niza, lo normal es la ratatouille en trozos."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Ratatouille niçoise",
+      "serves": 6,
+      "prep_min": 25,
+      "cook_min": 50,
+      "intro": "Usa tomates maduros de verano, o buen tomate en conserva en invierno.",
+      "ingredients": [
+       "2 berenjenas",
+       "3 calabacines",
+       "2 pimientos rojos y 1 verde",
+       "4 tomates maduros, o 1 lata (400 g) de tomate troceado",
+       "2 cebollas",
+       "4 dientes de ajo",
+       "8 cdas. de aceite de oliva",
+       "2 ramitas de tomillo, 1 hoja de laurel, unas hojas de albahaca",
+       "Sal y pimienta"
+      ],
+      "steps": [
+       "Corta berenjenas, calabacines y pimientos en dados de 2 cm. Corta la cebolla en juliana y pica el ajo.",
+       "Pocha la cebolla en 2 cdas. de aceite 8 minutos. Añade el ajo, el tomate, el tomillo y el laurel y cocina 15 minutos hasta que espese.",
+       "Mientras, fríe la berenjena en 3 cdas. de aceite 10 minutos hasta dorarla. Resérvala.",
+       "Fríe calabacines y pimientos en el resto del aceite de 8 a 10 minutos.",
+       "Junta todas las verduras con el tomate, sala, pimienta y deja a fuego suave 20 minutos removiendo poco.",
+       "Añade la albahaca al final."
+      ],
+      "tip": "Está aún mejor al día siguiente. Aguanta 3 días en la nevera."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Es un plato principal?",
+      "a": "Puede serlo: con arroz, un huevo o pan es una comida vegetariana completa. En Francia suele ser guarnición."
+     },
+     {
+      "q": "¿Se puede congelar?",
+      "a": "Sí, hasta 3 meses. Las verduras quedan algo más blandas."
+     }
+    ]
+   },
+   "de": {
+    "name": "Ratatouille",
+    "title": "Ratatouille: der Gemüseeintopf aus Nizza und das Rezept",
+    "description": "Ratatouille aus Nizza: Aubergine, Zucchini, Paprika und Tomate in Olivenöl, warum jedes Gemüse einzeln gegart wird, der Unterschied zur Filmversion und ein Rezept.",
+    "intro": [
+     "Ratatouille ist ein Sommereintopf aus Aubergine, Zucchini, Paprika, Tomate und Zwiebel, in Olivenöl mit Knoblauch und Kräutern gegart. Er stammt aus Nizza.",
+     "Er ist vegetarisch und braucht kein besonderes Gerät. Man isst ihn heiß zu Fleisch oder Fisch, lauwarm mit Reis oder am nächsten Tag kalt mit Brot."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Aubergine, Zucchini, Paprika, Tomate, Zwiebel, Knoblauch, Olivenöl"
+     ],
+     [
+      "Herkunft",
+      "Nizza und die Provence"
+     ],
+     [
+      "Ernährung",
+      "Vegan und glutenfrei"
+     ],
+     [
+      "Zeit",
+      "Etwa 1 Stunde 15 Minuten"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Das Geheimnis: ein Gemüse nach dem anderen",
+      "p": [
+       "Die sorgfältige Art aus Nizza brät jedes Gemüse einzeln an und vereint sie erst dann."
+      ],
+      "ul": [
+       "So behält jedes Gemüse Geschmack und Form, statt zu Brei zu werden.",
+       "Die Aubergine saugt Öl auf und bekommt deshalb eine eigene Pfanne und Zeit.",
+       "Die Tomaten werden zuerst zu einer dicken Basis eingekocht.",
+       "Thymian, Lorbeer und Basilikum sind die üblichen Kräuter."
+      ]
+     },
+     {
+      "h": "Die Filmversion",
+      "p": [
+       "Der Animationsfilm Ratatouille (2007) zeigt dünne, spiralförmig gelegte Scheiben."
+      ],
+      "ul": [
+       "Das ist ein Confit byaldi, eine feine Version des Kochs Michel Guérard.",
+       "Es sieht anders aus, hat aber dasselbe Gemüse.",
+       "In Nizza ist Ratatouille in Stücken das Normale."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Ratatouille niçoise",
+      "serves": 6,
+      "prep_min": 25,
+      "cook_min": 50,
+      "intro": "Nimm reife Sommertomaten, im Winter gute Dosentomaten.",
+      "ingredients": [
+       "2 Auberginen",
+       "3 Zucchini",
+       "2 rote und 1 grüne Paprika",
+       "4 reife Tomaten oder 1 Dose (400 g) gehackte Tomaten",
+       "2 Zwiebeln",
+       "4 Knoblauchzehen",
+       "8 EL Olivenöl",
+       "2 Zweige Thymian, 1 Lorbeerblatt, einige Basilikumblätter",
+       "Salz und Pfeffer"
+      ],
+      "steps": [
+       "Auberginen, Zucchini und Paprika in 2-cm-Würfel schneiden. Zwiebeln in Streifen schneiden, Knoblauch hacken.",
+       "Die Zwiebeln in 2 EL Öl 8 Minuten dünsten. Knoblauch, Tomaten, Thymian und Lorbeer dazu und 15 Minuten dick einkochen.",
+       "Inzwischen die Aubergine in 3 EL Öl 10 Minuten goldbraun braten und beiseitestellen.",
+       "Zucchini und Paprika im restlichen Öl 8 bis 10 Minuten braten.",
+       "Alles Gemüse in die Tomatensoße geben, salzen, pfeffern und 20 Minuten sanft köcheln lassen, wenig rühren.",
+       "Zum Schluss das gezupfte Basilikum dazugeben."
+      ],
+      "tip": "Am nächsten Tag schmeckt er noch besser. Im Kühlschrank hält er 3 Tage."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Ratatouille ein Hauptgericht?",
+      "a": "Es kann eines sein: Mit Reis, Ei oder Brot ist es eine vollständige vegetarische Mahlzeit. In Frankreich ist es oft Beilage."
+     },
+     {
+      "q": "Kann man es einfrieren?",
+      "a": "Ja, bis zu 3 Monate. Das Gemüse wird etwas weicher."
+     }
+    ]
+   }
+  }
+ },
+ "crepes-galettes": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "Arnaud 25",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_complète_bretonne.jpg",
+   "alt": {
+    "en": "Breton buckwheat galette complète with ham, egg and cheese",
+    "ar": "غاليت بريتانية من الحنطة السوداء بالبيض والجبن واللحم",
+    "fr": "Galette de sarrasin complète bretonne : jambon, œuf, fromage",
+    "es": "Galette bretona de trigo sarraceno complète con jamón, huevo y queso",
+    "de": "Bretonische Buchweizen-Galette complète mit Schinken, Ei und Käse"
+   }
+  },
+  "sources": [
+   {
+    "name": "Wikipédia: Galette de sarrasin",
+    "url": "https://fr.wikipedia.org/wiki/Galette_de_sarrasin"
+   },
+   {
+    "name": "Wikipédia: Crêpe",
+    "url": "https://fr.wikipedia.org/wiki/Cr%C3%AApe"
+   },
+   {
+    "name": "Wikipédia: Chandeleur",
+    "url": "https://fr.wikipedia.org/wiki/Chandeleur"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Crêpes and galettes",
+    "title": "Crêpes and galettes of Brittany: the difference, and 2 recipes",
+    "description": "Crêpe or galette? Sweet wheat crêpes and savoury buckwheat galettes from Brittany, the galette complète, what to drink with them, Candlemas, and two recipes.",
+    "intro": [
+     "In Brittany, in north-west France, a crêpe is thin and made with wheat flour, and usually sweet. A galette is made with buckwheat flour, darker and savoury.",
+     "Both are eaten all over France in crêperies, often as a full meal: a galette first, then a crêpe for dessert."
+    ],
+    "facts": [
+     [
+      "Crêpe",
+      "Wheat flour, eggs, milk, butter, sugar"
+     ],
+     [
+      "Galette",
+      "Buckwheat flour, water, salt"
+     ],
+     [
+      "Where",
+      "Brittany"
+     ],
+     [
+      "Classic galette",
+      "The complète: ham, egg, grated cheese"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "How to order in a crêperie",
+      "p": [
+       "The menu usually has two columns: galettes and crêpes."
+      ],
+      "ul": [
+       "Galette complète: ham, egg and emmental, folded into a square with the egg in the middle.",
+       "The ham is pork. Most crêperies also offer vegetarian galettes, with goat cheese, mushrooms or spinach.",
+       "Crêpe au beurre-sucre, au citron, à la confiture or au chocolat are the simple sweet ones.",
+       "The usual drink is cider, served in a bowl. It contains alcohol; ask for juice or lait ribot, a buttermilk, if you prefer."
+      ]
+     },
+     {
+      "h": "Gluten and Candlemas",
+      "p": [
+       "Two things people often ask."
+      ],
+      "ul": [
+       "Buckwheat has no gluten, so a pure buckwheat galette is gluten-free. Some cooks add wheat flour, and the pan may be shared: ask if you have coeliac disease.",
+       "On 2 February, Candlemas (la Chandeleur), French families make crêpes at home.",
+       "Crêpes Suzette are flambéed with orange liqueur, so they contain alcohol."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Sweet crêpes",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Makes about 12 crêpes in a 24 cm pan.",
+      "ingredients": [
+       "250 g wheat flour",
+       "4 eggs",
+       "500 ml milk",
+       "50 g melted butter",
+       "1 tbsp sugar",
+       "1 pinch of salt"
+      ],
+      "steps": [
+       "Whisk the flour, sugar and salt. Make a well, add the eggs and whisk, then add the milk little by little to avoid lumps.",
+       "Stir in the melted butter. Let the batter rest 30 minutes.",
+       "Heat a lightly buttered pan. Pour a small ladle of batter and turn the pan so that it covers the bottom thinly.",
+       "Cook 1 minute, turn, and cook 30 seconds more."
+      ],
+      "tip": "If the batter is too thick, add a little water."
+     },
+     {
+      "name": "Galette complète",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Rest the batter at least 1 hour, or overnight in the fridge.",
+      "ingredients": [
+       "250 g buckwheat flour",
+       "1 egg",
+       "550 ml cold water",
+       "1 tsp salt",
+       "Butter for the pan",
+       "4 slices of ham, or turkey ham",
+       "4 eggs",
+       "100 g grated emmental"
+      ],
+      "steps": [
+       "Mix the flour, salt, egg and half the water into a thick paste. Beat for 2 minutes, then add the rest of the water.",
+       "Rest the batter. Heat a large pan or crêpe griddle and butter it.",
+       "Pour a ladle of batter and spread it thin. When the edges lift, add cheese, ham, and break an egg in the middle.",
+       "Cover for 2 minutes until the white sets. Fold the four sides towards the centre into a square and serve."
+      ],
+      "tip": "The first galette is often a test. The pan must be very hot."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "What is the difference between a crêpe and a galette?",
+      "a": "The flour: wheat for the crêpe, usually sweet; buckwheat for the galette, usually savoury."
+     },
+     {
+      "q": "Is buckwheat a kind of wheat?",
+      "a": "No. Despite its name it is a plant related to sorrel, and has no gluten."
+     }
+    ]
+   },
+   "ar": {
+    "name": "الكريب والغاليت",
+    "title": "الكريب والغاليت من بريتاني: الفرق بينهما ووصفتان",
+    "description": "كريب أم غاليت؟ كريب القمح الحلو وغاليت الحنطة السوداء المالح من بريتاني، والغاليت «الكاملة»، وماذا تشرب معهما، وعيد الشموع، مع وصفتين.",
+    "intro": [
+     "في بريتاني، شمال غرب فرنسا، الكريب رقيق مصنوع من دقيق القمح وغالبًا حلو. أما الغاليت فمن دقيق الحنطة السوداء، أغمق لونًا ومالحة.",
+     "يأكلهما الناس في كل فرنسا في محلات الكريب، وغالبًا كوجبة كاملة: غاليت أولًا، ثم كريب حلو للتحلية."
+    ],
+    "facts": [
+     [
+      "الكريب",
+      "دقيق قمح وبيض وحليب وزبدة وسكر"
+     ],
+     [
+      "الغاليت",
+      "دقيق حنطة سوداء وماء وملح"
+     ],
+     [
+      "الموطن",
+      "بريتاني"
+     ],
+     [
+      "الغاليت الكلاسيكية",
+      "«الكاملة»: لحم وبيض وجبن مبشور"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "كيف تطلب في محل الكريب",
+      "p": [
+       "القائمة عادة عمودان: الغاليت والكريب."
+      ],
+      "ul": [
+       "الغاليت الكاملة (complète): لحم مطبوخ وبيضة وجبن إيمنتال، مطوية مربعًا والبيضة في الوسط.",
+       "اللحم المطبوخ (jambon) من الخنزير. وأغلب المحلات تقدم غاليت نباتية بجبن الماعز أو الفطر أو السبانخ.",
+       "كريب بالزبدة والسكر أو بالليمون أو بالمربى أو بالشوكولاتة هي الحلويات البسيطة.",
+       "المشروب المعتاد هو عصير التفاح المخمر (السيدر) في وعاء، وفيه كحول. اطلب عصيرًا أو «لي ريبو»، وهو لبن مخيض، إن فضلت."
+      ]
+     },
+     {
+      "h": "الغلوتين وعيد الشموع",
+      "p": [
+       "سؤالان يتكرران كثيرًا."
+      ],
+      "ul": [
+       "الحنطة السوداء خالية من الغلوتين، فالغاليت المصنوعة منها وحدها خالية منه. لكن بعض الطهاة يضيفون دقيق القمح، وقد تكون المقلاة مشتركة: اسأل إن كنت مصابًا بالداء البطني.",
+       "في 2 فبراير، عيد الشموع (لا شاندولور)، تحضر العائلات الفرنسية الكريب في البيت.",
+       "كريب سوزيت يُشعل بليكيور البرتقال، ففيه كحول."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كريب حلو",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "تكفي لنحو 12 كريب في مقلاة 24 سم.",
+      "ingredients": [
+       "250 غ دقيق قمح",
+       "4 بيضات",
+       "500 مل حليب",
+       "50 غ زبدة مذابة",
+       "1 ملعقة كبيرة سكر",
+       "رشة ملح"
+      ],
+      "steps": [
+       "اخفق الدقيق والسكر والملح. اصنع حفرة وأضف البيض واخفق، ثم أضف الحليب تدريجيًا حتى لا تتكتل العجينة.",
+       "أضف الزبدة المذابة، واترك العجينة ترتاح 30 دقيقة.",
+       "سخّن مقلاة مدهونة قليلًا بالزبدة. اسكب مغرفة صغيرة وأدر المقلاة لتغطي القاع بطبقة رقيقة.",
+       "اطهِ دقيقة، اقلب، واطهِ 30 ثانية أخرى."
+      ],
+      "tip": "إذا كانت العجينة كثيفة، أضف قليلًا من الماء."
+     },
+     {
+      "name": "الغاليت الكاملة",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "اترك العجينة ترتاح ساعة على الأقل، أو ليلة في الثلاجة.",
+      "ingredients": [
+       "250 غ دقيق حنطة سوداء",
+       "1 بيضة",
+       "550 مل ماء بارد",
+       "1 ملعقة صغيرة ملح",
+       "زبدة للمقلاة",
+       "4 شرائح لحم مطبوخ، أو لحم ديك رومي",
+       "4 بيضات",
+       "100 غ جبن إيمنتال مبشور"
+      ],
+      "steps": [
+       "اخلط الدقيق والملح والبيضة ونصف الماء حتى تصير عجينة كثيفة. اخفق دقيقتين، ثم أضف بقية الماء.",
+       "اترك العجينة ترتاح. سخّن مقلاة كبيرة وادهنها بالزبدة.",
+       "اسكب مغرفة وافردها رقيقة. حين ترتفع الأطراف، ضع الجبن واللحم واكسر بيضة في الوسط.",
+       "غطِّ دقيقتين حتى يتماسك البياض. اطوِ الجوانب الأربعة نحو الوسط على شكل مربع وقدّمها."
+      ],
+      "tip": "الغاليت الأولى غالبًا للتجربة. يجب أن تكون المقلاة ساخنة جدًا."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "ما الفرق بين الكريب والغاليت؟",
+      "a": "الدقيق: قمح للكريب وهو غالبًا حلو، وحنطة سوداء للغاليت وهي غالبًا مالحة."
+     },
+     {
+      "q": "هل الحنطة السوداء نوع من القمح؟",
+      "a": "لا. رغم اسمها هي نبات من فصيلة الحميض، ولا غلوتين فيها."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Crêpes et galettes",
+    "title": "Crêpes et galettes bretonnes : la différence et 2 recettes",
+    "description": "Crêpe ou galette ? La crêpe de froment sucrée et la galette de sarrasin salée de Bretagne, la complète, que boire avec, la Chandeleur, et deux recettes.",
+    "intro": [
+     "En Bretagne, la crêpe est fine, faite de farine de froment, et le plus souvent sucrée. La galette est faite de farine de sarrasin (blé noir), plus foncée et salée.",
+     "On les mange partout en France dans les crêperies, souvent comme un repas complet : une galette d’abord, puis une crêpe en dessert."
+    ],
+    "facts": [
+     [
+      "Crêpe",
+      "Farine de froment, œufs, lait, beurre, sucre"
+     ],
+     [
+      "Galette",
+      "Farine de sarrasin, eau, sel"
+     ],
+     [
+      "Où",
+      "Bretagne"
+     ],
+     [
+      "Galette classique",
+      "La complète : jambon, œuf, fromage râpé"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Commander dans une crêperie",
+      "p": [
+       "La carte a souvent deux colonnes : galettes et crêpes."
+      ],
+      "ul": [
+       "Galette complète : jambon, œuf et emmental, pliée en carré avec l’œuf au milieu.",
+       "Le jambon est du porc. La plupart des crêperies proposent aussi des galettes végétariennes : chèvre, champignons, épinards.",
+       "Crêpe beurre-sucre, citron, confiture ou chocolat : les sucrées simples.",
+       "La boisson habituelle est le cidre, servi en bolée. Il contient de l’alcool : demandez un jus ou du lait ribot si vous préférez."
+      ]
+     },
+     {
+      "h": "Gluten et Chandeleur",
+      "p": [
+       "Deux questions qui reviennent souvent."
+      ],
+      "ul": [
+       "Le sarrasin ne contient pas de gluten : une galette de pur sarrasin est donc sans gluten. Certains ajoutent du froment et la bilig peut être partagée : demandez si vous êtes cœliaque.",
+       "Le 2 février, à la Chandeleur, les familles font des crêpes à la maison.",
+       "Les crêpes Suzette sont flambées à la liqueur d’orange : elles contiennent de l’alcool."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Crêpes sucrées",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Environ 12 crêpes dans une poêle de 24 cm.",
+      "ingredients": [
+       "250 g de farine de froment",
+       "4 œufs",
+       "50 cl de lait",
+       "50 g de beurre fondu",
+       "1 c. à s. de sucre",
+       "1 pincée de sel"
+      ],
+      "steps": [
+       "Mélangez farine, sucre et sel. Faites un puits, ajoutez les œufs et fouettez, puis versez le lait petit à petit pour éviter les grumeaux.",
+       "Ajoutez le beurre fondu. Laissez reposer 30 minutes.",
+       "Chauffez une poêle légèrement beurrée. Versez une petite louche et inclinez la poêle pour couvrir le fond finement.",
+       "Cuisez 1 minute, retournez et cuisez encore 30 secondes."
+      ],
+      "tip": "Si la pâte est trop épaisse, ajoutez un peu d’eau."
+     },
+     {
+      "name": "Galette complète",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Laissez reposer la pâte au moins 1 heure, ou une nuit au frais.",
+      "ingredients": [
+       "250 g de farine de sarrasin",
+       "1 œuf",
+       "55 cl d’eau froide",
+       "1 c. à c. de sel",
+       "Beurre pour la poêle",
+       "4 tranches de jambon, ou de jambon de dinde",
+       "4 œufs",
+       "100 g d’emmental râpé"
+      ],
+      "steps": [
+       "Mélangez farine, sel, œuf et la moitié de l’eau en une pâte épaisse. Battez 2 minutes, puis ajoutez le reste de l’eau.",
+       "Laissez reposer. Chauffez une grande poêle ou une crêpière et beurrez-la.",
+       "Versez une louche et étalez finement. Quand les bords se soulèvent, ajoutez fromage, jambon, et cassez un œuf au centre.",
+       "Couvrez 2 minutes jusqu’à ce que le blanc prenne. Repliez les quatre bords vers le centre en carré et servez."
+      ],
+      "tip": "La première galette sert souvent de test. La poêle doit être très chaude."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Quelle différence entre crêpe et galette ?",
+      "a": "La farine : froment pour la crêpe, souvent sucrée ; sarrasin pour la galette, souvent salée."
+     },
+     {
+      "q": "Le sarrasin est-il un blé ?",
+      "a": "Non. Malgré son nom de blé noir, c’est une plante de la famille de l’oseille, sans gluten."
+     }
+    ]
+   },
+   "es": {
+    "name": "Crêpes y galettes",
+    "title": "Crêpes y galettes de Bretaña: la diferencia y 2 recetas",
+    "description": "¿Crêpe o galette? La crêpe dulce de trigo y la galette salada de trigo sarraceno de Bretaña, la complète, qué beber con ellas, la Candelaria y dos recetas.",
+    "intro": [
+     "En Bretaña, en el noroeste de Francia, la crêpe es fina, de harina de trigo y casi siempre dulce. La galette se hace con harina de trigo sarraceno, más oscura y salada.",
+     "Se comen en toda Francia en las crêperies, a menudo como comida completa: primero una galette y luego una crêpe de postre."
+    ],
+    "facts": [
+     [
+      "Crêpe",
+      "Harina de trigo, huevos, leche, mantequilla, azúcar"
+     ],
+     [
+      "Galette",
+      "Harina de trigo sarraceno, agua, sal"
+     ],
+     [
+      "Dónde",
+      "Bretaña"
+     ],
+     [
+      "Galette clásica",
+      "La complète: jamón, huevo y queso rallado"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Cómo pedir en una crêperie",
+      "p": [
+       "La carta suele tener dos columnas: galettes y crêpes."
+      ],
+      "ul": [
+       "Galette complète: jamón, huevo y emmental, doblada en cuadrado con el huevo en el centro.",
+       "El jamón es cerdo. Casi todas ofrecen galettes vegetarianas, con queso de cabra, champiñones o espinacas.",
+       "Crêpe con mantequilla y azúcar, limón, mermelada o chocolate: las dulces sencillas.",
+       "La bebida típica es la sidra, servida en tazón. Lleva alcohol; pide zumo o lait ribot, un suero de leche, si lo prefieres."
+      ]
+     },
+     {
+      "h": "Gluten y Candelaria",
+      "p": [
+       "Dos preguntas frecuentes."
+      ],
+      "ul": [
+       "El trigo sarraceno no tiene gluten, así que una galette de sarraceno puro no lo tiene. Algunos añaden trigo y la plancha puede ser compartida: pregunta si eres celíaco.",
+       "El 2 de febrero, la Candelaria (la Chandeleur), las familias francesas hacen crêpes en casa.",
+       "Las crêpes Suzette se flambean con licor de naranja: llevan alcohol."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Crêpes dulces",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Salen unas 12 crêpes en una sartén de 24 cm.",
+      "ingredients": [
+       "250 g de harina de trigo",
+       "4 huevos",
+       "500 ml de leche",
+       "50 g de mantequilla derretida",
+       "1 cda. de azúcar",
+       "1 pizca de sal"
+      ],
+      "steps": [
+       "Mezcla harina, azúcar y sal. Haz un hueco, añade los huevos y bate, y luego la leche poco a poco para evitar grumos.",
+       "Añade la mantequilla derretida. Deja reposar 30 minutos.",
+       "Calienta una sartén con un poco de mantequilla. Vierte un cucharón pequeño y gira la sartén para cubrir el fondo con una capa fina.",
+       "Cocina 1 minuto, da la vuelta y cocina 30 segundos más."
+      ],
+      "tip": "Si la masa está espesa, añade un poco de agua."
+     },
+     {
+      "name": "Galette complète",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Deja reposar la masa al menos 1 hora, o toda la noche en la nevera.",
+      "ingredients": [
+       "250 g de harina de trigo sarraceno",
+       "1 huevo",
+       "550 ml de agua fría",
+       "1 cdta. de sal",
+       "Mantequilla para la sartén",
+       "4 lonchas de jamón cocido, o de pavo",
+       "4 huevos",
+       "100 g de emmental rallado"
+      ],
+      "steps": [
+       "Mezcla harina, sal, huevo y la mitad del agua hasta obtener una pasta espesa. Bate 2 minutos y añade el resto del agua.",
+       "Deja reposar. Calienta una sartén grande o una crepera y úntala con mantequilla.",
+       "Vierte un cucharón y extiéndelo fino. Cuando los bordes se levanten, añade queso, jamón y casca un huevo en el centro.",
+       "Tapa 2 minutos hasta que cuaje la clara. Dobla los cuatro lados hacia el centro en cuadrado y sirve."
+      ],
+      "tip": "La primera galette suele ser de prueba. La sartén debe estar muy caliente."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Qué diferencia hay entre crêpe y galette?",
+      "a": "La harina: trigo para la crêpe, casi siempre dulce; trigo sarraceno para la galette, casi siempre salada."
+     },
+     {
+      "q": "¿El trigo sarraceno es trigo?",
+      "a": "No. Pese al nombre es una planta pariente de la acedera, y no tiene gluten."
+     }
+    ]
+   },
+   "de": {
+    "name": "Crêpes und Galettes",
+    "title": "Crêpes und Galettes aus der Bretagne: Unterschied und 2 Rezepte",
+    "description": "Crêpe oder Galette? Süße Weizen-Crêpes und herzhafte Buchweizen-Galettes aus der Bretagne, die Complète, was man dazu trinkt, Lichtmess und zwei Rezepte.",
+    "intro": [
+     "In der Bretagne, im Nordwesten Frankreichs, ist eine Crêpe dünn, aus Weizenmehl und meist süß. Eine Galette wird aus Buchweizenmehl gemacht, ist dunkler und herzhaft.",
+     "Beide isst man in ganz Frankreich in Crêperien, oft als ganze Mahlzeit: erst eine Galette, dann eine Crêpe zum Nachtisch."
+    ],
+    "facts": [
+     [
+      "Crêpe",
+      "Weizenmehl, Eier, Milch, Butter, Zucker"
+     ],
+     [
+      "Galette",
+      "Buchweizenmehl, Wasser, Salz"
+     ],
+     [
+      "Herkunft",
+      "Bretagne"
+     ],
+     [
+      "Klassische Galette",
+      "Die Complète: Schinken, Ei, geriebener Käse"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "So bestellst du in einer Crêperie",
+      "p": [
+       "Die Karte hat meist zwei Spalten: Galettes und Crêpes."
+      ],
+      "ul": [
+       "Galette complète: Schinken, Ei und Emmentaler, zum Quadrat gefaltet, das Ei in der Mitte.",
+       "Der Schinken ist vom Schwein. Fast alle Crêperien haben auch vegetarische Galettes mit Ziegenkäse, Pilzen oder Spinat.",
+       "Crêpe mit Butter und Zucker, Zitrone, Marmelade oder Schokolade: die einfachen süßen.",
+       "Dazu trinkt man Cidre aus der Schale. Er enthält Alkohol; bestell sonst Saft oder lait ribot, eine Buttermilch."
+      ]
+     },
+     {
+      "h": "Gluten und Lichtmess",
+      "p": [
+       "Zwei Fragen, die oft kommen."
+      ],
+      "ul": [
+       "Buchweizen enthält kein Gluten, eine reine Buchweizen-Galette ist also glutenfrei. Manche geben Weizen dazu, und die Platte kann geteilt sein: frag nach, wenn du Zöliakie hast.",
+       "Am 2. Februar, an Lichtmess (la Chandeleur), backen französische Familien Crêpes.",
+       "Crêpes Suzette werden mit Orangenlikör flambiert und enthalten Alkohol."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Süße Crêpes",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Ergibt etwa 12 Crêpes in einer 24-cm-Pfanne.",
+      "ingredients": [
+       "250 g Weizenmehl",
+       "4 Eier",
+       "500 ml Milch",
+       "50 g geschmolzene Butter",
+       "1 EL Zucker",
+       "1 Prise Salz"
+      ],
+      "steps": [
+       "Mehl, Zucker und Salz verrühren. Eine Mulde machen, die Eier hineinschlagen und verquirlen, dann die Milch nach und nach einrühren, damit keine Klümpchen entstehen.",
+       "Die Butter unterrühren. Den Teig 30 Minuten ruhen lassen.",
+       "Eine leicht gebutterte Pfanne erhitzen. Eine kleine Kelle Teig hineingeben und die Pfanne drehen, bis der Boden dünn bedeckt ist.",
+       "1 Minute backen, wenden und 30 Sekunden weiterbacken."
+      ],
+      "tip": "Ist der Teig zu dick, etwas Wasser dazugeben."
+     },
+     {
+      "name": "Galette complète",
+      "serves": 4,
+      "prep_min": 10,
+      "cook_min": 20,
+      "intro": "Den Teig mindestens 1 Stunde, besser über Nacht im Kühlschrank ruhen lassen.",
+      "ingredients": [
+       "250 g Buchweizenmehl",
+       "1 Ei",
+       "550 ml kaltes Wasser",
+       "1 TL Salz",
+       "Butter für die Pfanne",
+       "4 Scheiben Kochschinken oder Putenschinken",
+       "4 Eier",
+       "100 g geriebener Emmentaler"
+      ],
+      "steps": [
+       "Mehl, Salz, Ei und die Hälfte des Wassers zu einem dicken Teig verrühren. 2 Minuten schlagen, dann das restliche Wasser einrühren.",
+       "Ruhen lassen. Eine große Pfanne oder Crêpe-Platte erhitzen und buttern.",
+       "Eine Kelle Teig dünn verstreichen. Wenn sich die Ränder heben, Käse und Schinken darauflegen und ein Ei in die Mitte schlagen.",
+       "2 Minuten zudecken, bis das Eiweiß gestockt ist. Die vier Seiten zur Mitte hin zu einem Quadrat falten und servieren."
+      ],
+      "tip": "Die erste Galette ist oft ein Test. Die Pfanne muss sehr heiß sein."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Was ist der Unterschied zwischen Crêpe und Galette?",
+      "a": "Das Mehl: Weizen für die Crêpe, meist süß; Buchweizen für die Galette, meist herzhaft."
+     },
+     {
+      "q": "Ist Buchweizen ein Weizen?",
+      "a": "Nein. Trotz des Namens ist er mit dem Sauerampfer verwandt und glutenfrei."
+     }
+    ]
+   }
+  }
+ },
+ "quiche-lorraine": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "Arnaud 25",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Quiche_lorraine_01.JPG",
+   "alt": {
+    "en": "Quiche lorraine with a golden egg and cream filling",
+    "ar": "كيش لورين بحشوة ذهبية من البيض والكريمة",
+    "fr": "Quiche lorraine à la garniture dorée d’œufs et de crème",
+    "es": "Quiche lorraine con relleno dorado de huevo y nata",
+    "de": "Quiche lorraine mit goldener Füllung aus Ei und Sahne"
+   }
+  },
+  "sources": [
+   {
+    "name": "Wikipédia: Quiche lorraine",
+    "url": "https://fr.wikipedia.org/wiki/Quiche_lorraine"
+   },
+   {
+    "name": "Wikipedia: Quiche",
+    "url": "https://en.wikipedia.org/wiki/Quiche"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Quiche lorraine",
+    "title": "Quiche lorraine: the original recipe, with or without cheese",
+    "description": "Quiche lorraine from Lorraine: shortcrust, eggs, cream and smoked bacon, the cheese debate, a version without pork, and a recipe with exact quantities.",
+    "intro": [
+     "Quiche lorraine is an open tart of shortcrust pastry filled with eggs, cream and smoked bacon. It comes from Lorraine, the region of Nancy and Metz in north-east France.",
+     "The word quiche is thought to come from the German Kuchen, cake. It is eaten warm or cold, at lunch with a green salad."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Shortcrust pastry, eggs, cream, smoked lardons"
+     ],
+     [
+      "Where",
+      "Lorraine, around Nancy"
+     ],
+     [
+      "Cheese",
+      "Not in the strict original; common today"
+     ],
+     [
+      "Time",
+      "About 1 hour"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "With or without cheese",
+      "p": [
+       "In Lorraine, purists say the real quiche has no cheese at all."
+      ],
+      "ul": [
+       "The classic filling is only eggs, cream (or cream and milk) and lardons.",
+       "Grated gruyère or emmental is very common outside Lorraine.",
+       "A quiche with cheese and onions is often called a quiche alsacienne in bakeries."
+      ]
+     },
+     {
+      "h": "Pork and other versions",
+      "p": [
+       "The lardons are smoked pork."
+      ],
+      "ul": [
+       "In bakeries and cafés, ask which meat is used if you avoid pork.",
+       "Smoked turkey or smoked beef works well at home.",
+       "Vegetable quiches, with leek, spinach or salmon, are sold almost everywhere."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Quiche lorraine",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "A 26 cm tart tin. Ready-made shortcrust is fine.",
+      "ingredients": [
+       "1 sheet of shortcrust pastry (pâte brisée), about 230 g",
+       "200 g smoked lardons, or smoked turkey",
+       "3 eggs",
+       "200 ml cream",
+       "200 ml milk",
+       "Nutmeg, pepper, a little salt"
+      ],
+      "steps": [
+       "Heat the oven to 200 °C. Line the tin with the pastry and prick the bottom with a fork.",
+       "Bake the empty case for 10 minutes so it stays crisp.",
+       "Brown the lardons in a dry pan for 5 minutes and drain them on paper.",
+       "Beat the eggs with the cream, the milk, a pinch of nutmeg and pepper. Add very little salt: the lardons are salty.",
+       "Spread the lardons on the pastry and pour the egg mixture over.",
+       "Lower the oven to 180 °C and bake 30 to 35 minutes, until the top is golden and the middle barely trembles."
+      ],
+      "tip": "Let it rest 10 minutes before cutting, so the filling sets."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I freeze a quiche?",
+      "a": "Yes, baked and cooled, for up to 2 months. Reheat it in the oven, not the microwave, to keep the pastry crisp."
+     },
+     {
+      "q": "How long does it keep?",
+      "a": "Three days in the fridge, covered."
+     }
+    ]
+   },
+   "ar": {
+    "name": "كيش لورين",
+    "title": "الكيش اللوريني: الوصفة الأصلية بالجبن أو بدونه",
+    "description": "كيش لورين: عجينة هشة وبيض وكريمة ولحم مقدد مدخن، والجدل حول الجبن، ونسخة بلا لحم خنزير، ووصفة بمقادير دقيقة.",
+    "intro": [
+     "الكيش اللوريني فطيرة مفتوحة من العجين الهش محشوة بالبيض والكريمة ولحم مقدد مدخن. موطنها منطقة اللورين، منطقة نانسي وميتز في شمال شرق فرنسا.",
+     "يُعتقد أن كلمة كيش جاءت من الألمانية «كوخن» أي كعكة. تؤكل دافئة أو باردة، في الغداء مع سلطة خضراء."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "عجين هش وبيض وكريمة ولحم مقدد مدخن"
+     ],
+     [
+      "الموطن",
+      "اللورين، حول نانسي"
+     ],
+     [
+      "الجبن",
+      "غير موجود في الوصفة الأصلية الصارمة، وشائع اليوم"
+     ],
+     [
+      "المدة",
+      "نحو ساعة"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "بالجبن أم بدونه",
+      "p": [
+       "في اللورين يقول المتمسكون بالأصل إن الكيش الحقيقي بلا جبن."
+      ],
+      "ul": [
+       "الحشوة الكلاسيكية بيض وكريمة (أو كريمة وحليب) ولحم مقدد فقط.",
+       "جبن الغرويير أو الإيمنتال المبشور شائع جدًا خارج اللورين.",
+       "الكيش بالجبن والبصل تسميه المخابز غالبًا «كيش ألزاسي»."
+      ]
+     },
+     {
+      "h": "الخنزير والنسخ الأخرى",
+      "p": [
+       "اللحم المقدد (اللاردون) من الخنزير المدخن."
+      ],
+      "ul": [
+       "في المخابز والمقاهي اسأل عن نوع اللحم إن كنت تتجنب الخنزير.",
+       "في البيت ينجح الديك الرومي المدخن أو لحم البقر المدخن.",
+       "كيش الخضار بالكراث أو السبانخ أو السلمون يُباع في كل مكان تقريبًا."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كيش لورين",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "قالب فطيرة 26 سم. ويمكن استعمال عجين هش جاهز.",
+      "ingredients": [
+       "1 رقاقة عجين هش (pâte brisée)، نحو 230 غ",
+       "200 غ لاردون مدخن، أو ديك رومي مدخن",
+       "3 بيضات",
+       "200 مل كريمة",
+       "200 مل حليب",
+       "جوزة الطيب، فلفل، قليل من الملح"
+      ],
+      "steps": [
+       "سخّن الفرن على 200 درجة. افرد العجين في القالب واثقب القاع بالشوكة.",
+       "اخبز العجين فارغًا 10 دقائق ليبقى مقرمشًا.",
+       "حمّر اللحم في مقلاة بلا زيت 5 دقائق وصفّه على ورق.",
+       "اخفق البيض مع الكريمة والحليب ورشة جوزة الطيب والفلفل. ضع قليلًا جدًا من الملح لأن اللحم مالح.",
+       "وزّع اللحم على العجين واسكب خليط البيض فوقه.",
+       "اخفض الفرن إلى 180 درجة واخبز من 30 إلى 35 دقيقة، حتى يتحمر الوجه ويكاد الوسط لا يهتز."
+      ],
+      "tip": "اتركها 10 دقائق قبل التقطيع لتتماسك الحشوة."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يمكن تجميد الكيش؟",
+      "a": "نعم، بعد خبزه وتبريده، حتى شهرين. سخّنه في الفرن لا في الميكروويف ليبقى العجين مقرمشًا."
+     },
+     {
+      "q": "كم يبقى صالحًا؟",
+      "a": "ثلاثة أيام في الثلاجة مغطى."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Quiche lorraine",
+    "title": "Quiche lorraine : la recette d’origine, avec ou sans fromage",
+    "description": "La quiche lorraine : pâte brisée, œufs, crème et lardons fumés, le débat du fromage, une version sans porc, et une recette aux quantités précises.",
+    "intro": [
+     "La quiche lorraine est une tarte ouverte de pâte brisée garnie d’œufs, de crème et de lardons fumés. Elle vient de Lorraine, la région de Nancy et de Metz.",
+     "Le mot quiche viendrait de l’allemand Kuchen, gâteau. On la mange chaude ou froide, au déjeuner avec une salade verte."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Pâte brisée, œufs, crème, lardons fumés"
+     ],
+     [
+      "Où",
+      "Lorraine, autour de Nancy"
+     ],
+     [
+      "Fromage",
+      "Absent de l’original strict ; courant aujourd’hui"
+     ],
+     [
+      "Temps",
+      "Environ 1 heure"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Avec ou sans fromage",
+      "p": [
+       "En Lorraine, les puristes affirment que la vraie quiche n’a pas de fromage."
+      ],
+      "ul": [
+       "La garniture classique, c’est seulement œufs, crème (ou crème et lait) et lardons.",
+       "Le gruyère ou l’emmental râpé est très répandu hors de Lorraine.",
+       "Avec fromage et oignons, les boulangeries l’appellent souvent quiche alsacienne."
+      ]
+     },
+     {
+      "h": "Le porc et les autres versions",
+      "p": [
+       "Les lardons sont du porc fumé."
+      ],
+      "ul": [
+       "En boulangerie ou au café, demandez la viande utilisée si vous évitez le porc.",
+       "À la maison, la dinde fumée ou le bœuf fumé fonctionnent bien.",
+       "Les quiches aux légumes, poireau, épinards ou saumon, se trouvent presque partout."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Quiche lorraine",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "Un moule à tarte de 26 cm. Une pâte brisée du commerce convient.",
+      "ingredients": [
+       "1 pâte brisée, environ 230 g",
+       "200 g de lardons fumés, ou de dinde fumée",
+       "3 œufs",
+       "20 cl de crème",
+       "20 cl de lait",
+       "Muscade, poivre, un peu de sel"
+      ],
+      "steps": [
+       "Préchauffez le four à 200 °C. Foncez le moule et piquez le fond à la fourchette.",
+       "Faites cuire la pâte à blanc 10 minutes pour qu’elle reste croustillante.",
+       "Faites dorer les lardons à sec 5 minutes et égouttez-les sur du papier.",
+       "Battez les œufs avec la crème, le lait, une pincée de muscade et du poivre. Salez très peu : les lardons sont salés.",
+       "Répartissez les lardons sur la pâte et versez l’appareil.",
+       "Baissez le four à 180 °C et faites cuire 30 à 35 minutes, jusqu’à ce que le dessus soit doré et le centre à peine tremblant."
+      ],
+      "tip": "Laissez reposer 10 minutes avant de découper, pour que l’appareil prenne."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on congeler une quiche ?",
+      "a": "Oui, cuite et refroidie, jusqu’à 2 mois. Réchauffez-la au four plutôt qu’au micro-ondes pour garder la pâte croustillante."
+     },
+     {
+      "q": "Combien de temps se garde-t-elle ?",
+      "a": "Trois jours au réfrigérateur, couverte."
+     }
+    ]
+   },
+   "es": {
+    "name": "Quiche lorraine",
+    "title": "Quiche lorraine: la receta original, con o sin queso",
+    "description": "La quiche lorraine: masa quebrada, huevos, nata y beicon ahumado, el debate del queso, una versión sin cerdo y una receta con cantidades exactas.",
+    "intro": [
+     "La quiche lorraine es una tarta abierta de masa quebrada rellena de huevos, nata y beicon ahumado. Viene de Lorena, la región de Nancy y Metz, en el noreste de Francia.",
+     "La palabra quiche vendría del alemán Kuchen, pastel. Se come caliente o fría, al mediodía con ensalada verde."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Masa quebrada, huevos, nata, beicon ahumado"
+     ],
+     [
+      "Dónde",
+      "Lorena, alrededor de Nancy"
+     ],
+     [
+      "Queso",
+      "No en la receta original estricta; frecuente hoy"
+     ],
+     [
+      "Tiempo",
+      "Alrededor de 1 hora"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Con o sin queso",
+      "p": [
+       "En Lorena, los puristas dicen que la auténtica no lleva queso."
+      ],
+      "ul": [
+       "El relleno clásico es solo huevo, nata (o nata y leche) y beicon.",
+       "El gruyère o emmental rallado es muy común fuera de Lorena.",
+       "Con queso y cebolla, las panaderías suelen llamarla quiche alsacienne."
+      ]
+     },
+     {
+      "h": "El cerdo y otras versiones",
+      "p": [
+       "Los lardons son cerdo ahumado."
+      ],
+      "ul": [
+       "En panaderías y cafés, pregunta qué carne lleva si evitas el cerdo.",
+       "En casa funciona bien con pavo o ternera ahumados.",
+       "Las quiches de verduras, puerro, espinacas o salmón se venden casi en todas partes."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Quiche lorraine",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "Un molde de tarta de 26 cm. Sirve la masa quebrada comprada.",
+      "ingredients": [
+       "1 lámina de masa quebrada, unos 230 g",
+       "200 g de beicon ahumado en tiras, o pavo ahumado",
+       "3 huevos",
+       "200 ml de nata",
+       "200 ml de leche",
+       "Nuez moscada, pimienta, un poco de sal"
+      ],
+      "steps": [
+       "Calienta el horno a 200 °C. Forra el molde con la masa y pincha la base con un tenedor.",
+       "Hornea la base vacía 10 minutos para que quede crujiente.",
+       "Dora el beicon en una sartén sin aceite 5 minutos y escúrrelo en papel.",
+       "Bate los huevos con la nata, la leche, una pizca de nuez moscada y pimienta. Sala muy poco: el beicon ya es salado.",
+       "Reparte el beicon sobre la masa y vierte la mezcla.",
+       "Baja el horno a 180 °C y hornea de 30 a 35 minutos, hasta que esté dorada y el centro apenas tiemble."
+      ],
+      "tip": "Déjala reposar 10 minutos antes de cortar, para que cuaje."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede congelar?",
+      "a": "Sí, horneada y fría, hasta 2 meses. Recaliéntala en el horno, no en el microondas, para que la masa siga crujiente."
+     },
+     {
+      "q": "¿Cuánto dura?",
+      "a": "Tres días en la nevera, tapada."
+     }
+    ]
+   },
+   "de": {
+    "name": "Quiche lorraine",
+    "title": "Quiche lorraine: das Originalrezept, mit oder ohne Käse",
+    "description": "Quiche lorraine aus Lothringen: Mürbeteig, Eier, Sahne und Räucherspeck, der Streit um den Käse, eine Version ohne Schwein und ein Rezept mit genauen Mengen.",
+    "intro": [
+     "Die Quiche lorraine ist eine offene Tarte aus Mürbeteig mit einer Füllung aus Eiern, Sahne und Räucherspeck. Sie stammt aus Lothringen, der Region um Nancy und Metz.",
+     "Das Wort Quiche soll vom deutschen Kuchen kommen. Man isst sie warm oder kalt, mittags mit grünem Salat."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Mürbeteig, Eier, Sahne, Räucherspeck"
+     ],
+     [
+      "Herkunft",
+      "Lothringen, um Nancy"
+     ],
+     [
+      "Käse",
+      "Nicht im strengen Original; heute üblich"
+     ],
+     [
+      "Zeit",
+      "Etwa 1 Stunde"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Mit oder ohne Käse",
+      "p": [
+       "In Lothringen sagen Puristen, die echte Quiche hat gar keinen Käse."
+      ],
+      "ul": [
+       "Die klassische Füllung besteht nur aus Eiern, Sahne (oder Sahne und Milch) und Speck.",
+       "Geriebener Gruyère oder Emmentaler ist außerhalb Lothringens sehr verbreitet.",
+       "Mit Käse und Zwiebeln heißt sie in Bäckereien oft quiche alsacienne."
+      ]
+     },
+     {
+      "h": "Schwein und andere Versionen",
+      "p": [
+       "Die lardons sind geräuchertes Schweinefleisch."
+      ],
+      "ul": [
+       "In Bäckereien und Cafés frag nach dem Fleisch, wenn du Schwein meidest.",
+       "Zu Hause klappt es gut mit geräucherter Pute oder geräuchertem Rind.",
+       "Gemüse-Quiches mit Lauch, Spinat oder Lachs gibt es fast überall."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Quiche lorraine",
+      "serves": 6,
+      "prep_min": 20,
+      "cook_min": 40,
+      "intro": "Eine Tarteform von 26 cm. Fertiger Mürbeteig ist in Ordnung.",
+      "ingredients": [
+       "1 Rolle Mürbeteig (pâte brisée), etwa 230 g",
+       "200 g Räucherspeckwürfel, oder geräucherte Pute",
+       "3 Eier",
+       "200 ml Sahne",
+       "200 ml Milch",
+       "Muskat, Pfeffer, wenig Salz"
+      ],
+      "steps": [
+       "Den Ofen auf 200 °C heizen. Die Form mit dem Teig auslegen und den Boden mit einer Gabel einstechen.",
+       "Den leeren Boden 10 Minuten vorbacken, damit er knusprig bleibt.",
+       "Den Speck ohne Fett 5 Minuten anbraten und auf Küchenpapier abtropfen lassen.",
+       "Eier mit Sahne, Milch, einer Prise Muskat und Pfeffer verquirlen. Wenig salzen: Der Speck ist salzig.",
+       "Den Speck auf dem Boden verteilen und die Eiermasse darübergießen.",
+       "Den Ofen auf 180 °C stellen und 30 bis 35 Minuten backen, bis die Oberfläche goldbraun ist und die Mitte kaum noch wackelt."
+      ],
+      "tip": "Vor dem Anschneiden 10 Minuten ruhen lassen, damit die Füllung fest wird."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Kann man Quiche einfrieren?",
+      "a": "Ja, gebacken und abgekühlt bis zu 2 Monate. Im Ofen statt in der Mikrowelle aufwärmen, damit der Teig knusprig bleibt."
+     },
+     {
+      "q": "Wie lange hält sie?",
+      "a": "Drei Tage abgedeckt im Kühlschrank."
+     }
+    ]
+   }
+  }
+ },
+ "bouillabaisse": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "Slastic",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bullabessa.jpg",
+   "alt": {
+    "en": "Bouillabaisse: fish in a saffron broth",
+    "ar": "بويابيس: سمك في مرق بالزعفران",
+    "fr": "Bouillabaisse : poissons dans un bouillon safrané",
+    "es": "Bullabesa: pescado en caldo de azafrán",
+    "de": "Bouillabaisse: Fisch in Safranbrühe"
+   }
+  },
+  "sources": [
+   {
+    "name": "Office de tourisme de Marseille: la bouillabaisse et sa charte",
+    "url": "https://www.marseille-tourisme.com/decouvrez-marseille/specialitees-culinaires-marseillaises/la-bouillabaisse/"
+   },
+   {
+    "name": "Office de tourisme de Marseille: Charte de la Bouillabaisse",
+    "url": "https://www.marseille-tourisme.com/offres/charte-de-la-bouillabaisse-marseille-2eme-fr-3383880/"
+   },
+   {
+    "name": "Wikipedia: Bouillabaisse",
+    "url": "https://en.wikipedia.org/wiki/Bouillabaisse"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Bouillabaisse",
+    "title": "Bouillabaisse of Marseille: the charter, how it is served, a home recipe",
+    "description": "Bouillabaisse explained: the rockfish soup of Marseille, the 1980 charter and its four fish, the two-course service with rouille, price, and a simpler home recipe.",
+    "intro": [
+     "Bouillabaisse is the fish stew of Marseille. Rockfish are cooked in a saffron broth with olive oil, tomato, fennel and garlic. It began as the meal fishermen made with the fish they could not sell.",
+     "Today it is a festive and expensive dish. Many cheap versions on tourist menus are only fish soup."
+    ],
+    "facts": [
+     [
+      "Base",
+      "At least four kinds of rockfish, saffron broth, potatoes"
+     ],
+     [
+      "Where",
+      "Marseille, on the Mediterranean"
+     ],
+     [
+      "Served with",
+      "Rouille, a garlic and saffron sauce, and croutons"
+     ],
+     [
+      "Diet",
+      "No meat; check the broth for wine"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "The charter of 1980",
+      "p": [
+       "In 1980 a group of Marseille restaurants wrote a charter to stop places from selling any fish soup under the name."
+      ],
+      "ul": [
+       "A real bouillabaisse uses at least four species from a list that includes scorpionfish (rascasse), monkfish, weever, gurnard, John Dory and conger eel.",
+       "It is served in two dishes: one with the broth, one with the fish and potatoes.",
+       "Rouille and croutons rubbed with garlic come with it.",
+       "Several restaurants on the Old Port and the Corniche still follow the charter."
+      ]
+     },
+     {
+      "h": "How to eat it",
+      "p": [
+       "The waiter often shows you the fish before cutting them."
+      ],
+      "ul": [
+       "First, spread rouille on the croutons and float them in the broth.",
+       "Then eat the fish and potatoes, with more broth.",
+       "Plan a long meal: it is the main and often the only course.",
+       "In a charter restaurant, expect a high price, often well above 50 euros per person."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Home bouillabaisse (simplified)",
+      "serves": 6,
+      "prep_min": 40,
+      "cook_min": 40,
+      "intro": "Without Marseille rockfish it will not be the charter dish, but it keeps the spirit. Ask your fishmonger for firm white fish and bones for the stock.",
+      "ingredients": [
+       "1.5 kg firm fish, at least 4 kinds (gurnard, monkfish, John Dory, cod, sea bream), cleaned, with heads and bones kept",
+       "4 tbsp olive oil",
+       "2 onions and 1 leek, sliced",
+       "1 fennel bulb, sliced",
+       "4 garlic cloves",
+       "4 tomatoes, chopped",
+       "1 strip of orange peel",
+       "1 pinch of saffron threads",
+       "6 waxy potatoes, in thick slices",
+       "Thyme, bay leaf, salt, pepper",
+       "For the rouille: 1 egg yolk, 2 garlic cloves, 1 pinch of saffron, 150 ml olive oil",
+       "Slices of baguette, toasted"
+      ],
+      "steps": [
+       "Make a stock: cover the heads and bones with 2 litres of water, add a little onion and the bay leaf, simmer 25 minutes, then strain.",
+       "In a wide pot, soften the onions, leek and fennel in the oil for 10 minutes. Add the garlic, tomatoes, orange peel, thyme and saffron.",
+       "Pour in the hot stock and bring to a strong boil for 10 minutes. The boil mixes the oil into the broth.",
+       "Add the potatoes and cook 10 minutes. Add the firmest fish, then the delicate ones 4 minutes later. Cook 6 to 8 minutes more.",
+       "For the rouille, crush the garlic and saffron with the yolk, then whisk in the oil drop by drop like a mayonnaise.",
+       "Serve the broth with croutons and rouille, then the fish and potatoes."
+      ],
+      "tip": "The name comes from Provençal: boil it, and when it boils, lower the heat."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Is bouillabaisse the same as fish soup?",
+      "a": "No. Soupe de poissons is a smooth, sieved soup. Bouillabaisse has whole pieces of fish served separately."
+     },
+     {
+      "q": "Does it contain alcohol?",
+      "a": "The classic charter recipe uses no wine, but some cooks add white wine or pastis. Ask the restaurant."
+     }
+    ]
+   },
+   "ar": {
+    "name": "بويابيس",
+    "title": "البويابيس المارسيلية: الميثاق وطريقة التقديم ووصفة منزلية",
+    "description": "البويابيس: حساء أسماك الصخور في مارسيليا، وميثاق 1980 وأسماكه الأربعة، والتقديم على طبقين مع صلصة الروي، والسعر، ووصفة منزلية أبسط.",
+    "intro": [
+     "البويابيس يخنة السمك الشهيرة في مارسيليا. تُطهى أسماك الصخور في مرق بالزعفران مع زيت الزيتون والطماطم والشمر والثوم. بدأت وجبة يحضّرها الصيادون من السمك الذي لم يبيعوه.",
+     "صارت اليوم طبقًا احتفاليًا وغاليًا. وكثير من النسخ الرخيصة في قوائم المطاعم السياحية ليست سوى حساء سمك."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "أربعة أنواع على الأقل من أسماك الصخور، ومرق بالزعفران، وبطاطس"
+     ],
+     [
+      "الموطن",
+      "مارسيليا على البحر المتوسط"
+     ],
+     [
+      "تُقدم مع",
+      "صلصة الروي بالثوم والزعفران، وخبز محمص"
+     ],
+     [
+      "النظام الغذائي",
+      "بلا لحم؛ اسأل عن النبيذ في المرق"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "ميثاق 1980",
+      "p": [
+       "في عام 1980 كتبت مجموعة من مطاعم مارسيليا ميثاقًا لمنع بيع أي حساء سمك تحت هذا الاسم."
+      ],
+      "ul": [
+       "البويابيس الحقيقية فيها أربعة أنواع على الأقل من قائمة تضم سمك العقرب (الراسكاس) وسمك الراهب والسمك التنين والغرنار وسمك القديس بطرس وثعبان البحر.",
+       "تُقدم في طبقين: واحد للمرق، وآخر للسمك والبطاطس.",
+       "تأتي معها صلصة الروي وخبز محمص مفروك بالثوم.",
+       "ما زالت عدة مطاعم في الميناء القديم والكورنيش تلتزم بالميثاق."
+      ]
+     },
+     {
+      "h": "كيف تأكلها",
+      "p": [
+       "كثيرًا ما يعرض النادل السمك عليك قبل تقطيعه."
+      ],
+      "ul": [
+       "أولًا ادهن الخبز المحمص بالروي وضعه في المرق.",
+       "ثم كُل السمك والبطاطس مع مزيد من المرق.",
+       "خطط لوجبة طويلة: فهي الطبق الرئيسي وغالبًا الوحيد.",
+       "في مطعم ملتزم بالميثاق توقع سعرًا مرتفعًا، كثيرًا ما يتجاوز 50 يورو للشخص."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "بويابيس منزلية (مبسطة)",
+      "serves": 6,
+      "prep_min": 40,
+      "cook_min": 40,
+      "intro": "من دون أسماك صخور مارسيليا لن تكون طبق الميثاق، لكنها تحتفظ بروحه. اطلب من بائع السمك سمكًا أبيض متماسكًا وعظامًا للمرق.",
+      "ingredients": [
+       "1.5 كغ سمك متماسك من 4 أنواع على الأقل (غرنار، راهب، قديس بطرس، قد، دنيس)، منظف مع الاحتفاظ بالرؤوس والعظام",
+       "4 ملاعق كبيرة زيت زيتون",
+       "2 بصل و1 كراث مقطع",
+       "1 بصلة شمر مقطعة",
+       "4 فصوص ثوم",
+       "4 طماطم مقطعة",
+       "شريط من قشر البرتقال",
+       "رشة خيوط زعفران",
+       "6 حبات بطاطس متماسكة، شرائح سميكة",
+       "زعتر، ورق غار، ملح، فلفل",
+       "للروي: صفار بيضة، فصا ثوم، رشة زعفران، 150 مل زيت زيتون",
+       "شرائح باغيت محمصة"
+      ],
+      "steps": [
+       "حضّر المرق: غطِّ الرؤوس والعظام بلترين من الماء، وأضف قليلًا من البصل وورق الغار، واتركها تغلي بهدوء 25 دقيقة ثم صفّها.",
+       "في قدر واسعة ليّن البصل والكراث والشمر في الزيت 10 دقائق. أضف الثوم والطماطم وقشر البرتقال والزعتر والزعفران.",
+       "اسكب المرق الساخن واتركه يغلي بقوة 10 دقائق. الغليان القوي يمزج الزيت بالمرق.",
+       "أضف البطاطس واطهها 10 دقائق. أضف السمك الأكثر تماسكًا، ثم الطري بعد 4 دقائق، واطهِ 6 إلى 8 دقائق أخرى.",
+       "للروي، اسحق الثوم والزعفران مع الصفار، ثم أضف الزيت قطرة قطرة مع الخفق كالمايونيز.",
+       "قدّم المرق مع الخبز والروي، ثم السمك والبطاطس."
+      ],
+      "tip": "الاسم من اللغة البروفنسالية ومعناه: اغلِها، وحين تغلي اخفض النار."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل البويابيس هي حساء السمك نفسه؟",
+      "a": "لا. حساء السمك (soupe de poissons) ناعم ومصفّى، أما البويابيس فقطع سمك كاملة تُقدم وحدها."
+     },
+     {
+      "q": "هل فيها كحول؟",
+      "a": "وصفة الميثاق الكلاسيكية بلا نبيذ، لكن بعض الطهاة يضيفون نبيذًا أبيض أو باستيس. اسأل المطعم."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Bouillabaisse",
+    "title": "Bouillabaisse marseillaise : la charte, le service et une recette maison",
+    "description": "La bouillabaisse expliquée : la soupe de poissons de roche de Marseille, la charte de 1980 et ses quatre poissons, le service en deux plats avec la rouille, le prix, et une recette maison simplifiée.",
+    "intro": [
+     "La bouillabaisse est le plat de poissons de Marseille : des poissons de roche cuits dans un bouillon safrané à l’huile d’olive, avec tomate, fenouil et ail. C’était le repas des pêcheurs, fait avec les poissons invendus.",
+     "C’est aujourd’hui un plat de fête, et cher. Beaucoup de versions bon marché sur les cartes touristiques ne sont qu’une soupe de poissons."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Au moins quatre poissons de roche, bouillon au safran, pommes de terre"
+     ],
+     [
+      "Où",
+      "Marseille"
+     ],
+     [
+      "Avec",
+      "La rouille, sauce à l’ail et au safran, et des croûtons"
+     ],
+     [
+      "Régime",
+      "Sans viande ; demandez s’il y a du vin dans le bouillon"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "La charte de 1980",
+      "p": [
+       "En 1980, des restaurateurs marseillais ont rédigé une charte pour empêcher qu’on vende n’importe quelle soupe sous ce nom."
+      ],
+      "ul": [
+       "Une vraie bouillabaisse compte au moins quatre espèces d’une liste qui comprend rascasse, baudroie, vive, galinette, saint-pierre et congre.",
+       "Elle se sert en deux plats : l’un pour le bouillon, l’autre pour le poisson et les pommes de terre.",
+       "On l’accompagne de rouille et de croûtons frottés à l’ail.",
+       "Plusieurs restaurants du Vieux-Port et de la Corniche respectent encore la charte."
+      ]
+     },
+     {
+      "h": "Comment la manger",
+      "p": [
+       "Le serveur présente souvent les poissons avant de les découper."
+      ],
+      "ul": [
+       "D’abord, tartinez les croûtons de rouille et mettez-les dans le bouillon.",
+       "Ensuite, le poisson et les pommes de terre, avec encore du bouillon.",
+       "Prévoyez un long repas : c’est le plat principal, souvent le seul.",
+       "Dans un restaurant de la charte, comptez un prix élevé, souvent bien plus de 50 euros par personne."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Bouillabaisse maison (simplifiée)",
+      "serves": 6,
+      "prep_min": 40,
+      "cook_min": 40,
+      "intro": "Sans poissons de roche de Marseille, ce ne sera pas celle de la charte, mais l’esprit est là. Demandez à votre poissonnier des poissons blancs fermes et des arêtes pour le fumet.",
+      "ingredients": [
+       "1,5 kg de poissons fermes, au moins 4 sortes (grondin, lotte, saint-pierre, cabillaud, dorade), vidés, têtes et arêtes gardées",
+       "4 c. à s. d’huile d’olive",
+       "2 oignons et 1 poireau émincés",
+       "1 bulbe de fenouil émincé",
+       "4 gousses d’ail",
+       "4 tomates concassées",
+       "1 zeste d’orange",
+       "1 pincée de pistils de safran",
+       "6 pommes de terre fermes en grosses rondelles",
+       "Thym, laurier, sel, poivre",
+       "Pour la rouille : 1 jaune d’œuf, 2 gousses d’ail, 1 pincée de safran, 15 cl d’huile d’olive",
+       "Tranches de baguette grillées"
+      ],
+      "steps": [
+       "Faites un fumet : couvrez têtes et arêtes de 2 litres d’eau, ajoutez un peu d’oignon et le laurier, frémissez 25 minutes, puis filtrez.",
+       "Dans une large cocotte, faites fondre oignons, poireau et fenouil dans l’huile 10 minutes. Ajoutez ail, tomates, zeste, thym et safran.",
+       "Versez le fumet chaud et faites bouillir fort 10 minutes : le bouillonnement lie l’huile au bouillon.",
+       "Ajoutez les pommes de terre et cuisez 10 minutes. Ajoutez les poissons fermes, puis les tendres 4 minutes plus tard. Cuisez encore 6 à 8 minutes.",
+       "Pour la rouille, écrasez l’ail et le safran avec le jaune, puis montez à l’huile goutte à goutte comme une mayonnaise.",
+       "Servez le bouillon avec croûtons et rouille, puis le poisson et les pommes de terre."
+      ],
+      "tip": "Le nom vient du provençal : quand ça bout, on baisse le feu."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Bouillabaisse et soupe de poissons, c’est pareil ?",
+      "a": "Non. La soupe de poissons est lisse et passée. La bouillabaisse contient des morceaux de poisson servis à part."
+     },
+     {
+      "q": "Contient-elle de l’alcool ?",
+      "a": "La recette classique de la charte n’a pas de vin, mais certains ajoutent du vin blanc ou du pastis. Demandez au restaurant."
+     }
+    ]
+   },
+   "es": {
+    "name": "Bullabesa",
+    "title": "Bullabesa de Marsella: la carta, cómo se sirve y receta casera",
+    "description": "La bouillabaisse explicada: la sopa de pescado de roca de Marsella, la carta de 1980 y sus cuatro pescados, el servicio en dos platos con rouille, el precio y una receta casera sencilla.",
+    "intro": [
+     "La bouillabaisse, o bullabesa, es el guiso de pescado de Marsella: pescado de roca cocido en un caldo con azafrán, aceite de oliva, tomate, hinojo y ajo. Nació como la comida de los pescadores con lo que no vendían.",
+     "Hoy es un plato festivo y caro. Muchas versiones baratas de los menús turísticos son solo sopa de pescado."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Al menos cuatro pescados de roca, caldo con azafrán, patatas"
+     ],
+     [
+      "Dónde",
+      "Marsella"
+     ],
+     [
+      "Se sirve con",
+      "Rouille, salsa de ajo y azafrán, y picatostes"
+     ],
+     [
+      "Dieta",
+      "Sin carne; pregunta si el caldo lleva vino"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "La carta de 1980",
+      "p": [
+       "En 1980, un grupo de restaurantes de Marsella redactó una carta para impedir que cualquier sopa se vendiera con ese nombre."
+      ],
+      "ul": [
+       "Una bullabesa auténtica lleva al menos cuatro especies de una lista con cabracho (rascasse), rape, escorpión, rubio, pez de San Pedro y congrio.",
+       "Se sirve en dos platos: uno con el caldo y otro con el pescado y las patatas.",
+       "La acompañan rouille y pan tostado frotado con ajo.",
+       "Varios restaurantes del Puerto Viejo y la Corniche siguen respetando la carta."
+      ]
+     },
+     {
+      "h": "Cómo se come",
+      "p": [
+       "El camarero suele enseñarte los pescados antes de cortarlos."
+      ],
+      "ul": [
+       "Primero, unta los picatostes con rouille y échalos al caldo.",
+       "Después, el pescado y las patatas, con más caldo.",
+       "Cuenta con una comida larga: es el plato principal y a menudo el único.",
+       "En un restaurante de la carta, espera un precio alto, a menudo muy por encima de 50 euros por persona."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Bullabesa casera (simplificada)",
+      "serves": 6,
+      "prep_min": 40,
+      "cook_min": 40,
+      "intro": "Sin pescado de roca de Marsella no será la de la carta, pero mantiene el espíritu. Pide en la pescadería pescado blanco firme y espinas para el caldo.",
+      "ingredients": [
+       "1,5 kg de pescado firme, al menos 4 tipos (rubio, rape, San Pedro, bacalao, dorada), limpio, con cabezas y espinas",
+       "4 cdas. de aceite de oliva",
+       "2 cebollas y 1 puerro en juliana",
+       "1 bulbo de hinojo laminado",
+       "4 dientes de ajo",
+       "4 tomates troceados",
+       "1 tira de piel de naranja",
+       "1 pizca de hebras de azafrán",
+       "6 patatas firmes en rodajas gruesas",
+       "Tomillo, laurel, sal, pimienta",
+       "Para la rouille: 1 yema, 2 dientes de ajo, 1 pizca de azafrán, 150 ml de aceite de oliva",
+       "Rebanadas de baguette tostadas"
+      ],
+      "steps": [
+       "Haz un caldo: cubre cabezas y espinas con 2 litros de agua, añade un poco de cebolla y el laurel, cuece a fuego suave 25 minutos y cuela.",
+       "En una cazuela ancha, pocha cebolla, puerro e hinojo en el aceite 10 minutos. Añade ajo, tomate, piel de naranja, tomillo y azafrán.",
+       "Vierte el caldo caliente y hierve fuerte 10 minutos: el hervor liga el aceite con el caldo.",
+       "Añade las patatas y cuece 10 minutos. Pon el pescado más firme y, 4 minutos después, el más delicado. Cuece 6 a 8 minutos más.",
+       "Para la rouille, machaca ajo y azafrán con la yema y monta con el aceite gota a gota como una mayonesa.",
+       "Sirve el caldo con picatostes y rouille, y luego el pescado y las patatas."
+      ],
+      "tip": "El nombre viene del provenzal: cuando hierve, se baja el fuego."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Es lo mismo que la sopa de pescado?",
+      "a": "No. La soupe de poissons es lisa y colada. La bullabesa lleva trozos de pescado servidos aparte."
+     },
+     {
+      "q": "¿Lleva alcohol?",
+      "a": "La receta clásica de la carta no lleva vino, pero algunos añaden vino blanco o pastís. Pregunta en el restaurante."
+     }
+    ]
+   },
+   "de": {
+    "name": "Bouillabaisse",
+    "title": "Bouillabaisse aus Marseille: die Charta, der Service, ein Hausrezept",
+    "description": "Bouillabaisse erklärt: die Felsenfischsuppe aus Marseille, die Charta von 1980 und ihre vier Fische, der Service in zwei Gängen mit Rouille, der Preis und ein einfacheres Rezept für zu Hause.",
+    "intro": [
+     "Bouillabaisse ist der Fischeintopf von Marseille: Felsenfische, gegart in einer Safranbrühe mit Olivenöl, Tomate, Fenchel und Knoblauch. Ursprünglich kochten Fischer sie aus den Fischen, die sie nicht verkaufen konnten.",
+     "Heute ist sie ein festliches und teures Gericht. Viele billige Versionen auf Touristenkarten sind nur Fischsuppe."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Mindestens vier Felsenfischarten, Safranbrühe, Kartoffeln"
+     ],
+     [
+      "Herkunft",
+      "Marseille"
+     ],
+     [
+      "Dazu",
+      "Rouille, eine Knoblauch-Safran-Soße, und Croûtons"
+     ],
+     [
+      "Ernährung",
+      "Ohne Fleisch; frag nach Wein in der Brühe"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Die Charta von 1980",
+      "p": [
+       "1980 schrieben Restaurants aus Marseille eine Charta, damit nicht jede Fischsuppe unter diesem Namen verkauft wird."
+      ],
+      "ul": [
+       "Eine echte Bouillabaisse enthält mindestens vier Arten aus einer Liste mit Drachenkopf (rascasse), Seeteufel, Petermännchen, Knurrhahn, Petersfisch und Meeraal.",
+       "Sie wird in zwei Schüsseln serviert: eine mit der Brühe, eine mit Fisch und Kartoffeln.",
+       "Dazu gibt es Rouille und mit Knoblauch eingeriebene Croûtons.",
+       "Mehrere Restaurants am Alten Hafen und an der Corniche halten sich noch an die Charta."
+      ]
+     },
+     {
+      "h": "So isst man sie",
+      "p": [
+       "Oft zeigt dir der Kellner die Fische, bevor er sie zerlegt."
+      ],
+      "ul": [
+       "Zuerst die Croûtons mit Rouille bestreichen und in die Brühe legen.",
+       "Dann Fisch und Kartoffeln, mit noch mehr Brühe.",
+       "Plane ein langes Essen: Sie ist Hauptgang und oft der einzige.",
+       "In einem Charta-Restaurant ist der Preis hoch, oft deutlich über 50 Euro pro Person."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Bouillabaisse für zu Hause (vereinfacht)",
+      "serves": 6,
+      "prep_min": 40,
+      "cook_min": 40,
+      "intro": "Ohne Felsenfische aus Marseille wird es nicht die Charta-Version, aber der Geist bleibt. Frag beim Fischhändler nach festem weißem Fisch und Gräten für den Fond.",
+      "ingredients": [
+       "1,5 kg fester Fisch, mindestens 4 Sorten (Knurrhahn, Seeteufel, Petersfisch, Kabeljau, Dorade), ausgenommen, Köpfe und Gräten aufheben",
+       "4 EL Olivenöl",
+       "2 Zwiebeln und 1 Lauch, in Ringen",
+       "1 Fenchelknolle, in Scheiben",
+       "4 Knoblauchzehen",
+       "4 Tomaten, gehackt",
+       "1 Streifen Orangenschale",
+       "1 Prise Safranfäden",
+       "6 festkochende Kartoffeln in dicken Scheiben",
+       "Thymian, Lorbeer, Salz, Pfeffer",
+       "Für die Rouille: 1 Eigelb, 2 Knoblauchzehen, 1 Prise Safran, 150 ml Olivenöl",
+       "Geröstete Baguettescheiben"
+      ],
+      "steps": [
+       "Einen Fond kochen: Köpfe und Gräten mit 2 Litern Wasser bedecken, etwas Zwiebel und Lorbeer dazu, 25 Minuten sanft köcheln und abseihen.",
+       "In einem weiten Topf Zwiebeln, Lauch und Fenchel im Öl 10 Minuten dünsten. Knoblauch, Tomaten, Orangenschale, Thymian und Safran dazugeben.",
+       "Den heißen Fond angießen und 10 Minuten kräftig kochen: Das Sprudeln verbindet Öl und Brühe.",
+       "Die Kartoffeln 10 Minuten mitkochen. Den festesten Fisch dazugeben, den zarten 4 Minuten später, dann noch 6 bis 8 Minuten garen.",
+       "Für die Rouille Knoblauch und Safran mit dem Eigelb zerdrücken und das Öl tropfenweise wie bei einer Mayonnaise einschlagen.",
+       "Erst die Brühe mit Croûtons und Rouille servieren, dann Fisch und Kartoffeln."
+      ],
+      "tip": "Der Name kommt aus dem Provenzalischen: Wenn es kocht, dreh die Hitze herunter."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Ist Bouillabaisse dasselbe wie Fischsuppe?",
+      "a": "Nein. Soupe de poissons ist glatt und passiert. Bouillabaisse hat ganze Fischstücke, die getrennt serviert werden."
+     },
+     {
+      "q": "Enthält sie Alkohol?",
+      "a": "Das klassische Charta-Rezept hat keinen Wein, aber manche geben Weißwein oder Pastis dazu. Frag im Restaurant."
+     }
+    ]
+   }
+  }
+ },
+ "french-onion-soup": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "jeffreyw",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Mmm...onion_soup_(5344349906).jpg",
+   "alt": {
+    "en": "French onion soup topped with bubbling melted cheese",
+    "ar": "حساء البصل الفرنسي يعلوه جبن ذائب",
+    "fr": "Soupe à l’oignon gratinée au fromage fondu",
+    "es": "Sopa de cebolla gratinada con queso fundido",
+    "de": "Zwiebelsuppe mit überbackenem Käse"
+   }
+  },
+  "sources": [
+   {
+    "name": "Wikipédia: Soupe à l'oignon",
+    "url": "https://fr.wikipedia.org/wiki/Soupe_%C3%A0_l%27oignon"
+   },
+   {
+    "name": "Wikipedia: French onion soup",
+    "url": "https://en.wikipedia.org/wiki/French_onion_soup"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "French onion soup",
+    "title": "French onion soup: the Paris classic, and a recipe without wine",
+    "description": "French onion soup gratinée: slow-cooked onions, broth, bread and melted cheese, its link to the old Les Halles market of Paris, and a recipe with or without wine.",
+    "intro": [
+     "French onion soup (soupe à l’oignon gratinée) is a broth of onions cooked slowly until brown and sweet, topped with toasted bread and grated cheese, then grilled until the cheese bubbles.",
+     "It is the soup of Paris nights: workers and late visitors of the old Les Halles market ate it in the early morning. Many brasseries still serve it all winter."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Onions, butter, beef broth, bread, gruyère or comté"
+     ],
+     [
+      "Where",
+      "Paris"
+     ],
+     [
+      "Key step",
+      "Browning the onions slowly, about 45 minutes"
+     ],
+     [
+      "Watch out",
+      "Often made with white wine and beef stock"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Why the onions take so long",
+      "p": [
+       "The colour and the sweetness come from the onions, not from sugar."
+      ],
+      "ul": [
+       "On low heat, the onions lose their water and their natural sugars brown.",
+       "Rushing on high heat burns them and makes the soup bitter.",
+       "A pinch of salt at the start helps them release water."
+      ]
+     },
+     {
+      "h": "What to ask in a restaurant",
+      "p": [
+       "The classic recipe is not vegetarian."
+      ],
+      "ul": [
+       "The broth is usually beef stock, so it is not vegetarian.",
+       "Many cooks add white wine or a little cognac. Ask if you avoid alcohol.",
+       "It comes in a hot ovenproof bowl: wait a minute before the first spoonful."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Soupe à l’oignon gratinée",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 75,
+      "intro": "Ovenproof bowls are needed for the grill step.",
+      "ingredients": [
+       "1 kg yellow onions, thinly sliced",
+       "50 g butter",
+       "1 tbsp flour",
+       "1.2 litres beef or vegetable broth",
+       "150 ml white wine (optional; replace with broth and 1 tsp lemon juice)",
+       "1 bay leaf, 2 sprigs thyme",
+       "8 slices of baguette",
+       "150 g grated gruyère or comté",
+       "Salt and pepper"
+      ],
+      "steps": [
+       "Melt the butter in a heavy pot. Add the onions and a pinch of salt.",
+       "Cook on low heat for about 45 minutes, stirring now and then, until deep golden brown.",
+       "Sprinkle the flour, stir 1 minute, then add the wine (or the lemon and broth) and scrape the bottom.",
+       "Add the broth, bay leaf and thyme. Simmer 20 minutes. Season.",
+       "Toast the baguette slices. Heat the oven grill.",
+       "Pour the soup into bowls, add 2 slices of bread to each, cover with cheese and grill 3 to 5 minutes until bubbling."
+      ],
+      "tip": "With vegetable broth and no wine, the soup is vegetarian and alcohol-free."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I make it ahead?",
+      "a": "Yes. Make the soup a day ahead and keep it in the fridge; add bread and cheese and grill just before serving."
+     },
+     {
+      "q": "Which cheese is best?",
+      "a": "Gruyère, comté or emmental: cheeses that melt and brown well."
+     }
+    ]
+   },
+   "ar": {
+    "name": "حساء البصل الفرنسي",
+    "title": "حساء البصل الفرنسي: طبق باريس الكلاسيكي ووصفة بلا نبيذ",
+    "description": "حساء البصل المحمّر بالجبن: بصل مطهو ببطء ومرق وخبز وجبن ذائب، وقصته مع سوق «لي هال» القديم في باريس، ووصفة بالنبيذ أو بدونه.",
+    "intro": [
+     "حساء البصل الفرنسي (soupe à l’oignon gratinée) مرق من بصل يُطهى ببطء حتى يصير بنيًا وحلوًا، يعلوه خبز محمص وجبن مبشور، ثم يُشوى حتى يفور الجبن.",
+     "إنه حساء ليالي باريس: كان عمال سوق «لي هال» القديم وزواره المتأخرون يأكلونه في الفجر. وما زالت مطاعم البراسري تقدمه طوال الشتاء."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "بصل وزبدة ومرق لحم بقر وخبز وجبن غرويير أو كونتيه"
+     ],
+     [
+      "الموطن",
+      "باريس"
+     ],
+     [
+      "الخطوة الأهم",
+      "تحمير البصل ببطء، نحو 45 دقيقة"
+     ],
+     [
+      "انتبه",
+      "يُحضّر غالبًا بنبيذ أبيض ومرق لحم بقر"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "لماذا يأخذ البصل وقتًا طويلًا",
+      "p": [
+       "اللون والحلاوة يأتيان من البصل لا من السكر."
+      ],
+      "ul": [
+       "على نار هادئة يفقد البصل ماءه وتتحمر سكرياته الطبيعية.",
+       "الاستعجال على نار قوية يحرقه ويجعل الحساء مرًا.",
+       "رشة ملح في البداية تساعده على إخراج الماء."
+      ]
+     },
+     {
+      "h": "ماذا تسأل في المطعم",
+      "p": [
+       "الوصفة الكلاسيكية ليست نباتية."
+      ],
+      "ul": [
+       "المرق عادة مرق لحم بقر، فهو غير نباتي.",
+       "كثير من الطهاة يضيفون نبيذًا أبيض أو قليلًا من الكونياك. اسأل إن كنت تتجنب الكحول.",
+       "يأتي في وعاء ساخن جدًا: انتظر دقيقة قبل الملعقة الأولى."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "حساء البصل المحمّر بالجبن",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 75,
+      "intro": "تحتاج أوعية تتحمل الفرن لخطوة الشوي.",
+      "ingredients": [
+       "1 كغ بصل أصفر مقطع شرائح رقيقة",
+       "50 غ زبدة",
+       "1 ملعقة كبيرة دقيق",
+       "1.2 لتر مرق لحم بقر أو خضار",
+       "150 مل نبيذ أبيض (اختياري؛ ضع مكانه مرقًا وملعقة صغيرة عصير ليمون)",
+       "ورقة غار وعودان من الزعتر",
+       "8 شرائح باغيت",
+       "150 غ جبن غرويير أو كونتيه مبشور",
+       "ملح وفلفل"
+      ],
+      "steps": [
+       "ذوّب الزبدة في قدر ثقيلة، وأضف البصل ورشة ملح.",
+       "اطهه على نار هادئة نحو 45 دقيقة مع التحريك أحيانًا حتى يصير بنيًا ذهبيًا عميقًا.",
+       "رش الدقيق وحرّك دقيقة، ثم أضف النبيذ (أو الليمون والمرق) واكشط القاع.",
+       "أضف المرق وورق الغار والزعتر، واتركه يغلي بهدوء 20 دقيقة، ثم تبّل.",
+       "حمّص شرائح الخبز، وشغّل شواية الفرن.",
+       "اسكب الحساء في الأوعية، وضع شريحتي خبز في كل وعاء، وغطهما بالجبن، واشوِه من 3 إلى 5 دقائق حتى يفور."
+      ],
+      "tip": "مع مرق الخضار وبلا نبيذ يصبح الحساء نباتيًا وخاليًا من الكحول."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يمكن تحضيره مسبقًا؟",
+      "a": "نعم. حضّر الحساء قبل يوم واحفظه في الثلاجة، وأضف الخبز والجبن واشوِه قبل التقديم مباشرة."
+     },
+     {
+      "q": "ما أفضل جبن له؟",
+      "a": "الغرويير أو الكونتيه أو الإيمنتال: أجبان تذوب وتتحمر جيدًا."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Soupe à l’oignon",
+    "title": "Soupe à l’oignon gratinée : le classique parisien, et une recette sans vin",
+    "description": "La soupe à l’oignon gratinée : oignons cuits lentement, bouillon, pain et fromage fondu, son lien avec les anciennes Halles de Paris, et une recette avec ou sans vin.",
+    "intro": [
+     "La soupe à l’oignon gratinée est un bouillon d’oignons cuits lentement jusqu’à devenir bruns et doux, recouvert de pain grillé et de fromage râpé, puis passé sous le gril.",
+     "C’est la soupe des nuits parisiennes : les travailleurs et les noctambules des anciennes Halles la mangeaient au petit matin. Beaucoup de brasseries la servent encore tout l’hiver."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Oignons, beurre, bouillon de bœuf, pain, gruyère ou comté"
+     ],
+     [
+      "Où",
+      "Paris"
+     ],
+     [
+      "Étape clé",
+      "Faire colorer les oignons lentement, environ 45 minutes"
+     ],
+     [
+      "Attention",
+      "Souvent faite au vin blanc et au bouillon de bœuf"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Pourquoi les oignons prennent du temps",
+      "p": [
+       "La couleur et la douceur viennent des oignons, pas du sucre."
+      ],
+      "ul": [
+       "À feu doux, les oignons perdent leur eau et leurs sucres naturels caramélisent.",
+       "À feu vif, ils brûlent et la soupe devient amère.",
+       "Une pincée de sel au début les aide à rendre leur eau."
+      ]
+     },
+     {
+      "h": "Que demander au restaurant",
+      "p": [
+       "La recette classique n’est pas végétarienne."
+      ],
+      "ul": [
+       "Le bouillon est en général un bouillon de bœuf.",
+       "Beaucoup ajoutent du vin blanc ou un trait de cognac. Demandez si vous évitez l’alcool.",
+       "Elle arrive dans un bol brûlant : attendez une minute."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Soupe à l’oignon gratinée",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 75,
+      "intro": "Il faut des bols allant au four pour gratiner.",
+      "ingredients": [
+       "1 kg d’oignons jaunes émincés finement",
+       "50 g de beurre",
+       "1 c. à s. de farine",
+       "1,2 litre de bouillon de bœuf ou de légumes",
+       "15 cl de vin blanc (facultatif ; remplacez par du bouillon et 1 c. à c. de jus de citron)",
+       "1 feuille de laurier, 2 brins de thym",
+       "8 tranches de baguette",
+       "150 g de gruyère ou de comté râpé",
+       "Sel et poivre"
+      ],
+      "steps": [
+       "Faites fondre le beurre dans une cocotte. Ajoutez les oignons et une pincée de sel.",
+       "Laissez cuire à feu doux environ 45 minutes, en remuant de temps en temps, jusqu’à une belle couleur brune.",
+       "Saupoudrez de farine, remuez 1 minute, puis versez le vin (ou citron et bouillon) en grattant le fond.",
+       "Ajoutez le bouillon, le laurier et le thym. Laissez frémir 20 minutes. Rectifiez l’assaisonnement.",
+       "Faites griller les tranches de pain. Allumez le gril du four.",
+       "Versez la soupe dans les bols, posez 2 tranches de pain, couvrez de fromage et gratinez 3 à 5 minutes."
+      ],
+      "tip": "Avec un bouillon de légumes et sans vin, la soupe est végétarienne et sans alcool."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Peut-on la préparer à l’avance ?",
+      "a": "Oui. Préparez la soupe la veille et gardez-la au frais ; ajoutez pain et fromage et gratinez au dernier moment."
+     },
+     {
+      "q": "Quel fromage choisir ?",
+      "a": "Gruyère, comté ou emmental : des fromages qui fondent et dorent bien."
+     }
+    ]
+   },
+   "es": {
+    "name": "Sopa de cebolla francesa",
+    "title": "Sopa de cebolla francesa: el clásico de París y una receta sin vino",
+    "description": "La soupe à l’oignon gratinée: cebolla pochada despacio, caldo, pan y queso fundido, su relación con el antiguo mercado de Les Halles de París, y receta con o sin vino.",
+    "intro": [
+     "La sopa de cebolla francesa (soupe à l’oignon gratinée) es un caldo de cebolla cocinada despacio hasta quedar marrón y dulce, cubierto con pan tostado y queso rallado y gratinado.",
+     "Es la sopa de las noches de París: los trabajadores y trasnochadores del antiguo mercado de Les Halles la tomaban de madrugada. Muchas brasseries la sirven todo el invierno."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Cebolla, mantequilla, caldo de ternera, pan, gruyère o comté"
+     ],
+     [
+      "Dónde",
+      "París"
+     ],
+     [
+      "Paso clave",
+      "Dorar la cebolla despacio, unos 45 minutos"
+     ],
+     [
+      "Ojo",
+      "Suele llevar vino blanco y caldo de ternera"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Por qué la cebolla tarda tanto",
+      "p": [
+       "El color y el dulzor vienen de la cebolla, no del azúcar."
+      ],
+      "ul": [
+       "A fuego lento, la cebolla pierde agua y sus azúcares naturales se doran.",
+       "A fuego fuerte se quema y la sopa amarga.",
+       "Una pizca de sal al principio la ayuda a soltar agua."
+      ]
+     },
+     {
+      "h": "Qué preguntar en el restaurante",
+      "p": [
+       "La receta clásica no es vegetariana."
+      ],
+      "ul": [
+       "El caldo suele ser de ternera.",
+       "Muchos añaden vino blanco o un chorrito de coñac. Pregunta si evitas el alcohol.",
+       "Llega en un cuenco muy caliente: espera un minuto."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Sopa de cebolla gratinada",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 75,
+      "intro": "Necesitas cuencos aptos para horno para gratinar.",
+      "ingredients": [
+       "1 kg de cebolla amarilla en juliana fina",
+       "50 g de mantequilla",
+       "1 cda. de harina",
+       "1,2 litros de caldo de ternera o de verduras",
+       "150 ml de vino blanco (opcional; sustitúyelo por caldo y 1 cdta. de zumo de limón)",
+       "1 hoja de laurel, 2 ramitas de tomillo",
+       "8 rebanadas de baguette",
+       "150 g de gruyère o comté rallado",
+       "Sal y pimienta"
+      ],
+      "steps": [
+       "Derrite la mantequilla en una cazuela pesada. Añade la cebolla y una pizca de sal.",
+       "Cocina a fuego lento unos 45 minutos, removiendo a ratos, hasta que esté bien dorada.",
+       "Espolvorea la harina, remueve 1 minuto y añade el vino (o el limón y caldo) rascando el fondo.",
+       "Añade el caldo, el laurel y el tomillo. Cuece 20 minutos a fuego suave y rectifica de sal.",
+       "Tuesta el pan y enciende el grill del horno.",
+       "Sirve la sopa en cuencos, pon 2 rebanadas de pan en cada uno, cubre con queso y gratina de 3 a 5 minutos."
+      ],
+      "tip": "Con caldo de verduras y sin vino, es vegetariana y sin alcohol."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede preparar antes?",
+      "a": "Sí. Haz la sopa el día anterior y guárdala en la nevera; añade pan y queso y gratina justo antes de servir."
+     },
+     {
+      "q": "¿Qué queso es mejor?",
+      "a": "Gruyère, comté o emmental: quesos que funden y se doran bien."
+     }
+    ]
+   },
+   "de": {
+    "name": "Französische Zwiebelsuppe",
+    "title": "Französische Zwiebelsuppe: der Pariser Klassiker und ein Rezept ohne Wein",
+    "description": "Soupe à l’oignon gratinée: langsam gebräunte Zwiebeln, Brühe, Brot und geschmolzener Käse, ihre Verbindung zu den alten Pariser Markthallen und ein Rezept mit oder ohne Wein.",
+    "intro": [
+     "Die französische Zwiebelsuppe (soupe à l’oignon gratinée) ist eine Brühe aus langsam gebräunten, süßen Zwiebeln, bedeckt mit geröstetem Brot und geriebenem Käse und überbacken.",
+     "Sie ist die Suppe der Pariser Nächte: Arbeiter und Nachtschwärmer der alten Markthallen Les Halles aßen sie am frühen Morgen. Viele Brasserien servieren sie den ganzen Winter."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Zwiebeln, Butter, Rinderbrühe, Brot, Gruyère oder Comté"
+     ],
+     [
+      "Herkunft",
+      "Paris"
+     ],
+     [
+      "Wichtigster Schritt",
+      "Die Zwiebeln langsam bräunen, etwa 45 Minuten"
+     ],
+     [
+      "Achtung",
+      "Oft mit Weißwein und Rinderbrühe"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Warum die Zwiebeln so lange brauchen",
+      "p": [
+       "Farbe und Süße kommen von den Zwiebeln, nicht vom Zucker."
+      ],
+      "ul": [
+       "Bei niedriger Hitze verlieren die Zwiebeln Wasser, und ihr natürlicher Zucker karamellisiert.",
+       "Bei hoher Hitze verbrennen sie und die Suppe wird bitter.",
+       "Eine Prise Salz am Anfang hilft, das Wasser zu ziehen."
+      ]
+     },
+     {
+      "h": "Was du im Restaurant fragen solltest",
+      "p": [
+       "Das klassische Rezept ist nicht vegetarisch."
+      ],
+      "ul": [
+       "Die Brühe ist meist Rinderbrühe.",
+       "Viele geben Weißwein oder etwas Cognac dazu. Frag nach, wenn du Alkohol meidest.",
+       "Sie kommt in einer sehr heißen Schale: Warte eine Minute."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Soupe à l’oignon gratinée",
+      "serves": 4,
+      "prep_min": 15,
+      "cook_min": 75,
+      "intro": "Zum Überbacken brauchst du ofenfeste Schalen.",
+      "ingredients": [
+       "1 kg gelbe Zwiebeln in dünnen Ringen",
+       "50 g Butter",
+       "1 EL Mehl",
+       "1,2 Liter Rinder- oder Gemüsebrühe",
+       "150 ml Weißwein (nach Wahl; ersetzen durch Brühe und 1 TL Zitronensaft)",
+       "1 Lorbeerblatt, 2 Zweige Thymian",
+       "8 Baguettescheiben",
+       "150 g geriebener Gruyère oder Comté",
+       "Salz und Pfeffer"
+      ],
+      "steps": [
+       "Die Butter in einem schweren Topf schmelzen. Zwiebeln und eine Prise Salz dazugeben.",
+       "Bei niedriger Hitze etwa 45 Minuten garen, ab und zu rühren, bis sie tief goldbraun sind.",
+       "Mit Mehl bestäuben, 1 Minute rühren, dann Wein (oder Zitrone und Brühe) angießen und den Boden lösen.",
+       "Brühe, Lorbeer und Thymian dazu. 20 Minuten köcheln und abschmecken.",
+       "Das Brot rösten. Den Backofengrill einschalten.",
+       "Die Suppe in Schalen füllen, je 2 Brotscheiben darauflegen, mit Käse bedecken und 3 bis 5 Minuten überbacken."
+      ],
+      "tip": "Mit Gemüsebrühe und ohne Wein ist die Suppe vegetarisch und alkoholfrei."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Kann man sie vorbereiten?",
+      "a": "Ja. Die Suppe am Vortag kochen und kühl stellen; Brot und Käse erst kurz vor dem Servieren daraufgeben und überbacken."
+     },
+     {
+      "q": "Welcher Käse ist am besten?",
+      "a": "Gruyère, Comté oder Emmentaler: Käse, der gut schmilzt und bräunt."
+     }
+    ]
+   }
+  }
+ },
+ "baguette-croissant": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "jules / stonesoup",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg",
+   "alt": {
+    "en": "Fresh French baguettes",
+    "ar": "خبز باغيت فرنسي طازج",
+    "fr": "Baguettes fraîches",
+    "es": "Baguettes francesas recién hechas",
+    "de": "Frische französische Baguettes"
+   }
+  },
+  "sources": [
+   {
+    "name": "UNESCO: Artisanal know-how and culture of baguette bread",
+    "url": "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883"
+   },
+   {
+    "name": "Ministère de la Culture: la baguette inscrite au patrimoine de l'UNESCO",
+    "url": "https://www.culture.gouv.fr/en/News/The-baguette-of-bread-inscribed-in-the-intangible-heritage-of-Unesco"
+   },
+   {
+    "name": "Wikipedia: Croissant",
+    "url": "https://en.wikipedia.org/wiki/Croissant"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Baguette and croissant",
+    "title": "Baguette and croissant: how to buy them in France like a local",
+    "description": "The French baguette, on UNESCO’s heritage list since 2022, the baguette de tradition, croissants made with butter, how to order in a boulangerie, and what the words mean.",
+    "intro": [
+     "The baguette is the long, crusty loaf French people buy fresh every day. In 2022 UNESCO added the craft and culture of baguette bread to its list of intangible cultural heritage.",
+     "The croissant is a flaky, buttery pastry eaten at breakfast. A bakery (boulangerie) usually sells both, from early morning."
+    ],
+    "facts": [
+     [
+      "Baguette de tradition",
+      "Only flour, water, salt and yeast or leaven, no additives"
+     ],
+     [
+      "UNESCO",
+      "Inscribed in 2022"
+     ],
+     [
+      "Croissant",
+      "Layers of dough and butter"
+     ],
+     [
+      "Best time",
+      "Early morning, or late afternoon for the second baking"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ordering in a boulangerie",
+      "p": [
+       "A few words make it easy."
+      ],
+      "ul": [
+       "“Une baguette, s’il vous plaît” gets the ordinary baguette. “Une tradition” is the better, crustier one, often a little more expensive.",
+       "Ask for “bien cuite” if you like it well baked, or “pas trop cuite” for paler.",
+       "“Une demi” is half a baguette.",
+       "Say “Bonjour” first: it is expected."
+      ]
+     },
+     {
+      "h": "Croissants: butter or not",
+      "p": [
+       "What is inside matters for some diets."
+      ],
+      "ul": [
+       "A “croissant au beurre” is made with butter. An “ordinaire” croissant may use other fats; ask if you need to know.",
+       "Croissants contain wheat, butter and usually egg, so they are not vegan.",
+       "Pain au chocolat (called chocolatine in the south-west) is the same dough with chocolate.",
+       "French croissants contain no pork or alcohol, but check fillings in other pastries."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Simple home baguette",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 25,
+      "intro": "Without a professional oven, it will not equal a bakery loaf, but the crust gets close with steam.",
+      "ingredients": [
+       "500 g bread flour (T65 in France)",
+       "350 ml lukewarm water",
+       "10 g salt",
+       "5 g dried yeast"
+      ],
+      "steps": [
+       "Mix the flour and water and leave 30 minutes. Add the yeast and salt and knead 10 minutes until smooth.",
+       "Cover and let rise 1 hour 30 minutes, folding the dough twice.",
+       "Divide into 3 pieces, shape them into long rolls, and let them rise 45 minutes on a floured cloth.",
+       "Heat the oven to 250 °C with a tray at the bottom. Cut 3 slashes on each loaf with a sharp blade.",
+       "Put the loaves in, pour a glass of water into the hot tray for steam, and bake 20 to 25 minutes until deep golden.",
+       "Let them cool on a rack so the crust stays crisp."
+      ],
+      "tip": "A baguette is best the same day. Freeze any leftover in a bag."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Why do French people buy bread every day?",
+      "a": "A baguette has a thin crust and little fat, so it goes stale within a day."
+     },
+     {
+      "q": "What is a viennoiserie?",
+      "a": "The family of breakfast pastries made with enriched dough: croissant, pain au chocolat, brioche, pain aux raisins."
+     }
+    ]
+   },
+   "ar": {
+    "name": "الباغيت والكرواسون",
+    "title": "الباغيت والكرواسون: كيف تشتريهما في فرنسا كأهلها",
+    "description": "الباغيت الفرنسي المسجل في قائمة اليونسكو منذ 2022، و«باغيت التقليد»، والكرواسون بالزبدة، وكيف تطلب في المخبز، ومعنى الكلمات.",
+    "intro": [
+     "الباغيت هو الخبز الطويل المقرمش الذي يشتريه الفرنسيون طازجًا كل يوم. في عام 2022 أضافت اليونسكو حرفة خبز الباغيت وثقافته إلى قائمة التراث الثقافي غير المادي.",
+     "أما الكرواسون فمعجنات هشة بالزبدة تؤكل في الفطور. والمخبز (boulangerie) يبيع الاثنين عادة منذ الصباح الباكر."
+    ],
+    "facts": [
+     [
+      "باغيت التقليد",
+      "دقيق وماء وملح وخميرة أو خميرة طبيعية فقط، بلا إضافات"
+     ],
+     [
+      "اليونسكو",
+      "سُجّل عام 2022"
+     ],
+     [
+      "الكرواسون",
+      "طبقات من العجين والزبدة"
+     ],
+     [
+      "أفضل وقت",
+      "الصباح الباكر، أو آخر العصر مع الخبزة الثانية"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "الطلب في المخبز",
+      "p": [
+       "بضع كلمات تكفي."
+      ],
+      "ul": [
+       "«أون باغيت، سيل فو بليه» تعطيك الباغيت العادي. و«أون تراديسيون» هو الأجود والأكثر قرمشة، وغالبًا أغلى قليلًا.",
+       "اطلب «بيان كويت» إن أحببته محمرًا جيدًا، أو «با ترو كويت» لأفتح لونًا.",
+       "«أون دُمي» تعني نصف باغيت.",
+       "قل «بونجور» أولًا: فهذا متوقع."
+      ]
+     },
+     {
+      "h": "الكرواسون: بالزبدة أم لا",
+      "p": [
+       "المكونات مهمة لبعض الأنظمة الغذائية."
+      ],
+      "ul": [
+       "«كرواسون أو بور» مصنوع بالزبدة. أما الكرواسون «العادي» فقد يُصنع بدهون أخرى؛ اسأل إن احتجت أن تعرف.",
+       "الكرواسون فيه قمح وزبدة وغالبًا بيض، فهو ليس نباتيًا صرفًا.",
+       "«بان أو شوكولا» (ويسمى «شوكولاتين» في الجنوب الغربي) هو العجين نفسه مع الشوكولاتة.",
+       "الكرواسون الفرنسي بلا خنزير ولا كحول، لكن تحقق من حشوات المعجنات الأخرى."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "باغيت منزلي بسيط",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 25,
+      "intro": "من دون فرن احترافي لن يعادل خبز المخبز، لكن البخار يقرّب القشرة منه.",
+      "ingredients": [
+       "500 غ دقيق خبز (T65 في فرنسا)",
+       "350 مل ماء فاتر",
+       "10 غ ملح",
+       "5 غ خميرة جافة"
+      ],
+      "steps": [
+       "اخلط الدقيق والماء واتركهما 30 دقيقة. أضف الخميرة والملح واعجن 10 دقائق حتى يصير العجين ناعمًا.",
+       "غطّه واتركه يختمر ساعة ونصفًا، مع طيّ العجين مرتين.",
+       "قسّمه إلى 3 قطع، وشكّلها أصابع طويلة، واتركها تختمر 45 دقيقة على قماش مرشوش بالدقيق.",
+       "سخّن الفرن على 250 درجة مع صينية في الأسفل. اجرح كل رغيف 3 جروح بشفرة حادة.",
+       "أدخل الأرغفة، واسكب كوب ماء في الصينية الساخنة للبخار، واخبز من 20 إلى 25 دقيقة حتى يتحمر بعمق.",
+       "اتركه يبرد على شبكة لتبقى القشرة مقرمشة."
+      ],
+      "tip": "الباغيت أطيب في يومه. جمّد ما يتبقى في كيس."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "لماذا يشتري الفرنسيون الخبز كل يوم؟",
+      "a": "قشرة الباغيت رقيقة وفيه دهون قليلة، فيجف خلال يوم."
+     },
+     {
+      "q": "ما هي «الفيينوازري»؟",
+      "a": "عائلة معجنات الفطور المصنوعة من عجين غني: الكرواسون وبان أو شوكولا والبريوش وبان أو ريزان."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Baguette et croissant",
+    "title": "Baguette et croissant : bien les choisir à la boulangerie",
+    "description": "La baguette, inscrite à l’UNESCO en 2022, la baguette de tradition, le croissant au beurre, comment commander à la boulangerie et ce que disent les mots.",
+    "intro": [
+     "La baguette est le pain long et croustillant que les Français achètent frais chaque jour. En 2022, l’UNESCO a inscrit les savoir-faire artisanaux et la culture de la baguette au patrimoine culturel immatériel.",
+     "Le croissant est une viennoiserie feuilletée au beurre, mangée au petit-déjeuner. La boulangerie vend les deux dès le matin."
+    ],
+    "facts": [
+     [
+      "Baguette de tradition",
+      "Seulement farine, eau, sel et levure ou levain, sans additif"
+     ],
+     [
+      "UNESCO",
+      "Inscription en 2022"
+     ],
+     [
+      "Croissant",
+      "Pâte feuilletée levée au beurre"
+     ],
+     [
+      "Meilleur moment",
+      "Tôt le matin, ou en fin d’après-midi pour la deuxième fournée"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Commander à la boulangerie",
+      "p": [
+       "Quelques mots suffisent."
+      ],
+      "ul": [
+       "« Une baguette, s’il vous plaît » : la baguette courante. « Une tradition » : plus croustillante, souvent un peu plus chère.",
+       "Demandez « bien cuite » ou « pas trop cuite » selon votre goût.",
+       "« Une demi » : une demi-baguette.",
+       "Dites « Bonjour » d’abord : c’est attendu."
+      ]
+     },
+     {
+      "h": "Croissant : au beurre ou non",
+      "p": [
+       "La composition compte pour certains régimes."
+      ],
+      "ul": [
+       "Le « croissant au beurre » est fait au beurre. Le croissant « ordinaire » peut contenir d’autres matières grasses ; demandez si besoin.",
+       "Le croissant contient blé, beurre et souvent œuf : il n’est pas végétalien.",
+       "Le pain au chocolat (chocolatine dans le Sud-Ouest) est la même pâte avec du chocolat.",
+       "Le croissant ne contient ni porc ni alcool, mais vérifiez les garnitures des autres viennoiseries."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Baguette maison simple",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 25,
+      "intro": "Sans four professionnel, elle n’égalera pas celle du boulanger, mais la vapeur rapproche la croûte.",
+      "ingredients": [
+       "500 g de farine T65",
+       "35 cl d’eau tiède",
+       "10 g de sel",
+       "5 g de levure sèche"
+      ],
+      "steps": [
+       "Mélangez farine et eau et laissez reposer 30 minutes. Ajoutez levure et sel et pétrissez 10 minutes.",
+       "Couvrez et laissez lever 1 h 30 en rabattant la pâte deux fois.",
+       "Divisez en 3, façonnez de longs boudins et laissez lever 45 minutes sur un torchon fariné.",
+       "Préchauffez le four à 250 °C avec une plaque en bas. Faites 3 grignes sur chaque pâton.",
+       "Enfournez, versez un verre d’eau sur la plaque chaude pour la vapeur, et cuisez 20 à 25 minutes.",
+       "Laissez refroidir sur une grille pour garder la croûte croustillante."
+      ],
+      "tip": "La baguette se mange le jour même. Congelez les restes dans un sac."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Pourquoi acheter du pain chaque jour ?",
+      "a": "La baguette a une croûte fine et peu de matière grasse : elle rassit en une journée."
+     },
+     {
+      "q": "Qu’est-ce qu’une viennoiserie ?",
+      "a": "Les pâtisseries du matin à pâte enrichie : croissant, pain au chocolat, brioche, pain aux raisins."
+     }
+    ]
+   },
+   "es": {
+    "name": "Baguette y cruasán",
+    "title": "Baguette y cruasán: cómo comprarlos en Francia como un local",
+    "description": "La baguette francesa, patrimonio de la UNESCO desde 2022, la baguette de tradition, el cruasán de mantequilla, cómo pedir en una boulangerie y qué significan las palabras.",
+    "intro": [
+     "La baguette es la barra larga y crujiente que los franceses compran fresca cada día. En 2022 la UNESCO inscribió el saber hacer y la cultura de la baguette como patrimonio cultural inmaterial.",
+     "El cruasán es un bollo hojaldrado de mantequilla para el desayuno. Las panaderías (boulangeries) venden ambos desde primera hora."
+    ],
+    "facts": [
+     [
+      "Baguette de tradition",
+      "Solo harina, agua, sal y levadura o masa madre, sin aditivos"
+     ],
+     [
+      "UNESCO",
+      "Inscrita en 2022"
+     ],
+     [
+      "Cruasán",
+      "Capas de masa y mantequilla"
+     ],
+     [
+      "Mejor momento",
+      "Temprano por la mañana, o a media tarde con la segunda hornada"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Cómo pedir en una boulangerie",
+      "p": [
+       "Unas pocas palabras bastan."
+      ],
+      "ul": [
+       "«Une baguette, s’il vous plaît» es la normal. «Une tradition» es la más crujiente, a menudo algo más cara.",
+       "Pide «bien cuite» si la quieres muy hecha, o «pas trop cuite» más clara.",
+       "«Une demi» es media barra.",
+       "Di «Bonjour» primero: se espera."
+      ]
+     },
+     {
+      "h": "Cruasán: con mantequilla o no",
+      "p": [
+       "Los ingredientes importan para algunas dietas."
+      ],
+      "ul": [
+       "El «croissant au beurre» lleva mantequilla. El «ordinaire» puede llevar otras grasas; pregunta si lo necesitas.",
+       "Lleva trigo, mantequilla y casi siempre huevo: no es vegano.",
+       "El pain au chocolat (chocolatine en el suroeste) es la misma masa con chocolate.",
+       "El cruasán francés no lleva cerdo ni alcohol, pero revisa los rellenos de otros bollos."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Baguette casera sencilla",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 25,
+      "intro": "Sin horno profesional no igualará a la de panadería, pero el vapor acerca la corteza.",
+      "ingredients": [
+       "500 g de harina de fuerza",
+       "350 ml de agua tibia",
+       "10 g de sal",
+       "5 g de levadura seca"
+      ],
+      "steps": [
+       "Mezcla harina y agua y deja reposar 30 minutos. Añade levadura y sal y amasa 10 minutos.",
+       "Tapa y deja fermentar 1 h 30, plegando la masa dos veces.",
+       "Divide en 3, forma barras largas y deja fermentar 45 minutos sobre un paño enharinado.",
+       "Calienta el horno a 250 °C con una bandeja abajo. Haz 3 cortes en cada barra.",
+       "Hornea, echa un vaso de agua en la bandeja caliente para crear vapor y cuece de 20 a 25 minutos.",
+       "Deja enfriar sobre una rejilla para que la corteza siga crujiente."
+      ],
+      "tip": "La baguette es mejor el mismo día. Congela lo que sobre en una bolsa."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Por qué los franceses compran pan cada día?",
+      "a": "La baguette tiene corteza fina y poca grasa, así que se pone dura en un día."
+     },
+     {
+      "q": "¿Qué es la viennoiserie?",
+      "a": "La bollería del desayuno de masa enriquecida: cruasán, pain au chocolat, brioche, pain aux raisins."
+     }
+    ]
+   },
+   "de": {
+    "name": "Baguette und Croissant",
+    "title": "Baguette und Croissant: so kaufst du sie in Frankreich wie ein Einheimischer",
+    "description": "Das französische Baguette, seit 2022 UNESCO-Kulturerbe, die baguette de tradition, das Buttercroissant, Bestellen in der Boulangerie und was die Wörter bedeuten.",
+    "intro": [
+     "Das Baguette ist das lange, knusprige Brot, das Franzosen jeden Tag frisch kaufen. 2022 nahm die UNESCO das Handwerk und die Kultur des Baguettes in die Liste des immateriellen Kulturerbes auf.",
+     "Das Croissant ist ein blättriges Buttergebäck zum Frühstück. Die Bäckerei (boulangerie) verkauft beides ab dem frühen Morgen."
+    ],
+    "facts": [
+     [
+      "Baguette de tradition",
+      "Nur Mehl, Wasser, Salz und Hefe oder Sauerteig, ohne Zusätze"
+     ],
+     [
+      "UNESCO",
+      "Eingetragen 2022"
+     ],
+     [
+      "Croissant",
+      "Schichten aus Teig und Butter"
+     ],
+     [
+      "Beste Zeit",
+      "Früh morgens oder am späten Nachmittag zur zweiten Backrunde"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Bestellen in der Boulangerie",
+      "p": [
+       "Ein paar Wörter reichen."
+      ],
+      "ul": [
+       "„Une baguette, s’il vous plaît“ ist das normale Baguette. „Une tradition“ ist knuspriger, oft etwas teurer.",
+       "Sag „bien cuite“ für gut durchgebacken oder „pas trop cuite“ für heller.",
+       "„Une demi“ ist ein halbes Baguette.",
+       "Zuerst „Bonjour“ sagen: Das wird erwartet."
+      ]
+     },
+     {
+      "h": "Croissant: mit Butter oder nicht",
+      "p": [
+       "Die Zutaten zählen für manche Ernährungsweisen."
+      ],
+      "ul": [
+       "Ein „croissant au beurre“ ist mit Butter gemacht. Ein „ordinaire“ kann andere Fette enthalten; frag nach, wenn nötig.",
+       "Croissants enthalten Weizen, Butter und meist Ei: nicht vegan.",
+       "Pain au chocolat (im Südwesten chocolatine) ist derselbe Teig mit Schokolade.",
+       "Französische Croissants enthalten weder Schwein noch Alkohol, prüf aber Füllungen anderer Gebäcke."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Einfaches Baguette für zu Hause",
+      "serves": 4,
+      "prep_min": 20,
+      "cook_min": 25,
+      "intro": "Ohne Profiofen wird es nicht wie vom Bäcker, aber Dampf bringt die Kruste nahe heran.",
+      "ingredients": [
+       "500 g Brotmehl (Type 550)",
+       "350 ml lauwarmes Wasser",
+       "10 g Salz",
+       "5 g Trockenhefe"
+      ],
+      "steps": [
+       "Mehl und Wasser mischen und 30 Minuten ruhen lassen. Hefe und Salz dazu und 10 Minuten kneten.",
+       "Zugedeckt 1,5 Stunden gehen lassen, den Teig zweimal falten.",
+       "In 3 Stücke teilen, zu langen Stangen formen und 45 Minuten auf einem bemehlten Tuch gehen lassen.",
+       "Ofen auf 250 °C mit einem Blech unten heizen. Jede Stange 3-mal einschneiden.",
+       "Einschieben, ein Glas Wasser auf das heiße Blech gießen und 20 bis 25 Minuten backen.",
+       "Auf einem Gitter abkühlen lassen, damit die Kruste knusprig bleibt."
+      ],
+      "tip": "Baguette schmeckt am selben Tag am besten. Reste im Beutel einfrieren."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Warum kaufen Franzosen täglich Brot?",
+      "a": "Baguette hat eine dünne Kruste und wenig Fett und wird deshalb innerhalb eines Tages altbacken."
+     },
+     {
+      "q": "Was ist Viennoiserie?",
+      "a": "Frühstücksgebäck aus angereichertem Teig: Croissant, Pain au chocolat, Brioche, Pain aux raisins."
+     }
+    ]
+   }
+  }
+ },
+ "creme-brulee": {
+  "country": "france",
+  "checked": "2026-12-24",
+  "photo": {
+   "author": "Syced",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Crème_brûlée_at_restaurant_in_Zushi.jpg",
+   "alt": {
+    "en": "Crème brûlée with a caramelised sugar top",
+    "ar": "كريم بروليه بوجه من السكر المكرمل",
+    "fr": "Crème brûlée à la croûte de sucre caramélisé",
+    "es": "Crème brûlée con costra de azúcar caramelizado",
+    "de": "Crème brûlée mit karamellisierter Zuckerkruste"
+   }
+  },
+  "sources": [
+   {
+    "name": "Wikipedia: Crème brûlée",
+    "url": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+   },
+   {
+    "name": "Coquinaria: Crème brûlée, history",
+    "url": "https://coquinaria.nl/en/creme-brulee/"
+   }
+  ],
+  "content": {
+   "en": {
+    "name": "Crème brûlée",
+    "title": "Crème brûlée: its history since 1691, and an easy recipe",
+    "description": "Crème brûlée: a vanilla custard with a crackling caramel top, first printed by François Massialot in 1691, how it differs from crème catalane, and a recipe without a blowtorch.",
+    "intro": [
+     "Crème brûlée means burnt cream: a rich vanilla custard baked gently, chilled, then covered with sugar that is caramelised until it becomes a thin glass-like crust.",
+     "The pleasure is the contrast: you break the cold, crackling top with a spoon to reach the soft cream underneath."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Cream, egg yolks, sugar, vanilla"
+     ],
+     [
+      "First recipe",
+      "François Massialot, 1691"
+     ],
+     [
+      "Key step",
+      "Baking in a water bath at low heat"
+     ],
+     [
+      "Diet",
+      "Vegetarian; no alcohol in the classic recipe"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "A recipe from 1691",
+      "p": [
+       "The French cook François Massialot printed a crème brûlée in his cookbook in 1691."
+      ],
+      "ul": [
+       "The English translation of 1702 called it “burnt cream”.",
+       "Spain’s crème catalane (crema catalana) is a close cousin, flavoured with lemon and cinnamon and thickened on the stove.",
+       "Cambridge’s Trinity College also claims its own burnt cream from the 19th century."
+      ]
+     },
+     {
+      "h": "Getting it right",
+      "p": [
+       "Three things make the difference."
+      ],
+      "ul": [
+       "Low heat: the custard sets gently in a water bath and stays smooth.",
+       "Chill it for at least 4 hours.",
+       "Caramelise just before serving, or the crust softens in the fridge."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Crème brûlée",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 40,
+      "intro": "Six shallow ramekins. A blowtorch is best, but the oven grill works too.",
+      "ingredients": [
+       "500 ml whipping cream",
+       "100 ml whole milk",
+       "1 vanilla pod, or 1 tsp vanilla extract",
+       "6 egg yolks",
+       "80 g sugar",
+       "6 tbsp brown or white sugar for the top"
+      ],
+      "steps": [
+       "Heat the oven to 150 °C. Warm the cream and milk with the split vanilla pod until steaming, then leave 10 minutes.",
+       "Whisk the yolks with the sugar until just mixed, without making foam.",
+       "Pour the warm cream over the yolks while stirring. Strain.",
+       "Fill the ramekins and set them in a deep tray. Pour hot water into the tray to halfway up the ramekins.",
+       "Bake 35 to 40 minutes, until set at the edges but still trembling in the centre.",
+       "Cool, then chill at least 4 hours.",
+       "Just before serving, sprinkle 1 tbsp sugar on each and caramelise with a blowtorch, or 2 to 3 minutes under a very hot grill, watching closely."
+      ],
+      "tip": "Leave the caramel 1 minute to harden before serving."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Can I make it without a blowtorch?",
+      "a": "Yes: under a very hot oven grill, on the top shelf, for 2 to 3 minutes. Watch it, sugar burns fast."
+     },
+     {
+      "q": "How long does it keep?",
+      "a": "The baked custard keeps 3 days in the fridge, covered. Add the caramel top only when serving."
+     }
+    ]
+   },
+   "ar": {
+    "name": "كريم بروليه",
+    "title": "الكريم بروليه: تاريخه منذ 1691 ووصفة سهلة",
+    "description": "الكريم بروليه: كاسترد بالفانيليا تعلوه طبقة كراميل مقرمشة، ظهرت وصفته في كتاب فرانسوا ماسيالو عام 1691، والفرق بينه وبين الكريمة الكتالونية، ووصفة دون شعلة.",
+    "intro": [
+     "الكريم بروليه تعني «الكريمة المحروقة»: كاسترد غني بالفانيليا يُخبز بلطف ويُبرّد، ثم يُغطى بسكر يُكرمل حتى يصير قشرة رقيقة كالزجاج.",
+     "متعته في التباين: تكسر بالملعقة الوجه البارد المقرمش لتصل إلى الكريمة الطرية تحته."
+    ],
+    "facts": [
+     [
+      "الأساس",
+      "كريمة وصفار بيض وسكر وفانيليا"
+     ],
+     [
+      "أول وصفة",
+      "فرانسوا ماسيالو، 1691"
+     ],
+     [
+      "الخطوة الأهم",
+      "الخَبز في حمام مائي على حرارة منخفضة"
+     ],
+     [
+      "النظام الغذائي",
+      "نباتي (فيه بيض وحليب)؛ بلا كحول في الوصفة الكلاسيكية"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "وصفة من عام 1691",
+      "p": [
+       "نشر الطاهي الفرنسي فرانسوا ماسيالو وصفة كريم بروليه في كتابه عام 1691."
+      ],
+      "ul": [
+       "الترجمة الإنجليزية عام 1702 سمته «الكريمة المحروقة».",
+       "الكريمة الكتالونية الإسبانية قريبة جدًا منه، بنكهة الليمون والقرفة، وتُكثف على النار.",
+       "كلية ترينيتي في كامبريدج تنسب لنفسها أيضًا «كريمة محروقة» من القرن التاسع عشر."
+      ]
+     },
+     {
+      "h": "سر النجاح",
+      "p": [
+       "ثلاثة أشياء تصنع الفرق."
+      ],
+      "ul": [
+       "حرارة منخفضة: يتماسك الكاسترد بلطف في الحمام المائي ويبقى ناعمًا.",
+       "برّده 4 ساعات على الأقل.",
+       "كرمل السكر قبل التقديم مباشرة، وإلا لانت القشرة في الثلاجة."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "كريم بروليه",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 40,
+      "intro": "ستة قوالب صغيرة مسطحة. الشعلة أفضل، لكن شواية الفرن تفي بالغرض.",
+      "ingredients": [
+       "500 مل كريمة خفق",
+       "100 مل حليب كامل الدسم",
+       "عود فانيليا، أو ملعقة صغيرة خلاصة فانيليا",
+       "6 صفار بيض",
+       "80 غ سكر",
+       "6 ملاعق كبيرة سكر بني أو أبيض للوجه"
+      ],
+      "steps": [
+       "سخّن الفرن على 150 درجة. سخّن الكريمة والحليب مع عود الفانيليا المشقوق حتى يتصاعد البخار، ثم اتركه 10 دقائق.",
+       "اخفق الصفار مع السكر حتى يمتزجا فقط، دون رغوة.",
+       "اسكب الكريمة الدافئة على الصفار مع التحريك، ثم صفّ الخليط.",
+       "املأ القوالب وضعها في صينية عميقة، واسكب ماءً ساخنًا في الصينية حتى منتصف القوالب.",
+       "اخبز من 35 إلى 40 دقيقة، حتى تتماسك الأطراف ويبقى الوسط يهتز قليلًا.",
+       "اتركه يبرد، ثم ضعه في الثلاجة 4 ساعات على الأقل.",
+       "قبل التقديم رش ملعقة سكر على كل قالب وكرمله بالشعلة، أو من 2 إلى 3 دقائق تحت شواية ساخنة جدًا مع المراقبة."
+      ],
+      "tip": "اترك الكراميل دقيقة ليتصلب قبل التقديم."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "هل يمكن تحضيره دون شعلة؟",
+      "a": "نعم: تحت شواية فرن ساخنة جدًا، على الرف الأعلى، من 2 إلى 3 دقائق. راقبه فالسكر يحترق بسرعة."
+     },
+     {
+      "q": "كم يبقى صالحًا؟",
+      "a": "الكاسترد المخبوز يبقى 3 أيام في الثلاجة مغطى. أضف الكراميل عند التقديم فقط."
+     }
+    ]
+   },
+   "fr": {
+    "name": "Crème brûlée",
+    "title": "Crème brûlée : son histoire depuis 1691, et une recette facile",
+    "description": "La crème brûlée : une crème à la vanille sous une croûte de caramel craquante, publiée par François Massialot en 1691, la différence avec la crème catalane, et une recette sans chalumeau.",
+    "intro": [
+     "La crème brûlée est une crème riche à la vanille, cuite doucement, refroidie, puis recouverte de sucre caramélisé en une fine croûte vitrifiée.",
+     "Tout le plaisir est dans le contraste : on brise d’un coup de cuillère la croûte froide et craquante pour atteindre la crème onctueuse."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Crème, jaunes d’œufs, sucre, vanille"
+     ],
+     [
+      "Première recette",
+      "François Massialot, 1691"
+     ],
+     [
+      "Étape clé",
+      "Cuisson douce au bain-marie"
+     ],
+     [
+      "Régime",
+      "Végétarienne ; sans alcool dans la recette classique"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Une recette de 1691",
+      "p": [
+       "Le cuisinier François Massialot publie une crème brûlée dans son livre en 1691."
+      ],
+      "ul": [
+       "La traduction anglaise de 1702 l’appelle « burnt cream ».",
+       "La crème catalane, cousine espagnole, est parfumée au citron et à la cannelle et épaissie sur le feu.",
+       "Le Trinity College de Cambridge revendique aussi sa « burnt cream » du XIXe siècle."
+      ]
+     },
+     {
+      "h": "Les clés de la réussite",
+      "p": [
+       "Trois points font la différence."
+      ],
+      "ul": [
+       "Feu doux : la crème prend lentement au bain-marie et reste lisse.",
+       "Au moins 4 heures au réfrigérateur.",
+       "Caramélisez au dernier moment, sinon la croûte ramollit au frais."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Crème brûlée",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 40,
+      "intro": "Six ramequins plats. Le chalumeau est idéal, mais le gril du four convient.",
+      "ingredients": [
+       "50 cl de crème liquide entière",
+       "10 cl de lait entier",
+       "1 gousse de vanille, ou 1 c. à c. d’extrait",
+       "6 jaunes d’œufs",
+       "80 g de sucre",
+       "6 c. à s. de cassonade ou de sucre pour le dessus"
+      ],
+      "steps": [
+       "Préchauffez le four à 150 °C. Faites chauffer crème et lait avec la vanille fendue jusqu’à frémissement, puis laissez infuser 10 minutes.",
+       "Mélangez les jaunes et le sucre sans faire mousser.",
+       "Versez la crème chaude sur les jaunes en remuant. Filtrez.",
+       "Remplissez les ramequins, posez-les dans un plat creux et versez de l’eau chaude jusqu’à mi-hauteur.",
+       "Faites cuire 35 à 40 minutes : les bords sont pris, le centre tremble encore.",
+       "Laissez refroidir puis réfrigérez au moins 4 heures.",
+       "Au moment de servir, saupoudrez 1 c. à s. de sucre et caramélisez au chalumeau, ou 2 à 3 minutes sous un gril très chaud en surveillant."
+      ],
+      "tip": "Laissez durcir le caramel 1 minute avant de servir."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Sans chalumeau, c’est possible ?",
+      "a": "Oui : sous le gril très chaud, en haut du four, 2 à 3 minutes. Surveillez, le sucre brûle vite."
+     },
+     {
+      "q": "Combien de temps se garde-t-elle ?",
+      "a": "La crème cuite se garde 3 jours au frais, couverte. Caramélisez seulement au service."
+     }
+    ]
+   },
+   "es": {
+    "name": "Crème brûlée",
+    "title": "Crème brûlée: su historia desde 1691 y una receta fácil",
+    "description": "La crème brûlée: crema de vainilla con costra de caramelo crujiente, publicada por François Massialot en 1691, en qué se diferencia de la crema catalana y una receta sin soplete.",
+    "intro": [
+     "Crème brûlée significa crema quemada: una crema rica de vainilla horneada con suavidad, enfriada y cubierta de azúcar caramelizado hasta formar una costra fina como cristal.",
+     "El placer está en el contraste: rompes con la cuchara la costra fría y crujiente para llegar a la crema suave."
+    ],
+    "facts": [
+     [
+      "Base",
+      "Nata, yemas, azúcar, vainilla"
+     ],
+     [
+      "Primera receta",
+      "François Massialot, 1691"
+     ],
+     [
+      "Paso clave",
+      "Hornear al baño maría a baja temperatura"
+     ],
+     [
+      "Dieta",
+      "Vegetariana; sin alcohol en la receta clásica"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Una receta de 1691",
+      "p": [
+       "El cocinero francés François Massialot publicó una crème brûlée en su libro en 1691."
+      ],
+      "ul": [
+       "La traducción inglesa de 1702 la llamó «burnt cream».",
+       "La crema catalana es una prima cercana, con limón y canela, y se espesa al fuego.",
+       "El Trinity College de Cambridge también reivindica su «burnt cream» del siglo XIX."
+      ]
+     },
+     {
+      "h": "Claves para que salga bien",
+      "p": [
+       "Tres cosas marcan la diferencia."
+      ],
+      "ul": [
+       "Fuego suave: la crema cuaja despacio al baño maría y queda lisa.",
+       "Enfríala al menos 4 horas.",
+       "Carameliza justo antes de servir, o la costra se ablanda en la nevera."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Crème brûlée",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 40,
+      "intro": "Seis cazuelitas planas. Lo ideal es un soplete, pero sirve el grill del horno.",
+      "ingredients": [
+       "500 ml de nata para montar",
+       "100 ml de leche entera",
+       "1 vaina de vainilla, o 1 cdta. de extracto",
+       "6 yemas",
+       "80 g de azúcar",
+       "6 cdas. de azúcar moreno o blanco para la costra"
+      ],
+      "steps": [
+       "Calienta el horno a 150 °C. Calienta la nata y la leche con la vaina abierta hasta que humee y deja infusionar 10 minutos.",
+       "Mezcla las yemas con el azúcar sin hacer espuma.",
+       "Vierte la nata caliente sobre las yemas removiendo. Cuela.",
+       "Llena las cazuelitas, colócalas en una bandeja honda y añade agua caliente hasta la mitad.",
+       "Hornea de 35 a 40 minutos: los bordes cuajados y el centro aún tembloroso.",
+       "Deja enfriar y refrigera al menos 4 horas.",
+       "Al servir, espolvorea 1 cda. de azúcar en cada una y carameliza con soplete, o 2 a 3 minutos bajo el grill muy caliente, vigilando."
+      ],
+      "tip": "Deja endurecer el caramelo 1 minuto antes de servir."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "¿Se puede hacer sin soplete?",
+      "a": "Sí: bajo el grill muy caliente, en la parte alta del horno, 2 a 3 minutos. Vigila, el azúcar se quema rápido."
+     },
+     {
+      "q": "¿Cuánto dura?",
+      "a": "La crema horneada aguanta 3 días tapada en la nevera. Carameliza solo al servir."
+     }
+    ]
+   },
+   "de": {
+    "name": "Crème brûlée",
+    "title": "Crème brûlée: ihre Geschichte seit 1691 und ein einfaches Rezept",
+    "description": "Crème brûlée: Vanillecreme unter einer knackenden Karamellkruste, 1691 von François Massialot veröffentlicht, der Unterschied zur Crema catalana und ein Rezept ohne Brenner.",
+    "intro": [
+     "Crème brûlée heißt verbrannte Creme: eine reiche Vanillecreme, sanft gebacken, gekühlt und mit Zucker bedeckt, der zu einer dünnen, glasartigen Kruste karamellisiert wird.",
+     "Der Reiz liegt im Kontrast: Man bricht mit dem Löffel die kalte, knackende Kruste auf und erreicht die weiche Creme darunter."
+    ],
+    "facts": [
+     [
+      "Basis",
+      "Sahne, Eigelb, Zucker, Vanille"
+     ],
+     [
+      "Erstes Rezept",
+      "François Massialot, 1691"
+     ],
+     [
+      "Wichtigster Schritt",
+      "Im Wasserbad bei niedriger Hitze backen"
+     ],
+     [
+      "Ernährung",
+      "Vegetarisch; im klassischen Rezept ohne Alkohol"
+     ]
+    ],
+    "sections": [
+     {
+      "h": "Ein Rezept von 1691",
+      "p": [
+       "Der französische Koch François Massialot veröffentlichte 1691 eine Crème brûlée in seinem Kochbuch."
+      ],
+      "ul": [
+       "Die englische Übersetzung von 1702 nannte sie „burnt cream“.",
+       "Die spanische Crema catalana ist eine nahe Verwandte, mit Zitrone und Zimt, auf dem Herd eingedickt.",
+       "Das Trinity College in Cambridge beansprucht ebenfalls eine eigene „burnt cream“ aus dem 19. Jahrhundert."
+      ]
+     },
+     {
+      "h": "So gelingt sie",
+      "p": [
+       "Drei Dinge machen den Unterschied."
+      ],
+      "ul": [
+       "Niedrige Hitze: Die Creme stockt sanft im Wasserbad und bleibt glatt.",
+       "Mindestens 4 Stunden kühlen.",
+       "Erst kurz vor dem Servieren karamellisieren, sonst wird die Kruste im Kühlschrank weich."
+      ]
+     }
+    ],
+    "recipes": [
+     {
+      "name": "Crème brûlée",
+      "serves": 6,
+      "prep_min": 15,
+      "cook_min": 40,
+      "intro": "Sechs flache Förmchen. Ein Brenner ist ideal, der Backofengrill geht auch.",
+      "ingredients": [
+       "500 ml Schlagsahne",
+       "100 ml Vollmilch",
+       "1 Vanilleschote oder 1 TL Vanilleextrakt",
+       "6 Eigelb",
+       "80 g Zucker",
+       "6 EL brauner oder weißer Zucker für die Kruste"
+      ],
+      "steps": [
+       "Ofen auf 150 °C heizen. Sahne und Milch mit der aufgeschlitzten Vanilleschote erhitzen, bis sie dampfen, dann 10 Minuten ziehen lassen.",
+       "Eigelb und Zucker verrühren, ohne Schaum zu schlagen.",
+       "Die warme Sahne unter Rühren zum Eigelb gießen. Durch ein Sieb gießen.",
+       "Die Förmchen füllen, in eine tiefe Form stellen und heißes Wasser bis zur halben Höhe angießen.",
+       "35 bis 40 Minuten backen, bis der Rand fest ist und die Mitte noch leicht wackelt.",
+       "Abkühlen lassen und mindestens 4 Stunden kühlen.",
+       "Vor dem Servieren je 1 EL Zucker daraufstreuen und mit dem Brenner karamellisieren, oder 2 bis 3 Minuten unter dem sehr heißen Grill, dabei aufpassen."
+      ],
+      "tip": "Das Karamell vor dem Servieren 1 Minute fest werden lassen."
+     }
+    ],
+    "voices": [],
+    "faq": [
+     {
+      "q": "Geht es ohne Brenner?",
+      "a": "Ja: unter dem sehr heißen Grill, oben im Ofen, 2 bis 3 Minuten. Aufpassen, Zucker verbrennt schnell."
+     },
+     {
+      "q": "Wie lange hält sie?",
+      "a": "Die gebackene Creme hält abgedeckt 3 Tage im Kühlschrank. Karamellisieren erst beim Servieren."
+     }
+    ]
+   }
+  }
  }
 }

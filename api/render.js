@@ -118,6 +118,7 @@ const CUISINE = [
   [/turk|istanbul|antalya|cappadocia|bodrum/, '/food/turkey', { en: 'Turkish food: dishes and recipes', ar: 'المطبخ التركي: أكلات ووصفات', fr: 'Cuisine turque : plats et recettes', es: 'Cocina turca: platos y recetas', de: 'Türkische Küche: Gerichte und Rezepte' }],
   [/spain|spanish/, '/food/spain', { en: 'Spanish food: dishes and recipes', ar: 'المطبخ الإسباني: أكلات ووصفات', fr: 'Cuisine espagnole : plats et recettes', es: 'Cocina española: platos y recetas', de: 'Spanische Küche: Gerichte und Rezepte' }],
   [/morocc|marrakech|agadir|casablanca|rabat|tangier|fes$/, '/food/morocco', { en: 'Moroccan food: dishes and recipes', ar: 'المطبخ المغربي: أكلات ووصفات', fr: 'Cuisine marocaine : plats et recettes', es: 'Cocina marroquí: platos y recetas', de: 'Marokkanische Küche: Gerichte und Rezepte' }],
+  [/franc|french|paris|marseille|lyon|provence|bordeaux|brittany|normandy|strasbourg|corsica|^nice/, '/food/france', { en: 'French food: dishes and recipes', ar: 'المطبخ الفرنسي: أكلات ووصفات', fr: 'Cuisine française : plats et recettes', es: 'Cocina francesa: platos y recetas', de: 'Französische Küche: Gerichte und Rezepte' }],
 ];
 const cuisineLink = (slug, lang) => {
   const c = CUISINE.find(([re]) => re.test(slug));

@@ -55,6 +55,13 @@ const CUISINES = {
     es: { hub: 'Cocina japonesa', hubTitle: 'Cocina japonesa: platos, ciudades y recetas', hubDesc: 'Los platos japoneses uno a uno: de dónde es cada uno, cómo pedirlos y comerlos, qué saber del cerdo y el alcohol, y recetas para casa.', trip: 'Planifica un viaje a Japón con el asistente' },
     de: { hub: 'Japanische Küche', hubTitle: 'Japanische Küche: Gerichte, Städte, Rezepte', hubDesc: 'Japanische Gerichte einzeln erklärt: woher sie kommen, richtig bestellen und essen, was man über Schwein und Alkohol wissen muss, und Rezepte.', trip: 'Plane eine Japan-Reise mit dem Assistenten' },
   },
+  france: { adjective: 'French', article: '',
+    en: { hub: 'French food', hubTitle: 'French food: dishes, regions and recipes', hubDesc: 'French dishes one by one: which region each one comes from, how to order it in a bakery, crêperie or brasserie, and recipes with exact quantities, with options without wine or pork.', trip: 'Plan a trip to France with the assistant' },
+    ar: { hub: 'المطبخ الفرنسي', hubTitle: 'المطبخ الفرنسي: الأكلات والمناطق والوصفات', hubDesc: 'الأكلات الفرنسية واحدة واحدة: من أي منطقة جاءت كل منها، وكيف تطلبها في المخبز أو محل الكريب أو البراسري، ووصفات بمقادير دقيقة مع بدائل بلا نبيذ ولا خنزير.', trip: 'خطط لرحلة إلى فرنسا مع المساعد' },
+    fr: { hub: 'Cuisine française', hubTitle: 'Cuisine française : plats, régions et recettes', hubDesc: 'Les plats français un par un : la région de chacun, comment commander en boulangerie, en crêperie ou en brasserie, et des recettes aux quantités précises, avec des options sans vin ni porc.', trip: 'Préparez un voyage en France avec l’assistant' },
+    es: { hub: 'Cocina francesa', hubTitle: 'Cocina francesa: platos, regiones y recetas', hubDesc: 'Los platos franceses uno a uno: de qué región es cada uno, cómo pedirlo en una panadería, crêperie o brasserie, y recetas con cantidades exactas, con opciones sin vino ni cerdo.', trip: 'Planifica un viaje a Francia con el asistente' },
+    de: { hub: 'Französische Küche', hubTitle: 'Französische Küche: Gerichte, Regionen, Rezepte', hubDesc: 'Französische Gerichte einzeln erklärt: aus welcher Region sie kommen, wie man in Bäckerei, Crêperie oder Brasserie bestellt, und Rezepte mit genauen Mengen, auch ohne Wein oder Schwein.', trip: 'Plane eine Frankreich-Reise mit dem Assistenten' },
+  },
 };
 const WORLD = {
   en: { hub: 'World food', hubTitle: 'World food: famous dishes, their cities and recipes', hubDesc: 'Famous dishes from the great cuisines of the world: their kinds, where each one is at home, and recipes with exact quantities.' },
