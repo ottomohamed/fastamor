@@ -6,8 +6,9 @@ import { localizedPath, type Lang } from '@/lib/i18n-url';
 
 import { supabase } from '@/lib/supabase';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { LangSwitch } from '@/components/ui-kit';
-import { ArrowRight, Plane, MapPin, Eye, Sparkles } from 'lucide-react';
+import { ArrowRight, Plane, MapPin, Eye } from 'lucide-react';
+import { SiteNav } from '@/components/SiteNav';
+import { BrandLogo } from '@/components/BrandLogo';
 
 interface Article {
   id: string;
@@ -108,36 +109,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
   return (
     <div className="min-h-screen bg-[#F7F8FC] selection:bg-indigo-100" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
 
-      {/* Announcement bar */}
-      <div className="bg-[#3550C8] text-white text-center py-2.5 text-xs font-black">
-        {ui('blogBar', lang)}
-      </div>
-
-      {/* Navbar */}
-      <nav className="sticky top-0 z-40 bg-[#F7F8FC]/90 backdrop-blur-xl border-b border-[#E1E4F0]/20">
-        <div className="max-w-7xl mx-auto px-6 h-18 py-4 flex items-center justify-between">
-          <Link href={L('/')} className="font-serif text-2xl font-black tracking-tighter text-[#3550C8]">
-            FASTAMOR
-          </Link>
-
-          <div className="hidden md:flex items-center gap-8">
-            <Link href={L('/blog')} className="text-xs font-black text-[#3550C8] border-b-2 border-[#3550C8] pb-0.5">
-              {ui('magazine', lang)}
-            </Link>
-            <Link href={L('/')} className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
-              {ui('concierge', lang)}
-            </Link>
-          </div>
-
-          <div className="flex items-center gap-3">
-            <LangSwitch lang={lang} onSelect={setLang} />
-            <Link href={L('/')} className="btn btn-ai hidden sm:inline-flex">
-              <Sparkles size={16} aria-hidden/>
-              {ui('planTrip', lang)}
-            </Link>
-          </div>
-        </div>
-      </nav>
+      <SiteNav lang={lang} setLang={setLang} active="magazine" />
 
       {/* Hero header */}
       <div className="max-w-7xl mx-auto px-6 pt-16 pb-10">
@@ -207,9 +179,9 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
                           <span className="text-xs font-black text-[#3550C8] bg-[#EAEEFD] px-3 py-1 rounded-full">
                             {categoryLabel(featured.category, lang)}
                           </span>
-                          <span className="text-xs text-[#5B6488] flex items-center gap-1 font-medium">
-                            <Eye size={10}/> {featured.views || 0}
-                          </span>
+                          {featured.views > 0 && <span className="text-xs text-[#5B6488] flex items-center gap-1 font-medium">
+                            <Eye size={10}/> {featured.views}
+                          </span>}
                         </div>
                         <h2 className="text-3xl md:text-4xl font-serif font-black text-[#14204A] leading-[1.15] mb-4 group-hover:text-[#3550C8] transition-colors">
                           {getTitle(featured)}
@@ -278,7 +250,7 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
       {/* Footer */}
       <footer className="bg-[#14204A] text-[#14204A]/60 py-12 px-6">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-          <div className="font-serif text-xl font-black text-white">FASTAMOR</div>
+          <BrandLogo tone="dark" />
           <p className="text-xs font-black text-white/70">
             © 2026 Fastamor. {ui('rights', lang)}
           </p>

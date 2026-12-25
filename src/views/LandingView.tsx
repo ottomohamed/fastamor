@@ -1,15 +1,17 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'wouter';
-import { LANGS, localizedPath, isLang } from '@/lib/i18n-url';
+import { localizedPath, isLang } from '@/lib/i18n-url';
 
 import { I18N, PARTNERS } from '@/lib/data';
 import { trackClick } from '@/lib/tracking';
 import { ui, categoryLabel, longDate } from '@/lib/ui-text';
 import { localizeDest } from '../../api/_lib/dest-i18n.js';
-import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
+import { IconTile, Go } from '@/components/ui-kit';
 import { HeroAssistant } from '@/components/HeroAssistant';
+import { SiteNav } from '@/components/SiteNav';
+import { BrandLogo } from '@/components/BrandLogo';
 import { supabase } from '@/lib/supabase';
-import { ArrowRight, Plane, MapPin, Eye, Menu, X, Sparkles } from 'lucide-react';
+import { ArrowRight, Plane, MapPin, Eye, Sparkles } from 'lucide-react';
 
 interface LandingViewProps {
   onOpenApp: (svc?: string) => void;
@@ -58,7 +60,6 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
   const t = I18N[lang as keyof typeof I18N] || I18N.en;
   const isRtl = lang === 'ar';
 
-  const [menuOpen, setMenuOpen] = useState(false);
   const [articles, setArticles] = useState<Article[]>([]);
   const [destinations, setDestinations] = useState<Destination[]>([]);
   const [settings, setSettings] = useState<SiteSettings>({});
@@ -100,73 +101,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
         {ui('carBar', lang)}
       </a>
 
-      {/* ── Navbar */}
-      <nav className="sticky top-0 z-40 bg-[#F7F8FC]/90 backdrop-blur-xl border-b border-[#E1E4F0]/20">
-        <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <Link href={L('/')} className="font-serif text-2xl font-black tracking-tighter text-[#14204A]" aria-label="Fastamor">
-            FASTAMOR
-          </Link>
-          <div className="hidden md:flex items-center gap-8">
-            <a href="#magazine" className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
-              {ui('magazine', lang)}
-            </a>
-            <a href="#destinations" className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
-              {ui('destinations', lang)}
-            </a>
-            <a href="#services" className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
-              {t.services}
-            </a>
-            <Link href={L('/blog')} className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
-              {ui('allStories', lang)}
-            </Link>
-            {/* Server-rendered page: full navigation, not a SPA route */}
-            <a href={L('/car')} className="text-xs font-black text-[#353D5C] hover:text-[#3550C8] transition-colors">
-              Fastamor Car
-            </a>
-          </div>
-          <div className="flex items-center gap-4">
-            <LangSwitch lang={lang} onSelect={setLang} className="hidden sm:inline-flex" />
-            <button onClick={() => onOpenApp()}
-              className="btn btn-ai">
-              <Sparkles size={16} aria-hidden/>
-              {t.join}
-            </button>
-            <button onClick={() => setMenuOpen(o => !o)} aria-expanded={menuOpen} aria-controls="mobile-menu"
-              aria-label={ui('menu', lang)}
-              className="icon-btn md:hidden !text-ink">
-              {menuOpen ? <X size={22} /> : <Menu size={22} />}
-            </button>
-          </div>
-        </div>
-        {/* Mobile menu: sections + crawlable language links */}
-        {menuOpen && (
-          <div id="mobile-menu" className="md:hidden border-t border-[#E1E4F0] bg-white px-6 py-4">
-            <ul className="flex flex-col">
-              {[
-                { href: L('/blog'), label: ui('magazine', lang), spa: true },
-                { href: L('/flights'), label: ui('flightRoutes', lang) },
-                { href: L('/travel'), label: ui('travelRoutes', lang) },
-                { href: L('/food'), label: ui('foodPages', lang) },
-                { href: L('/car'), label: 'Fastamor Car' },
-              ].map(item => (
-                <li key={item.href}>
-                  {item.spa
-                    ? <Link href={item.href} onClick={() => setMenuOpen(false)} className="flex items-center min-h-12 text-base font-bold text-[#14204A]">{item.label}</Link>
-                    : <a href={item.href} className="flex items-center min-h-12 text-base font-bold text-[#14204A]">{item.label}</a>}
-                </li>
-              ))}
-            </ul>
-            <div className="mt-3 flex gap-2" role="group" aria-label={ui('language', lang)}>
-              {LANGS.map(l => (
-                <a key={l} href={localizedPath('/', l)} hrefLang={l} lang={l}
-                  className={`flex-1 grid place-items-center min-h-12 rounded-xl text-sm font-bold ${lang === l ? 'bg-[#3550C8] text-white' : 'bg-[#EEF0F8] text-[#14204A]'}`}>
-                  {{ en: 'English', ar: 'العربية', fr: 'Français', es: 'Español', de: 'Deutsch' }[l]}
-                </a>
-              ))}
-            </div>
-          </div>
-        )}
-      </nav>
+      <SiteNav lang={isLang(lang) ? lang : 'en'} setLang={setLang} onPlan={() => onOpenApp()} />
 
       <main>
       {/* ── Hero: the AI assistant is the first thing visitors use */}
@@ -245,7 +180,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
                     </h3>
                     <p className="text-white/70 text-sm line-clamp-2">{excerpt(featured)}</p>
                     <div className="flex items-center gap-3 mt-4 text-white/50 text-xs">
-                      <span className="flex items-center gap-1"><Eye size={10}/>{featured.views || 0}</span>
+                      {featured.views > 0 && <span className="flex items-center gap-1"><Eye size={10}/>{featured.views}</span>}
                       <span>{longDate(featured.published_at, lang)}</span>
                     </div>
                   </div>
@@ -397,7 +332,7 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
             <div className="md:col-span-1">
-              <div className="font-serif text-2xl font-black text-white mb-6 tracking-tighter">FASTAMOR</div>
+              <div className="mb-6"><BrandLogo tone="dark" size="lg" /></div>
               <p className="text-sm leading-relaxed font-medium">
                 {ui('tagline', lang)}
               </p>

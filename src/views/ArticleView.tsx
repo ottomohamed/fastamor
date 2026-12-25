@@ -6,10 +6,12 @@ import { localizedPath, CONTENT_LANGS, type Lang } from '@/lib/i18n-url';
 import { supabase } from '@/lib/supabase';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { ArrowLeft, Eye, Heart, Plane, Sparkles } from 'lucide-react';
+import { Eye, Heart, Plane, Sparkles } from 'lucide-react';
+import { SiteNav } from '@/components/SiteNav';
+import { BrandLogo } from '@/components/BrandLogo';
 import { trackClick, aff, sid } from '@/lib/tracking';
 import { TripKit } from '@/components/TripKit';
-import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
+import { IconTile, Go } from '@/components/ui-kit';
 import { seoArticle } from '../../api/_lib/seo.js';
 import ARTICLE_DEST from '../../api/_data/article-dest.json';
 
@@ -162,26 +164,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
   return (
     <div className="min-h-screen bg-[#F7F8FC] selection:bg-indigo-100 pb-16 lg:pb-0" dir={isRtl ? 'rtl' : 'ltr'}>
 
-      {/* Navbar */}
-      <nav className="sticky top-0 z-40 bg-[#F7F8FC]/90 backdrop-blur-xl border-b border-[#E1E4F0]/20">
-        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-4">
-            <Link href={L('/blog')} className="flex items-center gap-2 text-[#353D5C] hover:text-[#3550C8] transition-colors font-bold text-sm">
-              <ArrowLeft size={16} className={isRtl ? 'rotate-180' : ''}/>
-              <span className="hidden sm:block">{ui('magazine', lang)}</span>
-            </Link>
-            <span className="text-[#14204A]/60 hidden sm:block">·</span>
-            <Link href={L('/')} className="font-serif text-xl font-black text-[#3550C8] hidden sm:block">FASTAMOR</Link>
-          </div>
-
-          <div className="flex items-center gap-3">
-            <LangSwitch lang={lang} onSelect={setLang} langs={CONTENT_LANGS.filter(l => l !== 'de' || hasLang(article, l))} />
-            <Link href={L('/')} className="btn btn-ai hidden sm:inline-flex">
-              <Sparkles size={16} aria-hidden/> {ui('planTrip', lang)}
-            </Link>
-          </div>
-        </div>
-      </nav>
+      <SiteNav lang={lang} setLang={setLang} langs={CONTENT_LANGS.filter(l => l !== 'de' || hasLang(article, l))} active="magazine" />
 
       {/* Hero image */}
       {article.featured_image && (
@@ -313,7 +296,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
       {/* Footer */}
       <footer className="bg-[#14204A] text-[#14204A]/60 py-12 px-6 mt-16">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-          <div className="font-serif text-xl font-black text-white">FASTAMOR</div>
+          <BrandLogo tone="dark" />
           <p className="text-xs font-black text-white/70">© 2026 Fastamor. {ui('rights', lang)}</p>
           <Link href={L('/blog')} className="text-xs font-black text-[#F2A93B] hover:text-white transition-colors">
             {ui('backToMagazine', lang)}
