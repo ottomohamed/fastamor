@@ -11,6 +11,7 @@ import { SiteNav } from '@/components/SiteNav';
 import { BrandLogo } from '@/components/BrandLogo';
 import { trackClick, aff, sid } from '@/lib/tracking';
 import { TripKit } from '@/components/TripKit';
+import { AdSlot, splitForAds } from '@/components/AdSlot';
 import { IconTile, Go } from '@/components/ui-kit';
 import { seoArticle } from '../../api/_lib/seo.js';
 import ARTICLE_DEST from '../../api/_data/article-dest.json';
@@ -203,10 +204,18 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
               <div className="w-12 h-1 bg-[#3550C8] mb-8"/>
 
               {/* Body */}
-              <div
-                className="prose prose-lg max-w-[68ch] text-ink prose-headings:font-extrabold prose-headings:text-ink prose-h2:text-[1.6rem] prose-h2:mt-12 prose-h3:mt-8 prose-a:text-brand prose-li:my-1 prose-img:rounded-2xl prose-table:text-base"
-                dangerouslySetInnerHTML={{ __html: body ? safeHtml(body) : `<p>${ui('noBody', lang)}</p>` }}
-              />
+              {(body ? splitForAds(safeHtml(body)) : [`<p>${ui('noBody', lang)}</p>`]).map((part, i, all) => (
+                <div key={i}>
+                  <div
+                    className="prose prose-lg max-w-[68ch] text-ink prose-headings:font-extrabold prose-headings:text-ink prose-h2:text-[1.6rem] prose-h2:mt-12 prose-h3:mt-8 prose-a:text-brand prose-li:my-1 prose-img:rounded-2xl prose-table:text-base"
+                    dangerouslySetInnerHTML={{ __html: part }}
+                  />
+                  {i < all.length - 1 && <div className="max-w-[68ch]"><AdSlot place="inarticle" lang={lang} index={i} /></div>}
+                </div>
+              ))}
+
+              {/* Ad place at the end of the article */}
+              {body && <div className="max-w-[68ch]"><AdSlot place="end" lang={lang} index={1} /></div>}
 
               {/* Trip kit for this article's destination (hotel, eSIM, transfer, tours) */}
               <div className="mt-12 max-w-[68ch] rounded-2xl bg-[#EEF0F8] p-4 sm:p-5">
@@ -282,6 +291,9 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
                   {ui('affiliateNote', lang)}
                 </p>
               </div>
+
+              {/* Ad place in the sidebar (desktop) */}
+              <div className="hidden lg:block pt-4"><AdSlot place="sidebar" lang={lang} index={0} /></div>
             </div>
           </aside>
         </div>
