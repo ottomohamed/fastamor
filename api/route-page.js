@@ -10,6 +10,7 @@ import path from 'node:path';
 import { LANGS, isLang, urlFor } from './_lib/i18n.js';
 import { staticShell } from './_lib/static-shell.js';
 import { foodPage, foodHub } from './_lib/food-page.js';
+import { readNextHtml } from './_lib/read-next.js';
 import { tripPage, tripHub } from './_lib/trip-page.js';
 
 const SITE = 'https://www.fastamor.com';
@@ -227,6 +228,7 @@ async function routePage(slug, lang, template) {
     (c.tips?.length ? `<h2>${t.tips}</h2><ul>${c.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '') +
     (c.faq?.length ? `<h2>${t.faq}</h2>${c.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}` : '') +
     (c.links?.length ? `<h2>${t.read}</h2><div class="grid">${c.links.map(([n, h]) => `<a href="${urlFor(h, lang)}">${esc(n)}</a>`).join('')}</div>` : '') +
+    readNextHtml('flights', lang) +
     `<p><a class="cta ai" href="${urlFor('/', lang)}">${t.ask}</a></p>` +
     (others.length ? `<h2>${t.other}</h2><div class="grid">${others.map(([s, x]) => `<a href="${urlFor(`/flights/${s}`, lang)}">${esc(x.originName[lang] || x.originName.en)} ${lang === 'ar' ? '←' : '→'} ${esc(x.destinationName[lang] || x.destinationName.en)}</a>`).join('')}</div>` : '') +
     `</div>`;

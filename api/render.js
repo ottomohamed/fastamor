@@ -3,6 +3,7 @@
 // /article/:slug, /destination/:slug and /blog. Unknown slugs return HTTP 404
 // (fixes "Soft 404" in Search Console). React then boots and takes over.
 import { readFile } from 'node:fs/promises';
+import { readNextHtml, MOROCCO_RE } from './_lib/read-next.js';
 import path from 'node:path';
 
 const SITE = 'https://www.fastamor.com';
@@ -228,7 +229,7 @@ async function articlePage(slug, lang) {
       mainEntityOfPage: url, author: { '@type': 'Organization', name: 'Fastamor' },
       publisher: { '@type': 'Organization', name: 'Fastamor', logo: { '@type': 'ImageObject', url: DEFAULT_IMAGE } },
     },
-    body: `${nav(lang)}<article><h1>${esc(title)}</h1>${excerpt ? `<p>${esc(text(excerpt))}</p>` : ''}${sanitize(a[`body_${lang}`])}${await tripKitHtml(a.slug || slug, lang)}</article>${await relatedHtml(lang, a.slug)}`,
+    body: `${nav(lang)}<article><h1>${esc(title)}</h1>${excerpt ? `<p>${esc(text(excerpt))}</p>` : ''}${sanitize(a[`body_${lang}`])}${await tripKitHtml(a.slug || slug, lang)}</article>${/morocc/.test(a.slug || '') ? readNextHtml('morocco', lang, a.slug) : ''}${await relatedHtml(lang, a.slug)}`,
   };
 }
 
@@ -291,6 +292,7 @@ async function destinationPage(slug, lang) {
       (arts.filter(x => x[`title_${lang}`]).length
         ? `<h2>${UI[lang].guides}</h2><ul>${arts.filter(x => x[`title_${lang}`]).map(x => `<li><a href="${urlFor(`/article/${esc(x.slug)}`, lang)}">${esc(x[`title_${lang}`])}</a></li>`).join('')}</ul>`
         : (await relatedHtml(lang, null, 6))) +
+      (MOROCCO_RE.test(d.slug) ? readNextHtml('morocco', lang) : '') +
       `<p><a href="${urlFor('/flights', lang)}">${UI[lang].flights}</a> · <a href="${urlFor('/blog', lang)}">${UI[lang].blog}</a>${cuisineLink(d.slug, lang) ? ` · ${cuisineLink(d.slug, lang)}` : ''}</p>` +
       `</main>`,
   };

@@ -3,6 +3,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { LANGS, urlFor } from './i18n.js';
+import { readNextHtml } from './read-next.js';
 
 const SITE = 'https://www.fastamor.com';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -116,6 +117,7 @@ export async function foodPage(slug, lang) {
     (c.voices.length ? `<h2>${t.voices}</h2>${c.voices.map(voice).join('')}` : '') +
     `<h2>${t.faq}</h2>${c.faq.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}` +
     `<h2>${t.more}</h2><div class="grid">${others.map(([s, x]) => `<a href="${urlFor(`/food/${s}`, lang)}">${esc(x.content[lang].name)}</a>`).join('')}${articleLink(d.country, lang)}<a href="${urlFor(cuisinePath(all, d.country), lang)}">${kt.hub}</a></div>` +
+    (d.country === 'morocco' ? readNextHtml('morocco', lang) : '') +
     `<p><a class="cta ai" href="${urlFor('/', lang)}">${kt.trip}</a></p>` +
     `<h2>${t.sources}</h2><p class="note">${d.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a>`).join(' · ')}</p>` +
     `<p class="note">${t.checked} <time datetime="${d.checked}">${esc(day(d.checked, lang))}</time></p></div>`;
