@@ -5,6 +5,7 @@
   --font-sans: "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-serif: "Cairo", system-ui, sans-serif;
   --font-display: "Cairo", system-ui, sans-serif;
+  --font-editorial: "Playfair Display", "Cairo", Georgia, serif;
   --color-ink: #14204A;
   --color-brand: #3550C8;
   --color-accent: #F2A93B;
@@ -55,14 +56,13 @@ html { font-family: var(--font-sans); }
   .btn-quiet:hover { border-color: var(--color-brand); color: var(--color-brand); }
   .btn-ai {
     color: #fff;
-    background:
-      linear-gradient(#14204A, #14204A) padding-box,
-      conic-gradient(from var(--fa-angle), #5B7CFF, #67D6F5 25%, #F2A93B 50%, #8B6CFF 75%, #5B7CFF) border-box;
-    border: 2px solid transparent;
-    box-shadow: 0 12px 28px -14px rgb(91 124 255 / .9);
+    background: linear-gradient(90deg, #4A4FD8 0%, #7B5CEB 48%, #F7931E 100%);
+    border: 0;
+    border-radius: 9999px;
+    box-shadow: 0 10px 24px -12px rgb(74 79 216 / .75);
   }
-  .btn-ai:hover { animation: fa-orbit 2.4s linear infinite; box-shadow: 0 14px 34px -12px rgb(103 214 245 / .75); }
-  .btn-ai svg { color: #9BE4F8; }
+  .btn-ai:hover { filter: brightness(1.06); box-shadow: 0 14px 30px -12px rgb(247 147 30 / .6); }
+  .btn-ai svg { color: #fff; }
 
   .icon-btn {
     display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; flex-shrink: 0; border-radius: 14px;

@@ -1,26 +1,41 @@
-// Fastamor logo: a compass rose with a paper-plane needle (travel + guidance),
-// and the wordmark "Fastamor" with "amor" in the brand orange.
+// Fastamor logo: a compass ring (navy left half, orange right half) with eight points,
+// a paper-plane needle in orange, and the wordmark "Fastamor" in navy.
+const NAVY = '#1E2A78';
+const ORANGE = '#F7931E';
+const ORANGE_DARK = '#E8711E';
+
 export function LogoMark({ size = 36, tone = 'light' }: { size?: number; tone?: 'light' | 'dark' }) {
-  const bg = tone === 'dark' ? '#FFFFFF' : '#14204A';
-  const fg = tone === 'dark' ? '#14204A' : '#FFFFFF';
+  const navy = tone === 'dark' ? '#FFFFFF' : NAVY;
   return (
-    <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-      <rect width="48" height="48" rx="13" fill={bg} />
-      <circle cx="24" cy="24" r="14.5" fill="none" stroke={fg} strokeOpacity=".28" strokeWidth="1.5" />
-      <path d="M24 6.5v4M24 37.5v4M6.5 24h4M37.5 24h4" stroke={fg} strokeOpacity=".5" strokeWidth="2" strokeLinecap="round" />
-      <path d="M33.5 14.5 21.2 26.8l-4.9-2.2a.8.8 0 0 1 .1-1.5l16.2-8.7a.6.6 0 0 1 .9.1z" fill="#F7931E" />
-      <path d="M33.5 14.5 26.8 31.6a.8.8 0 0 1-1.5.1l-4.1-4.9z" fill={fg} />
+    <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+      {/* long points: N, S, W (navy) and E (orange) */}
+      <path d="M50 2 55 15H45z" fill={navy} /><path d="M50 2 55 15H50z" fill={ORANGE} />
+      <path d="M50 98 45 85H55z" fill={navy} /><path d="M50 98 55 85H50z" fill={ORANGE} />
+      <path d="M2 50 15 45V55z" fill={navy} />
+      <path d="M98 50 85 55V45z" fill={ORANGE} />
+      {/* short diagonal points */}
+      <path d="M17 17l11 5-6 6z" fill={navy} /><path d="M17 83l5-11 6 6z" fill={navy} />
+      <path d="M83 17l-5 11-6-6z" fill={ORANGE} /><path d="M83 83l-11-5 6-6z" fill={ORANGE} />
+      {/* ring: left half navy, right half orange, open at the top right for the plane */}
+      <path d="M50 16A34 34 0 0 0 50 84" fill="none" stroke={navy} strokeWidth="8" />
+      <path d="M50 84A34 34 0 0 0 79 33" fill="none" stroke={ORANGE} strokeWidth="8" />
+      <path d="M50 16a34 34 0 0 1 10 1.5" fill="none" stroke={ORANGE} strokeWidth="8" />
+      {/* paper plane */}
+      <path d="M86 14 22 46l22 7z" fill={ORANGE} />
+      <path d="M86 14 44 53l8 23z" fill={ORANGE_DARK} />
     </svg>
   );
 }
 
 export function BrandLogo({ tone = 'light', size = 'md' }: { tone?: 'light' | 'dark'; size?: 'md' | 'lg' }) {
-  const ink = tone === 'dark' ? 'text-white' : 'text-[#14204A]';
   return (
-    <span className="inline-flex items-center gap-2.5" dir="ltr">
-      <LogoMark size={size === 'lg' ? 44 : 36} tone={tone} />
-      <span className={`font-serif font-black tracking-tight leading-none ${size === 'lg' ? 'text-[1.75rem]' : 'text-[1.4rem]'} ${ink}`}>
-        Fast<span className="text-[#F7931E]">amor</span>
+    <span className="inline-flex items-center gap-2" dir="ltr">
+      <LogoMark size={size === 'lg' ? 44 : 38} tone={tone} />
+      <span
+        className={`font-sans font-extrabold leading-none tracking-[-0.01em] ${size === 'lg' ? 'text-[1.875rem]' : 'text-[1.5rem]'}`}
+        style={{ color: tone === 'dark' ? '#FFFFFF' : NAVY }}
+      >
+        Fastamor
       </span>
     </span>
   );

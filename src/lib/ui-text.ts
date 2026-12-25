@@ -76,6 +76,11 @@ const T = {
   viaAviasales: { en: 'Compare fares on Aviasales', ar: 'قارن الأسعار على Aviasales', fr: 'Comparez les tarifs sur Aviasales', es: 'Compara tarifas en Aviasales', de: 'Preise bei Aviasales vergleichen' },
   compareHotels: { en: 'Compare hotel and apartment prices across sites', ar: 'قارن أسعار الفنادق والشقق بين المواقع', fr: 'Comparez hôtels et appartements sur plusieurs sites', es: 'Compara hoteles y apartamentos en varios sitios', de: 'Hotels und Apartments auf mehreren Portalen vergleichen' },
   chatWith: { en: 'Chat with Fastamor', ar: 'تحدث مع فاستامور', fr: 'Parler à Fastamor', es: 'Hablar con Fastamor', de: 'Mit Fastamor chatten' },
+  trending: { en: 'Trending articles', ar: 'الأكثر قراءة', fr: 'Les plus lus', es: 'Lo más leído', de: 'Meistgelesen' },
+  popularGuides: { en: 'Popular guides', ar: 'أدلة مختارة', fr: 'Guides populaires', es: 'Guías destacadas', de: 'Beliebte Reiseführer' },
+  minRead: { en: 'min read', ar: 'دقائق قراءة', fr: 'min de lecture', es: 'min de lectura', de: 'Min. Lesezeit' },
+  searchArticles: { en: 'Search articles, destinations…', ar: 'ابحث في المقالات والوجهات…', fr: 'Rechercher un article, une destination…', es: 'Buscar artículos, destinos…', de: 'Artikel, Reiseziele suchen…' },
+  search: { en: 'Search', ar: 'بحث', fr: 'Rechercher', es: 'Buscar', de: 'Suchen' },
   travelGuide: { en: 'Travel Guide', ar: 'دليل السفر', fr: 'Guide de voyage', es: 'Guía de viaje', de: 'Reiseführer' },
 } satisfies Record<string, Row>;
 
@@ -90,6 +95,14 @@ const CATEGORY: Record<string, Row> = {
   travel_tips: { en: 'Travel tips', ar: 'نصائح السفر', fr: 'Conseils', es: 'Consejos', de: 'Reisetipps' },
   itinerary: { en: 'Itinerary', ar: 'برنامج رحلة', fr: 'Itinéraire', es: 'Itinerario', de: 'Reiseroute' },
   news: { en: 'Travel news', ar: 'أخبار السفر', fr: 'Actualités', es: 'Noticias', de: 'Reisenews' },
+  travel: { en: 'Destinations', ar: 'وجهات', fr: 'Destinations', es: 'Destinos', de: 'Reiseziele' },
+  tips: { en: 'Travel tips', ar: 'نصائح السفر', fr: 'Conseils', es: 'Consejos', de: 'Reisetipps' },
+  culture: { en: 'Culture', ar: 'ثقافة', fr: 'Culture', es: 'Cultura', de: 'Kultur' },
+  food: { en: 'Food', ar: 'طعام', fr: 'Cuisine', es: 'Gastronomía', de: 'Essen' },
+  restaurants: { en: 'Restaurants', ar: 'مطاعم', fr: 'Restaurants', es: 'Restaurantes', de: 'Restaurants' },
+  shopping: { en: 'Shopping', ar: 'تسوق', fr: 'Shopping', es: 'Compras', de: 'Shopping' },
+  hotels: { en: 'Hotels', ar: 'فنادق', fr: 'Hôtels', es: 'Hoteles', de: 'Hotels' },
+  tours: { en: 'Tours', ar: 'جولات', fr: 'Excursions', es: 'Excursiones', de: 'Touren' },
 };
 const STORY: Row = { en: 'Article', ar: 'مقال', fr: 'Article', es: 'Artículo', de: 'Artikel' };
 export const categoryLabel = (id: string, lang: string): string => {

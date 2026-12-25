@@ -195,7 +195,7 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
               </div>
 
               {/* Title */}
-              <h1 className="text-4xl md:text-6xl font-serif font-black text-[#14204A] leading-[1.1] tracking-tight mb-6">
+              <h1 className="text-4xl md:text-[3.25rem] font-editorial font-bold text-[#14204A] leading-[1.15] tracking-tight mb-6">
                 {title}
               </h1>
 
