@@ -6,13 +6,12 @@ import { localizedPath, CONTENT_LANGS, type Lang } from '@/lib/i18n-url';
 import { supabase } from '@/lib/supabase';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
-import { Eye, Heart, Plane, Sparkles } from 'lucide-react';
+import { Eye, Heart, Plane, Sparkles, Smartphone, Ticket, CarTaxiFront } from 'lucide-react';
 import { SiteNav } from '@/components/SiteNav';
 import { BrandLogo } from '@/components/BrandLogo';
 import { trackClick, aff, sid } from '@/lib/tracking';
 import { TripKit } from '@/components/TripKit';
 import { AdSlot, splitForAds } from '@/components/AdSlot';
-import { IconTile, Go } from '@/components/ui-kit';
 import { seoArticle } from '../../api/_lib/seo.js';
 import ARTICLE_DEST from '../../api/_data/article-dest.json';
 
@@ -47,11 +46,13 @@ interface Article {
 }
 
 const AFFILIATE_SIDEBAR = [
-  { name: 'Aviasales', tagline: 'sideFlights' as const, url: 'https://aviasales.tpx.gr/yQxrYmk7', kind: 'flight' },
-  { name: 'Yesim eSIM', tagline: 'sideEsim' as const, url: 'https://yesim.tpx.gr/9gzdax7m', kind: 'esim' },
-  { name: 'Klook', tagline: 'sideTours' as const, url: 'https://klook.tpx.gr/vRUzaJbI', kind: 'experience' },
-  { name: 'Kiwitaxi', tagline: 'sideTransfer' as const, url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', kind: 'taxi' },
+  { name: 'Aviasales', tagline: 'sideFlights' as const, url: 'https://aviasales.tpx.gr/yQxrYmk7', kind: 'flight', from: '#2F6BFF', to: '#1D3FD1', tint: '#EAF0FF' },
+  { name: 'Yesim eSIM', tagline: 'sideEsim' as const, url: 'https://yesim.tpx.gr/9gzdax7m', kind: 'esim', from: '#9B5CFF', to: '#6A2BE0', tint: '#F2EBFF' },
+  { name: 'Klook', tagline: 'sideTours' as const, url: 'https://klook.tpx.gr/vRUzaJbI', kind: 'experience', from: '#FF4D5E', to: '#E0193A', tint: '#FFECEF' },
+  { name: 'Kiwitaxi', tagline: 'sideTransfer' as const, url: 'https://kiwitaxi.tpx.gr/Y6yrFeYN', kind: 'taxi', from: '#FFA62B', to: '#F26B0F', tint: '#FFF1E3' },
 ];
+const SIDE_ICON: Record<string, typeof Plane> = { flight: Plane, esim: Smartphone, experience: Ticket, taxi: CarTaxiFront };
+const DISCOVER: Record<string, string> = { en: 'Discover the world with', ar: 'اكتشف العالم مع', fr: 'Découvrez le monde avec', es: 'Descubre el mundo con', de: 'Entdecke die Welt mit' };
 
 // A language version is published when it has a title and a real body (same rule as the server).
 const hasLang = (a: Article, l: Lang) => ((a as any)[`body_${l}`] || '').length >= 1500 && !!(a as any)[`title_${l}`];
@@ -269,28 +270,46 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
           {/* Sidebar */}
           <aside className="lg:col-span-4">
             <div className="sticky top-24 space-y-4">
-              <p className="text-xs font-black text-[#5B6488] mb-4">
-                {ui('bookTrip', lang)}
-              </p>
-
-              {AFFILIATE_SIDEBAR.map(item => (
-                <a key={item.name} href={aff(item.url, sid('art', slug, 'sidebar', item.name, lang))} target="_blank" rel="sponsored nofollow noopener"
-                  onClick={() => trackClick(item.url)}
-                  className="row-link">
-                  <IconTile kind={item.kind} />
-                  <div className="flex-1 min-w-0">
-                    <p className="font-extrabold text-[15px]">{item.name}</p>
-                    <p className="text-xs text-[#5B6488]">{ui(item.tagline, lang)}</p>
+              <section className="rounded-3xl border border-[#E3E6F3] bg-gradient-to-b from-white to-[#F4F6FD] p-5 shadow-[0_18px_40px_-28px_rgba(20,32,74,.45)]">
+                <header className="flex items-center gap-3 mb-5">
+                  <span className="grid place-items-center w-11 h-11 rounded-2xl bg-[#EAF0FF] text-[#2F6BFF] shrink-0">
+                    <Plane size={22} aria-hidden="true" />
+                  </span>
+                  <div>
+                    <h2 className="text-xl font-extrabold text-[#14204A] leading-tight">{ui('bookTrip', lang)}</h2>
+                    <p className="text-sm text-[#4A5275]">{DISCOVER[lang] || DISCOVER.en} <span className="font-bold text-[#2F6BFF] underline decoration-[#F7931E] decoration-2 underline-offset-4">Fastamor</span></p>
                   </div>
-                  <Go />
-                </a>
-              ))}
-
-              <div className="mt-6 p-4 bg-[#EEF0F8] rounded-2xl">
-                <p className="text-xs text-[#5B6488] text-center leading-relaxed">
+                </header>
+                <ul className="flex flex-col gap-3">
+                  {AFFILIATE_SIDEBAR.map(item => (
+                    <li key={item.name}>
+                      <a href={aff(item.url, sid('art', slug, 'sidebar', item.name, lang))} target="_blank" rel="sponsored nofollow noopener"
+                        onClick={() => trackClick(item.url)}
+                        style={{ backgroundImage: `linear-gradient(${isRtl ? 'to left' : 'to right'}, #FFFFFF 45%, ${item.tint})` }}
+                        className="group flex items-center gap-4 p-3 rounded-2xl border border-white bg-white shadow-[0_6px_18px_-12px_rgba(20,32,74,.35)] hover:shadow-[0_12px_26px_-14px_rgba(20,32,74,.45)] hover:-translate-y-px transition">
+                        <span className="grid place-items-center w-14 h-14 rounded-2xl text-white shrink-0 shadow-[0_8px_16px_-8px_rgba(0,0,0,.45)]"
+                          style={{ backgroundImage: `linear-gradient(145deg, ${item.from}, ${item.to})` }}>
+                          {(() => { const I = SIDE_ICON[item.kind] || Plane; return <I size={28} strokeWidth={2} aria-hidden="true" />; })()}
+                        </span>
+                        <span className="flex-1 min-w-0 border-s border-[#E3E6F3] ps-4">
+                          <span className="block font-extrabold text-[1.05rem] text-[#14204A] leading-tight">{item.name}</span>
+                          <span className="block text-sm text-[#4A5275] mt-0.5">{ui(item.tagline, lang)}</span>
+                        </span>
+                        <span className="grid place-items-center w-10 h-10 rounded-full text-white shrink-0 group-hover:scale-105 transition-transform"
+                          style={{ backgroundColor: item.to }} aria-hidden="true">
+                          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className={isRtl ? 'rotate-180' : ''}><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 flex items-center gap-3 rounded-2xl bg-white/80 border border-[#E3E6F3] px-4 py-3 text-xs text-[#4A5275] leading-relaxed">
+                  <span className="text-[#2F6BFF] shrink-0" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M11 17l2 2a1.4 1.4 0 0 0 2-2M13 15l2.5 2.5a1.4 1.4 0 0 0 2-2l-3-3M8.5 11.5 12 8l4 4M3 12l4-4 2 1 3-2 3 1 3 2 3 1v4l-3 1M3 12v4l2 1" /></svg>
+                  </span>
                   {ui('affiliateNote', lang)}
                 </p>
-              </div>
+              </section>
 
               {/* Ad place in the sidebar (desktop) */}
               <div className="hidden lg:block pt-4"><AdSlot place="sidebar" lang={lang} index={0} /></div>
