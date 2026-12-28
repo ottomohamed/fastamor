@@ -2,6 +2,7 @@
 // pass Vercel BotID (the page's script sends the BotID headers; see src/lib/partner-click.ts).
 import { checkBotId } from 'botid/server';
 import { resolvePartner, visitor } from './affiliate.js';
+import { logPartnerClick } from './_lib/click-log.js';
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'private, no-store');
@@ -21,6 +22,7 @@ export default async function handler(req, res) {
     } catch { bot = true; why = 'botid-error'; }
   }
   console.log(`go-check ${m[1]} bot=${bot} why=${why} country=${country}`);
+  await logPartnerClick(req, { partner: m[1], sub: u.searchParams.get('s'), bot, reason: why });
   if (bot) return res.status(403).json({ error: 'Partner links are for people only.' });
   const r = await resolvePartner(m[1], u.searchParams.get('s'), u.searchParams.get('to'));
   if (!r) return res.status(404).end();
