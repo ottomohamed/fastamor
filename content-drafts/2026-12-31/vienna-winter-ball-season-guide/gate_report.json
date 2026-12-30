@@ -1,0 +1,33 @@
+{
+  "verdict": "PASS",
+  "slug": "vienna-winter-ball-season-guide",
+  "languages": [
+    "en",
+    "ar",
+    "fr",
+    "es",
+    "de"
+  ],
+  "fails": [],
+  "warns": [
+    "[en] Mentions 2011: check these are history, not outdated prices or rules.",
+    "[ar] Mentions 2011: check these are history, not outdated prices or rules.",
+    "[fr] Mentions 2011: check these are history, not outdated prices or rules.",
+    "[es] Mentions 2011: check these are history, not outdated prices or rules.",
+    "[de] Mentions 2011: check these are history, not outdated prices or rules."
+  ],
+  "info": {
+    "words": {
+      "en": 1758,
+      "ar": 1707,
+      "fr": 1912,
+      "es": 2003,
+      "de": 1612
+    },
+    "closest": {
+      "slug": "rome-3-days-winter-itinerary",
+      "body": 0.008600917431192661,
+      "title": 0
+    }
+  }
+}

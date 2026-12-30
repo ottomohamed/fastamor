@@ -1,0 +1,27 @@
+{
+  "verdict": "PASS",
+  "slug": "long-layover-stopover-guide",
+  "languages": [
+    "en",
+    "ar",
+    "fr",
+    "es",
+    "de"
+  ],
+  "fails": [],
+  "warns": [],
+  "info": {
+    "words": {
+      "en": 1816,
+      "ar": 1816,
+      "fr": 2023,
+      "es": 2034,
+      "de": 1755
+    },
+    "closest": {
+      "slug": "how-to-find-cheap-flights",
+      "body": 0.014,
+      "title": 0
+    }
+  }
+}

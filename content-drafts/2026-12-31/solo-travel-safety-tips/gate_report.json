@@ -1,0 +1,27 @@
+{
+  "verdict": "PASS",
+  "slug": "solo-travel-safety-tips",
+  "languages": [
+    "en",
+    "ar",
+    "fr",
+    "es",
+    "de"
+  ],
+  "fails": [],
+  "warns": [],
+  "info": {
+    "words": {
+      "en": 1812,
+      "ar": 1727,
+      "fr": 2011,
+      "es": 2011,
+      "de": 1698
+    },
+    "closest": {
+      "slug": "bali-first-timers-guide",
+      "body": 0.009765625,
+      "title": 0
+    }
+  }
+}

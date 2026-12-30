@@ -1,0 +1,27 @@
+{
+  "verdict": "PASS",
+  "slug": "lunar-new-year-2027-travel-guide",
+  "languages": [
+    "en",
+    "ar",
+    "fr",
+    "es",
+    "de"
+  ],
+  "fails": [],
+  "warns": [],
+  "info": {
+    "words": {
+      "en": 1675,
+      "ar": 1585,
+      "fr": 1861,
+      "es": 1907,
+      "de": 1595
+    },
+    "closest": {
+      "slug": "how-to-beat-jet-lag",
+      "body": 0.0102843315184513,
+      "title": 0
+    }
+  }
+}

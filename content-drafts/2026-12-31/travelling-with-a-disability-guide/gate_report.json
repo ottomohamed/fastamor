@@ -1,0 +1,33 @@
+{
+  "verdict": "PASS",
+  "slug": "travelling-with-a-disability-guide",
+  "languages": [
+    "en",
+    "ar",
+    "fr",
+    "es",
+    "de"
+  ],
+  "fails": [],
+  "warns": [
+    "[en] Mentions 2016: check these are history, not outdated prices or rules.",
+    "[ar] Mentions 2016: check these are history, not outdated prices or rules.",
+    "[fr] Mentions 2016: check these are history, not outdated prices or rules.",
+    "[es] Mentions 2016: check these are history, not outdated prices or rules.",
+    "[de] Mentions 2016: check these are history, not outdated prices or rules."
+  ],
+  "info": {
+    "words": {
+      "en": 1888,
+      "ar": 1862,
+      "fr": 2070,
+      "es": 2160,
+      "de": 1813
+    },
+    "closest": {
+      "slug": "winter-packing-list",
+      "body": 0.010222489476849068,
+      "title": 0
+    }
+  }
+}
