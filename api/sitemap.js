@@ -37,7 +37,7 @@ function group(path, langs, defaultLang, extra) {
 
 export default async function handler(req, res) {
   const bodies = langs => langs.map(l => `title_${l},body_${l}`).join(',');
-  const articleQuery = langs => fetchRows('articles', `slug,published_at,updated_at,${bodies(langs)}`, '&status=eq.published&order=published_at.desc&limit=2000');
+  const articleQuery = langs => fetchRows('articles_light', `slug,published_at,updated_at,${bodies(langs)}`, '&status=eq.published&order=published_at.desc&limit=2000');
   const articles = (await articleQuery(LANGS)) || [];
   const destinations =
     (await fetchRows('destinations', 'slug,name_en,name_ar,name_fr,name_es,name_de,description_en,description_ar,description_fr,description_es,description_de', '&status=eq.published&limit=1000')) || [];

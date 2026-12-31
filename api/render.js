@@ -299,9 +299,18 @@ async function destinationPage(slug, lang) {
 }
 
 // Articles that have a publishable version in `lang` (titles only for listing).
+// Reads the light view (bodies cut to 1600 chars, enough for the MIN_BODY check) and keeps the list
+// in memory for 10 minutes, so article pages don't download every full article body (Supabase egress).
+const LIST_TTL = 10 * 60 * 1000;
+const listCache = new Map();
 async function listArticles(lang, limit) {
-  const rows = (await rest('articles', `select=slug,title_${lang},excerpt_${lang},body_${lang}&status=eq.published&order=published_at.desc&limit=${limit}`)) || [];
-  return rows.map(seoArticle).filter(a => (a[`body_${lang}`] || '').length >= MIN_BODY && a[`title_${lang}`]);
+  const key = `${lang}:${limit}`, hit = listCache.get(key);
+  if (hit && Date.now() - hit.at < LIST_TTL) return hit.rows;
+  const raw = await rest('articles_light', `select=slug,title_${lang},excerpt_${lang},body_${lang}&status=eq.published&order=published_at.desc&limit=${limit}`);
+  if (!raw) return hit ? hit.rows : [];
+  const rows = raw.map(seoArticle).filter(a => (a[`body_${lang}`] || '').length >= MIN_BODY && a[`title_${lang}`]);
+  listCache.set(key, { at: Date.now(), rows });
+  return rows;
 }
 async function listDestinations(lang) {
   const dl = lang;
