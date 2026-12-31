@@ -209,9 +209,16 @@ const nav = lang =>
 const redirect = to => ({ redirect: to });
 
 async function articlePage(slug, lang) {
-  const rows = await rest('articles', `select=*&slug=eq.${encodeURIComponent(slug)}&status=eq.published&limit=1`);
-  const a = seoArticle(rows?.[0]);
+  // Light row first (all languages, bodies cut), then only this language's full body: saves Supabase egress.
+  const rows = await rest('articles_light', `select=*&slug=eq.${encodeURIComponent(slug)}&status=eq.published&limit=1`);
+  let a = rows?.[0];
   if (!a) return null;
+  if (isLang(lang) && (a[`body_${lang}`] || '').length >= MIN_BODY) {
+    const full = await rest('articles', `select=body_${lang}&slug=eq.${encodeURIComponent(a.slug)}&status=eq.published&limit=1`);
+    if (!full?.[0]) return null;
+    a = { ...a, [`body_${lang}`]: full[0][`body_${lang}`] };
+  }
+  a = seoArticle(a);
   const langs = articleLangs(a);
   if (!langs.length) return null;
   const defaultLang = langs.includes('en') ? 'en' : langs[0];
