@@ -4,6 +4,7 @@ import { Link, useLocation } from 'wouter';
 import { localizedPath, CONTENT_LANGS, type Lang } from '@/lib/i18n-url';
 
 import { supabase } from '@/lib/supabase';
+import { snapArticle } from '@/lib/snapshot';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
 import { Eye, Heart, Plane, Sparkles, Smartphone, Ticket, CarTaxiFront } from 'lucide-react';
@@ -88,12 +89,13 @@ export default function ArticleView({ slug, lang: urlLang = 'en' }: { slug: stri
 
   const loadArticle = async () => {
     setLoading(true);
-    const { data } = await supabase
+    const { data: live } = await supabase
       .from('articles').select('*').eq('slug', slug).eq('status', 'published').single();
+    const data = live || (slug ? await snapArticle(slug) : null);
     if (data) {
       setArticle(seoArticle(data));
       // Server-side increment (see supabase/migrations). Falls back to the legacy update until the migration is applied.
-      supabase.rpc('increment_article_views', { article_id: data.id });
+      if (live) supabase.rpc('increment_article_views', { article_id: data.id });
     }
     setLoading(false);
   };

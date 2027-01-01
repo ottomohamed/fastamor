@@ -231,6 +231,9 @@
     },
     "api/go.js": {
       "includeFiles": "api/_data/**"
+    },
+    "api/claude.js": {
+      "includeFiles": "api/_data/**"
     }
   },
   "crons": [

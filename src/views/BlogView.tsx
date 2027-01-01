@@ -5,6 +5,7 @@ import { Link, useLocation } from 'wouter';
 import { localizedPath, type Lang } from '@/lib/i18n-url';
 
 import { supabase } from '@/lib/supabase';
+import { snapArticles } from '@/lib/snapshot';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
 import { Plane, MapPin, Search } from 'lucide-react';
 import { SiteNav } from '@/components/SiteNav';
@@ -70,15 +71,16 @@ export default function BlogView({ lang: urlLang = 'en' }: { lang?: Lang }) {
 
   const loadArticles = async () => {
     setLoading(true);
-    let query = supabase
-      .from('articles')
+    // Light rows (bodies cut to 1600 characters) are enough for the list and keep database traffic low.
+    const { data } = await supabase
+      .from('articles_light')
       .select('*')
-      // .eq('status', 'published')
+      .eq('status', 'published')
       .order('published_at', { ascending: false });
-    const { data } = await query;
     // List only the articles that exist in this language.
-    const rows = (data || []) as Article[];
-    setArticles(rows.map(seoArticle).filter(a => (a as any)[`title_${lang}`] && ((a as any)[`body_${lang}`] || '').length >= 1500));
+    const rows = (data || (await snapArticles())) as Article[];
+    const bodyLen = (a: any) => Math.max((a[`body_${lang}`] || '').length, a[`body_len_${lang}`] || 0);
+    setArticles(rows.map(seoArticle).filter(a => (a as any)[`title_${lang}`] && bodyLen(a) >= 1500));
     setLoading(false);
   };
 

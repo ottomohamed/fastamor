@@ -1,3 +1,4 @@
+import { snapshotRest } from './snapshot.js';
 // Published articles and destinations, so the assistant can send readers to our own guides.
 let cache = { at: 0, data: { articles: [], destinations: [] } };
 const TTL = 10 * 60 * 1000;
@@ -19,6 +20,9 @@ export async function getSiteIndex() {
     cache = { at: Date.now(), data: { articles, destinations } };
   } catch (e) {
     console.error('[site-index]', e.message);
+    const q = col => `select=slug,${LANGS.map(l => `${col}_${l}`).join(',')}&status=eq.published&order=slug`;
+    const [articles, destinations] = await Promise.all([snapshotRest('articles', q('title')), snapshotRest('destinations', q('name'))]);
+    if (articles && destinations) cache = { at: Date.now(), data: { articles, destinations } };
   }
   return cache.data;
 }

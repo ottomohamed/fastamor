@@ -1,6 +1,7 @@
 // api/sitemap.js — dynamic sitemap with one entry per published language version
 // and xhtml:link hreflang alternates.
 import { LANGS, urlFor, articleLangs, destinationLangs } from './_lib/i18n.js';
+import { snapshotRest } from './_lib/snapshot.js';
 import { getTrips, getGuides } from './_lib/trip-page.js';
 import { getFood, hubReady, readyCuisines } from './_lib/food-page.js';
 import { getRoutes, routeLangs } from './route-page.js';
@@ -12,16 +13,16 @@ const REDIRECTED = new Set(['dubai-uae', 'france-paris', 'traveler-health-guide-
 async function fetchRows(table, select, filter = '') {
   const url = process.env.VITE_SUPABASE_URL;
   const key = process.env.VITE_SUPABASE_KEY;
-  if (!url || !key) return null;
-  try {
-    const r = await fetch(`${url}/rest/v1/${table}?select=${select}${filter}`, {
-      headers: { apikey: key, Authorization: `Bearer ${key}` },
-    });
-    if (!r.ok) return null;
-    return await r.json();
-  } catch {
-    return null;
+  if (url && key) {
+    try {
+      const r = await fetch(`${url}/rest/v1/${table}?select=${select}${filter}`, {
+        headers: { apikey: key, Authorization: `Bearer ${key}` },
+        signal: AbortSignal.timeout(5000),
+      });
+      if (r.ok) return await r.json();
+    } catch {}
   }
+  return snapshotRest(table, `select=${select}${filter}`);
 }
 
 const esc = s => String(s).replace(/[<>&'"]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' }[c]));

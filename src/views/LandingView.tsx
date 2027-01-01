@@ -11,6 +11,7 @@ import { HeroAssistant } from '@/components/HeroAssistant';
 import { SiteNav } from '@/components/SiteNav';
 import { BrandLogo } from '@/components/BrandLogo';
 import { supabase } from '@/lib/supabase';
+import { snapArticles, snapDestinations } from '@/lib/snapshot';
 import { ArrowRight, Plane, MapPin, Eye, Sparkles } from 'lucide-react';
 
 interface LandingViewProps {
@@ -79,8 +80,10 @@ export function LandingView({ onOpenApp, lang, setLang, adminTrigger }: LandingV
         .eq('status', 'published').order('rating', { ascending: false }).limit(24),
       supabase.from('settings').select('*').eq('id', 'site').single(),
     ]);
-    if (articlesRes.data) setArticles(articlesRes.data);
-    if (destinationsRes.data) setDestinations(destinationsRes.data.map(d => localizeDest(d)));
+    const arts = articlesRes.data || (await snapArticles()).slice(0, 6);
+    const dests = destinationsRes.data || [...(await snapDestinations())].sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 24);
+    setArticles(arts);
+    setDestinations(dests.map(d => localizeDest(d)));
     if (settingsRes.data?.value) setSettings(settingsRes.data.value);
     setLoadingContent(false);
   };

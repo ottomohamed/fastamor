@@ -3,6 +3,7 @@ import { Link, useLocation } from 'wouter';
 import { LANGS, localizedPath, type Lang } from '@/lib/i18n-url';
 
 import { supabase } from '@/lib/supabase';
+import { snapArticles, snapDestinations } from '@/lib/snapshot';
 import { safeHtml } from '@/lib/sanitize';
 import { useDocumentMeta } from '@/hooks/use-document-meta';
 import { IconTile, Go, LangSwitch } from '@/components/ui-kit';
@@ -72,12 +73,14 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
 
   const loadData = async () => {
     setLoading(true);
-    const { data: dest } = await supabase
+    const { data: live, error } = await supabase
       .from('destinations')
       .select('*')
       .eq('slug', slug)
       .eq('status', 'published')
       .single();
+    const offline = !live && error?.code !== 'PGRST116';
+    const dest = live || (offline ? (await snapDestinations()).find(d => d.slug === slug) : null);
 
     if (dest) {
       setDestination(localizeDest(dest));
@@ -87,7 +90,8 @@ export default function DestinationView({ slug, lang: urlLang = 'en' }: { slug: 
         .eq('destination_id', dest.id)
         .eq('status', 'published')
         .limit(6);
-      setArticles((arts || []).map(seoArticle));
+      const list = arts || (offline ? (await snapArticles()).filter(a => a.destination_id === dest.id).slice(0, 6) : []);
+      setArticles(list.map(seoArticle));
     }
     setLoading(false);
   };

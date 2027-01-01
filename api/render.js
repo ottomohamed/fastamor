@@ -3,6 +3,7 @@
 // /article/:slug, /destination/:slug and /blog. Unknown slugs return HTTP 404
 // (fixes "Soft 404" in Search Console). React then boots and takes over.
 import { readFile } from 'node:fs/promises';
+import { snapshotRest } from './_lib/snapshot.js';
 import { readNextHtml, MOROCCO_RE } from './_lib/read-next.js';
 import path from 'node:path';
 
@@ -32,16 +33,17 @@ async function getTemplate(req) {
 async function rest(table, query) {
   const url = process.env.VITE_SUPABASE_URL;
   const key = process.env.VITE_SUPABASE_KEY;
-  if (!url || !key) return null;
-  try {
-    const r = await fetch(`${url}/rest/v1/${table}?${query}`, {
-      headers: { apikey: key, Authorization: `Bearer ${key}` },
-    });
-    if (!r.ok) return null;
-    return await r.json();
-  } catch {
-    return null;
+  if (url && key) {
+    try {
+      const r = await fetch(`${url}/rest/v1/${table}?${query}`, {
+        headers: { apikey: key, Authorization: `Bearer ${key}` },
+        signal: AbortSignal.timeout(4000),
+      });
+      if (r.ok) return await r.json();
+      console.error('[render] supabase', table, r.status);
+    } catch {}
   }
+  return snapshotRest(table, query);
 }
 
 const esc = s =>
